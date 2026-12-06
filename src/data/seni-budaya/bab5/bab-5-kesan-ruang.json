@@ -1,0 +1,541 @@
+{
+  "id": "seni-bab5-1",
+  "mapelId": "seni-budaya",
+  "mapel": "Seni dan Budaya (Seni Rupa)",
+  "babNo": 5,
+  "babJudul": "Eksplorasi Kesan Ruang dan Teknik Cetak",
+  "subBabNo": 1,
+  "subBabKode": "Bab 5",
+  "subBabJudul": "Kesan Ruang Dekat dan Jauh",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada Buku Panduan Guru Seni Rupa untuk SD/MI Kelas III (Kemendikbudristek, 2022) dan SK BSKAP No. 032/H/KR/2024. Nomor halaman menunggu PDF buku guru.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Seni Rupa: Peserta didik mampu mengamati, mengenal, dan menciptakan karya seni rupa dua dimensi maupun tiga dimensi sederhana dengan memperhatikan kesan ruang (dekat–jauh), tekstur, warna, serta teknik cetak."
+  ],
+  "atp": [
+    "Membedakan ukuran, letak, dan kejelasan warna benda dekat dan jauh pada gambar pemandangan.",
+    "Mengenali pembagian bidang gambar: latar depan (foreground), latar tengah (middle ground), dan latar belakang (background).",
+    "Menjelaskan cara membuat karya cetak (cap) sederhana menggunakan bahan alam di sekitar."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kesan Ruang",
+      "arti": "Tampilan pada gambar datar yang membuat benda terlihat ada yang dekat dan ada yang jauh.",
+      "contoh": "Pohon mangga di depan digambar besar, sedangkan gunung di kejauhan digambar lebih kecil."
+    },
+    {
+      "istilah": "Garis Horizon",
+      "arti": "Garis datar khayal yang memisahkan bagian langit dan bagian bumi (daratan/laut) dalam gambar.",
+      "contoh": "Saat menggambar tambak di Sidoarjo, garis horizon memisahkan air tambak dengan langit."
+    },
+    {
+      "istilah": "Latar Depan (Foreground)",
+      "arti": "Bagian gambar yang paling dekat dengan mata pengamat, biasanya terletak di bagian bawah kertas.",
+      "contoh": "Bunga dan pagar sekolah yang besar berada di latar depan."
+    },
+    {
+      "istilah": "Teknik Cetak (Cap)",
+      "arti": "Cara memperbanyak bentuk atau pola gambar dengan menekan benda berpermukaan timbul yang diberi pewarna ke atas kertas.",
+      "contoh": "Potongan pelepah pisang atau belimbing bisa dicelupkan ke cat air untuk membuat cap motif bunga."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Saat berdiri di tepi sawah Porong, mengapa tiang listrik yang dekat terlihat tinggi sedangkan yang jauh terlihat pendek?",
+    "Bahan alam apa di dapur atau halaman rumah yang bisa dipakai sebagai stempel (cap) gambar?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Tiga Aturan Membuat Kesan Ruang (Dekat dan Jauh)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbedaan Benda Dekat dan Benda Jauh dalam Gambar",
+      "header": [
+        "Ciri Gambar",
+        "Benda Dekat (Latar Depan)",
+        "Benda Jauh (Latar Belakang)"
+      ],
+      "baris": [
+        [
+          "Ukuran",
+          "Lebih besar dan tinggi",
+          "Lebih kecil dan pendek"
+        ],
+        [
+          "Letak di Kertas",
+          "Di bagian bawah kertas",
+          "Di bagian atas, mendekati garis horizon"
+        ],
+        [
+          "Warna & Detail",
+          "Warna lebih jelas, cerah, dan detail tampak rapi",
+          "Warna lebih pudar/lembut dan detail sedikit"
+        ],
+        [
+          "Tumpang Tindih",
+          "Menutupi benda yang berada di belakangnya",
+          "Sebagian tertutup benda di depannya"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Tiga Lapisan Bidang Gambar Pemandangan"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Contoh Gambar Pemandangan Candi Pari di Porong",
+      "berurut": true,
+      "item": [
+        "Latar Depan (Foreground): Rumput hijau, jalan setapak, atau pot tanaman yang digambar besar di bagian bawah kertas.",
+        "Latar Tengah (Middle Ground): Bangunan bata merah Candi Pari dan pohon-pohon pelindung di bagian tengah.",
+        "Latar Belakang (Background): Awan, langit biru muda, dan siluet gunung kecil yang warnanya lebih lembut di dekat garis horizon."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Mengenal Teknik Cetak Sederhana dari Bahan Alam"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Teknik Cetak (Cap/Stempel) dari Bahan Alam",
+      "berurut": false,
+      "item": [
+        "Pengertian: cara memperbanyak pola gambar dengan menekan benda timbul berpewarna ke kertas.",
+        "Bahan alam: pelepah pisang, potongan buah belimbing (pola bintang), wortel, kentang, daun bertulang timbul.",
+        "Langkah singkat: potong bahan → oles cat tipis rata → tekan ke kertas → angkat hati-hati.",
+        "Kearifan lokal Sidoarjo: pengrajin Kampung Batik Jetis memakai teknik batik cap untuk motif berulang."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "4. Karya Pop-Up Sederhana (Timbul)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Karya Pop-Up Sederhana (3D)",
+      "berurut": false,
+      "item": [
+        "Pop-up adalah kartu/gambar yang bagian depannya berdiri menonjol saat dibuka.",
+        "Teknik dasar: melipat dan menggunting kertas untuk menciptakan kedalaman ruang tiga dimensi (3D)."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-kesan-ruang-cetak"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Tebak Letak Pohon!",
+      "pertanyaan": "Nadia menggambar dua pohon kelapa di pantai. Pohon pertama tingginya 12 cm di bawah kertas. Pohon kedua tingginya 4 cm dekat garis horizon. Pohon manakah yang tampak lebih jauh?",
+      "petunjuk": "Ingat aturan ukuran dan letak terhadap garis horizon.",
+      "jawaban": "Pohon kedua (tinggi 4 cm dekat garis horizon) tampak lebih jauh, sedangkan pohon pertama tampak dekat."
+    }
+  ],
+  "tahukahKamu": "Jika kamu memotong buah belimbing secara melintang, permukaannya berbentuk bintang segi lima alami yang sangat cantik untuk dijadikan cap stempel cat air!",
+  "rangkuman": [
+    "Kesan ruang membuat gambar datar (2D) tampak memiliki kedalaman: ada benda yang dekat dan ada yang jauh.",
+    "Benda dekat digambar lebih besar, di bagian bawah kertas, warnanya jelas, dan dapat menutupi benda di belakangnya (tumpang tindih).",
+    "Benda jauh digambar lebih kecil, mendekati garis horizon, dan warnanya lebih lembut/pudar.",
+    "Tiga lapisan ruang pada gambar adalah latar depan (foreground), latar tengah (middle ground), dan latar belakang (background).",
+    "Teknik cetak sederhana dapat memanfaatkan bahan alam seperti daun, pelepah pisang, belimbing, dan kentang."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD/MI Kelas III",
+      "penulis": "Tim Penulis Kemendikbudristek",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 5–6 Kesan Ruang & Teknik Cetak (nomor halaman menunggu verifikasi PDF)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-kesan-ruang-cetak",
+      "file": "/src/assets/images/kesan_ruang_pemandangan_1796562562727.jpg",
+      "caption": "Diagram lapisan latar depan, latar tengah, latar belakang, serta garis horizon dan contoh cap bahan alam.",
+      "alt": "Ilustrasi kesan ruang dekat jauh dan teknik cetak bahan alam",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Ilustrasi Edukatif Gemini Nano Banana",
+      "lisensi": "Aset Internal Aplikasi (Dibuat untuk Pembelajaran)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "seni-5-1-pg-01",
+      "indikator": "Memahami pengertian kesan ruang",
+      "soal": "Tampilan pada gambar datar yang membuat benda terlihat ada yang dekat dan ada yang jauh disebut ....",
+      "pilihan": {
+        "A": "kesan ruang",
+        "B": "tempo lagu",
+        "C": "garis bilangan",
+        "D": "gerak lokomotor"
+      },
+      "kunci": "A",
+      "pembahasan": "Kesan ruang menciptakan ilusi kedalaman (dekat–jauh) pada bidang kertas dua dimensi.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-02",
+      "indikator": "Membedakan ukuran benda dekat",
+      "soal": "Dalam gambar pemandangan, benda yang letaknya paling dekat dengan mata pengamat digambar dengan ukuran ....",
+      "pilihan": {
+        "A": "sangat kecil seperti titik",
+        "B": "lebih besar dan jelas",
+        "C": "tidak kelihatan sama sekali",
+        "D": "selalu terbalik"
+      },
+      "kunci": "B",
+      "pembahasan": "Semakin dekat sebuah objek dengan mata, ukurannya tampak semakin besar.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-03",
+      "indikator": "Membedakan ukuran benda jauh",
+      "soal": "Gunung atau awan yang berada sangat jauh di belakang sawah sebaiknya digambar ....",
+      "pilihan": {
+        "A": "lebih besar dari rumah di depan",
+        "B": "menutupi seluruh bagian bawah kertas",
+        "C": "lebih kecil dengan warna lebih lembut",
+        "D": "berwarna hitam pekat semua"
+      },
+      "kunci": "C",
+      "pembahasan": "Objek jauh tampak mengecil dan warnanya terlihat lebih lembut/pudar karena pengaruh udara.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-04",
+      "indikator": "Mengenali garis horizon",
+      "soal": "Garis datar khayal yang memisahkan langit dan daratan atau laut pada gambar pemandangan dinamakan ....",
+      "pilihan": {
+        "A": "garis zigzag",
+        "B": "garis spiral",
+        "C": "garis putus-putus",
+        "D": "garis horizon"
+      },
+      "kunci": "D",
+      "pembahasan": "Garis horizon (cakrawala) menjadi batas pertemuan pandangan antara langit dan bumi.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-05",
+      "indikator": "Mengenali latar depan",
+      "soal": "Bagian gambar yang paling dekat dengan pengamat dan biasanya berada di bagian bawah kertas disebut ....",
+      "pilihan": {
+        "A": "latar depan (foreground)",
+        "B": "latar belakang (background)",
+        "C": "bingkai foto",
+        "D": "judul gambar"
+      },
+      "kunci": "A",
+      "pembahasan": "Foreground adalah lapisan ruang paling depan pada komposisi gambar.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-06",
+      "indikator": "Mengenali latar belakang",
+      "soal": "Istilah untuk lapisan gambar yang paling jauh, seperti langit dan pegunungan di kejauhan, adalah ....",
+      "pilihan": {
+        "A": "latar depan",
+        "B": "latar belakang (background)",
+        "C": "titik sudut",
+        "D": "tekstur kasar"
+      },
+      "kunci": "B",
+      "pembahasan": "Background menempati area paling jauh dan memberi suasana pada gambar.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-07",
+      "indikator": "Mengenali bahan alam cetak",
+      "soal": "Potongan buah yang permukaannya berbentuk bintang alami untuk membuat cap (stempel) adalah ....",
+      "pilihan": {
+        "A": "semangka utuh",
+        "B": "kelapa tua",
+        "C": "belimbing yang dipotong melintang",
+        "D": "kacang hijau"
+      },
+      "kunci": "C",
+      "pembahasan": "Penampang melintang buah belimbing membentuk pola bintang segi lima.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-08",
+      "indikator": "Mengenali jenis karya 2D",
+      "soal": "Lukisan atau gambar pemandangan di atas kertas gambar termasuk karya seni rupa ....",
+      "pilihan": {
+        "A": "empat dimensi",
+        "B": "seni tari",
+        "C": "seni suara",
+        "D": "dua dimensi (2D)"
+      },
+      "kunci": "D",
+      "pembahasan": "Karya 2D hanya memiliki ukuran panjang dan lebar pada bidang datar.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-09",
+      "indikator": "Memahami teknik tumpang tindih",
+      "soal": "Saat menggambar pot bunga di depan tembok sekolah, sebagian tembok tertutup oleh pot bunga. Teknik ini disebut ....",
+      "pilihan": {
+        "A": "tumpang tindih (overlapping)",
+        "B": "memahat batu",
+        "C": "menganyam rotan",
+        "D": "meniup cat"
+      },
+      "kunci": "A",
+      "pembahasan": "Overlapping (tumpang tindih) menegaskan bahwa benda yang menutupi berada lebih dekat.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-10",
+      "indikator": "Memahami kejelasan warna jauh",
+      "soal": "Mengapa warna perbukitan di kejauhan sering diberi warna biru pucat atau hijau muda lembut?",
+      "pilihan": {
+        "A": "Karena cat warna tua selalu habis",
+        "B": "Agar memberi kesan jarak yang jauh dan alami",
+        "C": "Supaya kertas tidak sobek",
+        "D": "Karena gunung tidak punya pohon"
+      },
+      "kunci": "B",
+      "pembahasan": "Warna pudar/dingin pada latar belakang menciptakan kesan kedalaman ruang atmosferik.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-11",
+      "indikator": "Mengidentifikasi latar tengah",
+      "soal": "Pada gambar Candi Pari di Porong, rumput di bawah kertas adalah latar depan dan langit adalah latar belakang. Bangunan Candi Pari di tengah kertas menempati ....",
+      "pilihan": {
+        "A": "tepi bingkai",
+        "B": "belakang kertas",
+        "C": "latar tengah (middle ground)",
+        "D": "luar kertas"
+      },
+      "kunci": "C",
+      "pembahasan": "Objek utama pemandangan sering ditempatkan di latar tengah (middle ground).",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-12",
+      "indikator": "Mengetahui cara teknik cetak daun",
+      "soal": "Agar tulang daun tampak jelas saat dicetak ke kertas, bagian daun yang diolesi cat air adalah ....",
+      "pilihan": {
+        "A": "ujung tangkai saja",
+        "B": "daun kering yang sudah hancur",
+        "C": "bagian atas yang paling licin",
+        "D": "permukaan bawah daun yang tulang daunnya menonjol"
+      },
+      "kunci": "D",
+      "pembahasan": "Permukaan bawah daun memiliki tulang daun yang lebih timbul sehingga jejak cetaknya tajam.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-13",
+      "indikator": "Mengenali kerajinan cetak lokal Sidoarjo",
+      "soal": "Di Kampung Batik Jetis Sidoarjo, pengrajin dapat membuat motif batik yang seragam dan berulang secara cepat menggunakan teknik ....",
+      "pilihan": {
+        "A": "batik cap (cetak)",
+        "B": "patung tanah liat",
+        "C": "lukis kaca",
+        "D": "lipat origami"
+      },
+      "kunci": "A",
+      "pembahasan": "Canting cap tembaga digunakan untuk mencetak motif batik secara berulang dan rapi.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-14",
+      "indikator": "Mengenali karya pop-up",
+      "soal": "Kartu ucapan yang saat dibuka bagian gambarnya dapat berdiri menonjol disebut kartu ....",
+      "pilihan": {
+        "A": "kartu nama datar",
+        "B": "kartu pop-up",
+        "C": "poster tempel",
+        "D": "stiker tipis"
+      },
+      "kunci": "B",
+      "pembahasan": "Kartu pop-up memanfaatkan teknik lipat dan gunting untuk menghadirkan ruang 3D nyata.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-15",
+      "indikator": "Mengatur banyaknya cat saat mencetak",
+      "soal": "Jika cat air dioleskan terlalu banyak dan encer pada pelepah pisang saat mengecap, hasil cetakan biasanya akan ....",
+      "pilihan": {
+        "A": "menjadi sangat kering",
+        "B": "hilang tanpa bekas",
+        "C": "meleber dan pola serat tidak tampak jelas",
+        "D": "berubah menjadi kertas"
+      },
+      "kunci": "C",
+      "pembahasan": "Cat yang terlalu basah membuat cetakan belepotan; sebaiknya oleskan tipis dan merata dengan spons/kuas.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-16",
+      "indikator": "Mengenal tekstur dalam seni rupa",
+      "soal": "Rabaan halus pada kaca atau kasar pada kulit batang pohon dalam seni rupa disebut ....",
+      "pilihan": {
+        "A": "irama musik",
+        "B": "skala peta",
+        "C": "volume suara",
+        "D": "tekstur"
+      },
+      "kunci": "D",
+      "pembahasan": "Tekstur adalah nilai raba permukaan suatu benda (halus, kasar, licin, berbulu).",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-17",
+      "indikator": "Menganalisis gambar perspektif jalan",
+      "soal": "Raka menggambar jalan lurus menuju gerbang sekolah. Agar jalan tampak memanjang jauh ke belakang, kedua garis tepi jalan sebaiknya digambar ....",
+      "pilihan": {
+        "A": "lebar di bagian bawah kertas lalu makin menyempit menuju satu titik di garis horizon",
+        "B": "sempit di bawah lalu melebar di atas langit",
+        "C": "sejajar melingkar seperti donat",
+        "D": "terputus di bagian samping saja"
+      },
+      "kunci": "A",
+      "pembahasan": "Jalan lurus tampak menyempit ke arah titik hilang di garis horizon (perspektif sederhana).",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-5-1-pg-18",
+      "indikator": "Memperbaiki komposisi gambar",
+      "soal": "Dina menggambar seekor kucing di dekat pagar dan sebuah rumah di kejauhan. Namun ia menggambar kucing lebih kecil daripada jendela rumah yang jauh itu sehingga tampak aneh. Cara memperbaikinya adalah ....",
+      "pilihan": {
+        "A": "menghapus seluruh langit",
+        "B": "menggambar kucing lebih besar di latar depan dan mengecilkan rumah di latar belakang",
+        "C": "mewarnai semuanya dengan warna putih",
+        "D": "membalik posisi kertas ke bawah"
+      },
+      "kunci": "B",
+      "pembahasan": "Perbandingan ukuran (proporsi) dekat–jauh membantu otak melihat jarak yang masuk akal.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-5-1-pg-19",
+      "indikator": "Menentukan keselamatan kerja alat seni",
+      "soal": "Saat membuat karya cap dari wortel dan kartu pop-up bersama teman sekelas, sikap aman yang benar adalah ....",
+      "pilihan": {
+        "A": "berlari sambil membawa gunting terbuka",
+        "B": "memotong wortel keras dengan pisau tajam sendirian tanpa izin",
+        "C": "memakai gunting berujung tumpul, meminta bantuan guru saat memotong bahan keras, dan merapikan alat setelah selesai",
+        "D": "mengelap kuas cat pada baju teman"
+      },
+      "kunci": "C",
+      "pembahasan": "Keselamatan dan kebersihan area kerja sangat penting dalam praktik seni rupa.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-5-1-pg-20",
+      "indikator": "Merancang pola berulang (ritme)",
+      "soal": "Siti mencetak motif: daun – belimbing – daun – belimbing – daun secara rapi di tepi kertas gambar. Susunan motif berulang teratur ini menciptakan kesan ....",
+      "pilihan": {
+        "A": "kacau dan rusak",
+        "B": "hilang warnanya",
+        "C": "tidak memiliki tepi",
+        "D": "irama visual (pola) yang indah dan seimbang"
+      },
+      "kunci": "D",
+      "pembahasan": "Pengulangan bentuk dan warna secara teratur membentuk pola/irama visual (ritme) yang menarik.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-5-1-ur-01",
+      "indikator": "Menjelaskan pengertian kesan ruang",
+      "soal": "Apa yang dimaksud dengan kesan ruang dalam gambar dua dimensi?",
+      "skor": 12,
+      "kunci": "Kesan ruang adalah tampilan pada gambar datar yang membuat objek terlihat memiliki kedalaman, yaitu ada yang tampak dekat dan ada yang tampak jauh.",
+      "pedoman": "Definisi lengkap mencakup dekat-jauh pada bidang datar skor 12.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "seni-5-1-ur-02",
+      "indikator": "Membedakan ciri benda dekat dan jauh",
+      "soal": "Tuliskan dua perbedaan antara benda yang digambar dekat dan benda yang digambar jauh!",
+      "skor": 10,
+      "kunci": "1. Benda dekat lebih besar, benda jauh lebih kecil. 2. Benda dekat letaknya di bawah kertas dan warnanya jelas, benda jauh dekat garis horizon dan warnanya lebih pudar/lembut.",
+      "pedoman": "Setiap perbedaan tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-5-1-ur-03",
+      "indikator": "Menyebutkan tiga lapisan bidang gambar",
+      "soal": "Sebutkan tiga lapisan ruang pada gambar pemandangan (dari yang paling dekat ke paling jauh)!",
+      "skor": 9,
+      "kunci": "1. Latar depan (foreground). 2. Latar tengah (middle ground). 3. Latar belakang (background).",
+      "pedoman": "Setiap lapisan benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-5-1-ur-04",
+      "indikator": "Menjelaskan garis horizon",
+      "soal": "Apakah fungsi garis horizon saat kita menggambar pemandangan pantai atau tambak?",
+      "skor": 8,
+      "kunci": "Untuk memisahkan bagian langit dengan bagian daratan/permukaan air laut atau tambak serta menjadi patokan letak benda jauh.",
+      "pedoman": "Penjelasan tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-5-1-ur-05",
+      "indikator": "Menjelaskan teknik tumpang tindih",
+      "soal": "Berikan satu contoh penerapan teknik tumpang tindih (overlapping) pada gambar pemandangan sekolahmu!",
+      "skor": 12,
+      "kunci": "Contoh: Pohon atau tiang bendera di depan halaman digambar menutupi sebagian dinding ruang kelas di belakangnya sehingga tampak lebih dekat.",
+      "pedoman": "Contoh jelas dan tepat menunjukkan benda depan menutupi benda belakang skor 12.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "seni-5-1-ur-06",
+      "indikator": "Menggambarkan perspektif jalan",
+      "soal": "Bagaimana cara menggambar jalan lurus menuju gunung agar terlihat memanjang jauh ke belakang?",
+      "skor": 10,
+      "kunci": "Tepi jalan digambar lebar di bagian bawah kertas (latar depan), lalu semakin menyempit dan mendekat ke arah garis horizon.",
+      "pedoman": "Menyebutkan lebar di bawah dan menyempit ke atas skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-5-1-ur-07",
+      "indikator": "Menyebutkan bahan alam cetak",
+      "soal": "Sebutkan empat bahan alam yang dapat digunakan untuk membuat karya teknik cetak (cap)!",
+      "skor": 8,
+      "kunci": "Pelepah pisang, potongan buah belimbing, daun bertulang timbul, wortel, kentang, atau okra (pilih empat).",
+      "pedoman": "Setiap bahan alam tepat skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-5-1-ur-08",
+      "indikator": "Menjelaskan langkah mencetak sederhana",
+      "soal": "Tuliskan langkah singkat mencetak gambar menggunakan daun dan cat air!",
+      "skor": 10,
+      "kunci": "1. Siapkan daun dan kertas. 2. Oleskan cat air tipis merata pada bagian bawah daun (tulang daun). 3. Tempel dan tekan daun perlahan ke kertas, lalu angkat hati-hati.",
+      "pedoman": "Urutan langkah benar skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "seni-5-1-ur-09",
+      "indikator": "Menjelaskan karya pop-up",
+      "soal": "Apa perbedaan kartu pop-up dengan gambar biasa pada selembar kertas datar?",
+      "skor": 11,
+      "kunci": "Gambar biasa datar (2D), sedangkan kartu pop-up dapat berdiri menonjol (3D) saat dibuka sehingga kesan ruangnya tampak nyata.",
+      "pedoman": "Menjelaskan perbedaan datar vs menonjol/3D skor 11.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-5-1-ur-10",
+      "indikator": "Menyebutkan kebiasaan rapi berkarya",
+      "soal": "Sebutkan dua hal yang wajib dilakukan setelah selesai berkarya dengan cat air dan gunting di kelas!",
+      "skor": 10,
+      "kunci": "1. Mencuci kuas dan wadah cat hingga bersih serta menutup rapat botol cat. 2. Membuang sisa potongan kertas ke tempat sampah dan mencuci tangan.",
+      "pedoman": "Setiap kebiasaan tepat skor 5.",
+      "jumlahGaris": 2
+    }
+  ]
+}

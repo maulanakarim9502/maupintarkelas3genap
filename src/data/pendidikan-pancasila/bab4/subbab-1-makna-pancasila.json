@@ -1,0 +1,533 @@
+{
+  "id": "pp-bab4-1",
+  "mapelId": "pendidikan-pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 4,
+  "babJudul": "Ayo Mengenal Pancasila",
+  "subBabNo": 1,
+  "subBabKode": "Sub Bab 1",
+  "subBabJudul": "Makna Sila dan Teladan Perumus Pancasila",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku Pendidikan Pancasila SD/MI Kelas III (Kemendikbudristek) Bab 4 Ayo Mengenal Pancasila dan SK BSKAP 032/H/KR/2024. Nomor halaman menunggu PDF resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Pancasila: Peserta didik menunjukkan makna sila-sila Pancasila, penerapannya di lingkungan sekitar, serta mengenal karakter para perumus Pancasila."
+  ],
+  "atp": [
+    "Menghubungkan bunyi dan lambang lima sila Pancasila dengan tepat.",
+    "Memberikan contoh penerapan setiap sila Pancasila di rumah, sekolah, dan masyarakat Porong/Sidoarjo.",
+    "Meneladani sikap mulia para tokoh perumus Pancasila (musyawarah, rendah hati, cinta tanah air)."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Pancasila",
+      "arti": "Dasar negara Indonesia yang terdiri atas lima sila (panca = lima, sila = dasar/prinsip).",
+      "contoh": "Hari Lahir Pancasila diperingati setiap tanggal 1 Juni."
+    },
+    {
+      "istilah": "Musyawarah",
+      "arti": "Berdiskusi bersama untuk mengambil keputusan terbaik bagi kepentingan bersama.",
+      "contoh": "Kelas 3A bermusyawarah memilih ketua kelas baru."
+    },
+    {
+      "istilah": "Mufakat",
+      "arti": "Kesepakatan bersama yang dihasilkan dari musyawarah.",
+      "contoh": "Setelah berdiskusi tenang, seluruh siswa mencapai mufakat."
+    },
+    {
+      "istilah": "Teladan",
+      "arti": "Sikap atau perbuatan baik yang patut dicontoh dalam kehidupan sehari-hari.",
+      "contoh": "Semangat persatuan para pahlawan adalah teladan bagi pelajar."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Masih ingatkah kamu kelima lambang sila pada perisai di dada Garuda Pancasila?",
+    "Mengapa para pendiri bangsa dulu mau mendengarkan pendapat satu sama lain saat merumuskan Pancasila?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Lambang, Bunyi, dan Contoh Penerapan Sila Pancasila"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan Lima Sila Pancasila",
+      "header": [
+        "Sila",
+        "Lambang",
+        "Bunyi Singkat",
+        "Contoh Sikap Siswa Kelas 3"
+      ],
+      "baris": [
+        [
+          "Ke-1",
+          "Bintang",
+          "Ketuhanan Yang Maha Esa",
+          "Rajin berdoa, beribadah, menghormati agama teman"
+        ],
+        [
+          "Ke-2",
+          "Rantai",
+          "Kemanusiaan yang adil dan beradab",
+          "Menolong teman jatuh, bersikap sopan, tidak mengejek"
+        ],
+        [
+          "Ke-3",
+          "Pohon Beringin",
+          "Persatuan Indonesia",
+          "Hidup rukun, cinta produk lokal Sidoarjo, ikut upacara"
+        ],
+        [
+          "Ke-4",
+          "Kepala Banteng",
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan...",
+          "Musyawarah memilih ketua kelas, menghargai pendapat"
+        ],
+        [
+          "Ke-5",
+          "Padi dan Kapas",
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "Adil membagi tugas piket, hemat, rajin menabung"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Meneladani Para Perumus Pancasila"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Tokoh Perumus Pancasila (Tahun 1945)",
+      "berurut": false,
+      "item": [
+        "Ir. Soekarno, Drs. Mohammad Hatta, Mr. Mohammad Yamin, Prof. Dr. Soepomo, dan anggota Panitia Sembilan.",
+        "Nilai teladan: rela berkorban, musyawarah mufakat, menghargai pendapat, dan mengutamakan persatuan bangsa."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Karakter Teladan Para Perumus Pancasila",
+      "berurut": false,
+      "item": [
+        "Mengutamakan kepentingan bangsa dan negara di atas kepentingan pribadi.",
+        "Suka bermusyawarah dan menghargai pendapat tokoh yang berbeda.",
+        "Lapang dada menerima keputusan bersama demi persatuan Indonesia.",
+        "Cinta tanah air dan bekerja keras tanpa menyerah."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-perisai-pancasila"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Cocokkan Silanya!",
+      "pertanyaan": "Warga Porong bergotong royong menyumbangkan buku bacaan untuk teman yang membutuhkan. Sikap ini paling erat mencerminkan sila ke berapa?",
+      "petunjuk": "Perhatikan nilai kepedulian terhadap sesama manusia.",
+      "jawaban": "Sila ke-2 (Kemanusiaan yang adil dan beradab) — sekaligus menumbuhkan persatuan (sila ke-3)."
+    }
+  ],
+  "tahukahKamu": "Kata 'Pancasila' berasal dari bahasa Sanskerta: 'panca' berarti lima dan 'sila' berarti dasar atau batu sendi. Istilah ini juga sudah dikenal sejak zaman Kerajaan Majapahit!",
+  "rangkuman": [
+    "Pancasila adalah dasar negara Republik Indonesia yang terdiri atas lima sila.",
+    "Lambang sila 1–5 berturut-turut: Bintang, Rantai, Pohon Beringin, Kepala Banteng, serta Padi dan Kapas.",
+    "Hari Lahir Pancasila diperingati setiap tanggal 1 Juni.",
+    "Kita meneladani para perumus Pancasila dengan rajin bermusyawarah, lapang dada, adil, dan cinta tanah air."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SD/MI Kelas III",
+      "penulis": "Ressi Kartika Dewi, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2023,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 4 Ayo Mengenal Pancasila (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-perisai-pancasila",
+      "file": "",
+      "caption": "Perisai lima lambang sila Pancasila pada dada Garuda Pancasila.",
+      "alt": "Ilustrasi perisai lima lambang sila Pancasila",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pp-4-1-pg-01",
+      "indikator": "Mengetahui arti kata panca",
+      "soal": "Kata 'panca' dalam Pancasila memiliki arti ....",
+      "pilihan": {
+        "A": "lima",
+        "B": "tiga",
+        "C": "empat",
+        "D": "sepuluh"
+      },
+      "kunci": "A",
+      "pembahasan": "Dalam bahasa Sanskerta, panca berarti lima dan sila berarti dasar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg-02",
+      "indikator": "Mengenali lambang sila ke-1",
+      "soal": "Lambang sila pertama Pancasila adalah ....",
+      "pilihan": {
+        "A": "rantai",
+        "B": "bintang",
+        "C": "pohon beringin",
+        "D": "padi dan kapas"
+      },
+      "kunci": "B",
+      "pembahasan": "Bintang bersudut lima melambangkan sila pertama: Ketuhanan Yang Maha Esa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg-03",
+      "indikator": "Mengenali lambang sila ke-2",
+      "soal": "Sila kedua Pancasila dilambangkan dengan gambar ....",
+      "pilihan": {
+        "A": "kepala banteng",
+        "B": "bintang",
+        "C": "rantai emas",
+        "D": "pohon beringin"
+      },
+      "kunci": "C",
+      "pembahasan": "Rantai emas yang saling berkaitan melambangkan sila ke-2.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg-04",
+      "indikator": "Mengenali lambang sila ke-3",
+      "soal": "Gambar pohon beringin melambangkan sila Pancasila ke- ....",
+      "pilihan": {
+        "A": "satu",
+        "B": "dua",
+        "C": "lima",
+        "D": "tiga"
+      },
+      "kunci": "D",
+      "pembahasan": "Pohon beringin yang teduh dan berakar kuat melambangkan Persatuan Indonesia (sila ke-3).",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg-05",
+      "indikator": "Mengenali lambang sila ke-4",
+      "soal": "Lambang sila keempat Pancasila yang bermakna musyawarah adalah ....",
+      "pilihan": {
+        "A": "kepala banteng",
+        "B": "padi dan kapas",
+        "C": "bintang",
+        "D": "rantai"
+      },
+      "kunci": "A",
+      "pembahasan": "Banteng adalah hewan sosial yang suka berkumpul, melambangkan musyawarah (sila ke-4).",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg-06",
+      "indikator": "Mengenali lambang sila ke-5",
+      "soal": "Padi dan kapas melambangkan kebutuhan pangan dan sandang pada sila ke- ....",
+      "pilihan": {
+        "A": "dua",
+        "B": "lima",
+        "C": "satu",
+        "D": "empat"
+      },
+      "kunci": "B",
+      "pembahasan": "Padi dan kapas adalah lambang sila ke-5: Keadilan sosial bagi seluruh rakyat Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg-07",
+      "indikator": "Mengetahui Hari Lahir Pancasila",
+      "soal": "Hari Lahir Pancasila diperingati setiap tanggal ....",
+      "pilihan": {
+        "A": "17 Agustus",
+        "B": "2 Mei",
+        "C": "1 Juni",
+        "D": "10 November"
+      },
+      "kunci": "C",
+      "pembahasan": "Setiap tanggal 1 Juni bangsa Indonesia memperingati Hari Lahir Pancasila.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg-08",
+      "indikator": "Menjelaskan arti mufakat",
+      "soal": "Kesepakatan bersama yang diperoleh dari hasil musyawarah disebut ....",
+      "pilihan": {
+        "A": "perselisihan",
+        "B": "paksaan",
+        "C": "undian",
+        "D": "mufakat"
+      },
+      "kunci": "D",
+      "pembahasan": "Mufakat berarti kesepakatan bersama yang diterima dengan lapang dada.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-4-1-pg-09",
+      "indikator": "Menerapkan sila ke-1",
+      "soal": "Berdoa dengan khusyuk sebelum dan sesudah belajar di kelas adalah pengamalan sila ke- ....",
+      "pilihan": {
+        "A": "satu",
+        "B": "tiga",
+        "C": "empat",
+        "D": "lima"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdoa dan bersyukur kepada Tuhan adalah pengamalan sila pertama.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg-10",
+      "indikator": "Menerapkan sila ke-2",
+      "soal": "Saat bermain di lapangan Porong, kaki Edo terkilir. Teman-teman segera membantunya ke UKS. Sikap itu mencerminkan sila ....",
+      "pilihan": {
+        "A": "ke-1",
+        "B": "ke-2",
+        "C": "ke-4",
+        "D": "ke-5"
+      },
+      "kunci": "B",
+      "pembahasan": "Menolong sesama yang kesusahan adalah wujud kemanusiaan yang adil dan beradab (sila ke-2).",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg-11",
+      "indikator": "Menerapkan sila ke-3",
+      "soal": "Bangga memakai tas buatan perajin Tanggulangin dan batik Jetis Sidoarjo merupakan pengamalan sila ke- ....",
+      "pilihan": {
+        "A": "satu",
+        "B": "dua",
+        "C": "tiga",
+        "D": "empat"
+      },
+      "kunci": "C",
+      "pembahasan": "Mencintai produk dalam negeri dan budaya lokal adalah wujud cinta tanah air (sila ke-3).",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg-12",
+      "indikator": "Menerapkan sila ke-4",
+      "soal": "Siswa kelas 3 berdiskusi memilih tujuan kunjungan belajar sambil mengacungkan tangan sebelum berbicara. Ini contoh sila ke- ....",
+      "pilihan": {
+        "A": "satu",
+        "B": "dua",
+        "C": "lima",
+        "D": "empat"
+      },
+      "kunci": "D",
+      "pembahasan": "Bermusyawarah dengan tertib dan sopan adalah pengamalan sila ke-4.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg-13",
+      "indikator": "Menerapkan sila ke-5",
+      "soal": "Membagi tugas piket kelas secara adil dan tidak boros uang jajan adalah penerapan sila ke- ....",
+      "pilihan": {
+        "A": "lima",
+        "B": "satu",
+        "C": "tiga",
+        "D": "empat"
+      },
+      "kunci": "A",
+      "pembahasan": "Keadilan, hemat, dan rajin menabung sesuai nilai sila ke-5.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg-14",
+      "indikator": "Mengenali tokoh perumus Pancasila",
+      "soal": "Tokoh proklamator yang juga berperan besar dalam perumusan Pancasila adalah ....",
+      "pilihan": {
+        "A": "Jenderal Sudirman dan Pangeran Diponegoro",
+        "B": "Ir. Soekarno dan Drs. Mohammad Hatta",
+        "C": "Cut Nyak Dien dan Pattimura",
+        "D": "Sultan Hasanuddin dan Imam Bonjol"
+      },
+      "kunci": "B",
+      "pembahasan": "Ir. Soekarno dan Drs. Mohammad Hatta adalah tokoh utama perumus Pancasila sekaligus proklamator kemerdekaan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg-15",
+      "indikator": "Mengetahui makna mata rantai",
+      "soal": "Mata rantai pada lambang sila ke-2 berbentuk persegi dan lingkaran yang saling menyambung. Maknanya adalah ....",
+      "pilihan": {
+        "A": "manusia hidup sendiri-sendiri",
+        "B": "hanya orang kaya yang berteman",
+        "C": "semua manusia saling membutuhkan dan harus bersatu membantu",
+        "D": "rantai dipakai untuk bermain"
+      },
+      "kunci": "C",
+      "pembahasan": "Bentuk persegi dan lingkaran yang saling mengait melambangkan laki-laki dan perempuan yang saling membantu.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg-16",
+      "indikator": "Menunjukkan sikap saat pendapat ditolak",
+      "soal": "Saat musyawarah kelas, usulanmu tidak terpilih menjadi keputusan bersama. Sikap yang patut kamu tunjukkan adalah ....",
+      "pilihan": {
+        "A": "marah dan keluar dari kelas",
+        "B": "mengejek usulan teman yang menang",
+        "C": "tidak mau ikut kegiatan kelas lagi",
+        "D": "menerima dengan lapang dada dan ikut melaksanakannya"
+      },
+      "kunci": "D",
+      "pembahasan": "Meneladani perumus Pancasila berarti berlapang dada menerima hasil musyawarah bersama.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-4-1-pg-17",
+      "indikator": "Menganalisis sikap dalam musyawarah",
+      "soal": "Mengapa kita tidak boleh memotong pembicaraan teman yang sedang menyampaikan pendapat?",
+      "pilihan": {
+        "A": "Karena menghargai hak orang lain berbicara membuat diskusi tenang dan adil",
+        "B": "Agar rapat berlangsung tanpa ada yang bicara",
+        "C": "Supaya hanya ketua kelas yang boleh berpikir",
+        "D": "Karena suara teman terlalu pelan"
+      },
+      "kunci": "A",
+      "pembahasan": "Mendengarkan hingga selesai mencerminkan adab sopan dan penghormatan dalam musyawarah (sila ke-2 dan ke-4).",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-4-1-pg-18",
+      "indikator": "Menilai keadilan dalam tugas kelompok",
+      "soal": "Dalam satu kelompok berisi 4 anak, hanya 1 anak yang disuruh mengerjakan semua poster sementara 3 anak lainnya bermain. Sikap tersebut bertentangan dengan sila ....",
+      "pilihan": {
+        "A": "pertama saja",
+        "B": "kelima (keadilan sosial)",
+        "C": "tidak bertentangan dengan sila mana pun",
+        "D": "hanya aturan olahraga"
+      },
+      "kunci": "B",
+      "pembahasan": "Pembagian kerja yang tidak seimbang melanggar nilai keadilan sosial (sila ke-5).",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-4-1-pg-19",
+      "indikator": "Meneladani pengorbanan tokoh bangsa",
+      "soal": "Para pendiri bangsa rela menyampingkan kepentingan golongan sendiri demi tercapainya rumusan Pancasila yang diterima seluruh rakyat. Teladan yang bisa kita tiru di sekolah adalah ....",
+      "pilihan": {
+        "A": "selalu ingin menang sendiri saat bermain",
+        "B": "memilih hanya teman satu kampung",
+        "C": "mengutamakan kepentingan dan kerukunan kelas di atas ego pribadi",
+        "D": "menolak membantu teman di luar kelompok"
+      },
+      "kunci": "C",
+      "pembahasan": "Sikap mendahulukan kepentingan bersama di atas ego pribadi menjaga persatuan kelas dan bangsa.",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-4-1-pg-20",
+      "indikator": "Menghubungkan hemat energi dengan sila ke-5",
+      "soal": "Mematikan keran air dan lampu kelas saat tidak digunakan adalah contoh sikap hemat yang sesuai dengan sila ke-5 karena ....",
+      "pilihan": {
+        "A": "membuat kelas menjadi gelap saat belajar",
+        "B": "menghindari tugas piket harian",
+        "C": "membuat listrik berhenti selamanya",
+        "D": "tidak bersikap boros dan menjaga hak orang lain ikut menikmati sumber daya"
+      },
+      "kunci": "D",
+      "pembahasan": "Sila ke-5 mengajarkan pola hidup hemat, tidak boros, dan adil terhadap hak sesama.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pp-4-1-ur-01",
+      "indikator": "Menyebutkan 5 lambang Pancasila",
+      "soal": "Tuliskan lima lambang sila Pancasila secara berurutan dari sila ke-1 sampai ke-5!",
+      "skor": 10,
+      "kunci": "1. Bintang, 2. Rantai emas, 3. Pohon beringin, 4. Kepala banteng, 5. Padi dan kapas.",
+      "pedoman": "Setiap lambang benar dan urut skor 2 (total 10).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pp-4-1-ur-02",
+      "indikator": "Menyebutkan Hari Lahir Pancasila",
+      "soal": "Tanggal berapakah Hari Lahir Pancasila diperingati, dan apa arti kata 'Pancasila'?",
+      "skor": 10,
+      "kunci": "1 Juni; Pancasila artinya lima dasar (panca = lima, sila = dasar).",
+      "pedoman": "Tanggal benar skor 5, arti kata benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pp-4-1-ur-03",
+      "indikator": "Memberi contoh sila ke-1",
+      "soal": "Tuliskan dua contoh pengamalan sila pertama Pancasila di rumah!",
+      "skor": 8,
+      "kunci": "1. Rajin beribadah dan berdoa bersama keluarga. 2. Bersyukur atas makanan dan kesehatan setiap hari.",
+      "pedoman": "Setiap contoh tepat skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pp-4-1-ur-04",
+      "indikator": "Memberi contoh sila ke-2",
+      "soal": "Tuliskan dua contoh pengamalan sila kedua Pancasila di sekolah!",
+      "skor": 8,
+      "kunci": "1. Menolong teman yang terjatuh atau lupa membawa pensil. 2. Berbicara sopan dan tidak mengejek teman.",
+      "pedoman": "Setiap contoh tepat skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pp-4-1-ur-05",
+      "indikator": "Memberi contoh sila ke-3",
+      "soal": "Berikan dua contoh pengamalan sila ketiga yang dekat dengan kehidupan anak di Sidoarjo!",
+      "skor": 10,
+      "kunci": "1. Bangga memakai batik Jetis atau produk tas Tanggulangin. 2. Mengikuti upacara bendera dengan tertib dan rukun dengan semua teman.",
+      "pedoman": "Setiap contoh tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pp-4-1-ur-06",
+      "indikator": "Menjelaskan musyawarah",
+      "soal": "Apa yang dimaksud dengan musyawarah, dan sebutkan satu contohnya di kelas!",
+      "skor": 10,
+      "kunci": "Musyawarah adalah berdiskusi bersama untuk mengambil keputusan bersama. Contoh: memilih ketua kelas atau menentukan jadwal piket.",
+      "pedoman": "Definisi skor 5, contoh skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pp-4-1-ur-07",
+      "indikator": "Memberi contoh sila ke-5",
+      "soal": "Tuliskan dua contoh perilaku yang mencerminkan sila kelima Pancasila!",
+      "skor": 10,
+      "kunci": "1. Adil membagi tugas piket/kelompok. 2. Rajin menabung, hemat air dan listrik.",
+      "pedoman": "Setiap contoh tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pp-4-1-ur-08",
+      "indikator": "Menyebutkan tokoh perumus",
+      "soal": "Sebutkan tiga nama tokoh perumus Pancasila!",
+      "skor": 9,
+      "kunci": "Ir. Soekarno, Drs. Mohammad Hatta, Mr. Mohammad Yamin, Prof. Dr. Soepomo (pilih tiga).",
+      "pedoman": "Setiap nama benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pp-4-1-ur-09",
+      "indikator": "Menyebutkan karakter teladan",
+      "soal": "Sebutkan dua sifat teladan dari para perumus Pancasila yang dapat kamu tiru!",
+      "skor": 12,
+      "kunci": "1. Mengutamakan kepentingan bersama di atas kepentingan pribadi. 2. Menghargai perbedaan pendapat dan lapang dada saat bermusyawarah.",
+      "pedoman": "Setiap sifat tepat skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pp-4-1-ur-10",
+      "indikator": "Menyikapi hasil musyawarah",
+      "soal": "Bagaimana sikap yang baik jika usulanmu saat diskusi kelompok tidak dipilih oleh teman-teman?",
+      "skor": 13,
+      "kunci": "Menerima keputusan bersama dengan lapang dada, tidak marah, dan tetap semangat membantu melaksanakan hasil keputusan tersebut.",
+      "pedoman": "Sikap lapang dada skor 6, tetap mendukung pelaksanaan skor 7.",
+      "jumlahGaris": 3
+    }
+  ]
+}

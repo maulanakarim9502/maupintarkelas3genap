@@ -1,0 +1,379 @@
+================================================================================
+PERINTAH LENGKAP UNTUK GOOGLE AI STUDIO (BUILD MODE)
+APLIKASI BELAJAR "DUNIA BELAJAR KOTAK" - SD/MI KELAS 3 SEMESTER GENAP
+Kurikulum Merdeka (Fase B) - Konteks Kabupaten Sidoarjo, Kecamatan Porong
+================================================================================
+
+CARA PAKAI (UNTUK PEMILIK PROYEK, BUKAN UNTUK AI)
+- Tempel seluruh isi file ini ke kolom prompt Build di Google AI Studio.
+- Unggah (attach) PDF buku SIBI/BSE Kemendikbud kelas 3 untuk tiap mata pelajaran
+  bila ada. AI Studio tidak selalu bisa membuka situs buku.kemdikbud.go.id,
+  jadi PDF yang diunggah adalah sumber paling akurat.
+- Kerjakan per tahap (lihat BAGIAN 4). Jangan minta semua mapel dalam satu kali
+  jalan karena akan terpotong.
+
+--------------------------------------------------------------------------------
+BAGIAN 1. PERAN DAN TUJUAN
+--------------------------------------------------------------------------------
+Kamu adalah pengembang web senior sekaligus penyusun bahan ajar SD yang teliti.
+Bangun aplikasi web (React + Vite + TypeScript, bisa dipakai di HP dan laptop,
+bahasa antarmuka Bahasa Indonesia) berisi:
+1. Materi bacaan lengkap per bab untuk SEMUA mata pelajaran kelas 3 semester
+   genap, mengacu pada buku SIBI/Kemendikbud yang berlaku.
+2. Latihan pilihan ganda interaktif: 20 soal per sub bab.
+3. Soal uraian: 10 soal per sub bab, dapat dicetak.
+4. Menu cetak untuk: (a) materi lengkap, (b) soal pilihan ganda, (c) soal uraian.
+   Ukuran kertas A4, font Times New Roman 11 pt.
+5. Tampilan bertema game blok sandbox bergaya pixel (terinspirasi game
+   Minecraft Pocket Edition), dengan susunan menu ala game.
+
+Pengguna: siswa kelas 3 SD (usia 8-9 tahun), guru, dan orang tua di Sidoarjo.
+Bahasa materi harus sederhana, ramah anak, kalimat pendek, tetapi tetap akurat.
+
+--------------------------------------------------------------------------------
+BAGIAN 2. ATURAN WAJIB (TIDAK BOLEH DILANGGAR)
+--------------------------------------------------------------------------------
+A. KEJUJURAN SUMBER
+   - Jangan mengarang judul bab, halaman, CP, atau ATP. Semua harus berasal dari
+     buku/dokumen resmi yang kamu temukan atau yang diunggah pengguna.
+   - Jika suatu bab/halaman/CP tidak bisa diverifikasi, tandai di data dengan
+     "verifikasi": false dan catat di file CATATAN_VERIFIKASI.md. Jangan
+     menebak diam-diam.
+   - Cantumkan di setiap bab: judul buku, penulis/penerbit, tahun, kurikulum,
+     dan tautan sumber (bila ada).
+B. TIDAK MENYALIN MENTAH
+   - Buku resmi Kemendikbud (SIBI/BSE) boleh dijadikan acuan isi, tetapi tulis
+     ulang penjelasan dengan kalimatmu sendiri. Jangan menyalin paragraf buku
+     atau artikel secara utuh. Kutipan langsung maksimal satu kalimat pendek
+     dan harus diberi sumber.
+   - Artikel pendukung (misalnya dari situs pendidikan/pemerintah) hanya sebagai
+     pelengkap, ditulis ulang, dan dicantumkan di bagian "Sumber".
+C. TEMA GAME, BUKAN PENIRUAN MEREK
+   - Tampilan boleh bergaya blok/pixel dan menu ala game sandbox, tetapi JANGAN
+     memakai logo Minecraft, nama "Minecraft"/"Mojang", karakter (Steve,
+     Creeper, dll.), maupun file tekstur/font resmi mereka.
+   - Gunakan nama aplikasi sendiri: "Dunia Belajar Kotak" dan ikon/tekstur
+     buatan sendiri dari CSS atau pola pixel sederhana.
+D. GAMBAR
+   - Gambar pendukung materi WAJIB berasal dari hasil pencarian web (bukan
+     dibuat sendiri/digambar AI). Aturan lengkap ada di BAGIAN 6.
+E. KONTEKS LOKAL
+   - Setiap mapel harus memuat contoh, soal cerita, atau teks bacaan yang
+     dekat dengan kehidupan anak di Sidoarjo/Porong (lihat BAGIAN 3.4).
+F. KEAMANAN ANAK
+   - Tidak ada iklan, tidak ada tautan keluar yang tidak perlu, tidak ada
+     pengumpulan data pribadi. Skor disimpan lokal di perangkat (localStorage).
+
+--------------------------------------------------------------------------------
+BAGIAN 3. KURIKULUM, SUMBER, DAN KONTEKS SIDOARJO
+--------------------------------------------------------------------------------
+3.1 Acuan kurikulum
+- Kurikulum Merdeka, Fase B (kelas 3-4), SD/MI, SEMESTER GENAP.
+- Cari dan pakai Capaian Pembelajaran (CP) yang berlaku terbaru dari
+  Kemendikbudristek/BSKAP (cek apakah ada revisi CP terbaru dan tahun
+  berlakunya). Sebutkan nomor/tahun Keputusan yang dipakai.
+- Cari contoh Alur Tujuan Pembelajaran (ATP) dan Modul Ajar kelas 3 semester
+  genap yang sesuai, utamanya dari sumber resmi (Kemendikbud, Dinas Pendidikan
+  Jawa Timur/Kab. Sidoarjo, platform Merdeka Mengajar/Guru Berbagi). Bila ATP
+  Sidoarjo spesifik tidak ditemukan, gunakan ATP nasional/Jawa Timur yang
+  paling sesuai dan jelaskan di CATATAN_VERIFIKASI.md.
+
+3.2 Sumber buku
+- Utama: buku siswa kelas III Kurikulum Merdeka di laman buku Kemendikbud
+  (buku.kemdikbud.go.id / sibi.kemdikbud.go.id, BSE) dan PDF yang diunggah.
+- Pendukung: artikel resmi/akademik yang relevan.
+- Untuk tiap mapel, tentukan daftar bab SEMESTER GENAP dari buku tersebut
+  (biasanya bab pada paruh akhir buku, atau sesuai pembagian semester di
+  buku/ATP). Tampilkan daftar bab hasil temuanmu kepada pengguna dan MINTA
+  KONFIRMASI sebelum menulis materi (lihat Tahap 1 di BAGIAN 4).
+
+3.3 Mata pelajaran yang dicakup (semua mapel kelas 3)
+1. Pendidikan Agama dan Budi Pekerti. Sediakan versi Islam sebagai default;
+   buat struktur agar agama lain (Kristen, Katolik, Hindu, Buddha, Konghucu)
+   bisa ditambahkan nanti. Tanyakan ke pengguna agama mana yang dibuat dulu.
+2. Pendidikan Pancasila
+3. Bahasa Indonesia
+4. Matematika
+5. IPAS (Ilmu Pengetahuan Alam dan Sosial)
+6. Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)
+7. Seni dan Budaya (sesuai pilihan di buku: Seni Rupa/Musik/Tari/Teater)
+8. Bahasa Inggris (jika dipakai sekolah; tandai sebagai mapel opsional)
+9. Muatan Lokal Bahasa Jawa (wajib di Jawa Timur; cari buku/pedoman Bahasa
+   Jawa kelas 3 yang berlaku di Jawa Timur/Sidoarjo)
+Jika ada mapel yang tidak punya buku resmi semester genap yang bisa
+diverifikasi, jangan dipaksa; laporkan ke pengguna.
+
+3.4 Konteks lokal Sidoarjo/Porong (sisipkan secara wajar, bukan dipaksakan)
+Contoh bahan yang boleh dipakai (verifikasi faktanya lebih dulu sebelum
+ditulis): Sungai Porong, Candi Pari di Porong, tambak bandeng, kerupuk udang
+dan petis khas Sidoarjo, kerajinan tas dan sepatu Tanggulangin, sebutan
+"Kota Delta", pasar tradisional, lingkungan sekolah dan rumah di Porong,
+penggunaan Bahasa Jawa sehari-hari. Hindari topik yang menakutkan atau sensitif
+bagi anak (misalnya detail bencana). Jika menyebut peristiwa sejarah/geografi
+lokal, tulis netral, singkat, dan sesuai sumber resmi.
+
+--------------------------------------------------------------------------------
+BAGIAN 4. ALUR PENGERJAAN BERTAHAP (IKUTI URUTANNYA)
+--------------------------------------------------------------------------------
+TAHAP 0 - Kerangka aplikasi
+- Buat kerangka aplikasi, tema visual, menu, mesin kuis, mesin cetak, dan
+  skema data (BAGIAN 8-11) dengan satu mapel contoh berisi data dummy yang
+  jelas ditandai "CONTOH". Tunjukkan hasilnya, tunggu persetujuan.
+
+TAHAP 1 - Pemetaan kurikulum (belum menulis materi)
+- Untuk setiap mapel hasilkan tabel: Mapel | Bab | Sub bab | CP terkait |
+  Tujuan Pembelajaran/ATP | Halaman di buku | Status verifikasi.
+- Tampilkan ke pengguna. Tunggu konfirmasi/koreksi.
+
+TAHAP 2 - Penulisan konten per mapel
+- Kerjakan SATU mapel per giliran, per bab. Untuk tiap sub bab hasilkan satu
+  berkas data: materi, 20 PG, 10 uraian, daftar gambar (BAGIAN 5-7).
+- Setelah selesai satu mapel, jalankan pemeriksaan otomatis (BAGIAN 12) dan
+  laporkan hasilnya sebelum lanjut mapel berikutnya.
+
+TAHAP 3 - Gambar
+- Cari dan pasang gambar sesuai BAGIAN 6 untuk mapel yang sudah selesai.
+
+TAHAP 4 - Pengujian akhir
+- Uji tampilan HP (lebar 360 px) dan desktop, uji kuis, uji cetak A4.
+
+Jika konteks hampir penuh, berhenti di batas sub bab yang selesai, tulis
+"STATUS PROGRES" (mapel/bab/sub bab terakhir yang tuntas) agar bisa dilanjutkan.
+
+--------------------------------------------------------------------------------
+BAGIAN 5. SPESIFIKASI MATERI BACAAN (PER BAB, PER SUB BAB)
+--------------------------------------------------------------------------------
+Setiap BAB memiliki susunan tetap berikut:
+1. Kepala bab: nama mapel, nomor dan judul bab, ikon bab.
+2. Peta Bab (tabel): sub bab | CP terkait | tujuan pembelajaran.
+3. Kata Kunci / Kosakata (tabel: istilah | arti sederhana | contoh kalimat).
+Setiap SUB BAB memuat:
+4. Pertanyaan Pemantik (2-3 pertanyaan yang memancing rasa ingin tahu,
+   dikaitkan dengan kehidupan di Sidoarjo bila cocok).
+5. Penjelasan Materi: urut dan rinci (konsep > contoh > latihan singkat).
+   Pecah dengan subjudul kecil, paragraf pendek (maksimal 4 kalimat), daftar
+   poin, dan tabel di tempat yang tepat (perbandingan, langkah, data, rumus).
+   - Matematika: sertakan langkah penyelesaian bertahap, contoh soal
+     berpenjelasan, dan tabel (misalnya tabel perkalian, tabel satuan, tabel
+     pecahan), tanpa melewati batas materi kelas 3.
+   - Bahasa Indonesia/Jawa/Inggris: teks bacaan pendek, kosakata, tata
+     bahasa/aksara/tata krama sesuai buku, contoh dialog.
+   - IPAS, Pancasila, Agama, PJOK, Seni: konsep, contoh nyata, kegiatan
+     sederhana, tokoh/praktik/gerakan sesuai buku.
+6. Tahukah Kamu? (1 fakta menarik, diverifikasi, ramah anak).
+7. Rangkuman (poin-poin).
+8. Gambar pendukung (minimal 2 per sub bab bila topiknya visual; lihat BAGIAN 6)
+   lengkap dengan keterangan gambar (caption) dan sumber.
+9. Sumber & Rujukan: buku resmi (judul, halaman), artikel pendukung (judul,
+   situs, tanggal akses).
+Gaya bahasa: sapaan ramah ("Ayo kita belajar..."), tidak menggurui, tidak
+memakai istilah sulit tanpa penjelasan, sesuai usia 8-9 tahun.
+Akurasi: setiap fakta harus bisa ditelusuri ke buku/artikel sumber.
+Tidak boleh ada konten SARA, kekerasan, atau iklan.
+
+--------------------------------------------------------------------------------
+BAGIAN 6. ATURAN GAMBAR PENDUKUNG
+--------------------------------------------------------------------------------
+- Gambar HARUS hasil pencarian web, bukan gambar buatan/generate AI dan bukan
+  gambar yang digambar sendiri dengan kode.
+- Prioritaskan gambar berlisensi terbuka/boleh dipakai ulang, supaya aman
+  dicetak dan dipakai di sekolah: Wikimedia Commons, Openverse, Pixabay,
+  Unsplash, Pexels, serta situs pemerintah/pendidikan yang mengizinkan.
+  Gunakan pencarian Google (grounding/search) untuk menemukan kandidat, lalu
+  periksa lisensinya di halaman sumber. Jika lisensi tidak jelas, JANGAN pakai.
+- Unduh gambar ke folder /public/images/<mapel>/<bab>/ dengan nama berkas
+  deskriptif (contoh: ipas-bab5-siklus-air.jpg), ukuran dioptimalkan
+  (maks. lebar 1000 px) agar ringan dan tetap tajam saat dicetak.
+  Jika lingkungan build tidak dapat mengunduh berkas, simpan tautan langsung
+  ke berkas gambar (bukan tautan halaman) di data, dan buat skrip
+  scripts/download-images.mjs yang dapat dijalankan pengguna secara lokal untuk
+  mengunduh semuanya dan memperbarui jalur berkas. Jelaskan ini kepada
+  pengguna dengan jujur; jangan mengaku sudah mengunduh bila belum.
+- Setiap gambar wajib punya metadata di data:
+  { "file": "...", "caption": "...", "alt": "...", "sumberUrl": "...",
+    "pembuat": "...", "lisensi": "..." }
+  Tampilkan caption dan "Sumber: pembuat, lisensi" kecil di bawah gambar.
+- Gambar harus relevan, jelas, sesuai usia, bebas unsur kekerasan/dewasa,
+  dan tidak memuat wajah anak yang dapat dikenali kecuali berlisensi jelas.
+- Buat halaman "Daftar Kredit Gambar" yang menghimpun semua sumber/lisensi.
+- Jika tidak ditemukan gambar berlisensi yang cocok, tampilkan placeholder
+  "Gambar menyusul" (kotak pixel bertulisan) dan catat di CATATAN_VERIFIKASI.md.
+  Jangan menggambar penggantinya.
+
+--------------------------------------------------------------------------------
+BAGIAN 7. SPESIFIKASI SOAL
+--------------------------------------------------------------------------------
+7.1 Pilihan Ganda (20 soal per sub bab)
+- Tepat 20 soal, 4 pilihan (A, B, C, D), satu kunci jawaban benar.
+- Sebaran tingkat kesulitan: sekitar 8 mudah (ingatan), 8 sedang (pemahaman/
+  penerapan), 4 sulit (penalaran/HOTS), tetap layak untuk kelas 3.
+- Sebaran kunci jawaban merata (A/B/C/D masing-masing sekitar 5), jangan
+  berpola. Acak urutan pilihan.
+- Pengecoh (distraktor) masuk akal, panjang pilihan relatif sama, tanpa
+  "semua benar/semua salah".
+- Setiap soal memiliki: id, indikator/ATP yang diukur, teks soal, pilihan,
+  kunci, pembahasan singkat (1-3 kalimat), tingkat kesulitan.
+- Gunakan soal cerita bernuansa Sidoarjo/Porong di sebagian soal (verifikasi
+  faktanya). Soal bergambar boleh memakai gambar dari BAGIAN 6.
+- Matematika: periksa semua hitungan dua kali; kunci harus benar.
+7.2 Uraian (10 soal per sub bab)
+- Tepat 10 soal uraian, campuran: isian singkat, jawaban singkat, dan
+  penalaran/soal cerita. Sertakan indikator, skor per soal (total 100),
+  dan kunci jawaban + pedoman penskoran. Kunci hanya tampil di mode Guru.
+- Sediakan ruang menulis jawaban saat dicetak (garis), jumlah garis sesuai
+  perkiraan panjang jawaban.
+7.3 Mutu soal
+- Tidak ada duplikasi antar soal, antar sub bab, atau dengan contoh di materi.
+- Setiap soal harus dijawab dari materi sub bab itu atau dari buku resmi.
+- Bahasa soal jelas, tidak ambigu, tanpa soal negatif berlapis.
+
+--------------------------------------------------------------------------------
+BAGIAN 8. MENU DAN FITUR APLIKASI
+--------------------------------------------------------------------------------
+Susunan layar (gaya menu game, tetapi buatan sendiri):
+1. LAYAR UTAMA: judul "Dunia Belajar Kotak", tombol blok besar: [Mulai
+   Belajar] [Dunia Saya (progres)] [Cetak] [Pengaturan] [Tentang & Sumber].
+2. PILIH DUNIA (Mata Pelajaran): kisi seperti inventaris; tiap kotak berisi
+   ikon pixel + nama mapel + bar progres (seperti bar XP).
+3. PILIH BAB: daftar bab sebagai "peta/level" dengan bintang pencapaian.
+4. HALAMAN BAB: tab: [Materi] [Latihan Pilihan Ganda] [Soal Uraian] [Cetak].
+   Sub bab dipilih lewat bilah cepat (hotbar) di bagian bawah/atas.
+5. MENU "KERJAKAN PILIHAN GANDA" per sub bab: 20 soal, satu soal per layar,
+   penanda nomor soal, tombol Sebelumnya/Berikutnya, timer opsional,
+   tombol "Selesai". Hasil: skor, jumlah benar/salah, pembahasan tiap soal,
+   tombol "Ulangi" dan "Acak ulang soal". Nilai tampil sebagai bintang
+   (misalnya 3 bintang bila >= 85) dan hati/XP. Hasil tersimpan di localStorage.
+6. MENU "SOAL URAIAN": tampil daftar 10 soal; tombol Cetak. Mode Guru
+   (dilindungi PIN sederhana yang bisa diubah) menampilkan kunci dan
+   pedoman skor.
+7. MENU CETAK (satu pusat cetak): pilih mapel > bab > sub bab (bisa pilih
+   beberapa), lalu pilih jenis: (a) Materi Lengkap, (b) Soal Pilihan Ganda
+   (opsi: dengan/ tanpa kunci), (c) Soal Uraian (opsi: dengan/tanpa kunci).
+   Kolom identitas siswa (Nama, Kelas, Tanggal) di kepala lembar soal.
+   Pratinjau halaman sebelum cetak.
+8. PENCARIAN materi/kosakata, MODE GELAP/TERANG, UKURAN HURUF layar (tidak
+   memengaruhi ukuran cetak).
+9. Aplikasi bisa dipakai offline setelah dimuat (PWA bila memungkinkan).
+
+--------------------------------------------------------------------------------
+BAGIAN 9. TEMA VISUAL (GAYA GAME BLOK PIXEL, ORISINAL)
+--------------------------------------------------------------------------------
+- Latar: tekstur pola blok tanah/rumput/batu buatan sendiri dengan CSS atau
+  pola pixel kecil (tanpa gambar berhak cipta), langit gradasi siang hari,
+  awan kotak. Konten bacaan tampil di "papan/kertas" berwarna terang di atas
+  latar agar terbaca jelas.
+- Tombol: blok 3D pipih bergaya pixel (garis tepi tebal, bayangan bawah,
+  efek tekan), warna abu batu dengan sorot saat hover/fokus.
+- Font tampilan menu/judul: font pixel Google Fonts (misalnya "Press Start 2P"
+  atau "Silkscreen" untuk judul saja). Teks bacaan memakai font yang mudah
+  dibaca anak (misalnya "Nunito" atau sejenis) dengan ukuran besar.
+- Elemen game: hotbar (pilihan sub bab), bar XP (progres), ikon hati (nyawa/
+  skor), ikon peti/harta (hadiah akhir kuis), lencana bintang. Gunakan
+  ikon pixel sederhana buatan sendiri (SVG/CSS).
+- Efek suara opsional (bunyi klik sederhana, bisa dimatikan; gunakan suara
+  bebas lisensi atau Web Audio buatan sendiri).
+- Aksesibilitas: kontras tinggi, ukuran sentuh minimal 44 px, bisa dioperasikan
+  dengan keyboard, tidak bergantung pada warna saja.
+- Responsif: prioritas tampilan HP portrait, lalu tablet, lalu desktop.
+
+--------------------------------------------------------------------------------
+BAGIAN 10. SPESIFIKASI CETAK (PENTING, KETAT)
+--------------------------------------------------------------------------------
+- Ukuran kertas: A4 (210 x 297 mm), orientasi potret.
+  @page { size: A4 portrait; margin: 20mm 15mm 20mm 20mm; }
+- Font: "Times New Roman", Times, serif; ukuran 11 pt untuk seluruh isi
+  (judul bab/sub bab boleh bold, ukuran maksimal 13 pt untuk judul utama).
+  Spasi baris 1,15 sampai 1,25. Rata kiri-kanan (justify) untuk paragraf.
+- Mode cetak harus MEMATIKAN tema game: latar putih polos, tanpa tekstur
+  atau bayangan, teks hitam, tabel dengan garis tipis hitam, hemat tinta.
+- Tabel: border 1 px hitam, header dengan latar abu sangat muda, jangan
+  terpotong di tengah baris (break-inside: avoid).
+- Gambar: lebar maksimal 100% area cetak, caption di bawah, jangan terpotong
+  antar halaman (break-inside: avoid). Gambar cetak harus tajam.
+- Header/footer cetak: nama mapel, bab, nomor halaman ("Halaman X dari Y"
+  bila memungkinkan dengan CSS counter), serta identitas aplikasi kecil.
+- Soal PG cetak: nomor, soal, pilihan A-D (satu baris per pilihan), lembar
+  jawaban/kunci (bila dipilih) di halaman terpisah di akhir.
+- Soal uraian cetak: nomor, soal, lalu garis jawaban.
+- Gunakan page-break yang rapi: tiap sub bab dimulai di halaman baru untuk
+  Materi Lengkap; judul tidak boleh "yatim" di akhir halaman.
+- Implementasi: halaman khusus /cetak yang merender dokumen bersih lalu
+  memanggil window.print(), dengan CSS @media print. Tampilkan juga tombol
+  "Simpan sebagai PDF" (arahkan memakai dialog cetak browser) dan pastikan
+  pengaturan margin default tidak merusak tata letak.
+- Wajib uji: cetak/pratinjau PDF contoh satu sub bab di tiap jenis (materi,
+  PG, uraian) dan pastikan semua teks 11 pt TNR dan tidak ada elemen yang
+  terpotong.
+
+--------------------------------------------------------------------------------
+BAGIAN 11. ARSITEKTUR TEKNIS DAN SKEMA DATA
+--------------------------------------------------------------------------------
+- Stack: React + Vite + TypeScript, Tailwind atau CSS biasa, React Router.
+  Tanpa backend; semua data statis dalam berkas JSON di /src/data/.
+- Struktur folder:
+  /src/data/<mapel>/<bab>/<subbab>.json
+  /src/data/kurikulum.json (peta mapel > bab > sub bab > CP > ATP)
+  /public/images/<mapel>/<bab>/...
+  /CATATAN_VERIFIKASI.md, /KREDIT_GAMBAR.md
+- Skema satu sub bab (contoh bentuk):
+  {
+    "mapel": "...", "babNo": 0, "babJudul": "...", "subBabNo": 0,
+    "subBabJudul": "...", "verifikasi": true,
+    "cp": ["..."], "atp": ["..."],
+    "sumber": [{"jenis":"buku","judul":"...","penerbit":"...","tahun":0,
+                "halaman":"...","url":"..."}],
+    "materi": [ {"tipe":"paragraf|daftar|tabel|gambar|kotakFakta|rumus",
+                 "isi": "..."} ],
+    "pilgan": [ {"id":"","indikator":"","soal":"","pilihan":{"A":"","B":"",
+                 "C":"","D":""},"kunci":"A","pembahasan":"",
+                 "level":"mudah|sedang|sulit"} ],
+    "uraian": [ {"id":"","indikator":"","soal":"","skor":0,
+                 "kunci":"","pedoman":""} ],
+    "gambar": [ {"file":"","caption":"","alt":"","sumberUrl":"",
+                 "pembuat":"","lisensi":""} ]
+  }
+- Muat data secara lazy per sub bab agar aplikasi ringan.
+- Buat skrip validasi (scripts/validate-data.mjs) yang dijalankan sebelum
+  build dan gagal bila aturan di BAGIAN 12 dilanggar.
+- Jangan menaruh kunci API di kode klien. Aplikasi tidak memerlukan API
+  eksternal saat dipakai siswa.
+
+--------------------------------------------------------------------------------
+BAGIAN 12. PEMERIKSAAN MUTU OTOMATIS (JALANKAN DAN LAPORKAN)
+--------------------------------------------------------------------------------
+Skrip validasi harus memeriksa tiap sub bab:
+[ ] Jumlah PG = 20; setiap soal punya 4 pilihan dan kunci A/B/C/D valid.
+[ ] Sebaran kunci tiap sub bab: tiap huruf antara 3 dan 7 soal.
+[ ] Jumlah uraian = 10; total skor = 100.
+[ ] Tidak ada soal duplikat (kemiripan teks tinggi ditandai).
+[ ] Setiap sub bab punya sumber, CP, ATP, rangkuman, dan minimal 1 gambar
+    (atau catatan alasan).
+[ ] Setiap gambar punya caption, alt, sumber, lisensi; berkas ada.
+[ ] Tidak ada teks "lorem ipsum", "TODO", atau data "CONTOH" tersisa.
+[ ] Panjang paragraf wajar untuk kelas 3.
+Laporkan hasil dalam tabel ringkas per bab. Perbaiki semua kegagalan sebelum
+melanjutkan.
+
+--------------------------------------------------------------------------------
+BAGIAN 13. HAL YANG HARUS KAMU TANYAKAN KEPADA PENGGUNA DI AWAL
+--------------------------------------------------------------------------------
+Sebelum mulai, ajukan pertanyaan singkat (jawaban bisa berupa daftar):
+1. Agama mana yang dibuat lebih dulu untuk mapel Pendidikan Agama?
+2. Apakah Bahasa Inggris dan Bahasa Jawa dimasukkan? (Bahasa Jawa disarankan.)
+3. Apakah ada PDF buku siswa yang akan diunggah? Mapel mana saja?
+4. Apakah sekolah memakai buku penerbit tertentu selain buku Kemendikbud?
+5. Berapa kisaran jumlah bab per mapel pada semester genap menurut buku
+   pegangan sekolah (agar pemetaan Tahap 1 bisa dicocokkan)?
+Setelah dijawab, lanjutkan ke TAHAP 0.
+
+--------------------------------------------------------------------------------
+BAGIAN 14. FORMAT KELUARAN SETIAP LANGKAH
+--------------------------------------------------------------------------------
+- Awali dengan ringkasan singkat apa yang baru dikerjakan.
+- Sebutkan berkas yang dibuat/diubah.
+- Tampilkan hasil pemeriksaan mutu (BAGIAN 12).
+- Sebutkan hal yang belum terverifikasi atau butuh keputusan pengguna.
+- Akhiri dengan usulan langkah berikutnya.
+
+MULAI SEKARANG DARI BAGIAN 13 (pertanyaan awal), lalu TAHAP 0.
+================================================================================

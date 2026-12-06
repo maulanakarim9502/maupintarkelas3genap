@@ -1,0 +1,527 @@
+{
+  "id": "bind-bab8-1",
+  "mapelId": "bahasa-indonesia",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 8,
+  "babJudul": "Sahabat dari Seberang",
+  "subBabNo": 1,
+  "subBabKode": "Sub Bab 1",
+  "subBabJudul": "Menulis Surat untuk Sahabat",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Kemendikbudristek, 2022) Bab 8 Sahabat dari Seberang. Nomor halaman menunggu PDF buku resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu memahami pesan dalam surat/pesan pribadi dan menulis surat pengalaman pribadi dengan bahasa santun serta ejaan yang tepat."
+  ],
+  "atp": [
+    "Mengenali bagian-bagian utama surat pribadi.",
+    "Membedakan alat komunikasi tradisional dan modern beserta cara berinternet aman bagi anak.",
+    "Menulis surat pribadi singkat kepada sahabat atau keluarga dengan bahasa ramah dan sopan."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Surat Pribadi",
+      "arti": "Surat yang ditulis seseorang untuk teman, sahabat, atau anggota keluarga dengan bahasa akrab dan sopan.",
+      "contoh": "Rani mengirim surat pribadi untuk sepupunya di Bali."
+    },
+    {
+      "istilah": "Salam Pembuka",
+      "arti": "Sapaan ramah di awal surat sebelum masuk ke isi cerita.",
+      "contoh": "'Halo, Sahabatku!' atau 'Assalāmu'alaikum, Raka!' adalah contoh salam pembuka."
+    },
+    {
+      "istilah": "Surel (Email)",
+      "arti": "Surat elektronik yang dikirim secara cepat melalui jaringan internet.",
+      "contoh": "Ayah membantu Rara mengirim surel ke pamannya di luar pulau."
+    },
+    {
+      "istilah": "Sahabat Pena",
+      "arti": "Teman dari daerah lain yang saling berkenalan dan berkirim kabar lewat surat.",
+      "contoh": "Memiliki sahabat pena membuat kita mengenal budaya daerah lain."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana cara keluargamu menghubungi kakek, nenek, atau sepupu yang tinggal di kota atau pulau lain?",
+    "Jika kamu punya sahabat pena di luar Jawa, cerita menarik apa tentang Sidoarjo yang ingin kamu tuliskan?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Bagian-Bagian Surat Pribadi"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Susunan Surat Pribadi yang Rapi",
+      "header": [
+        "Urutan",
+        "Bagian Surat",
+        "Contoh Penulisan"
+      ],
+      "baris": [
+        [
+          "1",
+          "Tempat & tanggal surat",
+          "Sidoarjo, 12 Mei 2026"
+        ],
+        [
+          "2",
+          "Tujuan / penerima surat",
+          "Untuk sahabatku, Putu, di Denpasar"
+        ],
+        [
+          "3",
+          "Salam pembuka",
+          "Halo Putu, apa kabar?"
+        ],
+        [
+          "4",
+          "Isi surat",
+          "Menceritakan kabar, kegiatan sekolah di Porong, kunjungan ke Candi Pari, dll."
+        ],
+        [
+          "5",
+          "Kalimat & salam penutup",
+          "Sekian dulu ya surat dariku. Sampai jumpa!"
+        ],
+        [
+          "6",
+          "Nama & tanda tangan pengirim",
+          "Sahabatmu, Dika"
+        ]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Contoh Surat Singkat dari Porong",
+      "isi": "Sidoarjo, 12 Mei 2026 — Untuk sahabatku, Putu, di Bali. Halo Putu, apa kabar? Semoga kamu dan keluarga selalu sehat. Minggu lalu kelasku berkunjung ke Candi Pari di Kecamatan Porong. Bangunannya terbuat dari batu bata merah dan sangat unik! Kapan-kapan kalau kamu ke Sidoarjo, ayo kita cicipi kue lumpur dan kerupuk udang bersama. Sekian dulu ceritaku. Ditunggu balasannya ya! Sahabatmu, Dika."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Berkomunikasi Aman di Dunia Maya (Internet)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Aturan Aman Anak Saat Mengirim Pesan / Surel",
+      "berurut": false,
+      "item": [
+        "Selalu didampingi atau atas izin orang tua saat memakai ponsel dan internet.",
+        "Jangan membagikan informasi rahasia (alamat lengkap rumah, kata sandi, foto pribadi) kepada orang asing di internet.",
+        "Gunakan bahasa yang santun, ramah, dan tidak mengejek orang lain."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-surat-amplop"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Cek Bagian Surat!",
+      "pertanyaan": "Pada surat Dika di atas, kalimat 'Sidoarjo, 12 Mei 2026' termasuk bagian surat apa?",
+      "petunjuk": "Lihat urutan nomor 1 pada tabel bagian surat.",
+      "jawaban": "Tempat dan tanggal penulisan surat."
+    }
+  ],
+  "tahukahKamu": "Surat elektronik (surel/email) dapat sampai ke sahabat di seberang lautan hanya dalam hitungan detik, sedangkan surat kertas melalui pos membutuhkan perangko dan diantar oleh pak pos!",
+  "rangkuman": [
+    "Surat pribadi berisi kabar atau cerita pribadi kepada teman, sahabat, atau keluarga dengan bahasa santun.",
+    "Bagian surat pribadi: tempat & tanggal, penerima, salam pembuka, isi, penutup, serta nama pengirim.",
+    "Komunikasi jarak jauh kini dapat dilakukan melalui surat pos, telepon, pesan singkat, maupun surel (email).",
+    "Saat berkomunikasi lewat internet, anak harus didampingi orang tua dan menjaga kerahasiaan data pribadi."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Kawan Seiring untuk SD/MI Kelas III",
+      "penulis": "Anna Farida K. & Helva Nurhidayah",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 8 Sahabat dari Seberang (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-surat-amplop",
+      "file": "",
+      "caption": "Ilustrasi amplop surat pribadi lengkap dengan alamat pengirim, tujuan, dan perangko.",
+      "alt": "Ilustrasi amplop surat pos berperangko",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bind-8-1-pg-01",
+      "indikator": "Memahami surat pribadi",
+      "soal": "Surat yang ditulis untuk sahabat atau anggota keluarga dengan bahasa akrab dan sopan disebut ....",
+      "pilihan": {
+        "A": "surat pribadi",
+        "B": "surat undangan rapat kantor",
+        "C": "poster iklan",
+        "D": "daftar menu"
+      },
+      "kunci": "A",
+      "pembahasan": "Surat pribadi adalah surat dari perorangan untuk teman, sahabat, atau keluarga.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-8-1-pg-02",
+      "indikator": "Mengenali pengirim surat",
+      "soal": "Pada contoh surat di materi, siapakah pengirim surat tersebut?",
+      "pilihan": {
+        "A": "Putu",
+        "B": "Dika",
+        "C": "Nisa",
+        "D": "Rara"
+      },
+      "kunci": "B",
+      "pembahasan": "Di akhir surat tertulis 'Sahabatmu, Dika', jadi pengirimnya adalah Dika.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-8-1-pg-03",
+      "indikator": "Mengenali penerima surat",
+      "soal": "Di provinsi manakah Putu, sahabat Dika, tinggal?",
+      "pilihan": {
+        "A": "Jawa Barat",
+        "B": "Papua",
+        "C": "Bali",
+        "D": "Kalimantan"
+      },
+      "kunci": "C",
+      "pembahasan": "Surat ditujukan 'Untuk sahabatku, Putu, di Bali (Denpasar)'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-8-1-pg-04",
+      "indikator": "Mengenali salam pembuka",
+      "soal": "Kalimat 'Halo Putu, apa kabar?' merupakan bagian surat yang disebut ....",
+      "pilihan": {
+        "A": "tanda tangan",
+        "B": "alamat pengirim",
+        "C": "penutup",
+        "D": "salam pembuka"
+      },
+      "kunci": "D",
+      "pembahasan": "Sapaan ramah di awal surat disebut salam pembuka.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-8-1-pg-05",
+      "indikator": "Mengetahui kepanjangan surel",
+      "soal": "Surat elektronik yang dikirim melalui internet disebut ....",
+      "pilihan": {
+        "A": "surel (email)",
+        "B": "koran",
+        "C": "majalah",
+        "D": "buku tulis"
+      },
+      "kunci": "A",
+      "pembahasan": "Surel adalah singkatan dari surat elektronik (electronic mail / email).",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-8-1-pg-06",
+      "indikator": "Mengenali kelengkapan surat pos",
+      "soal": "Saat mengirim surat kertas melalui kantor pos, di sudut kanan atas amplop ditempelkan ....",
+      "pilihan": {
+        "A": "stiker mainan",
+        "B": "perangko",
+        "C": "daun kering",
+        "D": "pita kado"
+      },
+      "kunci": "B",
+      "pembahasan": "Perangko adalah tanda bukti pembayaran biaya pengiriman pos.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-8-1-pg-07",
+      "indikator": "Mengenali tempat & tanggal surat",
+      "soal": "Penulisan tempat dan tanggal surat yang benar sesuai ejaan adalah ....",
+      "pilihan": {
+        "A": "sidoarjo 12 mei 2026",
+        "B": "Sidoarjo - 12 - Mei - 2026",
+        "C": "Sidoarjo, 12 Mei 2026",
+        "D": "Sidoarjo. 12 Mei 2026"
+      },
+      "kunci": "C",
+      "pembahasan": "Nama kota dan bulan diawali huruf kapital, dipisahkan tanda koma (,) tanpa titik di akhir.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-8-1-pg-08",
+      "indikator": "Mengetahui arti sahabat pena",
+      "soal": "Teman dari kota atau pulau lain yang saling berkirim kabar lewat surat disebut ....",
+      "pilihan": {
+        "A": "teman sebangku",
+        "B": "tetangga sebelah",
+        "C": "ketua kelas",
+        "D": "sahabat pena"
+      },
+      "kunci": "D",
+      "pembahasan": "Sahabat pena adalah teman yang berkomunikasi jarak jauh lewat surat atau surel.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-8-1-pg-09",
+      "indikator": "Menemukan bagian penutup surat",
+      "soal": "Manakah kalimat yang paling tepat untuk bagian penutup surat pribadi?",
+      "pilihan": {
+        "A": "Sekian dulu ya surat dariku. Sampai jumpa dan ditunggu balasannya!",
+        "B": "Sidoarjo, 12 Mei 2026",
+        "C": "Halo teman, apa kabarmu hari ini?",
+        "D": "Untuk sahabatku di Makassar"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat penutup mengakhiri surat dengan ramah dan harapan mendapat balasan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-8-1-pg-10",
+      "indikator": "Membandingkan kecepatan surel vs pos",
+      "soal": "Kelebihan utama mengirim kabar melalui surel dibanding surat pos adalah ....",
+      "pilihan": {
+        "A": "harus berjalan kaki ke kantor pos",
+        "B": "pesan terkirim sangat cepat dalam hitungan detik",
+        "C": "memerlukan amplop kertas tebal",
+        "D": "tidak perlu jaringan internet"
+      },
+      "kunci": "B",
+      "pembahasan": "Surel terkirim hampir seketika melalui jaringan internet.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-8-1-pg-11",
+      "indikator": "Menerapkan etika internet anak",
+      "soal": "Saat siswa kelas 3 ingin membalas surel atau pesan daring, hal yang harus dilakukan adalah ....",
+      "pilihan": {
+        "A": "diam-diam memakai ponsel tanpa izin",
+        "B": "membagikan kata sandi ke teman baru",
+        "C": "meminta izin dan pendampingan orang tua",
+        "D": "mengklik semua tautan aneh"
+      },
+      "kunci": "C",
+      "pembahasan": "Pendampingan orang tua melindungi anak dari risiko keamanan di internet.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-8-1-pg-12",
+      "indikator": "Menjaga data rahasia di internet",
+      "soal": "Informasi yang TIDAK BOLEH dibagikan kepada orang asing di internet adalah ....",
+      "pilihan": {
+        "A": "nama makanan khas Indonesia",
+        "B": "hobi membaca buku cerita",
+        "C": "nama hewan kesukaan",
+        "D": "kata sandi (password) dan alamat lengkap rumah"
+      },
+      "kunci": "D",
+      "pembahasan": "Kata sandi dan alamat pribadi harus dijaga kerahasiaannya demi keamanan keluarga.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-8-1-pg-13",
+      "indikator": "Mengenali bahasa santun dalam pesan",
+      "soal": "Saat mengirim pesan kepada Ibu Guru untuk izin tidak masuk karena sakit, bahasa yang tepat adalah ....",
+      "pilihan": {
+        "A": "Assalāmu'alaikum, Bu Guru. Saya Raka kelas 3A mohon izin tidak masuk hari ini karena demam. Terima kasih.",
+        "B": "Bu, aku gak masuk ya males.",
+        "C": "HEI BU GURU AKU SAKIT!!",
+        "D": "Nanti bilang ke teman aku tidur."
+      },
+      "kunci": "A",
+      "pembahasan": "Pesan kepada guru harus memakai salam, perkenalan nama/kelas, alasan jelas, bahasa sopan, dan terima kasih.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-8-1-pg-14",
+      "indikator": "Mengenali isi surat Dika",
+      "soal": "Objek wisata sejarah di Porong yang diceritakan Dika dalam suratnya kepada Putu adalah ....",
+      "pilihan": {
+        "A": "Candi Borobudur",
+        "B": "Candi Pari",
+        "C": "Candi Prambanan",
+        "D": "Monas"
+      },
+      "kunci": "B",
+      "pembahasan": "Dika menceritakan kunjungan kelasnya ke Candi Pari yang berbahan batu bata merah di Porong.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-8-1-pg-15",
+      "indikator": "Mengenali alat komunikasi tradisional",
+      "soal": "Alat komunikasi jarak jauh pada masa dahulu sebelum ada telepon dan internet adalah ....",
+      "pilihan": {
+        "A": "panggilan video",
+        "B": "pesan suara ponsel",
+        "C": "surat kertas dan kentongan",
+        "D": "surel elektronik"
+      },
+      "kunci": "C",
+      "pembahasan": "Surat kertas dan kentongan (untuk tanda warga kampung) adalah alat komunikasi tradisional.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-8-1-pg-16",
+      "indikator": "Memilih fungsi tanda koma dalam sapaan",
+      "soal": "Penulisan kalimat sapaan yang benar adalah ....",
+      "pilihan": {
+        "A": "Halo Putu apa kabar",
+        "B": "Halo, Putu apa kabar.",
+        "C": "halo Putu, apa kabar?",
+        "D": "Halo, Putu, apa kabar?"
+      },
+      "kunci": "D",
+      "pembahasan": "Nama orang yang disapa dipisahkan dengan tanda koma dan kalimat tanya diakhiri tanda tanya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-8-1-pg-17",
+      "indikator": "Menyimpulkan etika huruf kapital semua",
+      "soal": "Dalam pesan teks atau surel, mengapa kita sebaiknya tidak menulis SELURUH KALIMAT dengan huruf kapital semua?",
+      "pilihan": {
+        "A": "Karena terkesan seperti sedang marah atau berteriak",
+        "B": "Karena huruf kapital tidak bisa dibaca",
+        "C": "Karena ukuran layar menjadi kecil",
+        "D": "Karena pesan tidak bisa dikirim"
+      },
+      "kunci": "A",
+      "pembahasan": "Dalam etika komunikasi digital, menulis seluruh teks dengan huruf besar dianggap seperti berteriak.",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-8-1-pg-18",
+      "indikator": "Mengurutkan bagian surat yang acak",
+      "soal": "Urutan bagian surat pribadi yang benar dari: (1) Isi surat, (2) Salam pembuka, (3) Tempat & tanggal, (4) Nama pengirim, (5) Penutup adalah ....",
+      "pilihan": {
+        "A": "(2) - (3) - (1) - (4) - (5)",
+        "B": "(3) - (2) - (1) - (5) - (4)",
+        "C": "(1) - (2) - (3) - (5) - (4)",
+        "D": "(3) - (1) - (2) - (4) - (5)"
+      },
+      "kunci": "B",
+      "pembahasan": "Urutan yang rapi: tempat/tanggal (3) → salam pembuka (2) → isi (1) → penutup (5) → nama pengirim (4).",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-8-1-pg-19",
+      "indikator": "Menilai keunikan surat kertas",
+      "soal": "Meskipun sudah ada pesan singkat yang cepat, sebagian orang masih senang menerima surat tulisan tangan karena ....",
+      "pilihan": {
+        "A": "kertasnya bisa langsung dimakan",
+        "B": "lebih cepat daripada panggilan telepon",
+        "C": "terasa lebih hangat, tulus, dan dapat disimpan sebagai kenang-kenangan",
+        "D": "tidak memerlukan alamat tujuan"
+      },
+      "kunci": "C",
+      "pembahasan": "Surat tulisan tangan menunjukkan usaha dan perhatian khusus sehingga berkesan disimpan sebagai kenangan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-8-1-pg-20",
+      "indikator": "Menganalisis manfaat punya sahabat beda pulau",
+      "soal": "Manfaat memiliki sahabat pena dari provinsi lain di Indonesia adalah ....",
+      "pilihan": {
+        "A": "membuat kita lupa dengan daerah sendiri",
+        "B": "menghabiskan seluruh uang saku",
+        "C": "membuat kita malas membaca",
+        "D": "melatih kemampuan menulis, memperbanyak teman, dan mengenal keragaman budaya Indonesia"
+      },
+      "kunci": "D",
+      "pembahasan": "Berkirim surat dengan teman lintas daerah memperluas wawasan budaya sekaligus melatih literasi menulis.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bind-8-1-ur-01",
+      "indikator": "Menjelaskan surat pribadi",
+      "soal": "Apa yang dimaksud dengan surat pribadi?",
+      "skor": 8,
+      "kunci": "Surat yang ditulis seseorang kepada teman, sahabat, atau keluarga berisi kabar/cerita pribadi dengan bahasa akrab dan sopan.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-8-1-ur-02",
+      "indikator": "Menyebutkan bagian surat pribadi",
+      "soal": "Sebutkan lima bagian utama surat pribadi secara berurutan!",
+      "skor": 10,
+      "kunci": "1. Tempat & tanggal surat, 2. Penerima surat, 3. Salam pembuka, 4. Isi surat, 5. Penutup & nama pengirim.",
+      "pedoman": "Setiap bagian benar dan urut skor 2.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-8-1-ur-03",
+      "indikator": "Memperbaiki ejaan tempat tanggal",
+      "soal": "Perbaiki penulisan tempat dan tanggal surat ini: 'sidoarjo 20 juni 2026.'",
+      "skor": 8,
+      "kunci": "Sidoarjo, 20 Juni 2026",
+      "pedoman": "Kapital kota/bulan, koma tepat, tanpa titik akhir skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-8-1-ur-04",
+      "indikator": "Membedakan surat pos dan surel",
+      "soal": "Tuliskan satu perbedaan antara surat pos dan surel (email)!",
+      "skor": 8,
+      "kunci": "Surat pos ditulis di kertas, memakai amplop/perangko, dan diantar pak pos; surel dikirim secara elektronik lewat internet dalam hitungan detik.",
+      "pedoman": "Perbedaan tepat dan jelas skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-8-1-ur-05",
+      "indikator": "Menyebutkan aturan aman internet",
+      "soal": "Sebutkan dua aturan aman yang harus diikuti anak saat menggunakan internet atau mengirim surel!",
+      "skor": 10,
+      "kunci": "1. Didampingi/izin orang tua. 2. Tidak membagikan kata sandi, alamat lengkap, atau foto pribadi ke orang asing.",
+      "pedoman": "Setiap aturan tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-8-1-ur-06",
+      "indikator": "Menulis salam pembuka dan penutup",
+      "soal": "Buatlah satu contoh salam pembuka dan satu contoh kalimat penutup untuk surat kepada sahabatmu!",
+      "skor": 10,
+      "kunci": "Pembuka: 'Halo Sari, apa kabar?' Penutup: 'Sekian dulu ya surat dariku, ditunggu balasannya!'",
+      "pedoman": "Masing-masing benar dan ramah skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-8-1-ur-07",
+      "indikator": "Menulis pesan izin sopan",
+      "soal": "Tuliskan pesan singkat yang sopan kepada guru jika kamu izin tidak masuk sekolah karena ada acara keluarga!",
+      "skor": 12,
+      "kunci": "Contoh: 'Assalāmu'alaikum, Bu Guru. Saya ... kelas 3 ... mohon izin tidak masuk sekolah hari ini karena ada acara keluarga. Terima kasih.'",
+      "pedoman": "Salam, identitas, alasan, bahasa sopan, terima kasih skor 12.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-8-1-ur-08",
+      "indikator": "Menjelaskan etika huruf kapital",
+      "soal": "Mengapa saat mengirim pesan teks kita tidak boleh mengetik semua kata dengan HURUF KAPITAL?",
+      "skor": 8,
+      "kunci": "Karena dalam pesan teks, huruf kapital semua terkesan seperti sedang marah atau berteriak.",
+      "pedoman": "Alasan tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-8-1-ur-09",
+      "indikator": "Menyebutkan manfaat sahabat pena",
+      "soal": "Sebutkan dua manfaat memiliki sahabat dari daerah atau pulau lain!",
+      "skor": 10,
+      "kunci": "1. Menambah wawasan tentang budaya dan makanan daerah lain. 2. Melatih keterampilan membaca dan menulis.",
+      "pedoman": "Setiap manfaat tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-8-1-ur-10",
+      "indikator": "Menulis isi surat singkat",
+      "soal": "Tuliskan 3 kalimat isi surat singkat kepada teman di luar kota yang menceritakan hal menarik dari daerah tempat tinggalmu (Sidoarjo/Porong)!",
+      "skor": 16,
+      "kunci": "Jawaban bervariasi memuat 3 kalimat runtut tentang Sidoarjo/Porong (misalnya Candi Pari, bandeng, kerupuk udang, atau sekolah) dengan ejaan sopan.",
+      "pedoman": "3 kalimat runtut (9), konteks lokal akurat (4), ejaan/tanda baca rapi (3).",
+      "jumlahGaris": 4
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "id": "ipas-bab5-b",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 5,
+  "babJudul": "Aku dan Lingkungan Sekitarku",
+  "subBabNo": 2,
+  "subBabKode": "Topik B",
+  "subBabJudul": "Denah Tempat Tinggalku",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku IPAS Kelas III (Amalia Fitri dkk., 2022) Bab 5 Topik B. Nomor halaman tepat menunggu PDF buku siswa.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu membaca denah lingkungan tempat tinggal dan menentukan rute sederhana menggunakan arah mata angin."
+  ],
+  "atp": [
+    "Membedakan denah rumah dengan denah lingkungan tempat tinggal.",
+    "Mengenali simbol tempat umum pada denah lingkungan (sekolah, masjid, pasar, puskesmas, jalan).",
+    "Menentukan rute perjalanan dari rumah menuju sekolah atau tempat umum menggunakan arah mata angin."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Rute",
+      "arti": "Jalur atau urutan jalan yang dilalui dari tempat asal menuju tempat tujuan.",
+      "contoh": "Rute tercepat dari rumah Dika ke SD di Porong melewati Jalan Bhayangkara."
+    },
+    {
+      "istilah": "Tempat Umum",
+      "arti": "Bangunan atau lokasi yang digunakan bersama oleh banyak orang di masyarakat.",
+      "contoh": "Pasar Porong, puskesmas, masjid, dan sekolah termasuk tempat umum."
+    },
+    {
+      "istilah": "Simbol",
+      "arti": "Gambar atau tanda kecil yang mewakili suatu bangunan atau objek pada denah.",
+      "contoh": "Tanda palang hijau atau merah pada denah biasanya melambangkan puskesmas atau rumah sakit."
+    },
+    {
+      "istilah": "Persimpangan",
+      "arti": "Tempat bertemunya dua jalan atau lebih, seperti pertigaan atau perempatan.",
+      "contoh": "Di perempatan dekat balai desa, kita belok kiri menuju arah timur."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bangunan umum apa saja yang kamu lewati setiap pagi saat berangkat dari rumah ke sekolah di Porong?",
+    "Jika ada temanmu bertanya arah menuju Puskesmas atau Pasar Porong, patokan apa yang paling mudah kamu sebutkan?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Bedanya Denah Rumah dan Denah Lingkungan"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Denah Tempat Tinggal",
+      "berurut": false,
+      "item": [
+        "Denah tempat tinggal adalah gambar tampak atas yang menunjukkan letak rumah kita beserta lingkungan sekitarnya.",
+        "Isi denah lingkungan: rumah warga, nama jalan, sungai, dan tempat umum (SD, masjid, puskesmas, pasar)."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Contoh Simbol Tempat Umum pada Denah Lingkungan",
+      "header": [
+        "Tempat Umum",
+        "Contoh Simbol Sederhana",
+        "Kegunaan Bagi Warga"
+      ],
+      "baris": [
+        [
+          "Sekolah",
+          "Gambar bendera / topi / buku",
+          "Tempat siswa belajar bersama guru"
+        ],
+        [
+          "Masjid / Musala",
+          "Gambar kubah / bulan bintang",
+          "Tempat ibadah umat Islam"
+        ],
+        [
+          "Puskesmas / Klinik",
+          "Tanda palang (+)",
+          "Tempat berobat dan periksa kesehatan"
+        ],
+        [
+          "Pasar Tradisional",
+          "Gambar keranjang / atap kios",
+          "Tempat jual beli kebutuhan sehari-hari"
+        ],
+        [
+          "Sungai",
+          "Garis biru berkelok",
+          "Aliran air alami seperti Sungai Porong"
+        ],
+        [
+          "Jalan Raya",
+          "Dua garis sejajar",
+          "Jalur pejalan kaki dan kendaraan"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Cara Membaca Rute pada Denah"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Langkah Membaca Rute dengan Benar",
+      "berurut": true,
+      "item": [
+        "Temukan titik awal perjalanan (misalnya rumahmu) dan titik tujuan (misalnya sekolah).",
+        "Perhatikan tanda panah Utara (U) pada denah agar arah tidak terbalik.",
+        "Ikuti garis jalan dari titik awal sampai tujuan, catat nama jalan dan persimpangan (pertigaan/perempatan).",
+        "Sebutkan arah mata angin (Utara, Timur, Selatan, Barat) serta patokan bangunan di kanan/kirinya."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Contoh Membaca Rute di Sekitar Porong",
+      "isi": "Dari rumah Sari di Jalan Melati, berjalan ke arah Timur hingga pertigaan masjid. Lalu belok ke Utara melewati Pasar Tradisional. Sekolah terletak tepat di sebelah Barat puskesmas."
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-denah-lingkungan"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Cek Rute!",
+      "pertanyaan": "Jika rumah Bayu berada di seberang selatan masjid, dan Bayu ingin pergi ke masjid, ke arah manakah ia harus menyeberang?",
+      "petunjuk": "Cari arah yang berlawanan dengan Selatan.",
+      "jawaban": "Bayu harus menyeberang ke arah Utara."
+    }
+  ],
+  "tahukahKamu": "Peta digital di ponsel pintar sebenarnya bekerja dengan prinsip yang sama seperti denah lingkungan — bedanya, peta digital memakai sinyal satelit GPS untuk menandai posisi kita secara langsung!",
+  "rangkuman": [
+    "Denah tempat tinggal menunjukkan posisi rumah, jalan, sungai, dan tempat umum di lingkungan sekitar.",
+    "Simbol sederhana membantu pembaca mengenali sekolah, puskesmas, masjid, dan pasar dengan cepat.",
+    "Rute adalah urutan jalan yang ditempuh dari titik awal menuju tujuan.",
+    "Patokan tempat umum dan arah mata angin membuat petunjuk jalan lebih jelas dan akurat."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 5 Topik B (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-denah-lingkungan",
+      "file": "",
+      "caption": "Contoh denah lingkungan sekitar rumah lengkap dengan jalan, simbol sekolah, masjid, pasar, dan arah utara.",
+      "alt": "Ilustrasi denah lingkungan tempat tinggal dengan simbol fasilitas umum",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-5b-pg-01",
+      "indikator": "Memahami denah lingkungan",
+      "soal": "Denah yang menggambarkan letak rumah, jalan kampung, sekolah, dan masjid disebut denah ....",
+      "pilihan": {
+        "A": "tempat tinggal",
+        "B": "kamar tidur",
+        "C": "lemari baju",
+        "D": "meja belajar"
+      },
+      "kunci": "A",
+      "pembahasan": "Denah tempat tinggal memuat posisi rumah beserta jalan dan fasilitas umum di sekitarnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5b-pg-02",
+      "indikator": "Menjelaskan arti rute",
+      "soal": "Urutan jalan yang kita lalui dari rumah menuju sekolah disebut ....",
+      "pilihan": {
+        "A": "warna",
+        "B": "rute",
+        "C": "bingkai",
+        "D": "judul"
+      },
+      "kunci": "B",
+      "pembahasan": "Rute adalah jalur perjalanan dari titik asal ke tempat tujuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5b-pg-03",
+      "indikator": "Mengenali simbol puskesmas",
+      "soal": "Simbol tanda palang (+) pada denah lingkungan umumnya menunjukkan lokasi ....",
+      "pilihan": {
+        "A": "pasar ikan",
+        "B": "lapangan bola",
+        "C": "puskesmas atau klinik",
+        "D": "stasiun kereta"
+      },
+      "kunci": "C",
+      "pembahasan": "Tanda palang (+) secara umum melambangkan fasilitas layanan kesehatan seperti puskesmas atau rumah sakit.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5b-pg-04",
+      "indikator": "Mengenali simbol sungai",
+      "soal": "Pada denah berwarna, aliran Sungai Porong biasanya digambarkan dengan garis berwarna ....",
+      "pilihan": {
+        "A": "merah lurus",
+        "B": "hitam putus-putus",
+        "C": "kuning tebal",
+        "D": "biru berkelok"
+      },
+      "kunci": "D",
+      "pembahasan": "Warna biru berkelok melambangkan perairan seperti sungai atau saluran air.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5b-pg-05",
+      "indikator": "Memberi contoh tempat umum",
+      "soal": "Manakah berikut ini yang merupakan contoh tempat umum di lingkungan sekitar?",
+      "pilihan": {
+        "A": "Pasar tradisional dan balai desa",
+        "B": "Kamar tidur pribadi",
+        "C": "Rak sepatu di teras",
+        "D": "Laci meja belajar"
+      },
+      "kunci": "A",
+      "pembahasan": "Pasar tradisional dan balai desa digunakan bersama oleh seluruh warga masyarakat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5b-pg-06",
+      "indikator": "Mengenali pertigaan",
+      "soal": "Tempat bertemunya tiga cabang jalan disebut ....",
+      "pilihan": {
+        "A": "jalan buntu",
+        "B": "pertigaan",
+        "C": "jembatan layang",
+        "D": "trotoar"
+      },
+      "kunci": "B",
+      "pembahasan": "Pertemuan tiga arah jalan disebut pertigaan, sedangkan empat arah disebut perempatan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5b-pg-07",
+      "indikator": "Mengenali simbol jalan raya",
+      "soal": "Jalan raya pada denah sederhana biasanya digambar menggunakan ....",
+      "pilihan": {
+        "A": "lingkaran besar",
+        "B": "titik-titik acak",
+        "C": "dua garis sejajar",
+        "D": "segitiga merah"
+      },
+      "kunci": "C",
+      "pembahasan": "Dua garis sejajar memudahkan pembaca melihat lebar jalur jalan dan persimpangannya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5b-pg-08",
+      "indikator": "Mengetahui fungsi simbol",
+      "soal": "Tujuan penggunaan simbol kecil pada denah lingkungan adalah agar ....",
+      "pilihan": {
+        "A": "kertas menjadi penuh coretan",
+        "B": "pembaca bingung mencari lokasi",
+        "C": "tidak perlu menulis nama jalan",
+        "D": "denah tampak rapi dan mudah dibaca"
+      },
+      "kunci": "D",
+      "pembahasan": "Simbol meringkas informasi bangunan sehingga denah rapi dan cepat dipahami.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5b-pg-09",
+      "indikator": "Membaca posisi seberang jalan",
+      "soal": "Sekolah terletak di sebelah Utara Jalan Mawar. Toko buku berada tepat di seberang sekolah. Artinya toko buku berada di sebelah .... Jalan Mawar.",
+      "pilihan": {
+        "A": "Selatan",
+        "B": "Utara",
+        "C": "Timur Laut",
+        "D": "Barat Laut"
+      },
+      "kunci": "A",
+      "pembahasan": "Seberang dari sisi Utara jalan adalah sisi Selatan jalan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5b-pg-10",
+      "indikator": "Menentukan arah perjalanan",
+      "soal": "Pasar Porong terletak di sebelah Timur rumah Lutfi. Jika Lutfi pulang dari pasar menuju rumah, ia berjalan ke arah ....",
+      "pilihan": {
+        "A": "Timur",
+        "B": "Barat",
+        "C": "Utara",
+        "D": "Selatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Berangkat ke Timur berarti pulang menuju arah kebalikannya, yaitu Barat.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5b-pg-11",
+      "indikator": "Menentukan patokan yang baik",
+      "soal": "Saat memberi petunjuk jalan kepada kurir paket di Porong, patokan yang paling mudah dikenali adalah ....",
+      "pilihan": {
+        "A": "sebatang rumput kecil",
+        "B": "kucing yang sedang lewat",
+        "C": "masjid besar atau balai desa di pinggir jalan",
+        "D": "sepeda yang diparkir sementara"
+      },
+      "kunci": "C",
+      "pembahasan": "Patokan yang baik adalah bangunan tetap yang besar dan mudah dikenali semua orang.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5b-pg-12",
+      "indikator": "Menyebutkan fungsi trotoar",
+      "soal": "Saat berjalan kaki mengikuti rute ke sekolah di tepi jalan raya, tempat paling aman untuk berjalan adalah ....",
+      "pilihan": {
+        "A": "tengah marka jalan",
+        "B": "jalur cepat kendaraan",
+        "C": "belakang truk berhenti",
+        "D": "trotoar sebelah kiri/tepi jalan"
+      },
+      "kunci": "D",
+      "pembahasan": "Trotoar disediakan khusus bagi pejalan kaki agar aman dari lalu lintas kendaraan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5b-pg-13",
+      "indikator": "Membedakan denah rumah dan lingkungan",
+      "soal": "Perbedaan utama denah rumah dan denah tempat tinggal terletak pada ....",
+      "pilihan": {
+        "A": "luas wilayah yang digambarkan",
+        "B": "keduanya tidak memakai arah utara",
+        "C": "denah lingkungan dilihat dari bawah",
+        "D": "denah rumah memakai peta dunia"
+      },
+      "kunci": "A",
+      "pembahasan": "Denah rumah hanya memuat ruangan dalam satu rumah, sedangkan denah tempat tinggal mencakup jalan dan bangunan sekitar.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5b-pg-14",
+      "indikator": "Membaca posisi tiga bangunan",
+      "soal": "Di sepanjang jalan lurus dari Barat ke Timur berturut-turut ada: Apotek, Puskesmas, dan Kantor Pos. Bangunan yang berada di tengah adalah ....",
+      "pilihan": {
+        "A": "Apotek",
+        "B": "Puskesmas",
+        "C": "Kantor Pos",
+        "D": "Sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Urutan dari Barat ke Timur: Apotek (1), Puskesmas (2/tengah), Kantor Pos (3).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5b-pg-15",
+      "indikator": "Menjelaskan fungsi nama jalan",
+      "soal": "Mengapa nama jalan perlu dituliskan pada denah tempat tinggal?",
+      "pilihan": {
+        "A": "Supaya warna denah makin gelap",
+        "B": "Untuk menghitung jumlah pohon",
+        "C": "Agar pembaca tidak salah belok di persimpangan",
+        "D": "Karena semua jalan di kota sama panjang"
+      },
+      "kunci": "C",
+      "pembahasan": "Nama jalan memastikan pembaca mengetahui persis jalan mana yang harus dilewati.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5b-pg-16",
+      "indikator": "Menyebutkan manfaat peta digital",
+      "soal": "Teknologi peta digital di ponsel dapat membantu pengendara menemukan ....",
+      "pilihan": {
+        "A": "rasa makanan di dapur",
+        "B": "berat tas sekolah",
+        "C": "nilai ulangan harian",
+        "D": "rute tercepat menuju suatu alamat"
+      },
+      "kunci": "D",
+      "pembahasan": "Peta digital menampilkan rute, jarak, dan arah jalan menuju alamat tujuan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5b-pg-17",
+      "indikator": "Menganalisis rute dengan dua belokan",
+      "soal": "Rina berjalan ke arah Utara dari rumahnya. Di perempatan pertama ia belok kanan, lalu di pertigaan berikutnya belok kanan lagi. Sekarang Rina berjalan ke arah ....",
+      "pilihan": {
+        "A": "Selatan",
+        "B": "Utara",
+        "C": "Timur",
+        "D": "Barat"
+      },
+      "kunci": "A",
+      "pembahasan": "Utara → belok kanan jadi Timur → belok kanan lagi jadi Selatan.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-5b-pg-18",
+      "indikator": "Memilih rute teraman dan efektif",
+      "soal": "Ada dua jalan menuju sekolah. Jalan A dekat tetapi sedang diperbaiki dan banyak lubang. Jalan B sedikit lebih jauh tetapi mulus dan ada trotoar. Rute terbaik bagi siswa adalah ....",
+      "pilihan": {
+        "A": "Jalan A sambil berlari kencang",
+        "B": "Jalan B dengan berangkat lebih awal agar aman",
+        "C": "tidak usah berangkat ke sekolah",
+        "D": "melewati area proyek perbaikan tanpa izin"
+      },
+      "kunci": "B",
+      "pembahasan": "Keselamatan adalah prioritas utama; berangkat lebih awal lewat Jalan B jauh lebih aman.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-5b-pg-19",
+      "indikator": "Menganalisis keterangan denah",
+      "soal": "Pada denah tertera Apotek di sebelah Barat SD Harapan, dan Taman di sebelah Timur SD Harapan. Jika Fajar pergi dari Apotek ke Taman, ia akan melewati ....",
+      "pilihan": {
+        "A": "tidak ada bangunan",
+        "B": "jalan buntu",
+        "C": "SD Harapan ke arah Timur",
+        "D": "SD Harapan ke arah Barat"
+      },
+      "kunci": "C",
+      "pembahasan": "Urutan Barat ke Timur: Apotek → SD Harapan → Taman. Jadi Fajar berjalan ke Timur melewati SD Harapan.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-5b-pg-20",
+      "indikator": "Menilai keakuratan patokan sementara",
+      "soal": "Seseorang menulis petunjuk: 'Rumah saya tepat di belakang gerobak bakso.' Mengapa petunjuk itu kurang baik untuk denah permanen?",
+      "pilihan": {
+        "A": "Karena bakso disukai anak-anak",
+        "B": "Karena gerobak bakso terlalu besar",
+        "C": "Karena gerobak bakso warnanya cerah",
+        "D": "Karena gerobak bakso bisa berpindah tempat sewaktu-waktu"
+      },
+      "kunci": "D",
+      "pembahasan": "Patokan pada denah harus berupa benda atau bangunan tetap, bukan benda bergerak yang bisa berpindah.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-5b-ur-01",
+      "indikator": "Menjelaskan denah lingkungan",
+      "soal": "Apa perbedaan antara denah rumah dan denah tempat tinggal?",
+      "skor": 10,
+      "kunci": "Denah rumah menggambarkan tata letak ruangan di dalam satu rumah, sedangkan denah tempat tinggal menggambarkan posisi rumah, jalan, dan tempat umum di lingkungan sekitar.",
+      "pedoman": "Kedua definisi tepat dan kontras skor 10 (masing-masing 5).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5b-ur-02",
+      "indikator": "Menjelaskan arti rute",
+      "soal": "Apa yang dimaksud dengan rute perjalanan?",
+      "skor": 8,
+      "kunci": "Rute adalah jalur atau urutan jalan yang dilalui dari tempat asal menuju tempat tujuan.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5b-ur-03",
+      "indikator": "Menyebutkan tempat umum",
+      "soal": "Sebutkan empat contoh tempat umum yang sering ada di sekitar tempat tinggalmu!",
+      "skor": 8,
+      "kunci": "Sekolah, masjid/musala, pasar tradisional, puskesmas, balai desa, atau taman.",
+      "pedoman": "Setiap tempat umum benar skor 2 (maksimal 8).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5b-ur-04",
+      "indikator": "Mengenali simbol denah",
+      "soal": "Tuliskan arti simbol berikut pada denah: (a) tanda palang (+), (b) garis biru berkelok!",
+      "skor": 10,
+      "kunci": "(a) Puskesmas / klinik / rumah sakit. (b) Sungai atau saluran air.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5b-ur-05",
+      "indikator": "Menjelaskan syarat patokan",
+      "soal": "Mengapa bangunan seperti masjid atau sekolah lebih cocok dijadikan patokan denah daripada mobil yang diparkir?",
+      "skor": 10,
+      "kunci": "Karena masjid dan sekolah adalah bangunan tetap yang tidak berpindah-pindah, sedangkan mobil dapat pergi sewaktu-waktu.",
+      "pedoman": "Menyebut sifat tetap vs berpindah skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5b-ur-06",
+      "indikator": "Menyebutkan langkah membaca rute",
+      "soal": "Tuliskan dua hal pertama yang harus kamu perhatikan saat mulai membaca denah tempat tinggal!",
+      "skor": 10,
+      "kunci": "1. Menentukan titik awal dan tujuan. 2. Melihat tanda panah arah Utara (mata angin) dan legenda simbol.",
+      "pedoman": "Setiap langkah tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5b-ur-07",
+      "indikator": "Membedakan pertigaan dan perempatan",
+      "soal": "Apa beda antara pertigaan dan perempatan jalan?",
+      "skor": 8,
+      "kunci": "Pertigaan adalah tempat bertemunya tiga cabang jalan, sedangkan perempatan adalah tempat bertemunya empat cabang jalan.",
+      "pedoman": "Masing-masing benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5b-ur-08",
+      "indikator": "Menyelesaikan soal rute balik",
+      "soal": "Saat berangkat ke sekolah, Ali berjalan lurus ke Timur lalu belok ke Utara. Bagaimana arah perjalanan Ali saat pulang ke rumah?",
+      "skor": 12,
+      "kunci": "Berjalan lurus ke Selatan, lalu belok ke Barat sampai rumah.",
+      "pedoman": "Arah Selatan benar skor 6, arah Barat benar skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5b-ur-09",
+      "indikator": "Menerapkan keselamatan jalan",
+      "soal": "Sebutkan dua aturan keselamatan saat berjalan kaki berangkat ke sekolah!",
+      "skor": 12,
+      "kunci": "1. Berjalan di trotoar atau tepi jalan. 2. Menengok kanan-kiri sebelum menyeberang (di zebra cross bila ada) dan tidak bercanda di jalan.",
+      "pedoman": "Setiap aturan tepat skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5b-ur-10",
+      "indikator": "Menulis rute sendiri",
+      "soal": "Tuliskan rute singkat dari rumahmu menuju satu tempat umum terdekat (misalnya sekolah, musala, atau warung) dengan menyebut patokannya!",
+      "skor": 12,
+      "kunci": "Jawaban bervariasi sesuai lokasi siswa, memuat titik awal, arah/belokan, patokan, dan tujuan.",
+      "pedoman": "Runtut, jelas, dan memuat minimal 1 patokan tetap skor 12.",
+      "jumlahGaris": 4
+    }
+  ]
+}

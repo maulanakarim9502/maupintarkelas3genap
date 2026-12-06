@@ -1,0 +1,559 @@
+{
+  "id": "bind-bab5-1",
+  "mapelId": "bahasa-indonesia",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 5,
+  "babJudul": "Bola-Bola Cokelat",
+  "subBabNo": 1,
+  "subBabKode": "Sub Bab 1",
+  "subBabJudul": "Teks Prosedur dan Poster Promosi",
+  "verifikasi": false,
+  "catatanVerifikasi": "Judul bab mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Kemendikbudristek, 2022). Teks bacaan ditulis ulang dengan konteks bazar kelas di Porong. Nomor halaman menunggu PDF buku resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu memahami pesan dan informasi dalam teks prosedur serta informasi visual (poster), dan menulis langkah kegiatan sederhana."
+  ],
+  "atp": [
+    "Menjelaskan ciri dan bagian teks prosedur sederhana.",
+    "Mengenali kalimat perintah yang sopan dan tanda seru (!) dalam teks prosedur.",
+    "Mengidentifikasi informasi penting pada poster promosi bazar kelas.",
+    "Menyusun urutan langkah pembuatan makanan sederhana secara runtut."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Teks Prosedur",
+      "arti": "Teks yang berisi langkah-langkah berurutan untuk membuat atau melakukan sesuatu.",
+      "contoh": "Resep membuat bola-bola cokelat termasuk contoh teks prosedur."
+    },
+    {
+      "istilah": "Promosi",
+      "arti": "Kegiatan memperkenalkan barang atau jasa agar orang lain tertarik membeli atau menggunakannya.",
+      "contoh": "Siswa kelas 3 membuat poster promosi untuk bazar sekolah."
+    },
+    {
+      "istilah": "Poster",
+      "arti": "Lembar gambar dan tulisan singkat yang menarik untuk menyampaikan informasi atau ajakan.",
+      "contoh": "Poster bazar dipasang di papan pengumuman sekolah."
+    },
+    {
+      "istilah": "Kalimat Perintah",
+      "arti": "Kalimat yang berisi suruhan, petunjuk, atau ajakan untuk melakukan sesuatu dan biasa diakhiri tanda seru (!).",
+      "contoh": "Cucilah tanganmu sebelum mengolah makanan!"
+    },
+    {
+      "istilah": "Bazar",
+      "arti": "Pasar sementara yang diadakan pada acara tertentu, misalnya di halaman sekolah.",
+      "contoh": "Di bazar kelas, kelompok kami menjual bola-bola cokelat dan kerupuk udang mini."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu membantu ibu di dapur mengikuti resep makanan? Mengapa langkahnya harus urut?",
+    "Jika kelasmu di Porong mengadakan bazar kecil, tulisan apa yang akan kamu pasang di poster agar teman-teman tertarik?",
+    "Bagaimana cara memberi petunjuk kepada teman dengan bahasa yang sopan?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Bacaan Pendek: Bazar Ceria Kelas 3"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Teks Prosedur (Contoh: Resep Bola-Bola Cokelat)",
+      "berurut": false,
+      "item": [
+        "Teks prosedur adalah teks yang berisi langkah-langkah berurutan untuk membuat atau melakukan sesuatu.",
+        "Struktur singkat: (1) Judul, (2) Bahan & Alat, (3) Langkah-langkah berurutan."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Bagian-Bagian Teks Prosedur"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Tujuan Teks Prosedur",
+      "berurut": false,
+      "item": [
+        "Menuntun pembaca mengerjakan kegiatan tahap demi tahap agar berhasil.",
+        "Urutan langkah tidak boleh terbalik agar hasil tidak gagal."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Susunan Teks Prosedur: Membuat Bola-Bola Cokelat",
+      "header": [
+        "Bagian",
+        "Fungsi",
+        "Contoh Isi"
+      ],
+      "baris": [
+        [
+          "Judul",
+          "Menyebutkan benda/makanan yang dibuat",
+          "Cara Membuat Bola-Bola Cokelat"
+        ],
+        [
+          "Alat dan Bahan",
+          "Daftar perlengkapan dan bahan yang dibutuhkan",
+          "Biskuit, susu kental manis cokelat, meses, mangkuk, sendok, sarung tangan plastik"
+        ],
+        [
+          "Langkah-Langkah",
+          "Urutan cara kerja dari awal sampai selesai",
+          "1. Cuci tangan. 2. Hancurkan biskuit. 3. Campur susu. 4. Bentuk bulat. 5. Gulingkan ke meses."
+        ],
+        [
+          "Penutup (opsional)",
+          "Saran penyajian atau ucapan selamat mencoba",
+          "Bola-bola cokelat siap disajikan dalam wadah bersih!"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Kalimat Perintah dalam Resep"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Ciri Kalimat Perintah pada Teks Prosedur",
+      "berurut": false,
+      "item": [
+        "Memakai kata kerja berakhiran -lah atau -kan (cucilah, aduklah, masukkan).",
+        "Diakhiri tanda seru (!).",
+        "Disampaikan dengan bahasa singkat, jelas, dan sopan."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "4. Ciri Poster Promosi yang Baik"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Hal yang Harus Ada di Poster Bazar",
+      "berurut": false,
+      "item": [
+        "Nama barang yang ditawarkan ditulis besar dan jelas.",
+        "Kalimat ajakan singkat, ramah, dan jujur (tidak melebih-lebihkan).",
+        "Harga barang yang jelas, misalnya Rp2.000 per bungkus.",
+        "Waktu dan tempat penjualan (hari, jam, lokasi stan).",
+        "Gambar yang rapi, bersih, dan sesuai dengan barang yang dijual."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-poster-bazar"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Susun Langkah Ini!",
+      "pertanyaan": "Urutkan langkah membuat teh hangat berikut: (1) Aduk hingga gula larut. (2) Masukkan kantong teh dan gula ke gelas. (3) Tuangkan air hangat hati-hati.",
+      "petunjuk": "Mana yang harus masuk gelas terlebih dahulu sebelum diaduk?",
+      "jawaban": "Urutan yang tepat adalah: (2) → (3) → (1)."
+    }
+  ],
+  "tahukahKamu": "Poster yang baik biasanya bisa dibaca dan dipahami isinya hanya dalam waktu sekitar 5 detik oleh orang yang berjalan melewatinya!",
+  "rangkuman": [
+    "Teks prosedur adalah teks berisi langkah-langkah berurutan untuk membuat atau melakukan sesuatu.",
+    "Bagian utama teks prosedur terdiri atas judul, alat dan bahan, serta langkah-langkah.",
+    "Kalimat perintah sering memakai akhiran -lah atau -kan dan diakhiri tanda seru (!).",
+    "Poster promosi memuat nama produk, kalimat ajakan singkat, harga, waktu/tempat, serta gambar yang jelas.",
+    "Informasi pada poster harus jujur, sopan, dan mudah dibaca."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Kawan Seiring untuk SD/MI Kelas III",
+      "penulis": "Anna Farida K. & Helva Nurhidayah",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 5 Bola-Bola Cokelat (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-poster-bazar",
+      "file": "",
+      "caption": "Contoh tata letak poster promosi bazar makanan siswa dengan judul, gambar, harga, dan lokasi.",
+      "alt": "Ilustrasi contoh poster promosi bazar kelas untuk bola-bola cokelat",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)",
+      "catatan": "Dicatat di CATATAN_VERIFIKASI.md sesuai aturan gambar Bagian 6."
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bind-5-1-pg-01",
+      "indikator": "Menjelaskan pengertian teks prosedur",
+      "soal": "Teks yang berisi langkah-langkah berurutan untuk membuat atau melakukan sesuatu disebut teks ....",
+      "pilihan": {
+        "A": "dongeng",
+        "B": "puisi",
+        "C": "prosedur",
+        "D": "pantun"
+      },
+      "kunci": "C",
+      "pembahasan": "Teks prosedur menjelaskan cara membuat atau melakukan sesuatu tahap demi tahap secara berurutan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-5-1-pg-02",
+      "indikator": "Mengenali tanda baca kalimat perintah",
+      "soal": "Kalimat perintah dalam teks prosedur biasanya diakhiri dengan tanda baca ....",
+      "pilihan": {
+        "A": "tanda seru (!)",
+        "B": "tanda tanya (?)",
+        "C": "tanda koma (,)",
+        "D": "tanda kutip (\")"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat perintah menggunakan tanda seru (!) di akhir kalimat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-5-1-pg-03",
+      "indikator": "Mengidentifikasi tujuan poster promosi",
+      "soal": "Tujuan utama membuat poster promosi bazar adalah ....",
+      "pilihan": {
+        "A": "menutupi jendela kelas",
+        "B": "memperkenalkan dan mengajak orang membeli barang",
+        "C": "mencatat daftar hadir siswa",
+        "D": "mengganti buku pelajaran"
+      },
+      "kunci": "B",
+      "pembahasan": "Poster promosi berfungsi menyampaikan informasi barang dan menarik minat pembeli.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-5-1-pg-04",
+      "indikator": "Membedakan alat dan bahan",
+      "soal": "Dalam resep bola-bola cokelat, benda yang termasuk ALAT adalah ....",
+      "pilihan": {
+        "A": "biskuit",
+        "B": "susu kental manis",
+        "C": "meses warna-warni",
+        "D": "mangkuk dan sendok"
+      },
+      "kunci": "D",
+      "pembahasan": "Mangkuk dan sendok adalah alat yang dipakai berulang, sedangkan biskuit, susu, dan meses adalah bahan yang habis dimakan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-5-1-pg-05",
+      "indikator": "Membedakan alat dan bahan",
+      "soal": "Berikut ini yang termasuk BAHAN dalam pembuatan bola-bola cokelat adalah ....",
+      "pilihan": {
+        "A": "biskuit dan meses",
+        "B": "piring plastik",
+        "C": "serbet bersih",
+        "D": "sendok makan"
+      },
+      "kunci": "A",
+      "pembahasan": "Biskuit dan meses adalah bahan makanan yang diolah menjadi bola-bola cokelat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-5-1-pg-06",
+      "indikator": "Mengenali arti kata bazar",
+      "soal": "Pasar sementara yang diadakan di sekolah pada acara tertentu disebut ....",
+      "pilihan": {
+        "A": "upacara",
+        "B": "bazar",
+        "C": "lomba lari",
+        "D": "perpustakaan"
+      },
+      "kunci": "B",
+      "pembahasan": "Bazar adalah kegiatan pasar sementara untuk memamerkan atau menjual produk.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-5-1-pg-07",
+      "indikator": "Mengenali kebersihan sebelum memasak",
+      "soal": "Langkah pertama yang wajib dilakukan sebelum menyentuh bahan makanan adalah ....",
+      "pilihan": {
+        "A": "menghitung uang kembalian",
+        "B": "mencicipi semua meses",
+        "C": "mencuci tangan dengan sabun",
+        "D": "menutup semua pintu"
+      },
+      "kunci": "C",
+      "pembahasan": "Mencuci tangan dengan sabun menjaga makanan tetap bersih dan sehat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-5-1-pg-08",
+      "indikator": "Mengenali bagian teks prosedur",
+      "soal": "Bagian paling atas pada teks prosedur yang menunjukkan nama makanan yang dibuat disebut ....",
+      "pilihan": {
+        "A": "penutup",
+        "B": "harga",
+        "C": "daftar alat",
+        "D": "judul"
+      },
+      "kunci": "D",
+      "pembahasan": "Judul berada di paling atas dan menjelaskan tujuan atau nama karya yang dibuat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-5-1-pg-09",
+      "indikator": "Mengenali kalimat perintah yang tepat",
+      "soal": "Manakah kalimat berikut yang merupakan kalimat perintah dalam resep?",
+      "pilihan": {
+        "A": "Aduklah adonan hingga tercampur rata!",
+        "B": "Siapa yang membeli biskuit di pasar?",
+        "C": "Bola-bola cokelat terasa sangat manis.",
+        "D": "Kemarin Rara pergi ke rumah nenek."
+      },
+      "kunci": "A",
+      "pembahasan": "'Aduklah...' menggunakan kata kerja perintah berakhiran -lah dan diakhiri tanda seru (!).",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-5-1-pg-10",
+      "indikator": "Mengidentifikasi informasi poster",
+      "soal": "Pada poster tertulis: 'Kerupuk Udang Mini Sidoarjo — Renyah & Gurih — Rp3.000/bungkus — Stan Kelas 3B, Sabtu 08.00'. Harga satu bungkus kerupuk udang tersebut adalah ....",
+      "pilihan": {
+        "A": "Rp2.000",
+        "B": "Rp3.000",
+        "C": "Rp5.000",
+        "D": "Rp8.000"
+      },
+      "kunci": "B",
+      "pembahasan": "Poster mencantumkan dengan jelas harga Rp3.000 per bungkus.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-5-1-pg-11",
+      "indikator": "Menentukan akhiran kata perintah",
+      "soal": "Kata dasar 'masuk' bila diubah menjadi kata kerja perintah dalam kalimat '___ adonan ke dalam kulkas!' adalah ....",
+      "pilihan": {
+        "A": "dimasuk",
+        "B": "pemasuk",
+        "C": "Masukkan",
+        "D": "termasuk"
+      },
+      "kunci": "C",
+      "pembahasan": "Kata kerja perintah yang tepat adalah 'Masukkan' (memakai akhiran -kan dan huruf kapital di awal kalimat).",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-5-1-pg-12",
+      "indikator": "Menentukan lokasi pemasangan poster",
+      "soal": "Tempat yang paling tepat untuk menempel poster bazar sekolah adalah ....",
+      "pilihan": {
+        "A": "di dalam laci meja tertutup",
+        "B": "di bawah pot bunga",
+        "C": "di halaman belakang buku catatan",
+        "D": "di papan pengumuman sekolah yang mudah dilihat"
+      },
+      "kunci": "D",
+      "pembahasan": "Poster harus dipasang di tempat umum yang strategis dan mudah dibaca banyak orang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-5-1-pg-13",
+      "indikator": "Menentukan urutan langkah bola-bola cokelat",
+      "soal": "Setelah biskuit dihancurkan menjadi remah halus, langkah berikutnya sebelum membentuk bulatan adalah ....",
+      "pilihan": {
+        "A": "mencampurkan susu kental manis cokelat lalu mengaduk rata",
+        "B": "langsung membungkus remah kering dengan plastik",
+        "C": "mencuci remah biskuit dengan air keran",
+        "D": "meletakkan meses di atas meja kosong"
+      },
+      "kunci": "A",
+      "pembahasan": "Susu kental manis berfungsi merekatkan remah biskuit agar bisa dibentuk menjadi bulatan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-5-1-pg-14",
+      "indikator": "Menilai bahasa promosi yang sopan",
+      "soal": "Kalimat ajakan yang paling sopan dan ramah untuk poster bazar kelas adalah ....",
+      "pilihan": {
+        "A": "Wajib beli sekarang juga, jangan lewat saja!",
+        "B": "Ayo cicipi bola-bola cokelat buatan kelas 3A!",
+        "C": "Kalau tidak beli nanti rugi sendiri!",
+        "D": "Makanan kelompok lain tidak seenak punya kami!"
+      },
+      "kunci": "B",
+      "pembahasan": "Promosi yang baik bersifat ramah, mengajak tanpa memaksa, dan tidak menjelekkan produk orang lain.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-5-1-pg-15",
+      "indikator": "Menilai kejujuran poster",
+      "soal": "Mengapa tulisan dan gambar pada poster promosi harus jujur sesuai barang aslinya?",
+      "pilihan": {
+        "A": "Supaya kertas poster lebih tebal",
+        "B": "Agar harga bisa dinaikkan berkali-kali lipat",
+        "C": "Agar pembeli percaya dan tidak merasa kecewa",
+        "D": "Supaya warna poster menjadi hitam putih"
+      },
+      "kunci": "C",
+      "pembahasan": "Kejujuran membangun kepercayaan pembeli. Jika gambar berbeda jauh dari aslinya, pembeli akan kecewa.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-5-1-pg-16",
+      "indikator": "Menentukan ciri huruf pada poster",
+      "soal": "Ukuran huruf judul pada poster sebaiknya dibuat ....",
+      "pilihan": {
+        "A": "sangat kecil dan tipis",
+        "B": "tumpang tindih dengan gambar",
+        "C": "sama warna dengan warna latar",
+        "D": "besar, jelas, dan warnanya kontras dengan latar"
+      },
+      "kunci": "D",
+      "pembahasan": "Huruf besar dan warna kontras membuat poster mudah dibaca dari jarak jauh.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-5-1-pg-17",
+      "indikator": "Menganalisis akibat langkah terbalik",
+      "soal": "Apa yang terjadi jika kita menggulingkan biskuit utuh ke meses sebelum menghancurkan dan mencampurnya dengan susu?",
+      "pilihan": {
+        "A": "Meses tidak menempel dan bola-bola cokelat tidak terbentuk",
+        "B": "Bola-bola cokelat langsung jadi lebih cepat",
+        "C": "Biskuit berubah menjadi susu cair",
+        "D": "Ukuran meses menjadi sebesar mangkuk"
+      },
+      "kunci": "A",
+      "pembahasan": "Urutan teks prosedur sangat penting. Tanpa dihancurkan dan diberi susu, adonan tidak lengket dan tidak bisa dibulatkan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-5-1-pg-18",
+      "indikator": "Mengevaluasi kekurangan poster",
+      "soal": "Bayu membuat poster bazar yang sudah berisi judul besar, gambar menarik, dan harga. Namun, teman-temannya masih bingung kapan dan di mana harus membeli. Bagian yang lupa ditulis Bayu adalah ....",
+      "pilihan": {
+        "A": "nama warna pensil yang dipakai",
+        "B": "waktu dan tempat penjualan",
+        "C": "daftar resep secara lengkap",
+        "D": "nama kepala sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Informasi waktu (hari/jam) dan tempat (lokasi stan) wajib ada agar calon pembeli tahu kapan dan ke mana harus datang.",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-5-1-pg-19",
+      "indikator": "Menyusun urutan prosedur rumpang",
+      "soal": "Perhatikan langkah acak berikut: (1) Sajikan jus jeruk di gelas. (2) Peras jeruk hingga keluar airnya. (3) Belah jeruk menjadi dua bagian. (4) Cuci jeruk hingga bersih. Urutan yang benar adalah ....",
+      "pilihan": {
+        "A": "(3) - (4) - (2) - (1)",
+        "B": "(4) - (2) - (3) - (1)",
+        "C": "(4) - (3) - (2) - (1)",
+        "D": "(2) - (3) - (4) - (1)"
+      },
+      "kunci": "C",
+      "pembahasan": "Urutan logis: cuci dulu (4), belah dua (3), peras airnya (2), lalu sajikan di gelas (1).",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-5-1-pg-20",
+      "indikator": "Menyimpulkan manfaat sarung tangan plastik",
+      "soal": "Kelompok Rara memakai sarung tangan plastik bersih saat membulatkan adonan cokelat untuk dijual. Alasan terbaik tindakan tersebut adalah ....",
+      "pilihan": {
+        "A": "supaya tangan terlihat berwarna-warni",
+        "B": "agar adonan terasa lebih pedas",
+        "C": "supaya tidak perlu mencuci mangkuk",
+        "D": "menjaga makanan tetap higienis dan tangan tidak lengket"
+      },
+      "kunci": "D",
+      "pembahasan": "Sarung tangan plastik food-grade menjaga kebersihan (higienis) makanan yang akan dimakan banyak orang.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bind-5-1-ur-01",
+      "indikator": "Menjelaskan arti teks prosedur",
+      "soal": "Apa yang dimaksud dengan teks prosedur?",
+      "skor": 8,
+      "kunci": "Teks prosedur adalah teks yang berisi langkah-langkah berurutan untuk membuat atau melakukan sesuatu.",
+      "pedoman": "Skor 8 jika menyebut langkah berurutan dan tujuan membuat/melakukan sesuatu.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-5-1-ur-02",
+      "indikator": "Menyebutkan bagian teks prosedur",
+      "soal": "Sebutkan tiga bagian utama dalam teks prosedur!",
+      "skor": 9,
+      "kunci": "Judul, alat dan bahan, serta langkah-langkah.",
+      "pedoman": "Setiap bagian benar mendapat skor 3 (total 9).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-5-1-ur-03",
+      "indikator": "Membedakan alat dan bahan",
+      "soal": "Tuliskan 2 contoh alat dan 2 contoh bahan untuk membuat bola-bola cokelat!",
+      "skor": 8,
+      "kunci": "Alat: mangkuk, sendok (atau sarung tangan plastik/piring). Bahan: biskuit, susu kental manis cokelat, meses.",
+      "pedoman": "Setiap item tepat sesuai kategori mendapat skor 2 (total 8).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-5-1-ur-04",
+      "indikator": "Menyebutkan ciri kalimat perintah",
+      "soal": "Sebutkan dua ciri kalimat perintah yang sering ada di resep makanan!",
+      "skor": 10,
+      "kunci": "1. Menggunakan kata kerja berakhiran -lah atau -kan (misalnya aduklah, masukkan). 2. Diakhiri tanda seru (!).",
+      "pedoman": "Setiap ciri tepat mendapat skor 5 (maksimal 10).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-5-1-ur-05",
+      "indikator": "Membuat kalimat perintah",
+      "soal": "Buatlah dua kalimat perintah yang sopan untuk kegiatan memasak di dapur!",
+      "skor": 10,
+      "kunci": "Contoh: 1. Cucilah tangan sebelum mengolah adonan! 2. Aduklah susu dan biskuit perlahan-lahan!",
+      "pedoman": "Setiap kalimat perintah tepat, sopan, dan bertanda seru skor 5 (total 10).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-5-1-ur-06",
+      "indikator": "Menjelaskan arti poster promosi",
+      "soal": "Apa kegunaan poster promosi saat kelas mengadakan bazar?",
+      "skor": 9,
+      "kunci": "Untuk memperkenalkan makanan/barang yang dijual dan menarik minat teman atau warga sekolah agar mau membeli.",
+      "pedoman": "Skor 9 jika jawaban jelas menyebutkan memperkenalkan dan mengajak pembeli.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-5-1-ur-07",
+      "indikator": "Menyebutkan unsur poster",
+      "soal": "Sebutkan empat informasi penting yang sebaiknya ditulis pada poster bazar sekolah!",
+      "skor": 12,
+      "kunci": "Nama produk, kalimat ajakan, harga, waktu (hari/jam), dan tempat penjualan (stan).",
+      "pedoman": "Setiap informasi benar mendapat skor 3 (maksimal 12).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-5-1-ur-08",
+      "indikator": "Mengurutkan langkah prosedur",
+      "soal": "Urutkan langkah mencuci tangan berikut dengan benar: (a) Keringkan dengan handuk bersih. (b) Basahi tangan dengan air mengalir. (c) Bilas hingga bersih. (d) Gosok tangan memakai sabun.",
+      "skor": 10,
+      "kunci": "(b) → (d) → (c) → (a).",
+      "pedoman": "Urutan seluruhnya benar skor 10; 1 langkah tertukar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-5-1-ur-09",
+      "indikator": "Menjelaskan pentingnya kejujuran promosi",
+      "soal": "Mengapa penjual tidak boleh berbohong pada poster promosi?",
+      "skor": 12,
+      "kunci": "Karena jika berbohong pembeli akan kecewa dan tidak percaya lagi. Kejujuran adalah sikap terpuji yang membuat pembeli senang.",
+      "pedoman": "Skor 12 jika menjelaskan dampak kepercayaan pembeli dan nilai kejujuran.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-5-1-ur-10",
+      "indikator": "Menulis kalimat promosi sederhana",
+      "soal": "Bayangkan kelompokmu menjual es sinom atau kerupuk udang khas Sidoarjo di bazar sekolah. Buatlah satu teks poster singkat yang memuat nama produk, kalimat ajakan, dan harga!",
+      "skor": 12,
+      "kunci": "Contoh: 'Kerupuk Udang Renyah Sidoarjo! Ayo cicipi camilan gurih dan bersih buatan kelas 3! Harga hanya Rp2.000 per bungkus.'",
+      "pedoman": "Nama produk skor 4, kalimat ajakan sopan skor 4, harga jelas skor 4 (total 12).",
+      "jumlahGaris": 4
+    }
+  ]
+}

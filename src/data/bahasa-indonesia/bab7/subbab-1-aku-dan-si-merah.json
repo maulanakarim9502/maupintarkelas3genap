@@ -1,0 +1,542 @@
+{
+  "id": "bind-bab7-1",
+  "mapelId": "bahasa-indonesia",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 7,
+  "babJudul": "Aku dan Si Merah",
+  "subBabNo": 1,
+  "subBabKode": "Sub Bab 1",
+  "subBabJudul": "Informasi Teks Nonfiksi dan Kata Depan",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Kemendikbudristek, 2022) Bab 7 Aku dan Si Merah. Nomor halaman menunggu PDF buku resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu menemukan informasi dari teks nonfiksi, mengajukan pertanyaan menggunakan kata tanya (ADIKSIMBA), dan menggunakan kata depan di, ke, dari dengan tepat."
+  ],
+  "atp": [
+    "Membedakan teks fiksi (cerita khayalan) dan nonfiksi (informasi nyata).",
+    "Menemukan informasi penting dalam bacaan tentang merawat hewan peliharaan.",
+    "Membedakan penulisan kata depan 'di, ke, dari' (dipisah) dengan awalan 'di-' (disambung)."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Nonfiksi",
+      "arti": "Teks bacaan yang berisi fakta, pengetahuan, atau kejadian nyata, bukan khayalan.",
+      "contoh": "Buku cara merawat ikan cupang dan bandeng termasuk teks nonfiksi."
+    },
+    {
+      "istilah": "Fiksi",
+      "arti": "Cerita rekaan atau khayalan penulis, seperti dongeng hewan yang bisa berbicara.",
+      "contoh": "Dongeng Kancil dan Buaya termasuk cerita fiksi."
+    },
+    {
+      "istilah": "Kata Depan",
+      "arti": "Kata yang berada di depan kata tempat atau arah (di, ke, dari) dan WAJIB ditulis terpisah.",
+      "contoh": "Dito memberi makan ikan di kolam, lalu pergi ke sekolah."
+    },
+    {
+      "istilah": "Awalan di-",
+      "arti": "Imbuhan yang menempel pada kata kerja pasif dan WAJIB ditulis disambung.",
+      "contoh": "Kandang kelinci dibersihkan setiap pagi."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apakah kamu memelihara hewan di rumah, seperti kucing, ayam, kelinci, atau ikan? Bagaimana caramu merawatnya?",
+    "Tahukah kamu bedanya penulisan 'di rumah' dan 'dimakan'? Mengapa yang satu dipisah dan yang satu disambung?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Bacaan Nonfiksi: Merawat Ikan di Akuarium"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Poin Merawat Hewan Peliharaan (Teks Nonfiksi)",
+      "berurut": false,
+      "item": [
+        "Teks nonfiksi adalah teks berdasarkan fakta nyata (bukan khayalan).",
+        "Cara merawat ikan hias: beri pakan secukupnya pagi & sore, ganti air akuarium teratur agar jernih."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Aturan Penulisan Kata Depan (di, ke, dari)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Aturan Kata Depan vs Awalan",
+      "berurut": false,
+      "item": [
+        "Kata depan (di, ke, dari) + nama tempat/arah → DITULIS TERPISAH (di rumah, ke sekolah, dari pasar).",
+        "Awalan (di-) + kata kerja pasif → DITULIS DISAMBUNG (diberi, dirawat, dibersihkan)."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbedaan Kata Depan 'di' (Dipisah) dan Awalan 'di-' (Disambung)",
+      "header": [
+        "Jenis",
+        "Aturan Penulisan",
+        "Contoh Benar",
+        "Contoh Salah (Hindari)"
+      ],
+      "baris": [
+        [
+          "Kata depan 'di' + tempat",
+          "DIPISAH (ada spasi)",
+          "di sekolah, di Porong, di atas meja",
+          "disekolah, diPorong"
+        ],
+        [
+          "Kata depan 'ke' + tujuan",
+          "DIPISAH (ada spasi)",
+          "ke pasar, ke Sidoarjo, ke dalam",
+          "kepasar, keSidoarjo"
+        ],
+        [
+          "Kata depan 'dari' + asal",
+          "DIPISAH (ada spasi)",
+          "dari rumah, dari Candi Pari",
+          "darirumah"
+        ],
+        [
+          "Awalan 'di-' + kata kerja",
+          "DISAMBUNG (tanpa spasi)",
+          "dimakan, ditulis, dibersihkan, disiram",
+          "di makan, di tulis"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Kata Tanya untuk Menggali Informasi"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Mengingat 6 Kata Tanya (ADIKSIMBA)",
+      "berurut": false,
+      "item": [
+        "Apa: menanyakan benda, hal, atau peristiwa.",
+        "Di mana: menanyakan tempat.",
+        "Kapan: menanyakan waktu.",
+        "Siapa: menanyakan orang atau pelaku.",
+        "Mengapa: menanyakan sebab atau alasan.",
+        "Bagaimana: menanyakan cara atau keadaan."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-merawat-hewan"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Tebak Penulisan Benar!",
+      "pertanyaan": "Perbaiki kalimat ini: 'Bandeng goreng itu di beli ibu dipasar Porong.'",
+      "petunjuk": "'beli' adalah kata kerja (disambung), 'pasar' adalah tempat (dipisah).",
+      "jawaban": "'Bandeng goreng itu dibeli ibu di Pasar Porong.'"
+    }
+  ],
+  "tahukahKamu": "Trik cepat membedakan 'di' awalan dan kata depan: coba ganti 'di' dengan 'me-'. Jika masuk akal (dibaca → membaca), berarti itu kata kerja dan harus DISAMBUNG! Jika tidak masuk akal (di rumah → merumah?), berarti kata tempat dan harus DIPISAH.",
+  "rangkuman": [
+    "Teks nonfiksi memuat fakta dan pengetahuan nyata, sedangkan fiksi adalah cerita khayalan.",
+    "Kata depan di, ke, dan dari yang menunjukkan tempat/arah ditulis terpisah (di kelas, ke taman, dari rumah).",
+    "Awalan di- yang melekat pada kata kerja ditulis disambung (dibaca, disapu, diberi).",
+    "Enam kata tanya utama (ADIKSIMBA) membantu kita menggali informasi lengkap dari bacaan."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Kawan Seiring untuk SD/MI Kelas III",
+      "penulis": "Anna Farida K. & Helva Nurhidayah",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 7 Aku dan Si Merah (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-merawat-hewan",
+      "file": "",
+      "caption": "Ilustrasi ikan hias di akuarium bersih sebagai contoh hewan peliharaan yang dirawat dengan penuh tanggung jawab.",
+      "alt": "Foto akuarium ikan hias yang bersih dan terawat",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bind-7-1-pg-01",
+      "indikator": "Memahami teks nonfiksi",
+      "soal": "Teks bacaan yang berisi fakta atau pengetahuan nyata disebut teks ....",
+      "pilihan": {
+        "A": "nonfiksi",
+        "B": "dongeng",
+        "C": "fabel khayalan",
+        "D": "mitos"
+      },
+      "kunci": "A",
+      "pembahasan": "Teks nonfiksi menyajikan informasi nyata berdasarkan fakta atau ilmu pengetahuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-7-1-pg-02",
+      "indikator": "Memilih penulisan 'di' tempat",
+      "soal": "Penulisan kata depan 'di' yang BENAR adalah ....",
+      "pilihan": {
+        "A": "disekolah",
+        "B": "di sekolah",
+        "C": "di-sekolah",
+        "D": "di.sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "'sekolah' adalah nama tempat, jadi 'di' ditulis terpisah: di sekolah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-7-1-pg-03",
+      "indikator": "Memilih penulisan awalan 'di-'",
+      "soal": "Penulisan kata kerja berawalan 'di-' yang BENAR adalah ....",
+      "pilihan": {
+        "A": "di makan",
+        "B": "di siram",
+        "C": "dibersihkan",
+        "D": "di tulis"
+      },
+      "kunci": "C",
+      "pembahasan": "'dibersihkan' adalah kata kerja pasif (bisa diubah menjadi membersihkan), sehingga ditulis disambung.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-7-1-pg-04",
+      "indikator": "Memilih kata tanya tempat",
+      "soal": "Kata tanya yang digunakan untuk menanyakan tempat adalah ....",
+      "pilihan": {
+        "A": "Kapan",
+        "B": "Siapa",
+        "C": "Mengapa",
+        "D": "Di mana"
+      },
+      "kunci": "D",
+      "pembahasan": "'Di mana' menanyakan tempat atau lokasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-7-1-pg-05",
+      "indikator": "Memilih kata tanya waktu",
+      "soal": "'___ kamu memberi makan kucing peliharaanmu?' Kata tanya yang tepat untuk jawaban 'Setiap pagi dan sore' adalah ....",
+      "pilihan": {
+        "A": "Kapan",
+        "B": "Siapa",
+        "C": "Di mana",
+        "D": "Apa"
+      },
+      "kunci": "A",
+      "pembahasan": "'Pagi dan sore' adalah keterangan waktu, maka kata tanyanya 'Kapan'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-7-1-pg-06",
+      "indikator": "Memilih kata tanya alasan",
+      "soal": "Untuk menanyakan sebab atau alasan, kita menggunakan kata tanya ....",
+      "pilihan": {
+        "A": "Berapa",
+        "B": "Mengapa",
+        "C": "Ke mana",
+        "D": "Siapa"
+      },
+      "kunci": "B",
+      "pembahasan": "'Mengapa' digunakan untuk menanyakan alasan (biasanya dijawab dengan kata 'karena').",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-7-1-pg-07",
+      "indikator": "Memilih penulisan 'ke'",
+      "soal": "Ayah pergi ___ tambak bandeng naik sepeda motor. Penulisan yang tepat adalah ....",
+      "pilihan": {
+        "A": "ketambak",
+        "B": "ke-tambak",
+        "C": "ke tambak",
+        "D": "di tambak"
+      },
+      "kunci": "C",
+      "pembahasan": "Menunjukkan arah tujuan menggunakan kata depan 'ke' yang ditulis terpisah: ke tambak.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-7-1-pg-08",
+      "indikator": "Mengetahui cara merawat ikan",
+      "soal": "Agar ikan hias di akuarium tetap sehat, air akuarium sebaiknya ....",
+      "pilihan": {
+        "A": "tidak pernah diganti setahun",
+        "B": "dicampur sabun cuci piring",
+        "C": "diisi sampah daun kering",
+        "D": "diganti secara teratur agar tetap jernih"
+      },
+      "kunci": "D",
+      "pembahasan": "Air bersih dan jernih menjaga kesehatan ikan peliharaan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-7-1-pg-09",
+      "indikator": "Mengidentifikasi teks fiksi",
+      "soal": "Manakah judul buku berikut yang termasuk cerita FIKSI (khayalan)?",
+      "pilihan": {
+        "A": "Petualangan Kucing Ajaib yang Bisa Terbang",
+        "B": "Panduan Merawat Ikan Cupang",
+        "C": "Mengenal Candi Pari di Sidoarjo",
+        "D": "Cara Menanam Cabai di Pot"
+      },
+      "kunci": "A",
+      "pembahasan": "Kucing ajaib yang bisa terbang adalah cerita khayalan (fiksi).",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-7-1-pg-10",
+      "indikator": "Memilih kalimat dengan kata depan tepat",
+      "soal": "Kalimat yang penulisan kata depannya PALING BENAR adalah ....",
+      "pilihan": {
+        "A": "Buku cerita diletakkan diatas meja.",
+        "B": "Ibu baru pulang dari Pasar Porong.",
+        "C": "Adik bermain bola dihalaman rumah.",
+        "D": "Kami berangkat kesekolah pagi-pagi."
+      },
+      "kunci": "B",
+      "pembahasan": "'dari Pasar Porong' ditulis terpisah dengan huruf kapital yang benar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-7-1-pg-11",
+      "indikator": "Melengkapi kalimat dengan dari/ke/di",
+      "soal": "Nenek datang ___ Surabaya menuju ___ rumah kami ___ Porong. Urutan kata depan yang tepat adalah ....",
+      "pilihan": {
+        "A": "di – dari – ke",
+        "B": "ke – di – dari",
+        "C": "dari – ke – di",
+        "D": "dari – di – ke"
+      },
+      "kunci": "C",
+      "pembahasan": "Asal = dari, tujuan = ke, lokasi = di.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-7-1-pg-12",
+      "indikator": "Membedakan pasangan kata kerja",
+      "soal": "Pasangan kata yang KEDUANYA harus ditulis DISAMBUNG adalah ....",
+      "pilihan": {
+        "A": "di dapur dan di kebun",
+        "B": "ke rumah dan dari kota",
+        "C": "di atas dan di bawah",
+        "D": "dibaca dan digoreng"
+      },
+      "kunci": "D",
+      "pembahasan": "'dibaca' dan 'digoreng' keduanya kata kerja pasif (membaca, menggoreng), maka disambung.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-7-1-pg-13",
+      "indikator": "Memilih kata tanya cara",
+      "soal": "'___ cara membersihkan kandang kelinci agar tidak bau?' Kata tanya yang tepat adalah ....",
+      "pilihan": {
+        "A": "Bagaimana",
+        "B": "Siapa",
+        "C": "Kapan",
+        "D": "Di mana"
+      },
+      "kunci": "A",
+      "pembahasan": "'Bagaimana' dipakai untuk menanyakan cara atau proses melakukan sesuatu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-7-1-pg-14",
+      "indikator": "Memahami porsi pakan hewan",
+      "soal": "Mengapa kita memberi pakan ikan hias secukupnya saja, tidak terlalu berlebihan?",
+      "pilihan": {
+        "A": "Supaya ikan tetap lapar seharian",
+        "B": "Karena sisa pakan yang terlalu banyak membuat air cepat keruh dan kotor",
+        "C": "Agar ikan berubah warna jadi hitam",
+        "D": "Supaya akuarium cepat pecah"
+      },
+      "kunci": "B",
+      "pembahasan": "Sisa pakan yang menumpuk membusuk di air dan menurunkan kualitas air akuarium.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-7-1-pg-15",
+      "indikator": "Menentukan tanda baca kalimat tanya",
+      "soal": "Penulisan kalimat tanya yang benar adalah ....",
+      "pilihan": {
+        "A": "Siapa nama kucing peliharaanmu.",
+        "B": "Siapa nama kucing peliharaanmu!",
+        "C": "Siapa nama kucing peliharaanmu?",
+        "D": "Siapa nama kucing peliharaanmu,"
+      },
+      "kunci": "C",
+      "pembahasan": "Kalimat tanya selalu diakhiri tanda tanya (?).",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-7-1-pg-16",
+      "indikator": "Mengenali huruf kapital nama kota",
+      "soal": "Penulisan nama tempat yang benar sesuai ejaan adalah ....",
+      "pilihan": {
+        "A": "di sidoarjo",
+        "B": "di porong",
+        "C": "Ke Jawa timur",
+        "D": "di Kabupaten Sidoarjo"
+      },
+      "kunci": "D",
+      "pembahasan": "Nama geografis seperti Kabupaten Sidoarjo diawali huruf kapital, dan kata depan 'di' ditulis huruf kecil di tengah kalimat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-7-1-pg-17",
+      "indikator": "Menyunting kalimat dengan dua kesalahan",
+      "soal": "Perhatikan kalimat: 'Sayuran itu di cuci bibi didapur.' Perbaikan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sayuran itu dicuci bibi di dapur.",
+        "B": "Sayuran itu di cuci bibi di dapur.",
+        "C": "Sayuran itu dicuci bibi didapur.",
+        "D": "Sayuran itu mencuci bibi didapur."
+      },
+      "kunci": "A",
+      "pembahasan": "'dicuci' adalah kata kerja (disambung), sedangkan 'di dapur' adalah tempat (dipisah).",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-7-1-pg-18",
+      "indikator": "Menerapkan trik 'me-'",
+      "soal": "Mengapa kata 'disimpan' ditulis disambung, sedangkan 'di simpanan' atau 'di lemari' dipisah?",
+      "pilihan": {
+        "A": "Karena 'disimpan' lebih pendek hurufnya",
+        "B": "Karena 'disimpan' adalah kata kerja (dapat diubah menjadi menyimpan), sedangkan 'lemari' adalah nama tempat",
+        "C": "Karena semua kata berawalan s harus disambung",
+        "D": "Karena tidak ada aturan khusus"
+      },
+      "kunci": "B",
+      "pembahasan": "Awalan di- melekat pada kata kerja pasif (bisa diubah ke bentuk aktif me-), sementara kata depan di diikuti kata benda tempat.",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-7-1-pg-19",
+      "indikator": "Membuat pertanyaan sesuai jawaban",
+      "soal": "Jawaban: 'Bulu kucing disisir seminggu dua kali agar tidak kusut dan rontok.' Pertanyaan yang paling sesuai adalah ....",
+      "pilihan": {
+        "A": "Siapa yang menjual sisir di pasar?",
+        "B": "Di mana kucing itu dilahirkan?",
+        "C": "Mengapa bulu kucing perlu disisir secara teratur?",
+        "D": "Apa warna mangkuk makan kucing?"
+      },
+      "kunci": "C",
+      "pembahasan": "Kata 'agar tidak kusut' menjelaskan alasan/tujuan, cocok dengan kata tanya 'Mengapa'.",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-7-1-pg-20",
+      "indikator": "Menyimpulkan tanggung jawab pemilik hewan",
+      "soal": "Sebelum memutuskan memelihara hewan di rumah, hal terpenting yang harus dipikirkan keluarga adalah ....",
+      "pilihan": {
+        "A": "apakah hewan itu bisa diajak bermain ponsel",
+        "B": "hanya memilih warna bulu yang lucu",
+        "C": "menyuruh tetangga memberi makan setiap hari",
+        "D": "kesiapan waktu, biaya, tempat, dan komitmen merawatnya dengan baik"
+      },
+      "kunci": "D",
+      "pembahasan": "Hewan adalah makhluk hidup yang membutuhkan makan, minum, tempat bersih, dan perawatan rutin.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bind-7-1-ur-01",
+      "indikator": "Membedakan fiksi dan nonfiksi",
+      "soal": "Jelaskan perbedaan antara teks fiksi dan teks nonfiksi beserta masing-masing satu contohnya!",
+      "skor": 12,
+      "kunci": "Fiksi adalah cerita khayalan (contoh: dongeng Kancil). Nonfiksi adalah teks fakta/nyata (contoh: buku cara merawat ikan).",
+      "pedoman": "Definisi benar skor 6, contoh benar skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-7-1-ur-02",
+      "indikator": "Menjelaskan aturan kata depan di",
+      "soal": "Kapan 'di' ditulis terpisah dan kapan 'di-' ditulis disambung?",
+      "skor": 10,
+      "kunci": "Dipisah jika diikuti kata tempat/arah (kata depan). Disambung jika melekat pada kata kerja pasif (awalan).",
+      "pedoman": "Masing-masing aturan benar skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-7-1-ur-03",
+      "indikator": "Memberi contoh kata depan",
+      "soal": "Tuliskan masing-masing 2 contoh penulisan yang benar untuk kata depan: (a) di, (b) ke, (c) dari!",
+      "skor": 12,
+      "kunci": "(a) di rumah, di sekolah. (b) ke pasar, ke Porong. (c) dari kelas, dari Sidoarjo.",
+      "pedoman": "Setiap contoh benar dan terpisah skor 2 (total 12).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-7-1-ur-04",
+      "indikator": "Memberi contoh awalan di-",
+      "soal": "Tuliskan tiga contoh kata kerja berawalan di- yang ditulis disambung!",
+      "skor": 9,
+      "kunci": "Contoh: dimakan, dibaca, ditulis, disiram, dibersihkan.",
+      "pedoman": "Setiap kata benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-7-1-ur-05",
+      "indikator": "Menyunting kalimat",
+      "soal": "Perbaiki penulisan kalimat ini: 'Kerupuk udang di goreng ibu didapur lalu dibawa keruang makan.'",
+      "skor": 12,
+      "kunci": "Kerupuk udang digoreng ibu di dapur lalu dibawa ke ruang makan.",
+      "pedoman": "'digoreng' (4), 'di dapur' (4), 'ke ruang makan' (4).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-7-1-ur-06",
+      "indikator": "Menyebutkan 6 kata tanya",
+      "soal": "Sebutkan enam kata tanya dalam singkatan ADIKSIMBA!",
+      "skor": 12,
+      "kunci": "Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana.",
+      "pedoman": "Setiap kata tanya benar skor 2 (total 12).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-7-1-ur-07",
+      "indikator": "Membuat kalimat tanya",
+      "soal": "Buatlah satu kalimat tanya menggunakan kata tanya 'Mengapa' tentang hewan peliharaan!",
+      "skor": 8,
+      "kunci": "Contoh: 'Mengapa kandang kelinci harus dibersihkan setiap hari?'",
+      "pedoman": "Tepat, sopan, dan bertanda tanya skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-7-1-ur-08",
+      "indikator": "Menyebutkan cara merawat hewan",
+      "soal": "Tuliskan dua cara merawat hewan peliharaan dengan penuh kasih sayang!",
+      "skor": 8,
+      "kunci": "1. Memberi makan dan minum teratur. 2. Membersihkan kandang/akuarium dan membawanya ke dokter hewan bila sakit.",
+      "pedoman": "Setiap cara tepat skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-7-1-ur-09",
+      "indikator": "Menggunakan trik 'me-'",
+      "soal": "Ubah kata kerja pasif berikut menjadi bentuk aktif 'me-': (a) disapu, (b) diberi!",
+      "skor": 8,
+      "kunci": "(a) menyapu, (b) memberi.",
+      "pedoman": "Masing-masing benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-7-1-ur-10",
+      "indikator": "Menulis paragraf nonfiksi singkat",
+      "soal": "Tuliskan 2–3 kalimat fakta tentang satu hewan yang kamu kenal (ciri-ciri dan makanannya)!",
+      "skor": 9,
+      "kunci": "Contoh: 'Kelinci memiliki telinga panjang dan bulu lembut. Kelinci suka makan wortel dan sayuran hijau.'",
+      "pedoman": "Memuat 2 fakta benar dan ejaan rapi skor 9.",
+      "jumlahGaris": 3
+    }
+  ]
+}

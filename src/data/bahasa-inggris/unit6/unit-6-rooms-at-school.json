@@ -1,0 +1,567 @@
+{
+  "id": "bing-u6-1",
+  "mapelId": "bahasa-inggris",
+  "mapel": "Bahasa Inggris",
+  "babNo": 6,
+  "babJudul": "Unit 6: Is It The Canteen?",
+  "subBabNo": 1,
+  "subBabKode": "Unit 6",
+  "subBabJudul": "Rooms at School",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada My Next Words Grade 3 — Student's Book for Elementary School (EYLC Team, Kemendikbudristek, 2022) dan SK BSKAP No. 032/H/KR/2024. Nomor halaman menunggu PDF buku siswa.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Bahasa Inggris: Peserta didik menggunakan kosakata dasar bahasa Inggris terkait lingkungan sekolah dan merespons kalimat tanya sederhana (Yes/No questions) dengan percaya diri."
+  ],
+  "atp": [
+    "Menyebutkan dan membaca nama-nama ruangan di sekolah dalam bahasa Inggris dengan benar.",
+    "Menghubungkan nama ruangan sekolah dengan kegiatan yang biasa dilakukan di dalamnya.",
+    "Membuat dan menjawab kalimat tanya sederhana 'Is it the ...?' dengan 'Yes, it is.' atau 'No, it is not.'"
+  ],
+  "kosakata": [
+    {
+      "istilah": "Classroom",
+      "arti": "Ruang kelas (tempat siswa belajar bersama guru).",
+      "contoh": "We study math in the classroom."
+    },
+    {
+      "istilah": "Library",
+      "arti": "Perpustakaan (tempat membaca dan meminjam buku).",
+      "contoh": "Cici reads a storybook in the library."
+    },
+    {
+      "istilah": "Canteen",
+      "arti": "Kantin sekolah (tempat membeli makanan dan minuman saat istirahat).",
+      "contoh": "Made buys healthy snacks in the canteen."
+    },
+    {
+      "istilah": "Teacher's Office",
+      "arti": "Ruang guru (tempat para guru bekerja dan beristirahat).",
+      "contoh": "Mrs. Rina is in the teacher's office."
+    },
+    {
+      "istilah": "Schoolyard",
+      "arti": "Halaman / lapangan sekolah (tempat upacara dan bermain).",
+      "contoh": "We play football in the schoolyard."
+    },
+    {
+      "istilah": "Restroom / Toilet",
+      "arti": "Kamar kecil / toilet sekolah.",
+      "contoh": "Wash your hands after using the restroom."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Ruangan apa yang paling sering kamu kunjungi saat jam istirahat di sekolah?",
+    "Bagaimana cara bertanya 'Apakah itu kantin?' dalam bahasa Inggris?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Vocabulary: Rooms at School (Ruangan di Sekolah)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Daftar Nama Ruangan Sekolah dan Kegiatannya",
+      "header": [
+        "Bahasa Inggris",
+        "Arti",
+        "Cara Baca Sederhana",
+        "Contoh Kegiatan"
+      ],
+      "baris": [
+        [
+          "Classroom",
+          "Ruang kelas",
+          "klas-rum",
+          "Study (belajar)"
+        ],
+        [
+          "Library",
+          "Perpustakaan",
+          "lai-bre-ri",
+          "Read and borrow books (membaca/meminjam buku)"
+        ],
+        [
+          "Canteen",
+          "Kantin",
+          "kan-tin",
+          "Buy food and drink (beli makan & minum)"
+        ],
+        [
+          "Office / Teacher's office",
+          "Kantor / Ruang guru",
+          "o-fis",
+          "Teachers work (guru bekerja)"
+        ],
+        [
+          "Restroom / Toilet",
+          "Kamar kecil / toilet",
+          "rest-rum",
+          "Wash hands (cuci tangan)"
+        ],
+        [
+          "Schoolyard",
+          "Halaman sekolah",
+          "skul-yard",
+          "Play and flag ceremony (bermain & upacara)"
+        ],
+        [
+          "Prayer room (Musholla)",
+          "Ruang ibadah / musala",
+          "pre-yer rum",
+          "Pray (beribadah / salat)"
+        ],
+        [
+          "Infirmary / Clinic (UKS)",
+          "Ruang kesehatan (UKS)",
+          "in-fer-me-ri",
+          "Rest when sick (istirahat saat sakit)"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Asking and Answering: 'Is it the ...?'"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pola Kalimat Tanya Singkat (Yes/No Question)",
+      "berurut": false,
+      "item": [
+        "Pertanyaan: Is it the canteen? (Apakah itu kantin?)",
+        "Jawaban YA: Yes, it is. (Ya, benar.)",
+        "Jawaban TIDAK: No, it is not. It is the library. (Bukan. Itu perpustakaan.)",
+        "Pertanyaan sifat ruangan: Is the classroom clean? → Yes, it is. / No, it is dirty."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Adjectives to Describe Rooms (Kata Sifat Ruangan)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Kata Sifat Sederhana",
+      "berurut": false,
+      "item": [
+        "Clean (bersih) ↔ Dirty (kotor)",
+        "Big (besar) ↔ Small (kecil)",
+        "Large / Wide (luas) ↔ Narrow (sempit)",
+        "Tidy / Neat (rapi) ↔ Messy (berantakan)"
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-rooms-at-school"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Mini Dialogue Practice!",
+      "pertanyaan": "Aisyah menunjuk ruangan penuh rak buku dan bertanya: 'Is it the canteen?' Bagaimana jawaban yang tepat?",
+      "petunjuk": "Ruangan penuh rak buku adalah 'library'.",
+      "jawaban": "No, it is not. It is the library."
+    }
+  ],
+  "tahukahKamu": "Kata 'library' berasal dari bahasa Latin 'liber' yang artinya buku! Menjaga ketenangan di library sangat penting agar semua teman nyaman membaca.",
+  "rangkuman": [
+    "Ruangan penting di sekolah: classroom (kelas), library (perpustakaan), canteen (kantin), office (kantor/ruang guru), restroom (toilet), schoolyard (halaman), prayer room (musala), infirmary/UKS (ruang kesehatan).",
+    "Gunakan 'Is it the ...?' untuk menanyakan apakah sebuah tempat benar ruangan tertentu.",
+    "Jawab dengan 'Yes, it is.' jika benar, atau 'No, it is not. It is the ...' jika salah.",
+    "Kata sifat untuk menggambarkan ruangan: clean (bersih), dirty (kotor), big (besar), small (kecil), tidy (rapi)."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 3 — Student's Book for Elementary School",
+      "penulis": "EYLC Team",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 6: Is It The Canteen? (nomor halaman menunggu verifikasi PDF)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-rooms-at-school",
+      "file": "/src/assets/images/school_rooms_campus_1796562563954.jpg",
+      "caption": "Ilustrasi label ruangan sekolah dalam bahasa Inggris (classroom, library, canteen, office, schoolyard, restroom).",
+      "alt": "Peta ruangan sekolah dengan kosakata bahasa Inggris",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Ilustrasi Edukatif Gemini Nano Banana",
+      "lisensi": "Aset Internal Aplikasi (Dibuat untuk Pembelajaran)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bing-6-1-pg-01",
+      "indikator": "Mengartikan kata canteen",
+      "soal": "What is the meaning of 'canteen' in Indonesian?",
+      "pilihan": {
+        "A": "Kantin",
+        "B": "Perpustakaan",
+        "C": "Lapangan",
+        "D": "Ruang kepala sekolah"
+      },
+      "kunci": "A",
+      "pembahasan": "Canteen berarti kantin sekolah tempat membeli makanan dan minuman.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-02",
+      "indikator": "Mengartikan kata library",
+      "soal": "Students read and borrow many books in the ....",
+      "pilihan": {
+        "A": "restroom",
+        "B": "library",
+        "C": "parking area",
+        "D": "garden"
+      },
+      "kunci": "B",
+      "pembahasan": "Library adalah perpustakaan tempat membaca dan meminjam buku.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-03",
+      "indikator": "Mengartikan ruang kelas",
+      "soal": "Bahasa Inggris dari 'ruang kelas' adalah ....",
+      "pilihan": {
+        "A": "bedroom",
+        "B": "bathroom",
+        "C": "classroom",
+        "D": "living room"
+      },
+      "kunci": "C",
+      "pembahasan": "Classroom berasal dari kata class (kelas) + room (ruang).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-04",
+      "indikator": "Mengenali fungsi schoolyard",
+      "soal": "We have a flag ceremony (upacara bendera) every Monday in the ....",
+      "pilihan": {
+        "A": "canteen",
+        "B": "restroom",
+        "C": "library",
+        "D": "schoolyard"
+      },
+      "kunci": "D",
+      "pembahasan": "Schoolyard adalah halaman/lapangan sekolah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-05",
+      "indikator": "Mengartikan kata office",
+      "soal": "Mr. Budi and Mrs. Sari are teachers. They work and check homework in the ....",
+      "pilihan": {
+        "A": "teacher's office",
+        "B": "kitchen",
+        "C": "swimming pool",
+        "D": "garage"
+      },
+      "kunci": "A",
+      "pembahasan": "Teacher's office berarti ruang guru / kantor guru.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-06",
+      "indikator": "Mengenali kata clean",
+      "soal": "Lawan kata dari 'dirty' (kotor) adalah ....",
+      "pilihan": {
+        "A": "small",
+        "B": "clean",
+        "C": "messy",
+        "D": "sad"
+      },
+      "kunci": "B",
+      "pembahasan": "Clean artinya bersih, lawan kata dari dirty (kotor).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-07",
+      "indikator": "Mengenali kata big",
+      "soal": "Our schoolyard is very 'big'. The word 'big' means ....",
+      "pilihan": {
+        "A": "kecil",
+        "B": "sempit",
+        "C": "besar",
+        "D": "gelap"
+      },
+      "kunci": "C",
+      "pembahasan": "Big artinya besar, lawannya small (kecil).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-08",
+      "indikator": "Mengenali restroom",
+      "soal": "I want to wash my hands. I go to the ....",
+      "pilihan": {
+        "A": "library",
+        "B": "office",
+        "C": "stage",
+        "D": "restroom"
+      },
+      "kunci": "D",
+      "pembahasan": "Restroom/toilet memiliki keran air atau wastafel untuk mencuci tangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-09",
+      "indikator": "Menjawab pertanyaan Yes",
+      "soal": "Cici: 'Is it the library?' (It is a library). Joshua: '....'",
+      "pilihan": {
+        "A": "Yes, it is.",
+        "B": "No, it is not.",
+        "C": "Thank you.",
+        "D": "Good night."
+      },
+      "kunci": "A",
+      "pembahasan": "Jika gambar/tempatnya benar, jawaban singkat untuk 'Is it ...?' adalah 'Yes, it is.'",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-10",
+      "indikator": "Menjawab pertanyaan No",
+      "soal": "Made: 'Is it the canteen?' (It is the classroom). Aisyah: '....'",
+      "pilihan": {
+        "A": "Yes, it is.",
+        "B": "No, it is not. It is the classroom.",
+        "C": "See you tomorrow.",
+        "D": "I am nine years old."
+      },
+      "kunci": "B",
+      "pembahasan": "Jika salah, jawab 'No, it is not.' lalu sebutkan ruangan yang benar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-11",
+      "indikator": "Mengenali prayer room",
+      "soal": "Muslim students do Dzuhur prayer together in the ....",
+      "pilihan": {
+        "A": "canteen",
+        "B": "parking lot",
+        "C": "prayer room (musholla)",
+        "D": "laboratory"
+      },
+      "kunci": "C",
+      "pembahasan": "Prayer room (musholla) adalah tempat beribadah/salat di sekolah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-12",
+      "indikator": "Mengenali infirmary/UKS",
+      "soal": "Rina feels dizzy (pusing) at school. The teacher takes her to rest in the ....",
+      "pilihan": {
+        "A": "canteen",
+        "B": "schoolyard",
+        "C": "warehouse",
+        "D": "infirmary / clinic (UKS)"
+      },
+      "kunci": "D",
+      "pembahasan": "Infirmary atau school clinic (UKS) adalah ruang kesehatan sekolah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-13",
+      "indikator": "Menyusun kalimat tanya",
+      "soal": "Susunan kata yang benar menjadi kalimat tanya adalah: it / the / is / office / ?",
+      "pilihan": {
+        "A": "Is it the office?",
+        "B": "It is the office?",
+        "C": "The office is it?",
+        "D": "Office the it is?"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat tanya Yes/No dimulai dengan 'Is' diikuti 'it' dan nama ruangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-14",
+      "indikator": "Memilih ejaan benar",
+      "soal": "Penulisan (spelling) yang BENAR untuk kata 'perpustakaan' adalah ....",
+      "pilihan": {
+        "A": "libary",
+        "B": "library",
+        "C": "laibreri",
+        "D": "librery"
+      },
+      "kunci": "B",
+      "pembahasan": "Ejaan baku bahasa Inggris adalah l-i-b-r-a-r-y.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-15",
+      "indikator": "Memahami kalimat deskripsi",
+      "soal": "'The classroom is clean and tidy.' Arti kalimat tersebut adalah ....",
+      "pilihan": {
+        "A": "Kantin itu besar dan kotor.",
+        "B": "Perpustakaan itu kecil dan gelap.",
+        "C": "Ruang kelas itu bersih dan rapi.",
+        "D": "Halaman sekolah itu sempit."
+      },
+      "kunci": "C",
+      "pembahasan": "Clean = bersih, tidy = rapi, classroom = ruang kelas.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-16",
+      "indikator": "Mengenali benda di ruang kelas",
+      "soal": "Whiteboard, desks, chairs, and a globe are usually found in the ....",
+      "pilihan": {
+        "A": "swimming pool",
+        "B": "garage",
+        "C": "restroom",
+        "D": "classroom"
+      },
+      "kunci": "D",
+      "pembahasan": "Papan tulis (whiteboard), meja (desks), kursi (chairs), dan globe ada di ruang kelas.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-17",
+      "indikator": "Melengkapi dialog sederhana",
+      "soal": "A: 'Where can I buy fried rice and orange juice?' B: 'You can go to the ....'",
+      "pilihan": {
+        "A": "canteen",
+        "B": "library",
+        "C": "flagpole",
+        "D": "restroom"
+      },
+      "kunci": "A",
+      "pembahasan": "Fried rice (nasi goreng) dan orange juice (jus jeruk) dibeli di canteen.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-6-1-pg-18",
+      "indikator": "Memahami aturan di perpustakaan",
+      "soal": "In the library, students should be ....",
+      "pilihan": {
+        "A": "very noisy and running",
+        "B": "quiet (tenang) and keep the books neat",
+        "C": "eating soup on the books",
+        "D": "playing football"
+      },
+      "kunci": "B",
+      "pembahasan": "Quiet berarti tenang/tidak berisik agar tidak mengganggu teman yang membaca.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-6-1-pg-19",
+      "indikator": "Menerapkan kata sifat tepat",
+      "soal": "There is a lot of trash on the floor. The room looks .... We must sweep it!",
+      "pilihan": {
+        "A": "clean",
+        "B": "tidy",
+        "C": "dirty",
+        "D": "fresh"
+      },
+      "kunci": "C",
+      "pembahasan": "Banyak sampah (trash) berarti ruangan dirty (kotor) dan harus disapu (sweep).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-6-1-pg-20",
+      "indikator": "Menentukan kalimat tidak tepat",
+      "soal": "Manakah pernyataan yang TIDAK sesuai dengan kegiatan di ruangan sekolah?",
+      "pilihan": {
+        "A": "We study English in the classroom.",
+        "B": "We read storybooks in the library.",
+        "C": "We buy snacks in the canteen.",
+        "D": "We play basketball inside the restroom."
+      },
+      "kunci": "D",
+      "pembahasan": "Bermain basket dilakukan di lapangan (schoolyard/court), bukan di dalam toilet (restroom).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-6-1-ur-01",
+      "indikator": "Menulis kosakata ruangan sekolah",
+      "soal": "Write 4 rooms at school in English with their Indonesian meanings! (Tuliskan 4 ruangan sekolah dalam bahasa Inggris beserta artinya!)",
+      "skor": 12,
+      "kunci": "Classroom (ruang kelas), library (perpustakaan), canteen (kantin), office (ruang guru/kantor), restroom (toilet), schoolyard (halaman) — pilih 4.",
+      "pedoman": "Setiap ruangan dengan ejaan dan arti benar skor 3.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bing-6-1-ur-02",
+      "indikator": "Menjawab kalimat tanya Yes/No",
+      "soal": "Look at the clue: [Picture of a Canteen]. Answer the question: 'Is it the library?'",
+      "skor": 10,
+      "kunci": "No, it is not. It is the canteen.",
+      "pedoman": "Menjawab No, it is not skor 5; menyebut It is the canteen skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-6-1-ur-03",
+      "indikator": "Menerjemahkan ke bahasa Inggris",
+      "soal": "Translate into English: 'Apakah itu ruang kelas?'",
+      "skor": 9,
+      "kunci": "Is it the classroom?",
+      "pedoman": "Struktur dan ejaan tepat skor 9.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-6-1-ur-04",
+      "indikator": "Menerjemahkan ke bahasa Indonesia",
+      "soal": "Translate into Indonesian: 'The library is big and clean.'",
+      "skor": 8,
+      "kunci": "Perpustakaan itu besar dan bersih.",
+      "pedoman": "Terjemahan tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-6-1-ur-05",
+      "indikator": "Menghubungkan ruangan dan kegiatan",
+      "soal": "Where do you go at school if you want to: (a) borrow a book, (b) buy a drink, (c) wash your hands? Answer in English!",
+      "skor": 12,
+      "kunci": "(a) library, (b) canteen, (c) restroom / toilet.",
+      "pedoman": "Setiap jawaban benar skor 4.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bing-6-1-ur-06",
+      "indikator": "Menyusun kata acak",
+      "soal": "Arrange these words into a good sentence: clean / classroom / is / my / .",
+      "skor": 10,
+      "kunci": "My classroom is clean.",
+      "pedoman": "Susunan benar dengan huruf kapital dan titik skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-6-1-ur-07",
+      "indikator": "Menyebutkan lawan kata sifat",
+      "soal": "Write the opposite (lawan kata) in English: (a) big ↔ ..., (b) clean ↔ ...",
+      "skor": 8,
+      "kunci": "(a) small, (b) dirty.",
+      "pedoman": "Setiap jawaban benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-6-1-ur-08",
+      "indikator": "Menyebutkan benda di kelas",
+      "soal": "Mention 3 things inside your classroom in English!",
+      "skor": 10,
+      "kunci": "Desk/table, chair, whiteboard, book, bag, pencil, clock, globe (pilih 3).",
+      "pedoman": "Setiap benda benar skor 3–4 (total 10).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-6-1-ur-09",
+      "indikator": "Melengkapi dialog singkat",
+      "soal": "Complete the dialogue:\nA: Is it the schoolyard?\nB: Yes, .... We play there.",
+      "skor": 11,
+      "kunci": "it is (Yes, it is.)",
+      "pedoman": "Jawaban 'it is' tepat skor 11.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-6-1-ur-10",
+      "indikator": "Menulis kalimat sederhana",
+      "soal": "Write 1 simple English sentence about your favorite room at school! (Example: My classroom is tidy.)",
+      "skor": 10,
+      "kunci": "Jawaban bervariasi yang benar, misalnya: 'I like the library.' / 'The canteen is clean.' / 'My schoolyard is big.'",
+      "pedoman": "Kalimat bermakna dan tata bahasa dasar tepat skor 10.",
+      "jumlahGaris": 2
+    }
+  ]
+}

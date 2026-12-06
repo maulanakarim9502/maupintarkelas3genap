@@ -1,0 +1,520 @@
+{
+  "id": "ipas-bab8-a",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 8,
+  "babJudul": "Bentang Alam Indonesia",
+  "subBabNo": 1,
+  "subBabKode": "Topik A",
+  "subBabJudul": "Ragam Bentang Alam di Indonesia",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku IPAS Kelas III (Amalia Fitri dkk., 2022) Bab 8 Topik A & B. Nomor halaman menunggu PDF buku resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mengenal ragam bentang alam Indonesia dan keterkaitannya dengan mata pencaharian serta adaptasi masyarakat."
+  ],
+  "atp": [
+    "Menyebutkan jenis-jenis bentang alam utama di Indonesia (dataran rendah, dataran tinggi, pegunungan, pantai).",
+    "Menghubungkan bentang alam dengan suhu udara, pakaian, dan pekerjaan penduduk.",
+    "Mengidentifikasi bentang alam Kabupaten Sidoarjo dan membandingkannya dengan daerah pegunungan di Jawa Timur."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Bentang Alam",
+      "arti": "Pemandangan dan bentuk permukaan bumi yang luas di suatu wilayah, seperti pantai, dataran rendah, dan gunung.",
+      "contoh": "Indonesia memiliki bentang alam yang sangat beragam."
+    },
+    {
+      "istilah": "Dataran Rendah",
+      "arti": "Hamparan tanah luas yang relatif rata dengan ketinggian 0 sampai 200 meter di atas permukaan laut.",
+      "contoh": "Kabupaten Sidoarjo termasuk wilayah dataran rendah yang hangat."
+    },
+    {
+      "istilah": "Dataran Tinggi",
+      "arti": "Wilayah tanah datar yang berada di tempat tinggi (lebih dari 400–500 meter di atas permukaan laut) dan berudara sejuk.",
+      "contoh": "Daerah Batu dan Tretes di Jawa Timur merupakan dataran tinggi yang sejuk."
+    },
+    {
+      "istilah": "Adaptasi",
+      "arti": "Cara manusia, hewan, atau tumbuhan menyesuaikan diri dengan keadaan lingkungannya.",
+      "contoh": "Penduduk di daerah pegunungan beradaptasi dengan memakai jaket tebal."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa udara di Sidoarjo terasa lebih hangat daripada udara di daerah pegunungan seperti Tretes atau Kota Batu?",
+    "Pakaian seperti apa yang nyaman dipakai di daerah pantai, dan pakaian apa yang cocok saat berlibur ke gunung?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Ragam Bentang Alam dan Mata Pencaharian"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Bentang Alam",
+      "berurut": false,
+      "item": [
+        "Bentang alam adalah beragam bentuk permukaan bumi (pantai, dataran rendah, perbukitan, dataran tinggi, pegunungan).",
+        "Perbedaan bentang alam memengaruhi suhu udara, jenis tanaman, bentuk rumah, dan pekerjaan warga."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Bentang Alam di Indonesia",
+      "header": [
+        "Bentang Alam",
+        "Ciri Suhu & Tanah",
+        "Contoh Pekerjaan Warga",
+        "Contoh Daerah di Jatim"
+      ],
+      "baris": [
+        [
+          "Pantai / Pesisir",
+          "Hangat, berbatasan langsung dengan laut",
+          "Nelayan, petani tambak, pembuat garam, pedagang ikan",
+          "Pesisir timur Sidoarjo, Tuban, Banyuwangi"
+        ],
+        [
+          "Dataran Rendah",
+          "Hangat, tanah luas dan relatif rata",
+          "Petani padi, pegawai kantor, pedagang, perajin, pekerja pabrik",
+          "Porong & Sidoarjo, Surabaya, Mojokerto"
+        ],
+        [
+          "Dataran Tinggi & Pegunungan",
+          "Sejuk hingga dingin, tanah berbukit/miring",
+          "Petani sayur, buah apel/stroberi, pemetik teh, pemandu wisata",
+          "Kota Batu, Tretes/Prigen, Bromo"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Cara Manusia Beradaptasi dengan Lingkungannya"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Contoh Adaptasi Sehari-hari",
+      "berurut": false,
+      "item": [
+        "Pakaian: di dataran rendah/pantai (seperti Sidoarjo) warga memakai pakaian tipis yang menyerap keringat; di pegunungan memakai jaket atau sweter hangat.",
+        "Rumah: rumah di daerah panas biasanya memiliki ventilasi/jendela besar agar udara mengalir; di daerah dingin jendela lebih rapat agar hangat.",
+        "Makanan: daerah pesisir banyak mengolah ikan dan udang; daerah pegunungan kaya sayuran segar dan minuman hangat."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-bentang-alam"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Siap Berkemas!",
+      "pertanyaan": "Jika akhir pekan keluargamu dari Porong hendak berkunjung ke kebun apel di Kota Batu (dataran tinggi), perlengkapan apa yang sebaiknya dibawa?",
+      "petunjuk": "Ingat suhu udara di dataran tinggi.",
+      "jawaban": "Jaket atau baju hangat, sepatu nyaman untuk berjalan di jalan menanjak, dan payung/jas hujan bila mendung."
+    }
+  ],
+  "tahukahKamu": "Padi tumbuh subur di dataran rendah yang hangat dengan cukup air, sedangkan tanaman teh, wortel, dan apel tumbuh paling subur di dataran tinggi yang berudara sejuk.",
+  "rangkuman": [
+    "Bentang alam utama di Indonesia meliputi pantai/pesisir, dataran rendah, dataran tinggi, dan pegunungan.",
+    "Wilayah Sidoarjo dan Porong merupakan dataran rendah yang berudara hangat, sedangkan sisi timurnya berupa pesisir/tambak.",
+    "Bentang alam memengaruhi jenis pekerjaan, tanaman, pakaian, makanan, dan bentuk rumah penduduk.",
+    "Semua daerah saling membutuhkan — misalnya hasil ikan dari pesisir dikirim ke pegunungan, dan sayuran pegunungan dikirim ke kota."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 8 Topik A–B (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-bentang-alam",
+      "file": "/src/assets/images/bentang_alam_indonesia_1796562563098.jpg",
+      "caption": "Perbandingan bentang alam dataran rendah, pesisir pantai, dan pegunungan di Indonesia.",
+      "alt": "Foto atau diagram ragam bentang alam Indonesia",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Ilustrasi Edukatif Gemini Nano Banana",
+      "lisensi": "Aset Internal Aplikasi (Dibuat untuk Pembelajaran)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-8a-pg-01",
+      "indikator": "Mengetahui bentang alam Sidoarjo",
+      "soal": "Sebagian besar wilayah Kecamatan Porong dan Kabupaten Sidoarjo berupa ....",
+      "pilihan": {
+        "A": "dataran rendah",
+        "B": "puncak gunung salju",
+        "C": "gurun pasir",
+        "D": "pegunungan tinggi"
+      },
+      "kunci": "A",
+      "pembahasan": "Sidoarjo adalah daerah dataran rendah yang rata dan hangat, dengan kawasan pesisir di bagian timur.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8a-pg-02",
+      "indikator": "Mengenali ciri suhu dataran tinggi",
+      "soal": "Udara di wilayah dataran tinggi dan pegunungan umumnya terasa ....",
+      "pilihan": {
+        "A": "sangat panas dan kering",
+        "B": "sejuk hingga dingin",
+        "C": "asin seperti air laut",
+        "D": "berdebu pasir"
+      },
+      "kunci": "B",
+      "pembahasan": "Semakin tinggi suatu tempat dari permukaan laut, suhu udaranya semakin sejuk hingga dingin.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8a-pg-03",
+      "indikator": "Menghubungkan pekerjaan di pantai",
+      "soal": "Pekerjaan utama banyak warga yang tinggal di daerah pantai adalah ....",
+      "pilihan": {
+        "A": "pemetik daun teh",
+        "B": "petani apel",
+        "C": "nelayan dan petani tambak",
+        "D": "penebang pohon pinus"
+      },
+      "kunci": "C",
+      "pembahasan": "Penduduk pantai memanfaatkan laut dan air payau sebagai nelayan, petani tambak, atau pembuat garam.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8a-pg-04",
+      "indikator": "Menjelaskan arti adaptasi",
+      "soal": "Cara makhluk hidup menyesuaikan diri dengan keadaan lingkungannya disebut ....",
+      "pilihan": {
+        "A": "promosi",
+        "B": "diskusi",
+        "C": "imajinasi",
+        "D": "adaptasi"
+      },
+      "kunci": "D",
+      "pembahasan": "Adaptasi adalah penyesuaian diri terhadap lingkungan agar dapat hidup nyaman dan aman.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8a-pg-05",
+      "indikator": "Mengenali tanaman dataran tinggi",
+      "soal": "Tanaman yang tumbuh subur di daerah dataran tinggi berudara sejuk adalah ....",
+      "pilihan": {
+        "A": "teh, wortel, dan apel",
+        "B": "bakau dan rumput laut",
+        "C": "kelapa pantai dan kaktus",
+        "D": "teratai rawa"
+      },
+      "kunci": "A",
+      "pembahasan": "Teh, stroberi, apel, kubis, dan wortel cocok dengan iklim sejuk dataran tinggi.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8a-pg-06",
+      "indikator": "Menyebutkan contoh dataran tinggi Jatim",
+      "soal": "Contoh daerah dataran tinggi yang terkenal sejuk di Jawa Timur adalah ....",
+      "pilihan": {
+        "A": "Pelabuhan Tanjung Perak",
+        "B": "Kota Batu dan Tretes",
+        "C": "Pantai Kenjeran",
+        "D": "Tambak Sedati"
+      },
+      "kunci": "B",
+      "pembahasan": "Kota Batu dan Tretes (Pasuruan) terletak di kawasan dataran tinggi/pegunungan Jawa Timur.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8a-pg-07",
+      "indikator": "Memilih pakaian daerah dingin",
+      "soal": "Agar tubuh tetap hangat saat berada di pegunungan, penduduk beradaptasi dengan memakai ....",
+      "pilihan": {
+        "A": "kaus tanpa lengan",
+        "B": "baju renang tipis",
+        "C": "jaket atau sweter tebal",
+        "D": "topi pantai dari jerami"
+      },
+      "kunci": "C",
+      "pembahasan": "Pakaian tebal menahan panas tubuh agar tidak kedinginan di udara pegunungan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8a-pg-08",
+      "indikator": "Mengenali batas laut dan darat",
+      "soal": "Wilayah perbatasan langsung antara daratan dan lautan disebut ....",
+      "pilihan": {
+        "A": "lembah",
+        "B": "bukit",
+        "C": "jurang",
+        "D": "pantai"
+      },
+      "kunci": "D",
+      "pembahasan": "Pantai adalah wilayah perbatasan antara daratan dan lautan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8a-pg-09",
+      "indikator": "Menghubungkan ketinggian dataran rendah",
+      "soal": "Dataran rendah memiliki ketinggian sekitar .... di atas permukaan laut.",
+      "pilihan": {
+        "A": "0 sampai 200 meter",
+        "B": "lebih dari 3.000 meter",
+        "C": "1.500 sampai 2.500 meter",
+        "D": "5.000 meter"
+      },
+      "kunci": "A",
+      "pembahasan": "Secara geografis, dataran rendah berada pada ketinggian 0–200 mdpl.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8a-pg-10",
+      "indikator": "Memilih pakaian daerah panas",
+      "soal": "Di Sidoarjo pada siang hari yang cerah dan hangat, bahan pakaian yang paling nyaman dipakai anak adalah ....",
+      "pilihan": {
+        "A": "mantel bulu berlapis",
+        "B": "kain katun tipis yang menyerap keringat",
+        "C": "jas hujan plastik tebal",
+        "D": "syal wol panjang"
+      },
+      "kunci": "B",
+      "pembahasan": "Katun yang ringan dan menyerap keringat cocok untuk iklim hangat dataran rendah.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8a-pg-11",
+      "indikator": "Mengenali pekerjaan dataran rendah",
+      "soal": "Karena tanahnya datar dan mudah dibangun jalan, dataran rendah banyak menjadi pusat ....",
+      "pilihan": {
+        "A": "pendakian salju",
+        "B": "kebun teh lereng terjal",
+        "C": "permukiman, perdagangan, pertanian padi, dan industri",
+        "D": "pertambangan es"
+      },
+      "kunci": "C",
+      "pembahasan": "Permukaan rata memudahkan pembangunan rumah, sekolah, pasar, sawah, dan pabrik.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8a-pg-12",
+      "indikator": "Mengenali adaptasi bentuk rumah",
+      "soal": "Rumah di daerah dataran rendah yang hangat biasanya diberi banyak jendela dan ventilasi agar ....",
+      "pilihan": {
+        "A": "ruangan menjadi gelap",
+        "B": "udara panas terperangkap di dalam",
+        "C": "nyamuk mudah bersarang",
+        "D": "sirkulasi udara lancar sehingga rumah lebih sejuk"
+      },
+      "kunci": "D",
+      "pembahasan": "Ventilasi dan jendela membantu pertukaran udara sehingga bagian dalam rumah terasa sejuk.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8a-pg-13",
+      "indikator": "Menyebutkan hasil pesisir",
+      "soal": "Selain ikan dan udang, warga pesisir yang panas sering memanfaatkan air laut untuk membuat ....",
+      "pilihan": {
+        "A": "garam",
+        "B": "gula tebu",
+        "C": "tepung terigu",
+        "D": "minyak kelapa sawit"
+      },
+      "kunci": "A",
+      "pembahasan": "Air laut diuapkan di bawah sinar matahari pada petak-petak tambak untuk menghasilkan garam.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8a-pg-14",
+      "indikator": "Mengetahui peran pohon bakau",
+      "soal": "Menanam pohon bakau (mangrove) di tepi pantai sangat berguna untuk ....",
+      "pilihan": {
+        "A": "mengeringkan air laut",
+        "B": "melindungi pantai dari pengikisan ombak (abrasi)",
+        "C": "menghalangi kapal nelayan berlabuh",
+        "D": "membuat udara menjadi panas"
+      },
+      "kunci": "B",
+      "pembahasan": "Akar bakau yang kuat menahan ombak dan menjadi tempat hidup ikan serta kepiting kecil.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8a-pg-15",
+      "indikator": "Menghubungkan pertanian miring",
+      "soal": "Petani di lereng pegunungan membuat sawah bertingkat-tingkat (terasering) supaya ....",
+      "pilihan": {
+        "A": "pemandangan menjadi gelap",
+        "B": "air langsung habis mengalir deras",
+        "C": "tanah tidak mudah longsor atau terkikis air hujan",
+        "D": "tanaman tidak terkena matahari"
+      },
+      "kunci": "C",
+      "pembahasan": "Terasering menahan laju aliran air hujan di tanah miring sehingga mencegah erosi.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8a-pg-16",
+      "indikator": "Mengenali kuliner sesuai alam",
+      "soal": "Di daerah pesisir Sidoarjo banyak dijumpai olahan bandeng asap dan kerupuk udang karena ....",
+      "pilihan": {
+        "A": "bandeng ditanam di puncak gunung",
+        "B": "warga tidak menyukai sayuran",
+        "C": "tidak ada pasar di Sidoarjo",
+        "D": "bahan baku ikan bandeng dan udang melimpah di tambak sekitar"
+      },
+      "kunci": "D",
+      "pembahasan": "Kuliner daerah berkembang mengikuti bahan makanan yang melimpah di alam sekitarnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8a-pg-17",
+      "indikator": "Menganalisis saling ketergantungan daerah",
+      "soal": "Di Pasar Porong kita bisa membeli wortel dan apel dari Kota Batu, sedangkan di Kota Batu warga bisa membeli bandeng dari Sidoarjo. Hal ini membuktikan bahwa ....",
+      "pilihan": {
+        "A": "daerah dengan bentang alam berbeda saling membutuhkan",
+        "B": "setiap daerah bisa hidup sendiri tanpa perdagangan",
+        "C": "apel tumbuh liar di tambak bandeng",
+        "D": "ikan bandeng berasal dari puncak gunung"
+      },
+      "kunci": "A",
+      "pembahasan": "Keragaman bentang alam mendorong kerja sama perdagangan antar daerah agar semua kebutuhan terpenuhi.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-8a-pg-18",
+      "indikator": "Menjelaskan alasan transportasi pegunungan",
+      "soal": "Jalan menuju daerah pegunungan sering dibuat berkelok-kelok, tidak lurus menanjak tajam. Tujuannya adalah ....",
+      "pilihan": {
+        "A": "agar jarak perjalanan terasa membosankan",
+        "B": "agar tanjakan lebih landai sehingga kendaraan lebih aman naik dan turun",
+        "C": "untuk menghabiskan lebih banyak aspal",
+        "D": "agar tidak ada kendaraan yang bisa lewat"
+      },
+      "kunci": "B",
+      "pembahasan": "Jalan berkelok mengurangi kemiringan tanjakan sehingga mesin kendaraan kuat menanjak dan rem lebih aman saat turun.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-8a-pg-19",
+      "indikator": "Menilai dampak penebangan hutan bukit",
+      "soal": "Apa akibat jika pohon-pohon di perbukitan ditebang sembarangan tanpa ditanami kembali?",
+      "pilihan": {
+        "A": "Sumber mata air menjadi makin melimpah",
+        "B": "Udara langsung menjadi sejuk sekali",
+        "C": "Daya serap air berkurang sehingga rawan banjir atau erosi",
+        "D": "Tanah menjadi semakin subur selamanya"
+      },
+      "kunci": "C",
+      "pembahasan": "Akar pohon berfungsi menyerap air hujan dan mengikat tanah; tanpa pohon, tanah mudah terkikis.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-8a-pg-20",
+      "indikator": "Menyimpulkan rasa syukur atas bentang alam",
+      "soal": "Indonesia memiliki pantai, dataran rendah, dataran tinggi, dan pegunungan sekaligus. Sikap terbaik kita terhadap anugerah tersebut adalah ....",
+      "pilihan": {
+        "A": "membuang sampah di tempat wisata alam",
+        "B": "mencoret batu-batu di pegunungan",
+        "C": "menebang hutan bakau sesuka hati",
+        "D": "bersyukur dan ikut menjaga kelestarian alam di mana pun berada"
+      },
+      "kunci": "D",
+      "pembahasan": "Keindahan dan kekayaan bentang alam harus disyukuri dengan menjaga kebersihan dan kelestariannya.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-8a-ur-01",
+      "indikator": "Menjelaskan arti bentang alam",
+      "soal": "Apa yang dimaksud dengan bentang alam?",
+      "skor": 8,
+      "kunci": "Bentang alam adalah bentuk permukaan bumi dan pemandangan alam yang luas di suatu wilayah.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-8a-ur-02",
+      "indikator": "Menyebutkan 3 bentang alam",
+      "soal": "Sebutkan tiga jenis bentang alam yang ada di Indonesia!",
+      "skor": 9,
+      "kunci": "Pantai/pesisir, dataran rendah, dataran tinggi, atau pegunungan (pilih tiga).",
+      "pedoman": "Setiap jawaban benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-8a-ur-03",
+      "indikator": "Membedakan dataran rendah dan tinggi",
+      "soal": "Tuliskan dua perbedaan antara dataran rendah dan dataran tinggi!",
+      "skor": 10,
+      "kunci": "1. Dataran rendah ketinggiannya 0–200 mdpl dan udaranya hangat. 2. Dataran tinggi lebih tinggi (>400–500 mdpl) dan udaranya sejuk/dingin.",
+      "pedoman": "Ketinggian skor 5, suhu udara skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-8a-ur-04",
+      "indikator": "Menghubungkan pekerjaan dengan bentang alam",
+      "soal": "Sebutkan masing-masing dua contoh pekerjaan penduduk di: (a) pantai, dan (b) pegunungan!",
+      "skor": 12,
+      "kunci": "(a) Pantai: nelayan, petani tambak, pembuat garam. (b) Pegunungan: petani sayur/buah, pemetik teh, pemandu wisata.",
+      "pedoman": "Setiap pekerjaan benar skor 3 (total 12).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-8a-ur-05",
+      "indikator": "Menyebutkan tanaman dataran tinggi",
+      "soal": "Tuliskan tiga contoh tanaman yang cocok ditanam di dataran tinggi yang sejuk!",
+      "skor": 9,
+      "kunci": "Teh, apel, stroberi, wortel, kubis, atau kentang.",
+      "pedoman": "Setiap tanaman benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-8a-ur-06",
+      "indikator": "Menjelaskan adaptasi pakaian",
+      "soal": "Bagaimana perbedaan pakaian yang biasa dipakai warga dataran rendah (seperti Sidoarjo) dan warga pegunungan?",
+      "skor": 10,
+      "kunci": "Di dataran rendah yang hangat warga memakai pakaian tipis/katun penyerap keringat; di pegunungan yang dingin memakai jaket/baju tebal.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-8a-ur-07",
+      "indikator": "Menjelaskan fungsi ventilasi rumah",
+      "soal": "Mengapa rumah di daerah berudara hangat sebaiknya memiliki jendela dan ventilasi yang cukup?",
+      "skor": 10,
+      "kunci": "Supaya pertukaran udara lancar sehingga ruangan di dalam rumah terasa lebih sejuk dan sehat.",
+      "pedoman": "Penjelasan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-8a-ur-08",
+      "indikator": "Menjelaskan manfaat mangrove",
+      "soal": "Apa manfaat menanam pohon bakau (mangrove) di tepi pantai?",
+      "skor": 10,
+      "kunci": "Menahan ombak agar pantai tidak terkikis (mencegah abrasi) dan menjadi tempat hidup ikan serta kepiting kecil.",
+      "pedoman": "Jawaban tepat skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-8a-ur-09",
+      "indikator": "Menganalisis kerja sama antar daerah",
+      "soal": "Mengapa warga Sidoarjo (dataran rendah) dan warga Kota Batu (dataran tinggi) saling membutuhkan? Beri contohnya!",
+      "skor": 12,
+      "kunci": "Karena hasil alamnya berbeda. Sidoarjo mengirim ikan bandeng/udang/kerupuk, sedangkan Kota Batu mengirim apel dan sayuran segar.",
+      "pedoman": "Alasan skor 6, contoh produk skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-8a-ur-10",
+      "indikator": "Menyebutkan cara menjaga alam wisata",
+      "soal": "Tuliskan dua sikap baik yang harus kamu lakukan saat berwisata ke pantai atau pegunungan!",
+      "skor": 10,
+      "kunci": "1. Membuang sampah di tempat sampah. 2. Tidak merusak tanaman, terumbu karang, atau mencoret-coret batu.",
+      "pedoman": "Setiap sikap tepat skor 5.",
+      "jumlahGaris": 3
+    }
+  ]
+}

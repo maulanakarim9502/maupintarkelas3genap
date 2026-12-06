@@ -1,0 +1,556 @@
+{
+  "id": "ipas-bab6-b",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 6,
+  "babJudul": "Aku Bagian dari Masyarakat",
+  "subBabNo": 2,
+  "subBabKode": "Topik B",
+  "subBabJudul": "Pemerintahan di Daerahku",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku IPAS Kelas III (Amalia Fitri dkk., 2022) Bab 6 Topik B & C. Nomor halaman menunggu PDF buku resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mengenal susunan pemerintahan daerah dan tugas para pemimpin di lingkungan masyarakat."
+  ],
+  "atp": [
+    "Mengidentifikasi sebutan pemimpin di tingkat RT, RW, desa, kelurahan, kecamatan, dan kabupaten/kota.",
+    "Menjelaskan tugas sederhana setiap pemimpin masyarakat.",
+    "Menunjukkan sikap tertib dan menghormati aturan serta pemimpin di daerahnya."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Pemimpin",
+      "arti": "Orang yang diberi amanah untuk memimpin, mengatur, dan melayani kelompok atau masyarakat.",
+      "contoh": "Pak Camat adalah pemimpin pemerintahan di tingkat kecamatan."
+    },
+    {
+      "istilah": "Amanah",
+      "arti": "Kepercayaan yang harus dijaga dan dijalankan dengan jujur serta tanggung jawab.",
+      "contoh": "Ketua kelas menjalankan amanah teman-teman dengan adil."
+    },
+    {
+      "istilah": "Kepala Desa",
+      "arti": "Pemimpin pemerintahan di tingkat desa yang dipilih langsung oleh warga desa.",
+      "contoh": "Kepala desa mengajak warga bekerja bakti membersihkan saluran air."
+    },
+    {
+      "istilah": "Lurah",
+      "arti": "Pemimpin pemerintahan di tingkat kelurahan yang merupakan pegawai negeri sipil.",
+      "contoh": "Kantor kelurahan melayani pengurusan surat keterangan penduduk."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Di kelasmu ada ketua kelas. Menurutmu, apa yang terjadi jika sebuah kelas atau desa tidak memiliki pemimpin?",
+    "Pernahkah kamu ikut orang tuamu mengurus surat ke rumah Pak RT atau ke kantor balai desa?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Daftar Pemimpin di Daerah Kita"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Pemerintahan Daerah",
+      "berurut": false,
+      "item": [
+        "Pemerintahan daerah adalah penyelenggaraan urusan wilayah oleh pemimpin dan perangkat daerah untuk melayani warga.",
+        "Tujuan: menjaga lingkungan tetap aman, bersih, rukun, dan pelayanan publik lancar."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Pemimpin dan Tugas Pokoknya",
+      "header": [
+        "Tingkat Wilayah",
+        "Sebutan Pemimpin",
+        "Cara Pemilihan / Pengangkatan",
+        "Contoh Tugas Utama"
+      ],
+      "baris": [
+        [
+          "RT",
+          "Ketua RT",
+          "Dipilih oleh warga RT",
+          "Mengurus kerukunan, surat pengantar, kerja bakti RT"
+        ],
+        [
+          "RW",
+          "Ketua RW",
+          "Dipilih oleh perwakilan/warga RW",
+          "Mengoordinasikan kegiatan beberapa RT"
+        ],
+        [
+          "Desa",
+          "Kepala Desa",
+          "Dipilih langsung oleh warga desa",
+          "Memimpin pembangunan dan layanan di desa"
+        ],
+        [
+          "Kelurahan",
+          "Lurah",
+          "Diangkat oleh bupati/wali kota (ASN)",
+          "Melayani administrasi warga kelurahan"
+        ],
+        [
+          "Kecamatan",
+          "Camat",
+          "Diangkat oleh bupati/wali kota (ASN)",
+          "Mengoordinasikan desa dan kelurahan di kecamatan"
+        ],
+        [
+          "Kabupaten",
+          "Bupati",
+          "Dipilih warga lewat Pilkada",
+          "Memimpin pembangunan dan layanan seluruh kabupaten"
+        ],
+        [
+          "Kota",
+          "Wali Kota",
+          "Dipilih warga lewat Pilkada",
+          "Memimpin pembangunan dan layanan seluruh kota"
+        ],
+        [
+          "Provinsi",
+          "Gubernur",
+          "Dipilih warga lewat Pilkada",
+          "Memimpin seluruh wilayah provinsi"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Sikap yang Harus Dimiliki Pemimpin yang Baik"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Teladan Pemimpin Amanah",
+      "berurut": false,
+      "item": [
+        "Jujur dan dapat dipercaya oleh seluruh warga.",
+        "Adil, tidak membeda-bedakan suku, agama, kaya, atau miskin.",
+        "Mau mendengarkan pendapat serta keluhan warga dengan sabar.",
+        "Rajin bekerja, disiplin, dan memberi teladan yang baik."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Ingat Beda Kepala Desa dan Lurah!",
+      "isi": "Kepala Desa dipilih langsung oleh warga melalui pemilihan kepala desa (Pilkades). Lurah adalah pegawai negeri (ASN) yang diangkat oleh Bupati atau Wali Kota."
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-balai-desa"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Tebak Pemimpin!",
+      "pertanyaan": "Jika ayah ingin mengurus surat keterangan pindah atau KTP di tingkat kecamatan di Porong, kantor siapa yang didatangi?",
+      "petunjuk": "Pemimpin kecamatan disebut apa?",
+      "jawaban": "Kantor Kecamatan Porong yang dipimpin oleh Pak/Bu Camat."
+    }
+  ],
+  "tahukahKamu": "Di desa, Kepala Desa bekerja sama dengan BPD (Badan Permusyawaratan Desa) yang menampung usulan dan pendapat dari masyarakat desa.",
+  "rangkuman": [
+    "Urutan pemimpin daerah: Ketua RT, Ketua RW, Kepala Desa/Lurah, Camat, Bupati/Wali Kota, dan Gubernur.",
+    "Kepala Desa dipilih oleh warga desa, sedangkan Lurah adalah ASN yang diangkat oleh Bupati/Wali Kota.",
+    "Pemimpin yang baik bersikap jujur, adil, amanah, disiplin, dan mau mendengarkan warga.",
+    "Warga yang baik menaati aturan dan mendukung program positif di lingkungannya."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 6 Topik B–C (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-balai-desa",
+      "file": "",
+      "caption": "Suasana pelayanan masyarakat di kantor balai desa / kelurahan.",
+      "alt": "Foto atau ilustrasi kantor pemerintahan desa/kelurahan yang rapi",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-6b-pg-01",
+      "indikator": "Menyebutkan pemimpin kecamatan",
+      "soal": "Pemimpin pemerintahan di tingkat kecamatan disebut ....",
+      "pilihan": {
+        "A": "camat",
+        "B": "lurah",
+        "C": "bupati",
+        "D": "gubernur"
+      },
+      "kunci": "A",
+      "pembahasan": "Kecamatan dipimpin oleh seorang Camat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6b-pg-02",
+      "indikator": "Menyebutkan pemimpin provinsi",
+      "soal": "Provinsi Jawa Timur dipimpin oleh seorang ....",
+      "pilihan": {
+        "A": "bupati",
+        "B": "gubernur",
+        "C": "camat",
+        "D": "ketua RW"
+      },
+      "kunci": "B",
+      "pembahasan": "Pemimpin pemerintahan tingkat provinsi adalah Gubernur.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6b-pg-03",
+      "indikator": "Menyebutkan pemimpin kelurahan",
+      "soal": "Wilayah kelurahan dipimpin oleh seorang ....",
+      "pilihan": {
+        "A": "kepala desa",
+        "B": "camat",
+        "C": "lurah",
+        "D": "presiden"
+      },
+      "kunci": "C",
+      "pembahasan": "Kelurahan dipimpin oleh Lurah, sedangkan desa dipimpin oleh Kepala Desa.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6b-pg-04",
+      "indikator": "Menyebutkan pemimpin desa",
+      "soal": "Pemimpin di tingkat desa disebut ....",
+      "pilihan": {
+        "A": "ketua RT",
+        "B": "lurah",
+        "C": "wali kota",
+        "D": "kepala desa"
+      },
+      "kunci": "D",
+      "pembahasan": "Desa dipimpin oleh Kepala Desa yang dipilih oleh warga desa.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6b-pg-05",
+      "indikator": "Mengenali tempat kerja kepala desa",
+      "soal": "Kepala desa beserta perangkatnya biasa melayani warga di kantor ....",
+      "pilihan": {
+        "A": "balai desa",
+        "B": "stasiun kereta",
+        "C": "pasar hewan",
+        "D": "pelabuhan"
+      },
+      "kunci": "A",
+      "pembahasan": "Balai desa atau kantor desa adalah pusat pelayanan dan musyawarah warga desa.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6b-pg-06",
+      "indikator": "Memahami arti amanah",
+      "soal": "Kepercayaan yang diberikan warga kepada pemimpin dan harus dijalankan dengan jujur disebut ....",
+      "pilihan": {
+        "A": "hadiah",
+        "B": "amanah",
+        "C": "hukuman",
+        "D": "perlombaan"
+      },
+      "kunci": "B",
+      "pembahasan": "Amanah berarti kepercayaan yang wajib dijaga dan dilaksanakan dengan penuh tanggung jawab.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6b-pg-07",
+      "indikator": "Menyebutkan pemimpin RT",
+      "soal": "Pemimpin paling dekat dengan keluarga kita di lingkungan tetangga adalah ....",
+      "pilihan": {
+        "A": "gubernur",
+        "B": "bupati",
+        "C": "ketua RT",
+        "D": "camat"
+      },
+      "kunci": "C",
+      "pembahasan": "Ketua RT memimpin lingkungan terkecil yang berisi beberapa rumah bertetangga.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6b-pg-08",
+      "indikator": "Mengenali sifat pemimpin baik",
+      "soal": "Berikut ini sifat yang HARUS dimiliki oleh seorang pemimpin yang baik adalah ....",
+      "pilihan": {
+        "A": "pilih kasih",
+        "B": "pemarah",
+        "C": "malas bekerja",
+        "D": "jujur dan adil"
+      },
+      "kunci": "D",
+      "pembahasan": "Pemimpin teladan selalu bersikap jujur, adil, disiplin, dan bertanggung jawab.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6b-pg-09",
+      "indikator": "Membedakan pemilihan kades dan lurah",
+      "soal": "Perbedaan cara pengangkatan Kepala Desa dan Lurah adalah ....",
+      "pilihan": {
+        "A": "Kepala Desa dipilih warga desa, sedangkan Lurah diangkat Bupati/Wali Kota",
+        "B": "Lurah dipilih siswa SD, sedangkan Kepala Desa diangkat guru",
+        "C": "Keduanya sama-sama tidak melayani warga",
+        "D": "Kepala Desa adalah pegawai provinsi"
+      },
+      "kunci": "A",
+      "pembahasan": "Kepala Desa dipilih langsung warga melalui Pilkades, sedangkan Lurah adalah ASN yang diangkat Bupati/Wali Kota.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6b-pg-10",
+      "indikator": "Menyebutkan tugas ketua RW",
+      "soal": "Tugas utama Ketua RW di lingkungan masyarakat adalah ....",
+      "pilihan": {
+        "A": "membuat undang-undang negara",
+        "B": "mengoordinasikan kegiatan beberapa RT di wilayahnya",
+        "C": "mengatur jadwal penerbangan pesawat",
+        "D": "memimpin seluruh provinsi"
+      },
+      "kunci": "B",
+      "pembahasan": "RW adalah kumpulan beberapa RT, sehingga Ketua RW mengoordinasikan kegiatan antar-RT.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6b-pg-11",
+      "indikator": "Mengetahui urutan layanan surat",
+      "soal": "Saat keluarga di desa hendak membuat surat keterangan, langkah pertama biasanya meminta surat pengantar dari ....",
+      "pilihan": {
+        "A": "gubernur",
+        "B": "presiden",
+        "C": "ketua RT dan RW",
+        "D": "menteri"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengurusan administrasi warga dimulai dari tingkat paling bawah, yaitu Ketua RT lalu RW.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6b-pg-12",
+      "indikator": "Mengenali cara memilih bupati",
+      "soal": "Bupati Sidoarjo dipilih oleh rakyat melalui kegiatan ....",
+      "pilihan": {
+        "A": "lomba lari",
+        "B": "ujian sekolah",
+        "C": "undian berhadiah",
+        "D": "Pilkada (Pemilihan Kepala Daerah)"
+      },
+      "kunci": "D",
+      "pembahasan": "Gubernur, Bupati, dan Wali Kota dipilih oleh warga yang memenuhi syarat lewat Pilkada.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6b-pg-13",
+      "indikator": "Mengenali tugas camat",
+      "soal": "Camat Porong memiliki tugas utama untuk ....",
+      "pilihan": {
+        "A": "mengoordinasikan pemerintahan desa dan kelurahan di Kecamatan Porong",
+        "B": "mengajar matematika di semua kelas SD",
+        "C": "memimpin Kota Surabaya",
+        "D": "menjual ikan di pasar"
+      },
+      "kunci": "A",
+      "pembahasan": "Camat membantu bupati dalam mengoordinasikan penyelenggaraan pemerintahan di desa/kelurahan wilayahnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6b-pg-14",
+      "indikator": "Mengenali mitra desa (BPD)",
+      "soal": "Lembaga di tingkat desa yang menampung pendapat dan usulan warga desa adalah ....",
+      "pilihan": {
+        "A": "OSIS",
+        "B": "BPD (Badan Permusyawaratan Desa)",
+        "C": "Pramuka",
+        "D": "Koperasi sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "BPD bekerja sama dengan Kepala Desa untuk menyalurkan aspirasi masyarakat desa.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6b-pg-15",
+      "indikator": "Menghubungkan pemimpin dengan kelas",
+      "soal": "Contoh penerapan latihan kepemimpinan yang paling dekat bagi siswa kelas 3 adalah ....",
+      "pilihan": {
+        "A": "menjadi camat",
+        "B": "menjadi bupati",
+        "C": "menjadi ketua kelas atau ketua kelompok piket",
+        "D": "mengatur lalu lintas jalan tol"
+      },
+      "kunci": "C",
+      "pembahasan": "Ketua kelas dan ketua regu piket melatih tanggung jawab, keadilan, dan kerja sama sejak dini.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6b-pg-16",
+      "indikator": "Mengenali sikap warga terhadap aturan",
+      "soal": "Pak RT membuat jadwal kerja bakti hari Minggu pagi untuk membersihkan selokan. Sikap warga yang baik adalah ....",
+      "pilihan": {
+        "A": "menutup pintu dan pura-pura tidur",
+        "B": "membuang sampah tambahan ke selokan",
+        "C": "menyuruh Pak RT menyapu sendirian",
+        "D": "ikut bergotong royong sesuai kemampuan masing-masing"
+      },
+      "kunci": "D",
+      "pembahasan": "Keberhasilan program lingkungan membutuhkan dukungan dan kerja sama seluruh warga.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6b-pg-17",
+      "indikator": "Menganalisis akibat pemimpin tidak adil",
+      "soal": "Jika seorang ketua kelompok hanya membela sahabat dekatnya yang bersalah dan menyalahkan teman lain, akibatnya adalah ....",
+      "pilihan": {
+        "A": "teman-teman kecewa dan kelompok menjadi tidak kompak",
+        "B": "pekerjaan selesai lebih cepat dan damai",
+        "C": "semua anggota semakin percaya padanya",
+        "D": "tidak ada perubahan apa pun"
+      },
+      "kunci": "A",
+      "pembahasan": "Ketidakadilan merusak kepercayaan dan kekompakan dalam kelompok maupun masyarakat.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-6b-pg-18",
+      "indikator": "Memecahkan masalah dengan musyawarah",
+      "soal": "Warga RT 03 di Porong berbeda pendapat tentang warna cat pos ronda. Cara paling bijak yang dilakukan Ketua RT adalah ....",
+      "pilihan": {
+        "A": "marah dan membubarkan pos ronda",
+        "B": "mengadakan musyawarah warga agar dicapai kesepakatan bersama",
+        "C": "mengecat diam-diam pada tengah malam tanpa memberi tahu",
+        "D": "menyuruh warga yang beda pendapat pindah rumah"
+      },
+      "kunci": "B",
+      "pembahasan": "Musyawarah adalah cara demokratis dan damai untuk memutuskan kepentingan bersama.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-6b-pg-19",
+      "indikator": "Mengurutkan pemimpin dari bawah ke atas",
+      "soal": "Urutan pemimpin daerah dari tingkat paling bawah ke paling tinggi yang benar adalah ....",
+      "pilihan": {
+        "A": "Camat → Lurah → Bupati → Gubernur",
+        "B": "Ketua RT → Camat → Kepala Desa → Bupati",
+        "C": "Ketua RT → Kepala Desa → Camat → Bupati → Gubernur",
+        "D": "Gubernur → Bupati → Camat → Ketua RT"
+      },
+      "kunci": "C",
+      "pembahasan": "Urutan dari lingkup terkecil ke terbesar: Ketua RT → Kepala Desa/Lurah → Camat → Bupati/Wali Kota → Gubernur.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-6b-pg-20",
+      "indikator": "Menilai pentingnya partisipasi warga",
+      "soal": "Meskipun sebuah kabupaten memiliki bupati yang sangat rajin, kebersihan kota tidak akan terwujud apabila ....",
+      "pilihan": {
+        "A": "ada banyak tempat sampah di taman",
+        "B": "siswa rajin piket kelas",
+        "C": "petugas kebersihan bekerja teratur",
+        "D": "warganya sendiri masih suka membuang sampah sembarangan"
+      },
+      "kunci": "D",
+      "pembahasan": "Pemimpin dan warga harus bekerja sama; aturan kebersihan hanya berhasil jika dipatuhi bersama.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-6b-ur-01",
+      "indikator": "Menyebutkan pemimpin RT dan RW",
+      "soal": "Siapakah yang memimpin wilayah RT dan RW, serta bagaimana cara mereka dipilih?",
+      "skor": 10,
+      "kunci": "RT dipimpin Ketua RT dan RW dipimpin Ketua RW; keduanya dipilih secara musyawarah/pemilihan oleh warga setempat.",
+      "pedoman": "Nama jabatan benar skor 5, cara pemilihan benar skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6b-ur-02",
+      "indikator": "Membedakan Kepala Desa dan Lurah",
+      "soal": "Jelaskan perbedaan antara Kepala Desa dan Lurah!",
+      "skor": 10,
+      "kunci": "Kepala Desa memimpin desa dan dipilih langsung oleh warga desa, sedangkan Lurah memimpin kelurahan dan merupakan ASN yang diangkat Bupati/Wali Kota.",
+      "pedoman": "Wilayah benar skor 4, cara pemilihan/pengangkatan benar skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6b-ur-03",
+      "indikator": "Menyebutkan tugas Camat",
+      "soal": "Apa tugas utama seorang Camat?",
+      "skor": 10,
+      "kunci": "Memimpin kecamatan serta mengoordinasikan penyelenggaraan pemerintahan dan pelayanan di desa serta kelurahan wilayahnya.",
+      "pedoman": "Jawaban tepat dan jelas skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6b-ur-04",
+      "indikator": "Mengurutkan pemimpin daerah",
+      "soal": "Urutkan pemimpin berikut dari wilayah terkecil ke terbesar: Gubernur, Camat, Ketua RT, Bupati, Lurah!",
+      "skor": 10,
+      "kunci": "Ketua RT → Lurah → Camat → Bupati → Gubernur.",
+      "pedoman": "Urutan seluruhnya benar skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6b-ur-05",
+      "indikator": "Menyebutkan sifat pemimpin",
+      "soal": "Tuliskan empat sifat baik yang harus dimiliki oleh seorang pemimpin!",
+      "skor": 8,
+      "kunci": "Jujur, adil, amanah (bertanggung jawab), disiplin, sabar, dan mau mendengar pendapat orang lain.",
+      "pedoman": "Setiap sifat tepat skor 2 (maksimal 8).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6b-ur-06",
+      "indikator": "Menyebutkan contoh tugas Ketua RT",
+      "soal": "Tuliskan dua contoh tugas Ketua RT di lingkungan tempat tinggalmu!",
+      "skor": 10,
+      "kunci": "1. Memberikan surat pengantar administrasi warga. 2. Mengajak warga menjaga kerukunan, keamanan, dan kerja bakti kebersihan.",
+      "pedoman": "Setiap contoh tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6b-ur-07",
+      "indikator": "Menjelaskan arti amanah",
+      "soal": "Apa artinya jika seorang pemimpin disebut amanah?",
+      "skor": 10,
+      "kunci": "Artinya dapat dipercaya dan menjalankan tugas serta janji kepada masyarakat dengan jujur dan bertanggung jawab.",
+      "pedoman": "Penjelasan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6b-ur-08",
+      "indikator": "Menyebutkan fungsi Pilkada",
+      "soal": "Sebutkan dua pemimpin daerah yang dipilih langsung oleh rakyat melalui Pilkada!",
+      "skor": 8,
+      "kunci": "Gubernur, Bupati, atau Wali Kota (pilih dua).",
+      "pedoman": "Setiap jawaban benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6b-ur-09",
+      "indikator": "Menganalisis akibat tanpa pemimpin",
+      "soal": "Menurutmu, apa yang bisa terjadi jika sebuah desa atau kelas tidak memiliki pemimpin?",
+      "skor": 12,
+      "kunci": "Kegiatan menjadi kurang teratur, sulit mengambil keputusan bersama, pelayanan warga terhambat, dan mudah terjadi salah paham.",
+      "pedoman": "Penjelasan logis dengan minimal 2 dampak skor 12.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6b-ur-10",
+      "indikator": "Refleksi menjadi ketua kelas",
+      "soal": "Jika kamu terpilih menjadi ketua kelas 3, tuliskan dua hal baik yang akan kamu lakukan untuk teman-temanmu!",
+      "skor": 12,
+      "kunci": "Contoh: 1. Mengajak teman menjaga kebersihan kelas dengan adil. 2. Mendengarkan pendapat semua teman saat berdiskusi tanpa pilih kasih.",
+      "pedoman": "Dua tindakan positif, adil, dan realistis skor 12.",
+      "jumlahGaris": 3
+    }
+  ]
+}

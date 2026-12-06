@@ -1,0 +1,537 @@
+{
+  "id": "bind-bab6-1",
+  "mapelId": "bahasa-indonesia",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 6,
+  "babJudul": "Tersesat",
+  "subBabNo": 1,
+  "subBabKode": "Sub Bab 1",
+  "subBabJudul": "Mengenali Masalah Tokoh dan Pengumuman",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Kemendikbudristek, 2022) Bab 6 Tersesat. Bacaan ditulis ulang dengan konteks Pasar Porong/tempat umum di Sidoarjo. Nomor halaman menunggu PDF resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu mengidentifikasi permasalahan tokoh dalam cerita, memahami isi pengumuman tempat umum, serta berbicara dengan volume dan intonasi yang tepat."
+  ],
+  "atp": [
+    "Menemukan tokoh, latar, masalah, dan cara penyelesaian dalam cerita sederhana.",
+    "Mengenali langkah aman yang harus dilakukan anak bila terpisah dari orang tua di tempat ramai.",
+    "Membaca dan memahami isi pengumuman singkat di tempat umum.",
+    "Mengatur volume suara sesuai situasi (di kelas, perpustakaan, atau tempat ramai)."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tokoh",
+      "arti": "Pelaku atau orang/hewan yang mengalami peristiwa dalam sebuah cerita.",
+      "contoh": "Tokoh utama dalam cerita itu adalah Bima yang tenang dan berani."
+    },
+    {
+      "istilah": "Pengumuman",
+      "arti": "Pemberitahuan resmi secara lisan atau tertulis yang ditujukan kepada orang banyak.",
+      "contoh": "Petugas pusat informasi membacakan pengumuman lewat pengeras suara."
+    },
+    {
+      "istilah": "Volume Suara",
+      "arti": "Kuat atau pelannya suara saat kita berbicara.",
+      "contoh": "Di dalam perpustakaan kita berbicara dengan volume suara pelan."
+    },
+    {
+      "istilah": "Pusat Informasi",
+      "arti": "Meja atau pos layanan petugas di tempat umum untuk membantu pengunjung.",
+      "contoh": "Jika terpisah dari ibu di mal Sidoarjo, datanglah ke petugas berseragam di pusat informasi."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa yang harus kamu lakukan pertama kali jika tidak sengaja terpisah dari orang tuamu di pasar atau pusat perbelanjaan?",
+    "Mengapa kita perlu berbicara pelan di perpustakaan, tetapi harus cukup lantang saat membacakan pengumuman di depan kelas?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Bacaan Pendek: Saat Nisa Terpisah di Pameran"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pokok Cerita: Masalah Tokoh Saat Tersesat",
+      "berurut": false,
+      "item": [
+        "Tokoh: Nisa dan ibu (berkunjung ke pameran kerajinan di Sidoarjo).",
+        "Masalah (konflik): Nisa terpisah dari ibu saat asyik melihat gantungan kunci."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Penyelesaian Masalah yang Aman",
+      "berurut": false,
+      "item": [
+        "Tetap tenang, tidak menangis panik, dan tidak ikut orang asing.",
+        "Berhenti di tempat terang/ramai.",
+        "Lapor ke petugas keamanan berseragam resmi dan sebutkan nama serta nomor telepon orang tua."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Langkah Aman Bila Terpisah di Tempat Umum"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Aturan 4 Tenang untuk Anak Kelas 3",
+      "berurut": true,
+      "item": [
+        "Berhenti berjalan jauh dan tarik napas agar tetap tenang.",
+        "Jangan pernah ikut pergi atau menerima ajakan orang asing yang tidak dikenal.",
+        "Carilah petugas berseragam resmi (satpam, polisi, kasir, atau petugas pusat informasi).",
+        "Sebutkan nama lengkapmu, nama orang tua, alamat rumah, atau nomor telepon orang tua yang sudah dihafal."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Mengatur Volume Suara Sesuai Tempat"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Panduan Volume Suara Ramah Situasi",
+      "header": [
+        "Situasi / Tempat",
+        "Volume Suara",
+        "Alasan"
+      ],
+      "baris": [
+        [
+          "Perpustakaan / ruang ibadah",
+          "Pelan / berbisik",
+          "Agar tidak mengganggu orang yang membaca atau beribadah"
+        ],
+        [
+          "Diskusi kelompok kecil",
+          "Sedang",
+          "Cukup terdengar oleh anggota kelompok sendiri"
+        ],
+        [
+          "Presentasi / baca puisi di depan kelas",
+          "Lantang dan jelas",
+          "Agar teman di bangku paling belakang dapat mendengar"
+        ],
+        [
+          "Meminta tolong saat keadaan darurat",
+          "Kuat dan tegas",
+          "Agar petugas atau orang dewasa sekitar segera mendengar"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-petugas-informasi"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Analisis Unsur Cerita!",
+      "pertanyaan": "Dari cerita Nisa di atas, sebutkan: (1) siapa tokoh utamanya, (2) apa masalahnya, dan (3) bagaimana penyelesaiannya?",
+      "petunjuk": "Baca kembali dua paragraf cerita Nisa di bagian 1.",
+      "jawaban": "(1) Nisa. (2) Nisa terpisah dari ibunya di pameran. (3) Nisa tetap tenang dan melapor kepada petugas keamanan berseragam hingga bertemu ibunya lagi."
+    }
+  ],
+  "tahukahKamu": "Menulis nomor telepon ayah/ibu pada secarik kartu kecil yang disimpan di dalam tas sekolah atau saku sangat membantu saat keadaan darurat di tempat ramai.",
+  "rangkuman": [
+    "Setiap cerita memiliki tokoh, latar tempat/waktu, masalah (konflik), dan penyelesaian.",
+    "Bila tersesat di tempat umum: tetap tenang, jangan ikut orang asing, dan minta bantuan petugas berseragam resmi.",
+    "Pengumuman berisi informasi penting untuk banyak orang dengan bahasa singkat, jelas, dan sopan.",
+    "Kita perlu menyesuaikan volume suara dengan tempat dan jumlah pendengar."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Kawan Seiring untuk SD/MI Kelas III",
+      "penulis": "Anna Farida K. & Helva Nurhidayah",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 6 Tersesat (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-petugas-informasi",
+      "file": "",
+      "caption": "Simbol meja pusat informasi (huruf i) yang biasa dipasang di stasiun, taman wisata, dan pusat perbelanjaan.",
+      "alt": "Ilustrasi simbol pusat informasi di tempat umum",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bind-6-1-pg-01",
+      "indikator": "Menjelaskan pengertian tokoh",
+      "soal": "Pelaku yang mengalami kejadian di dalam sebuah cerita disebut ....",
+      "pilihan": {
+        "A": "tokoh",
+        "B": "sampul",
+        "C": "daftar isi",
+        "D": "judul"
+      },
+      "kunci": "A",
+      "pembahasan": "Tokoh adalah pelaku dalam cerita.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-6-1-pg-02",
+      "indikator": "Menemukan latar cerita",
+      "soal": "Pada cerita di materi, di manakah Nisa terpisah dari ibunya?",
+      "pilihan": {
+        "A": "Di kamar tidur",
+        "B": "Di pameran kerajinan dan kuliner Sidoarjo",
+        "C": "Di dalam kelas",
+        "D": "Di halaman rumah"
+      },
+      "kunci": "B",
+      "pembahasan": "Nisa menemani ibu berkunjung ke pameran kerajinan tas dan kuliner di Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-6-1-pg-03",
+      "indikator": "Mengetahui arti pengumuman",
+      "soal": "Pemberitahuan resmi yang disampaikan kepada orang banyak disebut ....",
+      "pilihan": {
+        "A": "rahasia",
+        "B": "catatan harian",
+        "C": "pengumuman",
+        "D": "teka-teki"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengumuman ditujukan agar diketahui oleh orang banyak secara jelas.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-6-1-pg-04",
+      "indikator": "Menentukan volume suara di perpustakaan",
+      "soal": "Saat bertanya kepada teman di dalam perpustakaan sekolah, volume suara yang tepat adalah ....",
+      "pilihan": {
+        "A": "berteriak keras",
+        "B": "sangat lantang",
+        "C": "bernyanyi kencang",
+        "D": "pelan agar tidak mengganggu"
+      },
+      "kunci": "D",
+      "pembahasan": "Di perpustakaan kita harus menjaga ketenangan agar pengunjung lain dapat membaca nyaman.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-6-1-pg-05",
+      "indikator": "Mengenali simbol pusat informasi",
+      "soal": "Meja pusat informasi di tempat umum sering ditandai dengan simbol huruf ....",
+      "pilihan": {
+        "A": "i",
+        "B": "x",
+        "C": "z",
+        "D": "q"
+      },
+      "kunci": "A",
+      "pembahasan": "Huruf 'i' melambangkan informasi (information).",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-6-1-pg-06",
+      "indikator": "Menentukan sikap awal saat tersesat",
+      "soal": "Hal pertama yang perlu dilakukan jika tersesat di tempat ramai adalah ....",
+      "pilihan": {
+        "A": "berlari sembarangan keluar gedung",
+        "B": "berhenti dan berusaha tetap tenang",
+        "C": "bersembunyi di tempat gelap",
+        "D": "ikut naik kendaraan orang tak dikenal"
+      },
+      "kunci": "B",
+      "pembahasan": "Tetap tenang membantu kita berpikir jernih dan mengambil langkah aman.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-6-1-pg-07",
+      "indikator": "Memilih orang terpercaya untuk dimintai tolong",
+      "soal": "Orang yang paling aman dimintai bantuan ketika terpisah dari orang tua di mal atau stasiun adalah ....",
+      "pilihan": {
+        "A": "orang asing yang menawarkan permen",
+        "B": "penumpang yang langsung mengajak keluar",
+        "C": "petugas keamanan atau kasir berseragam resmi",
+        "D": "anak balita yang lewat"
+      },
+      "kunci": "C",
+      "pembahasan": "Petugas berseragam resmi (satpam, polisi, pegawai pusat informasi) dapat membantu menghubungi orang tua secara aman.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-6-1-pg-08",
+      "indikator": "Mengenali data penting yang harus dihafal",
+      "soal": "Data pribadi yang penting dihafal anak untuk keadaan darurat adalah ....",
+      "pilihan": {
+        "A": "nama semua karakter kartun",
+        "B": "harga mainan di toko",
+        "C": "daftar lagu favorit",
+        "D": "nama lengkap orang tua, alamat rumah, dan nomor telepon"
+      },
+      "kunci": "D",
+      "pembahasan": "Nama orang tua, alamat, dan nomor telepon membantu petugas menemukan keluarga dengan cepat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bind-6-1-pg-09",
+      "indikator": "Menemukan penyebab masalah Nisa",
+      "soal": "Penyebab Nisa terpisah dari ibunya dalam cerita adalah ....",
+      "pilihan": {
+        "A": "terlalu asyik melihat gantungan kunci tanpa memperhatikan langkah ibu",
+        "B": "berlari pulang duluan ke Porong",
+        "C": "pergi membeli tiket kereta",
+        "D": "tertidur di bangku taman"
+      },
+      "kunci": "A",
+      "pembahasan": "Nisa asyik melihat gantungan kunci berbentuk udang sehingga tertinggal dari ibunya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-6-1-pg-10",
+      "indikator": "Menentukan volume suara saat presentasi",
+      "soal": "Saat membacakan hasil diskusi kelompok di depan kelas, kita harus berbicara dengan suara ....",
+      "pilihan": {
+        "A": "berbisik sangat pelan",
+        "B": "lantang, jelas, dan tidak terlalu cepat",
+        "C": "menutup mulut dengan buku",
+        "D": "menghadap papan tulis terus-menerus"
+      },
+      "kunci": "B",
+      "pembahasan": "Suara lantang dan jelas dengan tempo wajar membuat seluruh teman kelas paham.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-6-1-pg-11",
+      "indikator": "Memahami isi pengumuman",
+      "soal": "'Perhatian! Ditemukan seorang anak bernama Riko memakai kaus biru. Orang tua mohon menjemput di Pos Informasi Lantai 1.' Di manakah orang tua Riko harus menjemput?",
+      "pilihan": {
+        "A": "Di pintu parkir luar",
+        "B": "Di kantin lantai 3",
+        "C": "Di Pos Informasi Lantai 1",
+        "D": "Di toko sepatu"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengumuman menyebutkan dengan jelas lokasi penjemputan di Pos Informasi Lantai 1.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-6-1-pg-12",
+      "indikator": "Menilai bahasa pengumuman",
+      "soal": "Bahasa yang digunakan dalam pengumuman sebaiknya ....",
+      "pilihan": {
+        "A": "sangat panjang dan berbelit-belit",
+        "B": "memakai kata-kata marah",
+        "C": "disembunyikan intinya",
+        "D": "singkat, padat, jelas, dan sopan"
+      },
+      "kunci": "D",
+      "pembahasan": "Pengumuman harus mudah langsung dipahami oleh semua pendengar/pembaca.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-6-1-pg-13",
+      "indikator": "Menentukan sikap saat ditawari orang asing",
+      "soal": "Seorang tak dikenal berkata, 'Ayo ikut mobil saya, nanti saya antar cari ibumu.' Jawaban dan tindakan paling aman adalah ....",
+      "pilihan": {
+        "A": "menolak tegas, menjauh, dan segera menuju petugas berseragam",
+        "B": "langsung masuk ke mobil tersebut",
+        "C": "memberikan kunci rumah kepadanya",
+        "D": "diam saja lalu ikut berjalan keluar area"
+      },
+      "kunci": "A",
+      "pembahasan": "Anak dilarang ikut dengan orang asing ke mana pun; selalu tolak dengan tegas dan cari petugas resmi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-6-1-pg-14",
+      "indikator": "Mengenali tanda larangan di tempat umum",
+      "soal": "Rambu bergambar speaker dicoret di ruang rumah sakit artinya pengunjung ....",
+      "pilihan": {
+        "A": "boleh berteriak bebas",
+        "B": "dilarang berisik dan harus menjaga ketenangan",
+        "C": "wajib membawa pengeras suara",
+        "D": "harus berlari cepat"
+      },
+      "kunci": "B",
+      "pembahasan": "Simbol speaker dicoret menandakan larangan menimbulkan suara bising.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-6-1-pg-15",
+      "indikator": "Mengenali sikap baik dalam diskusi",
+      "soal": "Saat teman sedang menyampaikan pendapat tentang isi cerita, sikap kita adalah ....",
+      "pilihan": {
+        "A": "memotong kalimatnya",
+        "B": "mengobrol sendiri dengan teman lain",
+        "C": "menyimak dengan baik lalu menanggapi secara sopan",
+        "D": "menertawakan suaranya"
+      },
+      "kunci": "C",
+      "pembahasan": "Menyimak dengan penuh perhatian menghargai pembicara dan membantu kita memahami gagasannya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-6-1-pg-16",
+      "indikator": "Mengenali latar waktu cerita",
+      "soal": "Pada kalimat 'Hari Minggu pagi, Nisa menemani ibu berkunjung ke pameran', latar waktunya adalah ....",
+      "pilihan": {
+        "A": "Senin siang",
+        "B": "Jumat sore",
+        "C": "Sabtu malam",
+        "D": "Minggu pagi"
+      },
+      "kunci": "D",
+      "pembahasan": "Latar waktu menunjukkan kapan peristiwa terjadi, yaitu hari Minggu pagi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bind-6-1-pg-17",
+      "indikator": "Mencegah kejadian terpisah",
+      "soal": "Cara terbaik mencegah agar tidak terpisah dari orang tua saat pergi ke Pasar Porong yang ramai adalah ....",
+      "pilihan": {
+        "A": "selalu menggandeng tangan atau berjalan dekat dan izin bila ingin melihat sesuatu",
+        "B": "berlari jauh di depan orang tua",
+        "C": "berhenti mendadak tanpa memberi tahu",
+        "D": "bermain petak umpet di antara kios"
+      },
+      "kunci": "A",
+      "pembahasan": "Tetap dekat dan selalu memberi tahu orang tua mencegah anak tertinggal di keramaian.",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-6-1-pg-18",
+      "indikator": "Menentukan tempat bertemu (titik kumpul)",
+      "soal": "Sebelum masuk taman wisata yang luas, keluarga Dika sepakat: 'Kalau terpisah, kita tunggu di dekat patung pintu utama.' Kesepakatan ini disebut ....",
+      "pilihan": {
+        "A": "aturan olahraga",
+        "B": "menentukan titik kumpul yang aman",
+        "C": "daftar belanjaan",
+        "D": "jadwal pelajaran"
+      },
+      "kunci": "B",
+      "pembahasan": "Menentukan titik kumpul sejak awal sangat membantu keluarga cepat bertemu kembali bila terpisah.",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-6-1-pg-19",
+      "indikator": "Mengevaluasi pesan moral cerita",
+      "soal": "Pesan baik (amanat) yang dapat kita petik dari cerita Nisa adalah ....",
+      "pilihan": {
+        "A": "anak tidak boleh pernah pergi bersama ibu",
+        "B": "saat takut kita harus berlari sekuat tenaga ke jalan raya",
+        "C": "tetap tenang, mengingat pesan orang tua, dan meminta bantuan petugas resmi menjaga keselamatan kita",
+        "D": "membeli gantungan kunci lebih penting daripada keselamatan"
+      },
+      "kunci": "C",
+      "pembahasan": "Ketenangan dan kepatuhan pada pesan keselamatan orang tua membuat Nisa cepat bertemu ibunya.",
+      "level": "sulit"
+    },
+    {
+      "id": "bind-6-1-pg-20",
+      "indikator": "Menyimpulkan pentingnya kartu kontak darurat",
+      "soal": "Mengapa menaruh kartu kecil berisi nomor telepon orang tua di dalam tas sangat berguna bagi siswa SD?",
+      "pilihan": {
+        "A": "Agar tas menjadi lebih berat",
+        "B": "Untuk dibagikan kepada semua orang asing",
+        "C": "Sebagai hiasan pensil saja",
+        "D": "Jika anak lupa karena panik saat darurat, petugas bisa segera menghubungi orang tua"
+      },
+      "kunci": "D",
+      "pembahasan": "Saat panik orang mudah lupa angka; kartu kontak darurat di dalam tas membantu petugas menghubungi keluarga.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bind-6-1-ur-01",
+      "indikator": "Menyebutkan unsur cerita",
+      "soal": "Sebutkan tiga unsur penting dalam sebuah cerita pendek!",
+      "skor": 9,
+      "kunci": "Tokoh, latar (tempat/waktu), masalah (alur), penyelesaian, atau amanat (pilih tiga).",
+      "pedoman": "Setiap unsur benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-6-1-ur-02",
+      "indikator": "Menjelaskan cara mencegah tersesat",
+      "soal": "Tuliskan dua cara agar kamu tidak mudah terpisah dari orang tua saat berada di pasar yang ramai!",
+      "skor": 10,
+      "kunci": "1. Berjalan dekat/menggandeng tangan orang tua. 2. Selalu izin jika ingin berhenti melihat suatu barang.",
+      "pedoman": "Setiap cara tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-6-1-ur-03",
+      "indikator": "Menyebutkan langkah saat tersesat",
+      "soal": "Tuliskan tiga langkah aman yang harus dilakukan jika terpisah dari orang tua di tempat umum!",
+      "skor": 12,
+      "kunci": "1. Berhenti dan tetap tenang. 2. Jangan ikut orang asing. 3. Minta bantuan petugas berseragam resmi (satpam/pusat informasi).",
+      "pedoman": "Setiap langkah tepat skor 4.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-6-1-ur-04",
+      "indikator": "Menyebutkan petugas resmi",
+      "soal": "Sebutkan dua contoh petugas resmi yang aman dimintai bantuan saat kamu tersesat!",
+      "skor": 8,
+      "kunci": "Satpam/petugas keamanan, polisi, petugas pusat informasi, atau kasir toko berseragam.",
+      "pedoman": "Setiap contoh benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-6-1-ur-05",
+      "indikator": "Menyebutkan data pribadi darurat",
+      "soal": "Informasi apa saja yang penting kamu hafalkan untuk berjaga-jaga jika terjadi keadaan darurat?",
+      "skor": 10,
+      "kunci": "Nama lengkap diri sendiri, nama orang tua, alamat lengkap rumah, dan nomor telepon orang tua.",
+      "pedoman": "Minimal 3 informasi tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-6-1-ur-06",
+      "indikator": "Menjelaskan arti pengumuman",
+      "soal": "Apa yang dimaksud dengan pengumuman, dan bagaimana ciri bahasanya?",
+      "skor": 10,
+      "kunci": "Pengumuman adalah pemberitahuan resmi untuk orang banyak. Bahasanya singkat, jelas, mudah dipahami, dan sopan.",
+      "pedoman": "Definisi skor 5, ciri bahasa skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bind-6-1-ur-07",
+      "indikator": "Memilih volume suara",
+      "soal": "Tentukan volume suara yang tepat (pelan/sedang/lantang) untuk: (a) membaca di perpustakaan, (b) berpidato di depan kelas!",
+      "skor": 8,
+      "kunci": "(a) Pelan / berbisik. (b) Lantang dan jelas.",
+      "pedoman": "Masing-masing benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-6-1-ur-08",
+      "indikator": "Menolak ajakan orang asing",
+      "soal": "Tuliskan satu kalimat sopan namun tegas untuk menolak ajakan orang asing yang menawarkan tumpangan!",
+      "skor": 10,
+      "kunci": "Contoh: 'Tidak, terima kasih! Saya menunggu ibu saya di sini bersama petugas.'",
+      "pedoman": "Kalimat penolakan tegas, jelas, dan aman skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bind-6-1-ur-09",
+      "indikator": "Menulis pengumuman singkat",
+      "soal": "Buatlah satu pengumuman singkat tentang ditemukannya tempat pensil warna biru di halaman SD!",
+      "skor": 13,
+      "kunci": "Contoh: 'Pengumuman. Telah ditemukan tempat pensil warna biru di halaman sekolah pada pagi hari. Bagi pemiliknya silakan mengambil di ruang guru. Terima kasih.'",
+      "pedoman": "Memuat benda, lokasi temu, tempat ambil, dan bahasa jelas skor 13.",
+      "jumlahGaris": 4
+    },
+    {
+      "id": "bind-6-1-ur-10",
+      "indikator": "Menyebutkan alasan tenang",
+      "soal": "Mengapa kita tidak boleh panik dan menangis keras sambil berlari sembarangan saat tersesat?",
+      "skor": 10,
+      "kunci": "Karena panik membuat sulit berpikir jernih, dan berlari sembarangan bisa membuat semakin jauh dari orang tua serta berbahaya di jalan.",
+      "pedoman": "Penjelasan logis skor 10.",
+      "jumlahGaris": 3
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "id": "pai-bab6-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama dan Budi Pekerti (Islam)",
+  "agama": "islam",
+  "babNo": 6,
+  "babJudul": "Senangnya Belajar Hadis",
+  "subBabNo": 1,
+  "subBabKode": "Sub Bab 1",
+  "subBabJudul": "Hadis Salat Berjemaah dan Pesan Pokoknya",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku PAI dan Budi Pekerti SD Kelas III (Kemendikbudristek) Bab 6 Senangnya Belajar Hadis (hadis riwayat Bukhari dan Muslim tentang keutamaan salat berjemaah 27 derajat). Nomor halaman menunggu PDF buku resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Al-Qur'an dan Hadis: Peserta didik mampu memahami pesan pokok hadis tentang salat berjemaah dan menjaga persaudaraan."
+  ],
+  "atp": [
+    "Menjelaskan pengertian salat berjemaah, imam, dan makmum.",
+    "Menyebutkan pesan pokok hadis tentang keutamaan salat berjemaah (27 derajat).",
+    "Menyebutkan adab dan manfaat melaksanakan salat berjemaah di rumah, sekolah, atau musala/masjid.",
+    "Membiasakan sikap tertib, disiplin, dan rukun saat beribadah bersama."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Hadis",
+      "arti": "Segala perkataan, perbuatan, dan ketetapan Nabi Muhammad saw. yang menjadi pedoman umat Islam setelah Al-Qur'an.",
+      "contoh": "Kita mempelajari hadis tentang keutamaan salat berjemaah."
+    },
+    {
+      "istilah": "Salat Berjemaah",
+      "arti": "Salat yang dikerjakan bersama-sama oleh minimal dua orang, satu menjadi imam dan lainnya menjadi makmum.",
+      "contoh": "Setiap Zuhur, siswa di SD Porong melaksanakan salat berjemaah di musala sekolah."
+    },
+    {
+      "istilah": "Imam",
+      "arti": "Orang yang memimpin pelaksanaan salat berjemaah dan berdiri di barisan paling depan.",
+      "contoh": "Ayah menjadi imam salat Magrib berjemaah di rumah."
+    },
+    {
+      "istilah": "Makmum",
+      "arti": "Orang yang mengikuti gerakan imam dalam salat berjemaah.",
+      "contoh": "Makmum harus mengikuti gerakan imam dan tidak boleh mendahuluinya."
+    },
+    {
+      "istilah": "Saf",
+      "arti": "Barisan makmum yang lurus dan rapat di belakang imam saat salat berjemaah.",
+      "contoh": "Sebelum salat dimulai, imam mengingatkan agar saf diluruskan dan dirapatkan."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu ikut salat Magrib atau Subuh berjemaah di musala dekat rumahmu di Porong?",
+    "Mengapa gerakan makmum harus kompak mengikuti imam, tidak boleh saling mendahului?",
+    "Apa perasaanmu saat selesai salat berjemaah bersama keluarga atau teman sekolah?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengenal Salat Berjemaah"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Salat Berjemaah & Munfarid",
+      "berurut": false,
+      "item": [
+        "Salat berjemaah adalah salat bersama-sama minimal 2 orang: 1 imam (pemimpin di depan) dan 1 atau lebih makmum (pengikut di belakang).",
+        "Salat munfarid adalah salat yang dikerjakan sendirian."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pesan Pokok Hadis Salat Berjemaah"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Terjemahan Ringkas Hadis (HR. Bukhari dan Muslim)",
+      "isi": "\"Salat berjemaah lebih utama daripada salat sendirian sebanyak dua puluh tujuh derajat.\" (Diriwayatkan oleh Imam Bukhari dan Imam Muslim dari Abdullah bin Umar r.a.)."
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Keutamaan Salat Berjemaah",
+      "berurut": false,
+      "item": [
+        "Pahala salat berjemaah 27 derajat lebih utama dibandingkan salat sendirian (HR. Bukhari dan Muslim).",
+        "Mempererat persaudaraan, disiplin waktu, dan kebersamaan."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Perbedaan Imam dan Makmum serta Adab Berjemaah"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Peran Imam dan Makmum dalam Salat Berjemaah",
+      "header": [
+        "Aspek",
+        "Imam",
+        "Makmum"
+      ],
+      "baris": [
+        [
+          "Tugas",
+          "Memimpin jalannya salat berjemaah",
+          "Mengikuti seluruh gerakan imam"
+        ],
+        [
+          "Posisi berdiri",
+          "Di depan barisan",
+          "Di belakang imam membentuk saf lurus"
+        ],
+        [
+          "Aturan utama",
+          "Bacaan fasih, tenang, dan mengingatkan lurusnya saf",
+          "Tidak boleh mendahului gerakan imam"
+        ],
+        [
+          "Jika lupa/salah",
+          "Menerima pengingat dari makmum",
+          "Makmum laki-laki mengucap Subhānallāh; perempuan menepuk punggung tangan"
+        ]
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Adab Baik Saat Salat Berjemaah di Musala/Masjid",
+      "berurut": false,
+      "item": [
+        "Berwudu dengan tertib dan memakai pakaian yang bersih serta menutup aurat.",
+        "Masuk masjid/musala dengan kaki kanan dan membaca doa, tidak berlarian atau bercanda.",
+        "Meluruskan dan merapatkan barisan (saf) sebelum takbiratul ihram.",
+        "Menjaga kekhusyukan, tidak berbicara selama salat berlangsung.",
+        "Berdoa dan bersalaman dengan ramah setelah salam."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-salat-berjemaah"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Yuk Cek Pemahaman!",
+      "pertanyaan": "Jika di rumah hanya ada kamu dan ibumu yang akan salat Asar bersama, apakah sudah bisa disebut salat berjemaah?",
+      "petunjuk": "Ingat syarat jumlah minimal orang dalam salat berjemaah.",
+      "jawaban": "Sudah bisa! Karena salat berjemaah minimal dilakukan oleh 2 orang (1 imam dan 1 makmum)."
+    }
+  ],
+  "tahukahKamu": "Salat berjemaah juga melatih kedisiplinan, kepemimpinan, kesabaran, dan kebersamaan — semua jemaah berdiri sejajar dalam saf tanpa membedakan kaya atau miskin.",
+  "rangkuman": [
+    "Hadis adalah perkataan, perbuatan, dan ketetapan Nabi Muhammad saw.",
+    "Salat berjemaah dilakukan bersama minimal dua orang (imam dan makmum); salat sendiri disebut munfarid.",
+    "Menurut hadis riwayat Bukhari dan Muslim, salat berjemaah lebih utama 27 derajat daripada salat sendirian.",
+    "Makmum wajib meluruskan saf, tenang, dan tidak mendahului gerakan imam.",
+    "Salat berjemaah menumbuhkan disiplin, kerukunan, dan persaudaraan antarwarga."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD/MI Kelas III",
+      "penulis": "Moh. Ghozali & Erwin Wasti",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 6 Senangnya Belajar Hadis (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-salat-berjemaah",
+      "file": "",
+      "caption": "Ilustrasi suasana saf salat berjemaah yang lurus dan rapi di masjid.",
+      "alt": "Foto atau ilustrasi barisan saf salat berjemaah yang rapi di dalam masjid",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)",
+      "catatan": "Dicatat di CATATAN_VERIFIKASI.md sesuai aturan gambar Bagian 6."
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-6-1-pg-01",
+      "indikator": "Menyebutkan pengertian hadis",
+      "soal": "Segala perkataan, perbuatan, dan ketetapan Nabi Muhammad saw. disebut ....",
+      "pilihan": {
+        "A": "puisi",
+        "B": "hadis",
+        "C": "hikayat",
+        "D": "pantun"
+      },
+      "kunci": "B",
+      "pembahasan": "Hadis adalah perkataan, perbuatan, dan ketetapan Nabi Muhammad saw. yang menjadi pedoman umat Islam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-02",
+      "indikator": "Menyebutkan keutamaan salat berjemaah",
+      "soal": "Menurut hadis riwayat Bukhari dan Muslim, salat berjemaah lebih utama daripada salat sendirian sebanyak ....",
+      "pilihan": {
+        "A": "10 derajat",
+        "B": "17 derajat",
+        "C": "27 derajat",
+        "D": "50 derajat"
+      },
+      "kunci": "C",
+      "pembahasan": "Dalam hadis riwayat Bukhari dan Muslim dari Ibnu Umar r.a., keutamaan salat berjemaah adalah 27 derajat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-03",
+      "indikator": "Mengenali pemimpin salat berjemaah",
+      "soal": "Orang yang memimpin pelaksanaan salat berjemaah disebut ....",
+      "pilihan": {
+        "A": "imam",
+        "B": "makmum",
+        "C": "muazin",
+        "D": "khatib"
+      },
+      "kunci": "A",
+      "pembahasan": "Imam adalah pemimpin salat berjemaah yang berdiri di barisan paling depan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-04",
+      "indikator": "Mengenali pengikut salat berjemaah",
+      "soal": "Orang yang berdiri di belakang imam dan mengikuti gerakannya disebut ....",
+      "pilihan": {
+        "A": "imam",
+        "B": "bilal",
+        "C": "ustaz",
+        "D": "makmum"
+      },
+      "kunci": "D",
+      "pembahasan": "Makmum adalah jemaah yang mengikuti imam dalam salat berjemaah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-05",
+      "indikator": "Mengenali istilah salat sendiri",
+      "soal": "Salat yang dikerjakan seorang diri disebut salat ....",
+      "pilihan": {
+        "A": "munfarid",
+        "B": "berjemaah",
+        "C": "tarawih",
+        "D": "jumat"
+      },
+      "kunci": "A",
+      "pembahasan": "Salat munfarid artinya salat yang dikerjakan sendirian tanpa imam atau makmum.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-06",
+      "indikator": "Menyebutkan jumlah minimal jemaah",
+      "soal": "Jumlah paling sedikit orang yang melaksanakan salat berjemaah adalah ....",
+      "pilihan": {
+        "A": "1 orang",
+        "B": "2 orang",
+        "C": "5 orang",
+        "D": "10 orang"
+      },
+      "kunci": "B",
+      "pembahasan": "Salat berjemaah sah dilakukan minimal 2 orang, yaitu 1 imam dan 1 makmum.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-07",
+      "indikator": "Mengenali istilah barisan salat",
+      "soal": "Barisan makmum yang lurus dan rapat dalam salat berjemaah disebut ....",
+      "pilihan": {
+        "A": "mimbar",
+        "B": "kiblat",
+        "C": "saf",
+        "D": "mihrab"
+      },
+      "kunci": "C",
+      "pembahasan": "Saf adalah barisan lurus dan rapat makmum di belakang imam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-08",
+      "indikator": "Mengenali adab masuk masjid",
+      "soal": "Saat hendak masuk ke dalam masjid atau musala, kita dianjurkan melangkah dengan kaki ....",
+      "pilihan": {
+        "A": "kiri sambil berlari",
+        "B": "kedua kaki melompat",
+        "C": "mundur perlahan",
+        "D": "kanan sambil berdoa"
+      },
+      "kunci": "D",
+      "pembahasan": "Sunnah masuk masjid adalah mendahulukan kaki kanan sambil membaca doa masuk masjid dengan tenang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-09",
+      "indikator": "Memahami aturan gerakan makmum",
+      "soal": "Kewajiban makmum terhadap gerakan imam saat salat berjemaah adalah ....",
+      "pilihan": {
+        "A": "mengikuti gerakan imam dan tidak mendahuluinya",
+        "B": "rukuk lebih dulu sebelum imam rukuk",
+        "C": "membuat gerakan sendiri agar cepat selesai",
+        "D": "berdiri di depan sajadah imam"
+      },
+      "kunci": "A",
+      "pembahasan": "Makmum wajib mengikuti gerakan imam setelah imam melakukannya, tidak boleh mendahului.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-10",
+      "indikator": "Menentukan cara mengingatkan imam (laki-laki)",
+      "soal": "Jika imam lupa bilangan rakaat saat salat, makmum laki-laki mengingatkannya dengan mengucapkan ....",
+      "pilihan": {
+        "A": "Insyāallāh",
+        "B": "Subhānallāh",
+        "C": "Alhamdulillāh",
+        "D": "Assalāmu'alaikum"
+      },
+      "kunci": "B",
+      "pembahasan": "Makmum laki-laki mengingatkan imam dengan bertasbih (mengucapkan Subhānallāh).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-11",
+      "indikator": "Menentukan cara mengingatkan imam (perempuan)",
+      "soal": "Cara makmum perempuan mengingatkan imam yang lupa gerakan salat adalah dengan ....",
+      "pilihan": {
+        "A": "berteriak memanggil nama imam",
+        "B": "menepuk bahu teman di sampingnya",
+        "C": "menepukkan telapak tangan ke punggung tangan satunya",
+        "D": "keluar dari barisan salat"
+      },
+      "kunci": "C",
+      "pembahasan": "Makmum perempuan mengingatkan imam dengan tasfiq, yaitu menepuk punggung telapak tangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-12",
+      "indikator": "Menyebutkan perawi hadis",
+      "soal": "Hadis keutamaan salat berjemaah 27 derajat diriwayatkan oleh ....",
+      "pilihan": {
+        "A": "Imam Al-Ghazali",
+        "B": "Imam Syafi'i saja",
+        "C": "Sunan Ampel",
+        "D": "Imam Bukhari dan Imam Muslim"
+      },
+      "kunci": "D",
+      "pembahasan": "Hadis tersebut merupakan hadis sahih riwayat Imam Bukhari dan Imam Muslim.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-13",
+      "indikator": "Mengetahui manfaat sosial salat berjemaah",
+      "soal": "Selain mendapat pahala 27 derajat, manfaat salat berjemaah di musala kampung Porong adalah ....",
+      "pilihan": {
+        "A": "mempererat silaturahmi dan kerukunan antar tetangga",
+        "B": "membuat warga tidak saling mengenal",
+        "C": "menjadi tempat bermain kejar-kejaran",
+        "D": "mengurangi waktu belajar di rumah"
+      },
+      "kunci": "A",
+      "pembahasan": "Bertemu di musala saat berjemaah mempererat tali silaturahmi dan rasa persaudaraan antarwarga.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-14",
+      "indikator": "Menentukan persiapan sebelum salat",
+      "soal": "Sebelum berangkat salat berjemaah di masjid, hal yang sebaiknya kita lakukan adalah ....",
+      "pilihan": {
+        "A": "memakai baju olahraga yang basah keringat",
+        "B": "berwudu dan mengenakan pakaian bersih yang rapi",
+        "C": "membawa mainan bersuara keras",
+        "D": "makan makanan sambil berdiri di saf"
+      },
+      "kunci": "B",
+      "pembahasan": "Menghadap Allah Swt. dianjurkan dalam keadaan suci (berwudu), bersih, dan berpakaian rapi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-15",
+      "indikator": "Menilai syarat baik menjadi imam",
+      "soal": "Di antara ciri orang yang paling tepat dipilih menjadi imam salat adalah ....",
+      "pilihan": {
+        "A": "suaranya paling kecil tidak terdengar",
+        "B": "pakaiannya paling mahal",
+        "C": "bacaan Al-Qur'annya paling fasih dan paham aturan salat",
+        "D": "jalannya paling cepat menuju masjid"
+      },
+      "kunci": "C",
+      "pembahasan": "Imam diutamakan yang paling baik dan fasih bacaan Al-Qur'annya serta memahami tata cara salat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-16",
+      "indikator": "Memahami nilai kedisiplinan dalam saf",
+      "soal": "Berdiri lurus dan rapat dalam saf mengajarkan kita sikap ....",
+      "pilihan": {
+        "A": "sombong dan pilih kasih",
+        "B": "terburu-buru",
+        "C": "malas bergerak",
+        "D": "tertib, disiplin, dan setara di hadapan Allah"
+      },
+      "kunci": "D",
+      "pembahasan": "Saf yang lurus dan rapat melatih kedisiplinan dan menunjukkan kesetaraan sesama hamba Allah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-17",
+      "indikator": "Menerapkan sikap saat teman bercanda di musala",
+      "soal": "Saat menunggu iqamah salat Zuhur di musala sekolah, temanmu mengajak berbicara keras dan bercanda. Sikap terbaikmu adalah ....",
+      "pilihan": {
+        "A": "mengingatkannya dengan lembut agar tenang dan menjaga adab musala",
+        "B": "ikut tertawa keras agar semua teman melihat",
+        "C": "memarahinya dengan kata-kata kasar di depan jemaah",
+        "D": "langsung pulang tanpa ikut salat"
+      },
+      "kunci": "A",
+      "pembahasan": "Mengingatkan dengan lembut dan sopan menjaga kekhusyukan musala sekaligus menjaga perasaan teman.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-18",
+      "indikator": "Menyelesaikan situasi makmum terlambat (masbuk)",
+      "soal": "Zaki tiba di masjid ketika imam sudah berada pada gerakan rukuk rakaat pertama. Apa yang sebaiknya dilakukan Zaki?",
+      "pilihan": {
+        "A": "menunggu imam selesai salam baru mulai salat sendiri",
+        "B": "berniat, takbiratul ihram, lalu langsung mengikuti rukuk imam dengan tenang",
+        "C": "berlari kencang sambil mendorong jemaah di depannya",
+        "D": "meminta imam mengulang dari awal lagi"
+      },
+      "kunci": "B",
+      "pembahasan": "Makmum yang datang terlambat berjalan tenang, niat, takbiratul ihram, lalu segera mengikuti posisi gerakan imam.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-19",
+      "indikator": "Menganalisis sikap dalam keluarga",
+      "soal": "Di rumah, adik Fajar yang berusia 6 tahun ingin ikut salat Magrib berjemaah bersama ayah dan ibu, tetapi kadang gerakannya belum sempurna. Sikap Fajar sebaiknya ....",
+      "pilihan": {
+        "A": "melarang adik ikut salat sama sekali",
+        "B": "menertawakannya keras-keras setelah salat",
+        "C": "mendukung dan membimbingnya perlahan dengan sabar setelah salat",
+        "D": "menjauh dari saf adik agar tidak terlihat"
+      },
+      "kunci": "C",
+      "pembahasan": "Anak kecil perlu diajak dan dibimbing dengan kasih sayang agar cinta beribadah sejak dini.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-20",
+      "indikator": "Menghubungkan salat berjemaah dengan karakter",
+      "soal": "Setelah terbiasa salat berjemaah tepat waktu setiap mendengar azan, perubahan baik yang paling tampak pada diri siswa adalah ....",
+      "pilihan": {
+        "A": "sering menunda-nunda tugas sekolah",
+        "B": "menjadi suka datang terlambat ke kelas",
+        "C": "tidak mau bekerja sama saat piket",
+        "D": "lebih disiplin mengatur waktu belajar, bermain, dan ibadah"
+      },
+      "kunci": "D",
+      "pembahasan": "Salat tepat waktu melatih anak menghargai waktu dan disiplin dalam seluruh kegiatan harian.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-6-1-ur-01",
+      "indikator": "Menjelaskan arti hadis",
+      "soal": "Apa yang dimaksud dengan hadis?",
+      "skor": 8,
+      "kunci": "Hadis adalah segala perkataan, perbuatan, dan ketetapan Nabi Muhammad saw.",
+      "pedoman": "Skor 8 jika menyebut perkataan, perbuatan, dan ketetapan Nabi Muhammad saw.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-6-1-ur-02",
+      "indikator": "Membedakan salat berjemaah dan munfarid",
+      "soal": "Jelaskan perbedaan antara salat berjemaah dan salat munfarid!",
+      "skor": 10,
+      "kunci": "Salat berjemaah adalah salat yang dikerjakan bersama-sama minimal dua orang (imam dan makmum), sedangkan salat munfarid dikerjakan sendirian.",
+      "pedoman": "Definisi berjemaah benar skor 5, munfarid benar skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-6-1-ur-03",
+      "indikator": "Menuliskan pesan pokok hadis",
+      "soal": "Tuliskan arti atau pesan pokok hadis tentang keutamaan salat berjemaah!",
+      "skor": 10,
+      "kunci": "Salat berjemaah lebih utama daripada salat sendirian sebanyak 27 derajat.",
+      "pedoman": "Skor 10 jika tepat menyebut lebih utama 27 derajat daripada salat sendiri.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-6-1-ur-04",
+      "indikator": "Menjelaskan peran imam dan makmum",
+      "soal": "Apa perbedaan tugas imam dan makmum dalam salat berjemaah?",
+      "skor": 10,
+      "kunci": "Imam bertugas memimpin jalannya salat di depan, sedangkan makmum bertugas mengikuti gerakan imam di belakangnya tanpa mendahului.",
+      "pedoman": "Tugas imam benar skor 5, tugas makmum benar skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-6-1-ur-05",
+      "indikator": "Menjelaskan arti saf",
+      "soal": "Apa yang dimaksud dengan saf, dan bagaimana seharusnya bentuk saf saat salat berjemaah?",
+      "skor": 10,
+      "kunci": "Saf adalah barisan makmum dalam salat berjemaah. Saf seharusnya lurus dan rapat.",
+      "pedoman": "Arti saf skor 5, bentuk lurus dan rapat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-6-1-ur-06",
+      "indikator": "Menyebutkan cara mengingatkan imam",
+      "soal": "Bagaimana cara mengingatkan imam yang lupa rakaat bagi: (a) makmum laki-laki, dan (b) makmum perempuan?",
+      "skor": 10,
+      "kunci": "(a) Makmum laki-laki mengucapkan 'Subhānallāh'. (b) Makmum perempuan menepukkan tangan ke punggung tangan satunya.",
+      "pedoman": "Masing-masing benar mendapat skor 5 (total 10).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-6-1-ur-07",
+      "indikator": "Menyebutkan adab di masjid/musala",
+      "soal": "Tuliskan tiga adab baik yang harus dijaga saat berada di dalam masjid atau musala!",
+      "skor": 12,
+      "kunci": "1. Masuk dengan kaki kanan dan berdoa. 2. Berpakaian bersih dan rapi. 3. Tenang, tidak berlarian atau bercanda saat orang lain beribadah.",
+      "pedoman": "Setiap adab tepat mendapat skor 4 (maksimal 12).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-6-1-ur-08",
+      "indikator": "Menyebutkan manfaat salat berjemaah",
+      "soal": "Sebutkan dua manfaat salat berjemaah bagi kehidupan bertetangga atau berteman!",
+      "skor": 10,
+      "kunci": "1. Mempererat persaudaraan dan silaturahmi. 2. Melatih kedisiplinan, kebersamaan, dan saling menolong.",
+      "pedoman": "Setiap manfaat tepat mendapat skor 5 (total 10).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-6-1-ur-09",
+      "indikator": "Menerapkan sikap terhadap gerakan imam",
+      "soal": "Mengapa makmum tidak diperbolehkan mendahului gerakan imam?",
+      "skor": 10,
+      "kunci": "Karena imam dijadikan pemimpin untuk diikuti agar salat berjemaah tertib, kompak, dan sah sesuai tuntunan Nabi Muhammad saw.",
+      "pedoman": "Skor 10 jika menjelaskan fungsi imam sebagai pemimpin yang diikuti dan ketertiban salat.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-6-1-ur-10",
+      "indikator": "Refleksi pembiasaan ibadah",
+      "soal": "Ceritakan secara singkat pengalamanmu salat berjemaah bersama keluarga di rumah atau teman di sekolah!",
+      "skor": 10,
+      "kunci": "Jawaban bervariasi sesuai pengalaman jujur siswa (menyebut waktu salat, siapa imamnya, dan perasaan senang/tenang setelahnya).",
+      "pedoman": "Cerita runtut, sopan, dan relevan dengan salat berjemaah mendapat skor 10.",
+      "jumlahGaris": 4
+    }
+  ]
+}

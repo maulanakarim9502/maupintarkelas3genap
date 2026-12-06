@@ -1,0 +1,566 @@
+{
+  "id": "bing-u7-1",
+  "mapelId": "bahasa-inggris",
+  "mapel": "Bahasa Inggris",
+  "babNo": 7,
+  "babJudul": "Unit 7: My Class Is Behind The Office",
+  "subBabNo": 1,
+  "subBabKode": "Unit 7",
+  "subBabJudul": "Prepositions of Place",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada My Next Words Grade 3 — Student's Book for Elementary School (EYLC Team, Kemendikbudristek, 2022) dan SK BSKAP No. 032/H/KR/2024. Nomor halaman menunggu PDF buku siswa.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Bahasa Inggris: Peserta didik mampu mengidentifikasi dan menyebutkan letak benda atau ruangan di sekolah menggunakan preposisi tempat (prepositions of place) secara sederhana."
+  ],
+  "atp": [
+    "Memahami arti kata depan tempat: in, on, under, behind, in front of, beside/next to, dan between.",
+    "Menggunakan preposisi tempat dengan tepat untuk menjelaskan letak ruangan di sekolah dan benda di kelas.",
+    "Menjawab pertanyaan 'Where is the ...?' menggunakan kalimat sederhana yang benar."
+  ],
+  "kosakata": [
+    {
+      "istilah": "In",
+      "arti": "Di dalam.",
+      "contoh": "The pencils are in the pencil case."
+    },
+    {
+      "istilah": "On",
+      "arti": "Di atas (menempel pada permukaan).",
+      "contoh": "The book is on the table."
+    },
+    {
+      "istilah": "Under",
+      "arti": "Di bawah.",
+      "contoh": "The ball is under the chair."
+    },
+    {
+      "istilah": "Behind",
+      "arti": "Di belakang.",
+      "contoh": "My class is behind the office."
+    },
+    {
+      "istilah": "In front of",
+      "arti": "Di depan.",
+      "contoh": "The schoolyard is in front of the classrooms."
+    },
+    {
+      "istilah": "Between",
+      "arti": "Di antara (di tengah dua benda/ruangan).",
+      "contoh": "The library is between the canteen and the office."
+    },
+    {
+      "istilah": "Beside / Next to",
+      "arti": "Di samping / di sebelah.",
+      "contoh": "The canteen is beside the prayer room."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Ruangan apa yang berada di sebelah (beside) atau di depan (in front of) kelasmu?",
+    "Jika sebuah buku terletak di tengah antara tas dan botol minum, kata bahasa Inggris apa yang dipakai?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Seven Common Prepositions of Place"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Kata Depan Tempat (Prepositions of Place)",
+      "header": [
+        "Preposition",
+        "Arti",
+        "Contoh Kalimat",
+        "Arti Kalimat"
+      ],
+      "baris": [
+        [
+          "in",
+          "di dalam",
+          "The books are in the bag.",
+          "Buku-buku di dalam tas."
+        ],
+        [
+          "on",
+          "di atas (menempel)",
+          "The clock is on the wall.",
+          "Jam di dinding."
+        ],
+        [
+          "under",
+          "di bawah",
+          "The cat is under the desk.",
+          "Kucing di bawah meja."
+        ],
+        [
+          "in front of",
+          "di depan",
+          "The teacher stands in front of the class.",
+          "Guru berdiri di depan kelas."
+        ],
+        [
+          "behind",
+          "di belakang",
+          "The garden is behind the library.",
+          "Taman di belakang perpustakaan."
+        ],
+        [
+          "beside / next to",
+          "di samping / sebelah",
+          "Class 3A is beside Class 3B.",
+          "Kelas 3A di samping Kelas 3B."
+        ],
+        [
+          "between",
+          "di antara (dua tempat)",
+          "The office is between Class 3 and the library.",
+          "Kantor di antara Kelas 3 dan perpustakaan."
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Asking About Location: 'Where is ...?'"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pola Tanya dan Jawab Letak Ruangan",
+      "berurut": false,
+      "item": [
+        "Pertanyaan: Where is the canteen? (Di mana kantin?)",
+        "Jawaban: It is behind the library. (Di belakang perpustakaan.)",
+        "Ingat: Gunakan 'and' jika memakai 'between'! Contoh: between the office AND the canteen.",
+        "Untuk satu benda/ruangan pakai 'is' (Where is the bag? → It is on the chair.). Untuk lebih dari satu pakai 'are' (Where are the bags? → They are under the desks.)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Membaca Denah Sederhana Sekolah"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Contoh Membaca Denah Sekolah Sederhana",
+      "berurut": false,
+      "item": [
+        "Susunan kiri ke kanan: [Canteen] — [Library] — [Office].",
+        "The library is BETWEEN the canteen AND the office.",
+        "The canteen is BESIDE (next to) the library.",
+        "Di depan deretan itu ada [Schoolyard] → The schoolyard is IN FRONT OF the library."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-prepositions-place"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Quick Map Check!",
+      "pertanyaan": "Urutan kelas dari kiri ke kanan adalah: [Class 1] — [Class 2] — [Class 3]. Lengkapilah: 'Class 2 is ... Class 1 and Class 3.'",
+      "petunjuk": "Class 2 berada di tengah dua ruangan.",
+      "jawaban": "between (Class 2 is between Class 1 and Class 3.)"
+    }
+  ],
+  "tahukahKamu": "Kata 'between' digunakan saat posisi berada di antara DUA benda atau tempat, dan selalu berpasangan dengan kata hubung 'and' (contoh: between A and B)!",
+  "rangkuman": [
+    "Preposisi tempat menjelaskan posisi benda atau ruangan: in (di dalam), on (di atas), under (di bawah), in front of (di depan), behind (di belakang), beside/next to (di samping), between (di antara dua benda).",
+    "Gunakan 'Where is the ...?' untuk menanyakan letak satu ruangan atau benda.",
+    "Pasangan kata 'between' adalah 'and' (between ... and ...).",
+    "Gunakan 'It is ...' untuk satu benda/ruangan dan 'They are ...' untuk lebih dari satu."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 3 — Student's Book for Elementary School",
+      "penulis": "EYLC Team",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 7: My Class Is Behind The Office (nomor halaman menunggu verifikasi PDF)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-prepositions-place",
+      "file": "",
+      "caption": "Diagram blok visual preposisi tempat: in, on, under, in front of, behind, beside, dan between.",
+      "alt": "Ilustrasi preposisi tempat bahasa Inggris kelas 3",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bing-7-1-pg-01",
+      "indikator": "Mengartikan behind",
+      "soal": "The word 'behind' in Indonesian means ....",
+      "pilihan": {
+        "A": "di belakang",
+        "B": "di depan",
+        "C": "di atas",
+        "D": "di dalam"
+      },
+      "kunci": "A",
+      "pembahasan": "Behind artinya di belakang (contoh: behind the office = di belakang kantor).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-02",
+      "indikator": "Mengartikan in front of",
+      "soal": "Arti dari 'in front of' adalah ....",
+      "pilihan": {
+        "A": "di bawah",
+        "B": "di depan",
+        "C": "di dalam",
+        "D": "di samping"
+      },
+      "kunci": "B",
+      "pembahasan": "In front of artinya di depan, lawan kata dari behind (di belakang).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-03",
+      "indikator": "Mengartikan between",
+      "soal": "Bahasa Inggris dari 'di antara' (dua tempat) adalah ....",
+      "pilihan": {
+        "A": "under",
+        "B": "on",
+        "C": "between",
+        "D": "in"
+      },
+      "kunci": "C",
+      "pembahasan": "Between dipakai untuk menyatakan posisi di antara dua benda atau tempat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-04",
+      "indikator": "Mengartikan under",
+      "soal": "My shoes are ... the chair. (di bawah kursi)",
+      "pilihan": {
+        "A": "on",
+        "B": "in",
+        "C": "between",
+        "D": "under"
+      },
+      "kunci": "D",
+      "pembahasan": "Under berarti di bawah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-05",
+      "indikator": "Menggunakan preposisi on",
+      "soal": "The English book is ... the table. (di atas meja)",
+      "pilihan": {
+        "A": "on",
+        "B": "under",
+        "C": "behind",
+        "D": "between"
+      },
+      "kunci": "A",
+      "pembahasan": "On digunakan untuk benda yang berada di atas permukaan benda lain.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-06",
+      "indikator": "Menggunakan preposisi in",
+      "soal": "I put my pencils and eraser ... the pencil case. (di dalam kotak pensil)",
+      "pilihan": {
+        "A": "behind",
+        "B": "in",
+        "C": "under",
+        "D": "beside"
+      },
+      "kunci": "B",
+      "pembahasan": "In berarti di dalam ruangan atau wadah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-07",
+      "indikator": "Mengenali kata beside",
+      "soal": "The canteen is 'beside' the library. Another phrase with the same meaning as 'beside' is ....",
+      "pilihan": {
+        "A": "under",
+        "B": "in front of",
+        "C": "next to",
+        "D": "inside"
+      },
+      "kunci": "C",
+      "pembahasan": "Beside dan next to sama-sama berarti di samping / di sebelah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-08",
+      "indikator": "Mengenali kata tanya letak",
+      "soal": "Kata tanya yang tepat untuk menanyakan 'Di mana ruang guru?' adalah ....",
+      "pilihan": {
+        "A": "What",
+        "B": "Who",
+        "C": "How many",
+        "D": "Where"
+      },
+      "kunci": "D",
+      "pembahasan": "Where berarti 'di mana' untuk menanyakan lokasi atau tempat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-09",
+      "indikator": "Membaca denah between",
+      "soal": "Denah berjejer: [Canteen] — [Library] — [Office]. The library is ... the canteen and the office.",
+      "pilihan": {
+        "A": "between",
+        "B": "under",
+        "C": "in",
+        "D": "on"
+      },
+      "kunci": "A",
+      "pembahasan": "Library berada tepat di tengah dua ruangan, maka gunakan between.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-10",
+      "indikator": "Memahami pasangan between",
+      "soal": "Class 3 is between Class 2 ... Class 4.",
+      "pilihan": {
+        "A": "but",
+        "B": "and",
+        "C": "or",
+        "D": "on"
+      },
+      "kunci": "B",
+      "pembahasan": "Preposisi between selalu berpasangan dengan kata hubung 'and'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-11",
+      "indikator": "Memahami kebalikan behind/in front of",
+      "soal": "If Class 3 is BEHIND the office, then the office is ... Class 3.",
+      "pilihan": {
+        "A": "under",
+        "B": "inside",
+        "C": "in front of",
+        "D": "between"
+      },
+      "kunci": "C",
+      "pembahasan": "Jika A di belakang B, maka B berada di depan (in front of) A.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-12",
+      "indikator": "Menerjemahkan kalimat judul unit",
+      "soal": "'My class is behind the office.' Arti kalimat ini adalah ....",
+      "pilihan": {
+        "A": "Kelasku di depan kantin.",
+        "B": "Kelasku di dalam perpustakaan.",
+        "C": "Kantorku di sebelah taman.",
+        "D": "Kelasku di belakang kantor/ruang guru."
+      },
+      "kunci": "D",
+      "pembahasan": "My class (kelasku), behind (di belakang), the office (kantor/ruang guru).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-13",
+      "indikator": "Memilih to be tunggal",
+      "soal": "Where ... the schoolyard? — It ... in front of my classroom.",
+      "pilihan": {
+        "A": "is / is",
+        "B": "are / are",
+        "C": "am / is",
+        "D": "are / is"
+      },
+      "kunci": "A",
+      "pembahasan": "The schoolyard adalah satu tempat (tunggal), sehingga memakai 'is'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-14",
+      "indikator": "Memilih to be jamak",
+      "soal": "Where ... the books? — They ... in the bag.",
+      "pilihan": {
+        "A": "is / is",
+        "B": "are / are",
+        "C": "is / are",
+        "D": "am / are"
+      },
+      "kunci": "B",
+      "pembahasan": "The books berjumlah lebih dari satu (jamak), sehingga menggunakan 'are'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-15",
+      "indikator": "Menentukan posisi papan tulis",
+      "soal": "The teacher writes on the whiteboard ... the classroom.",
+      "pilihan": {
+        "A": "under",
+        "B": "behind",
+        "C": "in front of",
+        "D": "between"
+      },
+      "kunci": "C",
+      "pembahasan": "Papan tulis dan guru saat mengajar berada di depan (in front of) kelas.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-16",
+      "indikator": "Menyusun kata acak",
+      "soal": "Susunan kata yang tepat adalah: behind / is / the garden / the library / .",
+      "pilihan": {
+        "A": "Behind is the library the garden.",
+        "B": "The garden behind is the library.",
+        "C": "Is the garden the library behind.",
+        "D": "The garden is behind the library."
+      },
+      "kunci": "D",
+      "pembahasan": "Pola kalimat: Subjek (The garden) + is + preposisi (behind) + objek (the library).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-17",
+      "indikator": "Menganalisis denah 2 baris",
+      "soal": "Di depan: [Schoolyard]. Di belakang Schoolyard ada [Office]. Di belakang Office ada [Canteen]. Which sentence is TRUE?",
+      "pilihan": {
+        "A": "The office is between the schoolyard and the canteen.",
+        "B": "The canteen is in front of the schoolyard.",
+        "C": "The schoolyard is behind the canteen.",
+        "D": "The office is under the schoolyard."
+      },
+      "kunci": "A",
+      "pembahasan": "Urutannya Schoolyard — Office — Canteen, jadi Office di antara (between) keduanya.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-7-1-pg-18",
+      "indikator": "Menganalisis posisi relatif",
+      "soal": "Made sits beside Joshua. Joshua sits between Made and Cici. Who sits next to Cici?",
+      "pilihan": {
+        "A": "Only Made",
+        "B": "Joshua",
+        "C": "Nobody",
+        "D": "The whiteboard"
+      },
+      "kunci": "B",
+      "pembahasan": "Urutan duduk: Made — Joshua — Cici. Maka yang duduk tepat di sebelah Cici adalah Joshua.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-7-1-pg-19",
+      "indikator": "Menemukan kesalahan preposisi",
+      "soal": "Kalimat: 'The ball is between the table.' Mengapa kalimat ini kurang tepat?",
+      "pilihan": {
+        "A": "Karena 'ball' bukan benda",
+        "B": "Karena harusnya memakai 'are'",
+        "C": "Karena 'between' membutuhkan DUA benda/tempat (contoh: between the table and the chair)",
+        "D": "Karena harusnya tanpa titik"
+      },
+      "kunci": "C",
+      "pembahasan": "Between tidak bisa diikuti satu benda tunggal; harus ada dua benda dihubungkan 'and'.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-7-1-pg-20",
+      "indikator": "Melengkapi dialog denah",
+      "soal": "Visitor: 'Excuse me, where is the restroom?' Student: 'Go straight. It is ... the prayer room, just next to it.'",
+      "pilihan": {
+        "A": "under",
+        "B": "in",
+        "C": "on",
+        "D": "beside"
+      },
+      "kunci": "D",
+      "pembahasan": "Petunjuk 'just next to it' (tepat di sebelahnya) bersinonim dengan beside.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-7-1-ur-01",
+      "indikator": "Mengartikan preposisi tempat",
+      "soal": "Write the Indonesian meaning of: (a) in, (b) on, (c) under, (d) behind!",
+      "skor": 12,
+      "kunci": "(a) di dalam, (b) di atas, (c) di bawah, (d) di belakang.",
+      "pedoman": "Setiap arti benar skor 3.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bing-7-1-ur-02",
+      "indikator": "Menulis preposisi dari bahasa Indonesia",
+      "soal": "Translate into English: (a) di depan = ..., (b) di samping = ...",
+      "skor": 10,
+      "kunci": "(a) in front of, (b) beside / next to.",
+      "pedoman": "Setiap jawaban benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-7-1-ur-03",
+      "indikator": "Melengkapi kalimat dengan between",
+      "soal": "Row of rooms: [Office] — [Library] — [UKS]. Complete: 'The library is ... the office ... the UKS.'",
+      "skor": 9,
+      "kunci": "between ... and (The library is between the office and the UKS.)",
+      "pedoman": "Menjawab between skor 5, and skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-7-1-ur-04",
+      "indikator": "Menentukan hubungan kebalikan",
+      "soal": "The schoolyard is IN FRONT OF the library. So, the library is ... the schoolyard.",
+      "skor": 8,
+      "kunci": "behind",
+      "pedoman": "Jawaban 'behind' tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-7-1-ur-05",
+      "indikator": "Menyusun kalimat acak",
+      "soal": "Arrange into a good sentence: canteen / is / the / behind / classroom / my / .",
+      "skor": 12,
+      "kunci": "The canteen is behind my classroom. (atau: My classroom is behind the canteen.)",
+      "pedoman": "Struktur kalimat benar dengan huruf kapital dan titik skor 12.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-7-1-ur-06",
+      "indikator": "Menerjemahkan kalimat utuh",
+      "soal": "Translate into Indonesian: 'The cat is sleeping under the chair.'",
+      "skor": 10,
+      "kunci": "Kucing itu sedang tidur di bawah kursi.",
+      "pedoman": "Terjemahan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-7-1-ur-07",
+      "indikator": "Membuat kalimat tanya Where",
+      "soal": "Make a question in English to ask: 'Di mana perpustakaan?'",
+      "skor": 8,
+      "kunci": "Where is the library?",
+      "pedoman": "Kalimat tanya benar skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-7-1-ur-08",
+      "indikator": "Membedakan is dan are",
+      "soal": "Fill in with 'is' or 'are':\n(a) The ruler ... in the bag.\n(b) The shoes ... under the desk.",
+      "skor": 10,
+      "kunci": "(a) is, (b) are.",
+      "pedoman": "Setiap jawaban benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-7-1-ur-09",
+      "indikator": "Menjelaskan letak benda di kelas",
+      "soal": "Write 1 sentence using 'on' and 1 sentence using 'in' about things in your bag or on your desk!",
+      "skor": 11,
+      "kunci": "Contoh: 'The book is on the desk.' dan 'The pencil is in the bag.'",
+      "pedoman": "Kalimat pertama benar skor 6, kalimat kedua benar skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bing-7-1-ur-10",
+      "indikator": "Memperbaiki kesalahan kalimat",
+      "soal": "Fix this wrong sentence: 'The office is between the canteen.' (Hint: add one more room!)",
+      "skor": 10,
+      "kunci": "Contoh: 'The office is between the canteen and the library.'",
+      "pedoman": "Menambahkan 'and' serta ruangan kedua dengan benar skor 10.",
+      "jumlahGaris": 2
+    }
+  ]
+}

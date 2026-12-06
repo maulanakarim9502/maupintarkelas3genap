@@ -1,0 +1,733 @@
+{
+  "namaAplikasi": "Dunia Belajar Kotak",
+  "penyelenggara": "Mau Pintar Bimbingan Belajar",
+  "jenjang": "SD/MI",
+  "kelas": "Kelas 3",
+  "semester": "Semester Genap",
+  "fase": "Fase B",
+  "konteksLokal": "Kabupaten Sidoarjo, Kecamatan Porong, Jawa Timur",
+  "regulasiCp": {
+    "nomor": "Keputusan Kepala BSKAP Kemendikbudristek Nomor 032/H/KR/2024",
+    "tentang": "Capaian Pembelajaran pada PAUD, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan Menengah pada Kurikulum Merdeka (selaras Permendikbudristek No. 12 Tahun 2024)",
+    "tahun": 2024,
+    "tautan": "https://kurikulum.kemdikbud.go.id/"
+  },
+  "terakhirDiperbarui": "2026-12-06",
+  "agamaTersedia": [
+    { "id": "islam", "label": "Islam", "tersedia": true },
+    { "id": "kristen", "label": "Kristen", "tersedia": false },
+    { "id": "katolik", "label": "Katolik", "tersedia": false },
+    { "id": "hindu", "label": "Hindu", "tersedia": false },
+    { "id": "buddha", "label": "Buddha", "tersedia": false },
+    { "id": "khonghucu", "label": "Khonghucu", "tersedia": false }
+  ],
+  "mapel": [
+    {
+      "id": "ipas",
+      "nama": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+      "namaSingkat": "IPAS",
+      "icon": "compass",
+      "warnaAccent": "#2f6e33",
+      "deskripsi": "Mengenal denah, kenampakan alam dan buatan, masyarakat daerah, tradisi kampung halaman, serta bentang alam Indonesia dengan konteks Sidoarjo dan Porong.",
+      "bukuUtama": {
+        "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+        "penulis": "Amalia Fitri, dkk.",
+        "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id/",
+        "verifikasi": true
+      },
+      "bab": [
+        {
+          "id": "ipas-bab5",
+          "babNo": 5,
+          "judul": "Aku dan Lingkungan Sekitarku",
+          "ringkasan": "Belajar membaca dan menggambar denah rumah, denah lingkungan, serta membedakan kenampakan alam dan buatan di sekitar Porong dan Sidoarjo.",
+          "bukuAcuan": "IPAS Kelas III (Amalia Fitri, dkk., 2022)",
+          "halaman": "Belum terverifikasi (unggah PDF buku untuk nomor halaman tepat)",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "ipas-bab5-a",
+              "subBabNo": 1,
+              "kode": "Topik A",
+              "judul": "Denah Rumahku",
+              "cpTerkait": "Fase B — Mengidentifikasi letak geografis dan menggunakan denah/arah mata angin di lingkungan sekitar.",
+              "atp": "Peserta didik dapat menjelaskan fungsi denah, arah mata angin, serta membuat denah ruangan rumah secara sederhana.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "ipas/bab5/topik-a-denah-rumahku.json",
+              "tersedia": true
+            },
+            {
+              "id": "ipas-bab5-b",
+              "subBabNo": 2,
+              "kode": "Topik B",
+              "judul": "Denah Tempat Tinggalku",
+              "cpTerkait": "Fase B — Mengidentifikasi letak geografis dan rute sederhana di lingkungan tempat tinggal.",
+              "atp": "Peserta didik dapat membaca denah lingkungan sekitar rumah dan sekolah menggunakan petunjuk arah.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "ipas/bab5/topik-b-denah-tempat-tinggalku.json",
+              "tersedia": true
+            },
+            {
+              "id": "ipas-bab5-c",
+              "subBabNo": 3,
+              "kode": "Topik C",
+              "judul": "Kenampakan Alam dan Buatan di Daerahku",
+              "cpTerkait": "Fase B — Menelaah ragam kenampakan alam dan buatan serta manfaatnya bagi kehidupan masyarakat.",
+              "atp": "Peserta didik dapat membedakan kenampakan alam dan buatan di Kabupaten Sidoarjo dan Kecamatan Porong serta menyebutkan cara menjaganya.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "ipas/bab5/topik-c-kenampakan-alam-buatan.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "ipas-bab6",
+          "babNo": 6,
+          "judul": "Aku Bagian dari Masyarakat",
+          "ringkasan": "Mengenal kabupaten/kota tempat tinggal, struktur pemerintahan daerah, dan tugas pemimpin masyarakat.",
+          "bukuAcuan": "IPAS Kelas III (Amalia Fitri, dkk., 2022)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "ipas-bab6-a",
+              "subBabNo": 1,
+              "kode": "Topik A",
+              "judul": "Kota atau Kabupaten Tempat Aku Tinggal",
+              "cpTerkait": "Fase B — Mengenal tata kelola wilayah tempat tinggal (RT, RW, desa/kelurahan, kecamatan, kabupaten).",
+              "atp": "Peserta didik dapat menyebutkan ciri dan urutan wilayah tempat tinggalnya di Kecamatan Porong, Kabupaten Sidoarjo.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "ipas/bab6/topik-a-kota-kabupaten.json",
+              "tersedia": true
+            },
+            {
+              "id": "ipas-bab6-b",
+              "subBabNo": 2,
+              "kode": "Topik B",
+              "judul": "Pemerintahan di Daerahku",
+              "cpTerkait": "Fase B — Mengenal susunan pemerintahan daerah.",
+              "atp": "Peserta didik dapat mengidentifikasi pemimpin di tingkat RT, RW, desa/kelurahan, kecamatan, dan kabupaten.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "ipas/bab6/topik-b-pemerintahan-daerah.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "ipas-bab7",
+          "babNo": 7,
+          "judul": "Cerita dari Kampung Halaman",
+          "ringkasan": "Mempelajari tradisi keluarga, sejarah budaya lokal, dan nilai luhur tradisi Indonesia.",
+          "bukuAcuan": "IPAS Kelas III (Amalia Fitri, dkk., 2022)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "ipas-bab7-a",
+              "subBabNo": 1,
+              "kode": "Topik A",
+              "judul": "Tradisi Keluarga dan Masyarakat Sekitar",
+              "cpTerkait": "Fase B — Mendeskripsikan keragaman budaya dan kearifan lokal.",
+              "atp": "Peserta didik dapat menceritakan tradisi positif keluarga dan masyarakat di lingkungan sekitar.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "ipas/bab7/topik-a-tradisi-keluarga.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "ipas-bab8",
+          "babNo": 8,
+          "judul": "Bentang Alam Indonesia",
+          "ringkasan": "Ragam bentang alam di Indonesia dan cara masyarakat beradaptasi dengannya.",
+          "bukuAcuan": "IPAS Kelas III (Amalia Fitri, dkk., 2022)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "ipas-bab8-a",
+              "subBabNo": 1,
+              "kode": "Topik A",
+              "judul": "Ragam Bentang Alam di Indonesia",
+              "cpTerkait": "Fase B — Menghubungkan bentang alam dengan mata pencaharian masyarakat.",
+              "atp": "Peserta didik dapat menjelaskan hubungan bentang alam dataran rendah, pantai, dan dataran tinggi dengan kegiatan ekonomi.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "ipas/bab8/topik-a-ragam-bentang-alam.json",
+              "tersedia": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematika",
+      "nama": "Matematika",
+      "namaSingkat": "Matematika",
+      "icon": "calculator",
+      "warnaAccent": "#1d4ed8",
+      "deskripsi": "Berlatih pecahan sederhana, pengukuran panjang, berat, waktu, bangun datar, dan penyajian data dengan soal cerita sehari-hari di Sidoarjo.",
+      "bukuUtama": {
+        "judul": "Belajar Bersama Temanmu Matematika untuk SD Kelas III Volume 2 / Buku Teks Utama Kemendikbudristek",
+        "penulis": "Tim Gakko Tosho / Susanto, dkk.",
+        "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id/",
+        "verifikasi": false
+      },
+      "bab": [
+        {
+          "id": "mat-bab4",
+          "babNo": 4,
+          "judul": "Pecahan Sederhana",
+          "ringkasan": "Mengenal pembilang dan penyebut, membaca dan menulis lambang pecahan, serta membandingkan pecahan berpenyebut atau berpembilang sama.",
+          "bukuAcuan": "Matematika SD Kelas III Semester Genap (Kemendikbudristek)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "mat-bab4-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Mengenal dan Membandingkan Pecahan Sederhana",
+              "cpTerkait": "Fase B — Elemen Bilangan: Membandingkan dan mengurutkan antar-pecahan dengan pembilang satu dan antar-pecahan dengan penyebut sama.",
+              "atp": "Peserta didik dapat menyatakan bagian dari keseluruhan sebagai pecahan, membaca lambang pecahan, dan membandingkan dua pecahan sederhana.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "matematika/bab4/subbab-1-pecahan-sederhana.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "mat-bab5",
+          "babNo": 5,
+          "judul": "Pengukuran Panjang, Berat, dan Waktu",
+          "ringkasan": "Mengukur dengan satuan baku (cm, m, g, kg, jam, menit) serta menyelesaikan soal cerita pengukuran.",
+          "bukuAcuan": "Matematika SD Kelas III Semester Genap (Kemendikbudristek)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "mat-bab5-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Satuan Baku Panjang dan Berat",
+              "cpTerkait": "Fase B — Elemen Pengukuran: Mengukur panjang dan berat benda menggunakan satuan baku.",
+              "atp": "Peserta didik dapat menentukan hubungan antar-satuan baku panjang (m, cm) dan berat (kg, g).",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "matematika/bab5/subbab-1-satuan-baku.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "mat-bab6",
+          "babNo": 6,
+          "judul": "Penyajian Data dalam Tabel dan Piktogram",
+          "ringkasan": "Mengumpulkan, membaca, dan menyajikan data sederhana dalam bentuk tabel dan diagram gambar.",
+          "bukuAcuan": "Matematika SD Kelas III Semester Genap (Kemendikbudristek)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "mat-bab6-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Membaca dan Membuat Tabel Data",
+              "cpTerkait": "Fase B — Elemen Analisis Data: Mengurutkan, membandingkan, dan menyajikan data dalam tabel dan piktogram.",
+              "atp": "Peserta didik dapat mengolah data hasil pengamatan sederhana ke dalam tabel turus dan frekuensi.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "matematika/bab6/subbab-1-tabel-data.json",
+              "tersedia": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bahasa-indonesia",
+      "nama": "Bahasa Indonesia",
+      "namaSingkat": "B. Indonesia",
+      "icon": "book",
+      "warnaAccent": "#b91c1c",
+      "deskripsi": "Menguatkan kemampuan membaca, menulis, berdiskusi, memahami poster promosi, kata depan, serta surat pengalaman.",
+      "bukuUtama": {
+        "judul": "Bahasa Indonesia: Kawan Seiring untuk SD/MI Kelas III",
+        "penulis": "Anna Farida K. & Helva Nurhidayah",
+        "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id/",
+        "verifikasi": true
+      },
+      "bab": [
+        {
+          "id": "bind-bab5",
+          "babNo": 5,
+          "judul": "Bola-Bola Cokelat",
+          "ringkasan": "Memahami teks prosedur pembuatan makanan, merancang poster promosi, dan mempraktikkan kalimat perintah sopan.",
+          "bukuAcuan": "Bahasa Indonesia: Kawan Seiring Kelas III (2022)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bind-bab5-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Teks Prosedur dan Poster Promosi",
+              "cpTerkait": "Fase B — Membaca dan Memirsa serta Menulis teks prosedur dan informasi visual sederhana.",
+              "atp": "Peserta didik dapat menemukan langkah-langkah pada teks prosedur, mengenali kalimat perintah, dan menilai isi poster promosi.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "bahasa-indonesia/bab5/subbab-1-bola-bola-cokelat.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "bind-bab6",
+          "babNo": 6,
+          "judul": "Tersesat",
+          "ringkasan": "Mengidentifikasi masalah tokoh dalam cerita, berdiskusi dengan volume suara tepat, dan memahami petunjuk tempat umum.",
+          "bukuAcuan": "Bahasa Indonesia: Kawan Seiring Kelas III (2022)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bind-bab6-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Mengenali Masalah Tokoh dan Pengumuman",
+              "cpTerkait": "Fase B — Menyimak dan Berbicara dalam diskusi serta memahami pesan cerita.",
+              "atp": "Peserta didik dapat menjelaskan permasalahan tokoh dan cara menghadapinya dengan tenang.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "bahasa-indonesia/bab6/subbab-1-tersesat.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "bind-bab7",
+          "babNo": 7,
+          "judul": "Aku dan Si Merah",
+          "ringkasan": "Membaca teks informasi tentang hewan peliharaan dan memakai kata depan di, ke, dan dari dengan benar.",
+          "bukuAcuan": "Bahasa Indonesia: Kawan Seiring Kelas III (2022)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bind-bab7-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Informasi Teks Nonfiksi dan Kata Depan",
+              "cpTerkait": "Fase B — Menggunakan kaidah kebahasaan sederhana dalam tulisan.",
+              "atp": "Peserta didik dapat membedakan penulisan kata depan di, ke, dari dengan awalan.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "bahasa-indonesia/bab7/subbab-1-aku-dan-si-merah.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "bind-bab8",
+          "babNo": 8,
+          "judul": "Sahabat dari Seberang",
+          "ringkasan": "Membaca tabel informasi, berkomunikasi santun, dan menulis surat atau pesan pengalaman pribadi.",
+          "bukuAcuan": "Bahasa Indonesia: Kawan Seiring Kelas III (2022)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bind-bab8-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Menulis Surat untuk Sahabat",
+              "cpTerkait": "Fase B — Menulis teks narasi dan surat pribadi sederhana.",
+              "atp": "Peserta didik dapat menulis bagian-bagian surat pribadi dengan bahasa santun.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "bahasa-indonesia/bab8/subbab-1-sahabat-seberang.json",
+              "tersedia": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pendidikan-pancasila",
+      "nama": "Pendidikan Pancasila",
+      "namaSingkat": "Pancasila",
+      "icon": "shield",
+      "warnaAccent": "#b45309",
+      "deskripsi": "Menghargai keragaman suku, budaya, dan bahasa sebagai wujud Bhinneka Tunggal Ika serta meneladani nilai Pancasila.",
+      "bukuUtama": {
+        "judul": "Pendidikan Pancasila untuk SD/MI Kelas III",
+        "penulis": "Ressi Kartika Dewi, dkk.",
+        "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+        "tahun": 2023,
+        "url": "https://buku.kemdikbud.go.id/",
+        "verifikasi": false
+      },
+      "bab": [
+        {
+          "id": "pp-bab3",
+          "babNo": 3,
+          "judul": "Berbeda Itu Indah",
+          "ringkasan": "Mengenal keragaman identitas, suku bangsa, budaya, dan bahasa daerah di Indonesia serta persatuan dalam Bhinneka Tunggal Ika.",
+          "bukuAcuan": "Pendidikan Pancasila SD/MI Kelas III (Kemendikbudristek)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pp-bab3-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Menghargai Keragaman di Sekitarku",
+              "cpTerkait": "Fase B — Elemen Bhinneka Tunggal Ika: Membedakan dan menghargai identitas diri, keluarga, dan teman sesuai budaya, suku bangsa, bahasa, dan agama.",
+              "atp": "Peserta didik dapat menjelaskan makna semboyan Bhinneka Tunggal Ika dan menunjukkan sikap saling menghargai di sekolah dan lingkungan rumah.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "pendidikan-pancasila/bab3/subbab-1-berbeda-itu-indah.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "pp-bab4",
+          "babNo": 4,
+          "judul": "Ayo Mengenal Pancasila",
+          "ringkasan": "Mengenal makna sila-sila Pancasila, perilaku Pelajar Pancasila, dan teladan tokoh perumus Pancasila.",
+          "bukuAcuan": "Pendidikan Pancasila SD/MI Kelas III (Kemendikbudristek)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pp-bab4-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Makna Sila dan Teladan Perumus Pancasila",
+              "cpTerkait": "Fase B — Elemen Pancasila: Menunjukkan makna sila-sila Pancasila dan penerapannya sehari-hari.",
+              "atp": "Peserta didik dapat menghubungkan lambang sila Pancasila dengan sikap sehari-hari.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "pendidikan-pancasila/bab4/subbab-1-makna-pancasila.json",
+              "tersedia": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pai",
+      "nama": "Pendidikan Agama dan Budi Pekerti",
+      "namaSingkat": "PAI & BP",
+      "icon": "lamp",
+      "warnaAccent": "#047857",
+      "mendukungAgama": true,
+      "deskripsi": "Versi Islam sebagai bawaan; struktur disiapkan untuk Kristen, Katolik, Hindu, Buddha, dan Khonghucu.",
+      "bukuUtama": {
+        "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD/MI Kelas III",
+        "penulis": "Moh. Ghozali & Erwin Wasti",
+        "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id/",
+        "verifikasi": false
+      },
+      "bab": [
+        {
+          "id": "pai-bab6",
+          "babNo": 6,
+          "judul": "Senangnya Belajar Hadis",
+          "ringkasan": "Mempelajari hadis tentang keutamaan salat berjemaah, pesan pokok, dan pembiasaan ibadah bersama.",
+          "bukuAcuan": "PAI dan Budi Pekerti SD Kelas III (Kemendikbudristek)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-bab6-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Hadis Salat Berjemaah dan Pesan Pokoknya",
+              "cpTerkait": "Fase B — Elemen Al-Qur'an dan Hadis: Memahami hadis tentang kewajiban salat dan menjaga hubungan baik dengan sesama.",
+              "atp": "Peserta didik dapat menjelaskan arti dan keutamaan salat berjemaah serta menerapkan adab berjemaah.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "pai/bab6/subbab-1-hadis-salat-berjemaah.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "pai-bab7",
+          "babNo": 7,
+          "judul": "Ayo Beriman Kepada Kitab-Kitab Allah Swt.",
+          "ringkasan": "Mengenal empat kitab suci Allah Swt., rasul penerimanya, dan cara mengimaninya.",
+          "bukuAcuan": "PAI dan Budi Pekerti SD Kelas III (Kemendikbudristek)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-bab7-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Mengenal Kitab-Kitab Allah Swt.",
+              "cpTerkait": "Fase B — Elemen Akidah: Memahami iman kepada kitab-kitab Allah Swt.",
+              "atp": "Peserta didik dapat menyebutkan nama kitab-kitab Allah Swt. dan rasul penerimanya.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "pai/bab7/subbab-1-kitab-allah.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "pai-bab8",
+          "babNo": 8,
+          "judul": "Aku Senang Berkalimah Ṭayyibah",
+          "ringkasan": "Membiasakan ucapan baik: Subhānallāh, Māsyāallāh, Insyāallāh, dan Allāhu Akbar.",
+          "bukuAcuan": "PAI dan Budi Pekerti SD Kelas III (Kemendikbudristek)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-bab8-1",
+              "subBabNo": 1,
+              "kode": "Sub Bab 1",
+              "judul": "Mengenal dan Mengucapkan Kalimah Ṭayyibah",
+              "cpTerkait": "Fase B — Elemen Akhlak: Membiasakan kalimat tayyibah dalam kehidupan sehari-hari.",
+              "atp": "Peserta didik dapat mencocokkan kalimat tayyibah dengan waktu pengucapannya yang tepat.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "pai/bab8/subbab-1-kalimah-tayyibah.json",
+              "tersedia": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bahasa-jawa",
+      "nama": "Bahasa Jawa (Muatan Lokal Jatim)",
+      "namaSingkat": "Basa Jawa",
+      "icon": "scroll",
+      "warnaAccent": "#78350f",
+      "muatanLokal": true,
+      "deskripsi": "Muatan lokal wajib Jawa Timur: unggah-ungguh basa ngoko lan krama, crita rakyat, lan pasinaon budaya Jawa Timuran.",
+      "bukuUtama": {
+        "judul": "Tantri Basa Kelas 3 SD/MI (Pedoman Mulok Bahasa Jawa Provinsi Jawa Timur)",
+        "penulis": "Tim Penyusun Dinas Pendidikan Provinsi Jawa Timur",
+        "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+        "tahun": 2016,
+        "url": "https://dindik.jatimprov.go.id/",
+        "verifikasi": false
+      },
+      "bab": [
+        {
+          "id": "bjw-w5",
+          "babNo": 5,
+          "judul": "Unggah-Ungguh Basa lan Pacelathon",
+          "ringkasan": "Sinau bedane basa ngoko lan basa krama nalika matur marang wong tuwa, guru, lan kanca ing Porong, Sidoarjo.",
+          "bukuAcuan": "Pedoman Mulok Bahasa Jawa Jatim Kelas 3 (perlu verifikasi edisi sekolah)",
+          "halaman": "Cek buku pegangan sekolah",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bjw-w5-1",
+              "subBabNo": 1,
+              "kode": "Pasinaon 1",
+              "judul": "Basa Ngoko lan Krama ing Padinan",
+              "cpTerkait": "Mulok Jawa Timur Fase B — Berbicara dan bersikap santun menggunakan unggah-ungguh basa sesuai lawan bicara.",
+              "atp": "Peserta didik dapat membedakan penggunaan basa ngoko dan basa krama dalam percakapan sederhana sehari-hari.",
+              "halamanBuku": "Cek buku pegangan sekolah",
+              "verifikasi": false,
+              "dataPath": "bahasa-jawa/wulangan5/subbab-1-tembang-lan-unggah-ungguh.json",
+              "tersedia": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pjok",
+      "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+      "namaSingkat": "PJOK",
+      "icon": "runner",
+      "warnaAccent": "#0284c7",
+      "deskripsi": "Aktivitas gerak berirama, senam lantai, keselamatan di air, serta latihan kebugaran jasmani anak.",
+      "bukuUtama": {
+        "judul": "Buku Panduan Guru PJOK untuk SD/MI Kelas III",
+        "penulis": "Muhajir & Agus Gunawan",
+        "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id/",
+        "verifikasi": false
+      },
+      "bab": [
+        {
+          "id": "pjok-bab5",
+          "babNo": 5,
+          "judul": "Aktivitas Gerak Berirama",
+          "ringkasan": "Pola langkah kaki dan ayunan lengan mengikuti irama musik atau ketukan.",
+          "bukuAcuan": "PJOK SD/MI Kelas III (Kemendikbudristek)",
+          "halaman": "Cek PDF buku guru",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pjok-bab5-1",
+              "subBabNo": 1,
+              "kode": "Unit 5",
+              "judul": "Langkah Kaki dan Ayunan Lengan Berirama",
+              "cpTerkait": "Fase B — Keterampilan gerak berirama secara mandiri dan berkelompok.",
+              "atp": "Peserta didik dapat menjelaskan cara melakukan langkah biasa dan ayunan lengan sesuai hitungan.",
+              "halamanBuku": "Cek PDF buku guru",
+              "verifikasi": false,
+              "dataPath": "pjok/bab5/unit-5-gerak-berirama.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "pjok-bab6",
+          "babNo": 6,
+          "judul": "Aktivitas Air dan Kebugaran Jasmani",
+          "ringkasan": "Pengenalan keselamatan kolam renang, gerakan meluncur, serta latihan kekuatan dan kelenturan.",
+          "bukuAcuan": "PJOK SD/MI Kelas III (Kemendikbudristek)",
+          "halaman": "Cek PDF buku guru",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pjok-bab6-1",
+              "subBabNo": 1,
+              "kode": "Unit 6",
+              "judul": "Keselamatan di Air dan Gerak Meluncur",
+              "cpTerkait": "Fase B — Memahami keselamatan diri saat beraktivitas di air.",
+              "atp": "Peserta didik dapat menyebutkan aturan keselamatan sebelum dan saat berenang.",
+              "halamanBuku": "Cek PDF buku guru",
+              "verifikasi": false,
+              "dataPath": "pjok/bab6/unit-6-keselamatan-air.json",
+              "tersedia": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seni-budaya",
+      "nama": "Seni dan Budaya (Seni Rupa)",
+      "namaSingkat": "Seni Rupa",
+      "icon": "palette",
+      "warnaAccent": "#a16207",
+      "deskripsi": "Eksplorasi kesan ruang, teknik cetak sederhana, serta komposisi tekstur dan warna.",
+      "bukuUtama": {
+        "judul": "Buku Panduan Guru Seni Rupa untuk SD/MI Kelas III",
+        "penulis": "Tim Penulis Kemendikbudristek",
+        "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id/",
+        "verifikasi": false
+      },
+      "bab": [
+        {
+          "id": "seni-bab5",
+          "babNo": 5,
+          "judul": "Eksplorasi Kesan Ruang dan Teknik Cetak",
+          "ringkasan": "Membuat gambar berkesan dekat-jauh, karya pop-up sederhana, dan cap cetak dari bahan alam.",
+          "bukuAcuan": "Seni Rupa SD/MI Kelas III (Kemendikbudristek)",
+          "halaman": "Cek PDF buku guru",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "seni-bab5-1",
+              "subBabNo": 1,
+              "kode": "Bab 5",
+              "judul": "Kesan Ruang Dekat dan Jauh",
+              "cpTerkait": "Fase B — Mengalami dan menciptakan karya seni rupa dua dan tiga dimensi sederhana.",
+              "atp": "Peserta didik dapat membedakan ukuran benda dekat dan jauh dalam gambar pemandangan.",
+              "halamanBuku": "Cek PDF buku guru",
+              "verifikasi": false,
+              "dataPath": "seni-budaya/bab5/bab-5-kesan-ruang.json",
+              "tersedia": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bahasa-inggris",
+      "nama": "Bahasa Inggris",
+      "namaSingkat": "B. Inggris",
+      "icon": "globe",
+      "warnaAccent": "#0369a1",
+      "opsional": true,
+      "deskripsi": "Mapel opsional sesuai kebijakan sekolah: mengenal ruangan sekolah dan preposisi tempat (My Next Words Grade 3).",
+      "bukuUtama": {
+        "judul": "My Next Words Grade 3 — Student's Book for Elementary School",
+        "penulis": "EYLC Team",
+        "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+        "tahun": 2022,
+        "url": "https://buku.kemdikbud.go.id/",
+        "verifikasi": true
+      },
+      "bab": [
+        {
+          "id": "bing-u6",
+          "babNo": 6,
+          "judul": "Unit 6: Is It The Canteen?",
+          "ringkasan": "Kosakata ruangan di sekolah (canteen, classroom, library, office, restroom) dan kalimat tanya sederhana.",
+          "bukuAcuan": "My Next Words Grade 3 (Kemendikbudristek, 2022)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bing-u6-1",
+              "subBabNo": 1,
+              "kode": "Unit 6",
+              "judul": "Rooms at School",
+              "cpTerkait": "Fase B — Memahami kosakata dasar dan instruksi sederhana dalam bahasa Inggris.",
+              "atp": "Peserta didik dapat menyebutkan nama ruangan di sekolah dalam bahasa Inggris.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "bahasa-inggris/unit6/unit-6-rooms-at-school.json",
+              "tersedia": true
+            }
+          ]
+        },
+        {
+          "id": "bing-u7",
+          "babNo": 7,
+          "judul": "Unit 7: My Class Is Behind The Office",
+          "ringkasan": "Kata depan posisi (in, on, under, behind, in front of, between) untuk menjelaskan letak ruangan sekolah.",
+          "bukuAcuan": "My Next Words Grade 3 (Kemendikbudristek, 2022)",
+          "halaman": "Cek PDF buku siswa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bing-u7-1",
+              "subBabNo": 1,
+              "kode": "Unit 7",
+              "judul": "Prepositions of Place",
+              "cpTerkait": "Fase B — Menyebutkan posisi benda dan ruangan secara sederhana.",
+              "atp": "Peserta didik dapat menggunakan kata behind, between, dan in front of dengan tepat.",
+              "halamanBuku": "Cek PDF buku siswa",
+              "verifikasi": false,
+              "dataPath": "bahasa-inggris/unit7/unit-7-prepositions.json",
+              "tersedia": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

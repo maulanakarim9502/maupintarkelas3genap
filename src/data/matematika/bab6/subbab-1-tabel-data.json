@@ -1,0 +1,548 @@
+{
+  "id": "mat-bab6-1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 6,
+  "babJudul": "Penyajian Data dalam Tabel dan Piktogram",
+  "subBabNo": 1,
+  "subBabKode": "Sub Bab 1",
+  "subBabJudul": "Membaca dan Membuat Tabel Data",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada CP Fase B Elemen Analisis Data SK BSKAP No. 032/H/KR/2024. Nomor bab dan halaman menunggu PDF buku sekolah.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Analisis Data dan Peluang: Peserta didik dapat mengurutkan, membandingkan, menyajikan, dan menganalisis data dalam bentuk tabel, piktogram, dan diagram sederhana."
+  ],
+  "atp": [
+    "Mengumpulkan data sederhana dari hasil pengamatan atau wawancara teman sekelas.",
+    "Menggunakan tanda turus (tally) untuk menghitung banyaknya data dengan teliti.",
+    "Membaca dan menafsirkan informasi (terbanyak, tersedikit, jumlah, selisih) dari tabel dan piktogram."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Data",
+      "arti": "Keterangan atau informasi nyata yang dikumpulkan dari pengamatan, perhitungan, atau wawancara.",
+      "contoh": "Data makanan khas Sidoarjo favorit siswa kelas 3A."
+    },
+    {
+      "istilah": "Tabel",
+      "arti": "Daftar data yang disusun rapi dalam baris dan kolom agar mudah dibaca.",
+      "contoh": "Guru mencatat tinggi badan siswa ke dalam tabel."
+    },
+    {
+      "istilah": "Turus",
+      "arti": "Tanda garis tegak untuk menghitung data; setiap hitungan ke-5 dicoret miring agar mudah dikelompokkan 5-5.",
+      "contoh": "Satu ikat turus (|||| dicoret) bernilai 5."
+    },
+    {
+      "istilah": "Piktogram",
+      "arti": "Diagram gambar yang menyajikan banyaknya data menggunakan simbol gambar tertentu.",
+      "contoh": "Pada piktogram, 1 gambar ikan mewakili 2 siswa."
+    },
+    {
+      "istilah": "Selisih",
+      "arti": "Hasil pengurangan antara nilai yang lebih besar dan nilai yang lebih kecil.",
+      "contoh": "Selisih 12 siswa dan 7 siswa adalah 12 - 7 = 5 siswa."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana cara paling rapi mencatat makanan kesukaan 30 teman sekelasmu agar tidak bingung menghitungnya?",
+    "Mengapa pada tanda turus setiap garis kelima selalu dicoret miring?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengumpulkan Data dengan Turus dan Tabel"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Tabel Turus & Frekuensi",
+      "berurut": false,
+      "item": [
+        "Data adalah keterangan/fakta hasil pengamatan atau survei (contoh: makanan khas Sidoarjo favorit kelas 3).",
+        "Turus (tally): garis hitung agar tidak salah menghitung (||||/ = 5).",
+        "Frekuensi: angka jumlah total dari masing-masing kategori."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tabel Makanan Khas Sidoarjo Favorit Siswa Kelas 3A (Total 28 Siswa)",
+      "header": [
+        "No",
+        "Makanan Khas",
+        "Jumlah Turus (Kelompok 5)",
+        "Banyak Siswa"
+      ],
+      "baris": [
+        [
+          "1",
+          "Kue Lumpur",
+          "2 ikat penuh",
+          "10"
+        ],
+        [
+          "2",
+          "Kerupuk Udang",
+          "1 ikat penuh + 3 garis",
+          "8"
+        ],
+        [
+          "3",
+          "Bandeng Presto",
+          "1 ikat penuh + 1 garis",
+          "6"
+        ],
+        [
+          "4",
+          "Lontong Kupang",
+          "4 garis",
+          "4"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Cara Membaca Data dari Tabel"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Informasi Penting yang Bisa Kita Temukan",
+      "berurut": false,
+      "item": [
+        "Data terbanyak (paling disukai): Kue Lumpur (10 siswa).",
+        "Data tersedikit: Lontong Kupang (4 siswa).",
+        "Jumlah seluruh siswa: 10 + 8 + 6 + 4 = 28 siswa.",
+        "Selisih penyuka Kue Lumpur dan Lontong Kupang: 10 - 4 = 6 siswa."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Mengenal Piktogram (Diagram Gambar)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Aturan Membaca Piktogram",
+      "berurut": false,
+      "item": [
+        "Piktogram adalah diagram yang menyajikan data menggunakan simbol/gambar.",
+        "Selalu cek KETERANGAN SKALA di bawah diagram.",
+        "Contoh: jika 1 ★ = 2 siswa, maka 4 ★ = 4 × 2 = 8 siswa."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-tabel-piktogram"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Hitung Cepat Piktogram!",
+      "pertanyaan": "Jika 1 gambar buku mewakili 3 buku yang dipinjam di perpustakaan, berapa buku yang dipinjam jika ada 5 gambar buku?",
+      "petunjuk": "Kalikan banyak gambar dengan nilai setiap gambar.",
+      "jawaban": "5 × 3 = 15 buku."
+    }
+  ],
+  "tahukahKamu": "Menyajikan angka dalam bentuk tabel dan diagram membuat otak manusia lebih cepat membandingkan mana yang paling besar dan paling kecil dibandingkan membaca deretan kalimat panjang.",
+  "rangkuman": [
+    "Data adalah informasi nyata dari hasil pengamatan, pengukuran, atau wawancara.",
+    "Tabel menyusun data dalam baris dan kolom sehingga mudah dibaca dan dibandingkan.",
+    "Satu kelompok turus yang dicoret miring bernilai 5.",
+    "Piktogram adalah diagram gambar; selalu cek keterangan 1 gambar mewakili berapa benda/orang.",
+    "Selisih dihitung dengan mengurangi bilangan terbesar dengan bilangan yang lebih kecil."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas III (Semester Genap)",
+      "penulis": "Tim Gakko Tosho / Susanto, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab Tabel dan Grafik (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-tabel-piktogram",
+      "file": "",
+      "caption": "Contoh tabel turus dan diagram gambar (piktogram) sederhana untuk siswa kelas 3 SD.",
+      "alt": "Ilustrasi tabel turus dan piktogram",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "mat-6-1-pg-01",
+      "indikator": "Memahami pengertian data",
+      "soal": "Informasi atau keterangan nyata yang diperoleh dari pengamatan atau bertanya langsung disebut ....",
+      "pilihan": {
+        "A": "data",
+        "B": "dongeng",
+        "C": "tebakan",
+        "D": "pantun"
+      },
+      "kunci": "A",
+      "pembahasan": "Data adalah fakta atau informasi nyata yang dikumpulkan melalui pengamatan, pengukuran, atau wawancara.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-6-1-pg-02",
+      "indikator": "Memahami pengertian tabel",
+      "soal": "Susunan data yang disajikan rapi dalam bentuk baris dan kolom disebut ....",
+      "pilihan": {
+        "A": "cerita",
+        "B": "tabel",
+        "C": "surat",
+        "D": "poster"
+      },
+      "kunci": "B",
+      "pembahasan": "Tabel terdiri atas baris (mendatar) dan kolom (menurun) agar data mudah dibaca.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-6-1-pg-03",
+      "indikator": "Mengetahui nilai satu ikat turus",
+      "soal": "Pada penghitungan data memakai turus, 1 ikat penuh (4 garis tegak dan 1 garis miring) bernilai ....",
+      "pilihan": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "10"
+      },
+      "kunci": "C",
+      "pembahasan": "Setiap kelompok ikat turus selalu bernilai 5 agar mudah dihitung kelipatan lima.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-6-1-pg-04",
+      "indikator": "Mengenal piktogram",
+      "soal": "Diagram yang menyajikan banyaknya data menggunakan gambar-gambar simbol disebut ....",
+      "pilihan": {
+        "A": "tabel tulis",
+        "B": "garis bilangan",
+        "C": "kalimat berita",
+        "D": "piktogram"
+      },
+      "kunci": "D",
+      "pembahasan": "Piktogram adalah diagram gambar.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-6-1-pg-05",
+      "indikator": "Membaca nilai turus sederhana",
+      "soal": "Jika tercatat 2 ikat turus penuh dan 2 garis tambahan, banyaknya data tersebut adalah ....",
+      "pilihan": {
+        "A": "12",
+        "B": "7",
+        "C": "10",
+        "D": "14"
+      },
+      "kunci": "A",
+      "pembahasan": "(2 × 5) + 2 = 10 + 2 = 12.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-6-1-pg-06",
+      "indikator": "Memahami arti selisih",
+      "soal": "Untuk mencari selisih antara dua bilangan pada tabel, operasi hitung yang digunakan adalah ....",
+      "pilihan": {
+        "A": "penjumlahan",
+        "B": "pengurangan",
+        "C": "perkalian",
+        "D": "pembagian"
+      },
+      "kunci": "B",
+      "pembahasan": "Selisih adalah hasil pengurangan bilangan lebih besar dikurangi bilangan lebih kecil.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-6-1-pg-07",
+      "indikator": "Membaca data tabel kelas 3A",
+      "soal": "Data buah favorit kelas 3: Mangga (9), Apel (6), Jeruk (11), Pisang (4). Buah yang PALING BANYAK disukai adalah ....",
+      "pilihan": {
+        "A": "Mangga",
+        "B": "Apel",
+        "C": "Jeruk",
+        "D": "Pisang"
+      },
+      "kunci": "C",
+      "pembahasan": "Jeruk memiliki jumlah terbanyak yaitu 11 siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-6-1-pg-08",
+      "indikator": "Membaca data tersedikit",
+      "soal": "Dari data warna kesukaan: Biru (8), Merah (5), Hijau (7), Kuning (3). Warna yang paling sedikit dipilih adalah ....",
+      "pilihan": {
+        "A": "Biru",
+        "B": "Merah",
+        "C": "Hijau",
+        "D": "Kuning"
+      },
+      "kunci": "D",
+      "pembahasan": "Kuning dipilih oleh 3 siswa, paling sedikit dibandingkan warna lain.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-6-1-pg-09",
+      "indikator": "Menghitung total data tabel",
+      "soal": "Penjualan tas Tanggulangin dalam 3 hari: Senin (5), Selasa (7), Rabu (6). Jumlah tas terjual seluruhnya adalah ....",
+      "pilihan": {
+        "A": "18 tas",
+        "B": "17 tas",
+        "C": "19 tas",
+        "D": "16 tas"
+      },
+      "kunci": "A",
+      "pembahasan": "5 + 7 + 6 = 18 tas.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-6-1-pg-10",
+      "indikator": "Menghitung selisih dua data",
+      "soal": "Data olahraga favorit: Sepak bola (12 siswa), Bulu tangkis (7 siswa). Selisih penyuka sepak bola dan bulu tangkis adalah ....",
+      "pilihan": {
+        "A": "19 siswa",
+        "B": "5 siswa",
+        "C": "6 siswa",
+        "D": "4 siswa"
+      },
+      "kunci": "B",
+      "pembahasan": "12 - 7 = 5 siswa.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-6-1-pg-11",
+      "indikator": "Membaca piktogram skala 2",
+      "soal": "Pada piktogram, 1 gambar ikan mewakili 2 ekor bandeng. Jika di baris 'Kolam A' ada 6 gambar ikan, banyak bandeng adalah ....",
+      "pilihan": {
+        "A": "6 ekor",
+        "B": "8 ekor",
+        "C": "12 ekor",
+        "D": "14 ekor"
+      },
+      "kunci": "C",
+      "pembahasan": "6 gambar × 2 = 12 ekor bandeng.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-6-1-pg-12",
+      "indikator": "Membaca piktogram skala 5",
+      "soal": "1 gambar bintang mewakili 5 buku cerita. Jika perpustakaan punya 4 gambar bintang untuk komik sains, banyak buku tersebut adalah ....",
+      "pilihan": {
+        "A": "9 buku",
+        "B": "15 buku",
+        "C": "25 buku",
+        "D": "20 buku"
+      },
+      "kunci": "D",
+      "pembahasan": "4 × 5 = 20 buku.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-6-1-pg-13",
+      "indikator": "Mengubah angka ke banyak gambar",
+      "soal": "Jika 1 gambar bola mewakili 3 siswa, berapa gambar bola yang harus digambar untuk mewakili 15 siswa?",
+      "pilihan": {
+        "A": "5 gambar",
+        "B": "3 gambar",
+        "C": "6 gambar",
+        "D": "12 gambar"
+      },
+      "kunci": "A",
+      "pembahasan": "15 ÷ 3 = 5 gambar bola.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-6-1-pg-14",
+      "indikator": "Membaca nilai 3 ikat turus + 4",
+      "soal": "Banyaknya data yang ditunjukkan oleh 3 ikat turus penuh dan 4 garis tunggal adalah ....",
+      "pilihan": {
+        "A": "14",
+        "B": "19",
+        "C": "17",
+        "D": "20"
+      },
+      "kunci": "B",
+      "pembahasan": "(3 × 5) + 4 = 15 + 4 = 19.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-6-1-pg-15",
+      "indikator": "Mengurutkan data dari terbesar",
+      "soal": "Data nilai ulangan empat siswa: Rara (85), Dito (95), Sari (80), Bayu (90). Urutan nama dari nilai tertinggi ke terendah adalah ....",
+      "pilihan": {
+        "A": "Sari, Rara, Bayu, Dito",
+        "B": "Dito, Rara, Bayu, Sari",
+        "C": "Dito, Bayu, Rara, Sari",
+        "D": "Bayu, Dito, Rara, Sari"
+      },
+      "kunci": "C",
+      "pembahasan": "95 (Dito), 90 (Bayu), 85 (Rara), 80 (Sari).",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-6-1-pg-16",
+      "indikator": "Mengetahui bagian wajib piktogram",
+      "soal": "Hal penting yang wajib dilihat pertama kali sebelum menghitung piktogram adalah ....",
+      "pilihan": {
+        "A": "warna bingkai kertas",
+        "B": "nama pembuat pensil",
+        "C": "tebal garis tabel",
+        "D": "keterangan skala (1 gambar mewakili berapa jumlah)"
+      },
+      "kunci": "D",
+      "pembahasan": "Tanpa membaca keterangan skala, kita bisa salah mengira 1 gambar selalu bernilai 1.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-6-1-pg-17",
+      "indikator": "Mencari data yang hilang dari total",
+      "soal": "Total siswa kelas 3B ada 30 anak. Yang datang naik sepeda 10 anak, diantar motor 12 anak, dan sisanya jalan kaki. Banyak siswa yang jalan kaki adalah ....",
+      "pilihan": {
+        "A": "8 anak",
+        "B": "6 anak",
+        "C": "10 anak",
+        "D": "12 anak"
+      },
+      "kunci": "A",
+      "pembahasan": "10 + 12 = 22 anak. Sisa yang jalan kaki = 30 - 22 = 8 anak.",
+      "level": "sulit"
+    },
+    {
+      "id": "mat-6-1-pg-18",
+      "indikator": "Menghitung total piktogram dua baris",
+      "soal": "1 gambar kue mewakili 4 kue lumpur. Pagi terjual 3 gambar kue, siang terjual 5 gambar kue. Total kue lumpur yang terjual adalah ....",
+      "pilihan": {
+        "A": "24 kue",
+        "B": "32 kue",
+        "C": "12 kue",
+        "D": "28 kue"
+      },
+      "kunci": "B",
+      "pembahasan": "Total gambar = 3 + 5 = 8 gambar. 8 × 4 = 32 kue lumpur.",
+      "level": "sulit"
+    },
+    {
+      "id": "mat-6-1-pg-19",
+      "indikator": "Menghitung selisih pada piktogram",
+      "soal": "1 gambar apel mewakili 2 kg. Hari Sabtu terjual 7 gambar apel, hari Minggu terjual 4 gambar apel. Selisih penjualan kedua hari adalah ....",
+      "pilihan": {
+        "A": "3 kg",
+        "B": "11 kg",
+        "C": "6 kg",
+        "D": "8 kg"
+      },
+      "kunci": "C",
+      "pembahasan": "Selisih gambar = 7 - 4 = 3 gambar. 3 × 2 kg = 6 kg.",
+      "level": "sulit"
+    },
+    {
+      "id": "mat-6-1-pg-20",
+      "indikator": "Menentukan cara terbaik mengumpulkan data",
+      "soal": "Untuk mengetahui nomor sepatu seluruh teman di kelas 3 dengan cepat dan akurat, cara terbaik adalah ....",
+      "pilihan": {
+        "A": "menebak dari warna sepatu mereka",
+        "B": "menghitung jumlah jendela kelas",
+        "C": "bertanya kepada satu teman saja",
+        "D": "bertanya langsung kepada tiap siswa lalu mencatatnya di tabel"
+      },
+      "kunci": "D",
+      "pembahasan": "Wawancara/pendataan langsung ke setiap siswa dan pencatatan di tabel menghasilkan data akurat.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "mat-6-1-ur-01",
+      "indikator": "Menjelaskan arti data dan tabel",
+      "soal": "Apa perbedaan antara data dan tabel?",
+      "skor": 8,
+      "kunci": "Data adalah informasi nyata yang dikumpulkan, sedangkan tabel adalah cara menyajikan data secara rapi dalam baris dan kolom.",
+      "pedoman": "Masing-masing benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-6-1-ur-02",
+      "indikator": "Menjelaskan fungsi turus",
+      "soal": "Mengapa saat menghitung dengan turus, garis ke-5 selalu dicoret miring?",
+      "skor": 8,
+      "kunci": "Agar data terkelompok per 5 buah sehingga lebih mudah, cepat, dan teliti saat menghitung jumlah akhirnya.",
+      "pedoman": "Alasan tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-6-1-ur-03",
+      "indikator": "Menghitung nilai turus",
+      "soal": "Hitung banyaknya data dari: (a) 2 ikat penuh + 4 garis, (b) 4 ikat penuh + 1 garis!",
+      "skor": 10,
+      "kunci": "(a) 10 + 4 = 14. (b) 20 + 1 = 21.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-6-1-ur-04",
+      "indikator": "Menjelaskan piktogram",
+      "soal": "Apa yang dimaksud dengan piktogram (diagram gambar)?",
+      "skor": 8,
+      "kunci": "Diagram yang menyajikan banyaknya data menggunakan simbol gambar tertentu disertai keterangan skalanya.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-6-1-ur-05",
+      "indikator": "Membaca tabel hewan peliharaan",
+      "soal": "Data hewan peliharaan siswa: Kucing (11), Ikan (8), Burung (5), Kelinci (6). Hewan mana yang terbanyak dan mana yang tersedikit?",
+      "skor": 10,
+      "kunci": "Terbanyak: Kucing (11). Tersedikit: Burung (5).",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-6-1-ur-06",
+      "indikator": "Menghitung total dan selisih",
+      "soal": "Dari data soal nomor 5 (Kucing 11, Ikan 8, Burung 5, Kelinci 6), hitunglah: (a) total seluruh hewan, (b) selisih Kucing dan Burung!",
+      "skor": 12,
+      "kunci": "(a) 11 + 8 + 5 + 6 = 30. (b) 11 - 5 = 6.",
+      "pedoman": "Total benar (30) skor 6, selisih benar (6) skor 6.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-6-1-ur-07",
+      "indikator": "Membaca piktogram skala 3",
+      "soal": "Jika 1 gambar kerupuk mewakili 3 bungkus kerupuk udang, berapa bungkus yang diwakili oleh 7 gambar kerupuk?",
+      "skor": 10,
+      "kunci": "7 × 3 = 21 bungkus.",
+      "pedoman": "Langkah skor 5, hasil 21 skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-6-1-ur-08",
+      "indikator": "Menentukan banyak gambar",
+      "soal": "Ada 24 siswa yang suka menggambar. Jika 1 gambar kuas mewakili 4 siswa, berapa gambar kuas yang harus dibuat?",
+      "skor": 10,
+      "kunci": "24 ÷ 4 = 6 gambar kuas.",
+      "pedoman": "Langkah skor 5, hasil 6 skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-6-1-ur-09",
+      "indikator": "Mencari nilai rumpang dari total",
+      "soal": "Jumlah peserta lomba mewarnai ada 25 anak. Sebanyak 9 anak dari kelas 1 dan 8 anak dari kelas 2. Sisanya dari kelas 3. Berapa anak dari kelas 3?",
+      "skor": 12,
+      "kunci": "9 + 8 = 17. Kelas 3 = 25 - 17 = 8 anak.",
+      "pedoman": "Langkah tepat skor 6, hasil 8 anak skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "mat-6-1-ur-10",
+      "indikator": "Menyusun tabel dari data mentah",
+      "soal": "Catatlah daftar nilai berikut menjadi hitungan banyak siswa per nilai: 80, 90, 80, 100, 90, 80, 90, 100!",
+      "skor": 12,
+      "kunci": "Nilai 80 = 3 siswa; Nilai 90 = 3 siswa; Nilai 100 = 2 siswa (Total = 8 siswa).",
+      "pedoman": "Setiap frekuensi nilai benar skor 4 (total 12).",
+      "jumlahGaris": 3
+    }
+  ]
+}

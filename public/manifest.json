@@ -1,0 +1,18 @@
+{
+  "name": "Dunia Belajar Kotak — Mau Pintar",
+  "short_name": "Belajar Kotak",
+  "description": "Aplikasi belajar SD/MI Kelas 3 Semester Genap Kurikulum Merdeka (Fase B) konteks Sidoarjo & Porong.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e0f2fe",
+  "theme_color": "#2f6e33",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/assets/aistudio/logo_maupintar_282e2273.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

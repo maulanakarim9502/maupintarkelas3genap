@@ -1,0 +1,529 @@
+{
+  "id": "pjok-bab6-1",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+  "babNo": 6,
+  "babJudul": "Aktivitas Air dan Kebugaran Jasmani",
+  "subBabNo": 1,
+  "subBabKode": "Unit 6",
+  "subBabJudul": "Keselamatan di Air dan Gerak Meluncur",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada Buku Panduan Guru PJOK SD/MI Kelas III (Kemendikbudristek, 2022) dan SK BSKAP No. 032/H/KR/2024. Nomor halaman menunggu PDF buku guru.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B PJOK: Peserta didik memahami aturan menjaga keselamatan diri dan orang lain saat beraktivitas di air serta mengenal gerak dasar pengenalan air dan meluncur."
+  ],
+  "atp": [
+    "Menyebutkan aturan keselamatan sebelum, saat, dan sesudah berenang.",
+    "Mengenali alat bantu keselamatan saat belajar renang (pelampung, papan luncur, kacamata renang).",
+    "Menjelaskan langkah dasar latihan pengenalan air dan gerak meluncur dengan benar."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Meluncur",
+      "arti": "Gerakan mendorong tubuh dari dinding kolam sehingga badan melaju lurus di permukaan air.",
+      "contoh": "Latihan meluncur adalah gerakan dasar penting sebelum belajar gaya renang."
+    },
+    {
+      "istilah": "Kolam Dangkal",
+      "arti": "Kolam renang yang kedalaman airnya rendah (sekitar setinggi pinggang/dada anak) dan aman untuk pemula.",
+      "contoh": "Siswa kelas 3 berlatih renang di kolam dangkal dengan pengawasan guru."
+    },
+    {
+      "istilah": "Pelampung",
+      "arti": "Alat bantu ringan berisi udara atau busa yang membantu tubuh tetap mengapung di air.",
+      "contoh": "Papan pelampung membantu anak melatih tendangan kaki di air."
+    },
+    {
+      "istilah": "Kebugaran Jasmani",
+      "arti": "Kemampuan tubuh melakukan kegiatan sehari-hari dengan semangat tanpa cepat merasa lelah.",
+      "contoh": "Berenang, bersepeda, dan istirahat cukup menjaga kebugaran jasmani."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa di pinggir kolam renang selalu ada tulisan larangan berlari-lari?",
+    "Siapa yang harus selalu mengawasi saat anak-anak berlatih di kolam renang?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Aturan Wajib Keselamatan di Kolam Renang"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Ingat Aturan Aman Saat Berenang",
+      "berurut": false,
+      "item": [
+        "Wajib didampingi guru, pelatih, atau orang tua — jangan pernah berenang sendirian.",
+        "Jangan pernah bermain atau berenang di sungai berarus deras (seperti Sungai Porong) atau tambak dalam.",
+        "Lakukan pemanasan dan bilas badan di pancuran sebelum masuk ke kolam renang.",
+        "Dilarang berlari-lari di tepi kolam karena lantainya basah dan licin.",
+        "Pilih kolam dangkal sesuai tinggi badanmu; gunakan pelampung bila belum mahir berenang.",
+        "Dilarang mendorong, menenggelamkan kepala teman, atau makan sambil berenang."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Langkah Dasar Gerak Meluncur"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tahapan Meluncur untuk Pemula (Kolam Dangkal)",
+      "header": [
+        "Tahap",
+        "Gerakan Tubuh",
+        "Hal yang Diperhatikan"
+      ],
+      "baris": [
+        [
+          "1. Sikap Awal",
+          "Berdiri di kolam dangkal membelakangi dinding kolam",
+          "Satu kaki menempel kuat pada dinding kolam"
+        ],
+        [
+          "2. Posisi Lengan",
+          "Luruskan kedua lengan ke depan sejajar telinga",
+          "Kedua telapak tangan dirapatkan"
+        ],
+        [
+          "3. Tolakan",
+          "Bungkukkan badan, tarik napas, lalu tolakkan kaki kuat dari dinding",
+          "Badan lurus sejajar permukaan air (streamline)"
+        ],
+        [
+          "4. Meluncur",
+          "Biarkan tubuh meluncur lurus ke depan dengan tenang",
+          "Jika ingin berdiri, tekuk lutut dan turunkan kaki ke dasar kolam"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Menjaga Kebugaran Jasmani"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Cara Menjaga Kebugaran Jasmani",
+      "berurut": false,
+      "item": [
+        "Olahraga rutin: berenang, lari pelan (jogging), lompat tali, peregangan.",
+        "Pola makan: makanan bergizi seimbang & cukup minum air putih.",
+        "Istirahat cukup: tidur 9–10 jam setiap malam."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-keselamatan-air"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Cek Keselamatan!",
+      "pertanyaan": "Jika kamu melihat papan tanda 'Kedalaman 2,5 Meter' di sebuah kolam renang, bolehkah siswa kelas 3 yang baru belajar renang melompat ke sana?",
+      "petunjuk": "Bandingkan 2,5 meter (250 cm) dengan tinggi badan anak kelas 3.",
+      "jawaban": "TIDAK BOLEH! Kolam 2,5 meter sangat dalam. Pemula harus berlatih di kolam dangkal yang sesuai tinggi badan dan diawasi orang dewasa."
+    }
+  ],
+  "tahukahKamu": "Pada saat latihan mengambil napas dalam renang, kita menghirup udara melalui mulut di atas permukaan air, lalu mengembuskannya pelan-pelan di dalam air sehingga muncul gelembung-gelembung kecil!",
+  "rangkuman": [
+    "Keselamatan di air wajib diutamakan: selalu diawasi orang dewasa, pilih kolam dangkal, dan dilarang berlari di tepi kolam yang licin.",
+    "Jangan berenang di sungai berarus deras, selokan besar, atau tambak dalam.",
+    "Gerak meluncur dimulai dengan menempelkan satu kaki di dinding, meluruskan kedua tangan ke depan, lalu menolak hingga badan meluncur lurus.",
+    "Olahraga teratur, makan bergizi, minum air putih, dan istirahat cukup menjaga kebugaran jasmani."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD/MI Kelas III",
+      "penulis": "Muhajir & Agus Gunawan",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 6–7 Aktivitas Air & Kebugaran (nomor halaman menunggu verifikasi PDF)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-keselamatan-air",
+      "file": "",
+      "caption": "Ilustrasi posisi tubuh lurus saat gerak dasar meluncur di kolam dangkal dan rambu keselamatan kolam.",
+      "alt": "Ilustrasi gerak meluncur dan papan keselamatan kolam renang",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pjok-6-1-pg-01",
+      "indikator": "Mengetahui larangan berlari di tepi kolam",
+      "soal": "Mengapa kita dilarang berlari-lari di tepi kolam renang?",
+      "pilihan": {
+        "A": "Karena lantai tepi kolam basah dan licin sehingga rawan terpeleset",
+        "B": "Supaya air kolam tidak hangat",
+        "C": "Agar sandal cepat kering",
+        "D": "Karena dilarang memakai baju renang"
+      },
+      "kunci": "A",
+      "pembahasan": "Lantai licin di tepi kolam dapat menyebabkan anak terpeleset dan terluka.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-02",
+      "indikator": "Mengetahui syarat pengawasan",
+      "soal": "Saat anak kelas 3 berlatih di kolam renang, wajib selalu ada pengawasan dari ....",
+      "pilihan": {
+        "A": "adik bayi",
+        "B": "guru, pelatih, atau orang tua",
+        "C": "tidak perlu siapa pun",
+        "D": "hewan peliharaan"
+      },
+      "kunci": "B",
+      "pembahasan": "Anak-anak tidak boleh berenang tanpa pengawasan orang dewasa yang bertanggung jawab.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-03",
+      "indikator": "Memilih lokasi latihan renang aman",
+      "soal": "Untuk siswa yang baru belajar renang, tempat berlatih yang paling aman adalah ....",
+      "pilihan": {
+        "A": "Sungai Porong yang arusnya deras",
+        "B": "kolam loncat indah sedalam 3 meter",
+        "C": "kolam renang dangkal khusus anak/pemula",
+        "D": "tengah laut lepas"
+      },
+      "kunci": "C",
+      "pembahasan": "Kolam dangkal memungkinkan kaki anak menapak aman di dasar kolam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-04",
+      "indikator": "Mengenali alat bantu mengapung",
+      "soal": "Alat bantu yang digunakan pemula agar tubuh lebih mudah mengapung saat belajar renang adalah ....",
+      "pilihan": {
+        "A": "sepatu bola",
+        "B": "tas berisi buku",
+        "C": "raket bulu tangkis",
+        "D": "pelampung atau papan luncur"
+      },
+      "kunci": "D",
+      "pembahasan": "Pelampung dan papan luncur membantu menjaga tubuh tetap mengapung.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-05",
+      "indikator": "Mengenali fungsi kacamata renang",
+      "soal": "Kacamata renang dipakai saat berenang untuk melindungi ....",
+      "pilihan": {
+        "A": "mata agar tidak perih terkena air kolam",
+        "B": "telinga dari suara peluit",
+        "C": "rambut agar tidak basah",
+        "D": "telapak kaki dari kerikil"
+      },
+      "kunci": "A",
+      "pembahasan": "Kacamata renang melindungi mata dari iritasi air/kaporit dan membantu melihat jelas di dalam air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-06",
+      "indikator": "Menjelaskan pengertian meluncur",
+      "soal": "Gerakan mendorong tubuh dari dinding kolam sehingga badan melaju lurus di permukaan air disebut ....",
+      "pilihan": {
+        "A": "menyelam dalam",
+        "B": "meluncur",
+        "C": "jongkok",
+        "D": "berguling"
+      },
+      "kunci": "B",
+      "pembahasan": "Meluncur adalah teknik dasar utama dalam renang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-07",
+      "indikator": "Mengetahui pakaian renang",
+      "soal": "Pakaian yang paling nyaman dan aman dipakai saat berenang adalah ....",
+      "pilihan": {
+        "A": "celana jins panjang dan jaket tebal",
+        "B": "seragam sekolah lengkap dengan dasi",
+        "C": "baju renang yang ringan dan pas di badan",
+        "D": "jas hujan plastik"
+      },
+      "kunci": "C",
+      "pembahasan": "Baju renang ringan dan tidak menyerap air berlebihan sehingga tidak memberatkan tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-08",
+      "indikator": "Mengetahui persiapan sebelum masuk air",
+      "soal": "Sebelum turun ke kolam renang, dua hal yang wajib dilakukan adalah ....",
+      "pilihan": {
+        "A": "makan sangat kenyang lalu langsung lompat",
+        "B": "tidur di pinggir kolam",
+        "C": "berlari kejar-kejaran",
+        "D": "pemanasan dan membilas tubuh dengan air bersih"
+      },
+      "kunci": "D",
+      "pembahasan": "Pemanasan mencegah kram di air, dan membilas tubuh menjaga kebersihan air kolam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-09",
+      "indikator": "Menjelaskan posisi tangan saat meluncur",
+      "soal": "Saat melakukan gerak meluncur, posisi kedua lengan yang benar adalah ....",
+      "pilihan": {
+        "A": "lurus ke depan sejajar telinga dengan telapak tangan rapat",
+        "B": "terbuka lebar ke samping",
+        "C": "dilipat di depan perut",
+        "D": "diletakkan di belakang punggung"
+      },
+      "kunci": "A",
+      "pembahasan": "Posisi lurus (streamline) mengurangi hambatan air sehingga luncuran lebih jauh dan seimbang.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-10",
+      "indikator": "Menjelaskan tolakan meluncur",
+      "soal": "Pada sikap awal meluncur di tepi kolam, salah satu kaki ditempelkan ke dinding kolam untuk ....",
+      "pilihan": {
+        "A": "menggosok keramik kolam",
+        "B": "melakukan tolakan agar tubuh melaju ke depan",
+        "C": "duduk santai di air",
+        "D": "menarik teman lain"
+      },
+      "kunci": "B",
+      "pembahasan": "Dorongan (tolakan) kaki pada dinding kolam memberi tenaga awal untuk meluncur.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-11",
+      "indikator": "Mengenali perilaku berbahaya di kolam",
+      "soal": "Bercanda dengan cara mendorong teman atau menenggelamkan kepalanya di air harus dilarang karena ....",
+      "pilihan": {
+        "A": "membuat air berubah warna",
+        "B": "sangat menyenangkan semua orang",
+        "C": "sangat berbahaya, bisa membuat teman tersedak, panik, atau tenggelam",
+        "D": "membuat waktu berenang lebih lama"
+      },
+      "kunci": "C",
+      "pembahasan": "Dorongan mendadak bisa membuat teman terbentur dinding kolam atau kemasukan air ke paru-paru.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-12",
+      "indikator": "Mengetahui cara bernapas di air",
+      "soal": "Saat berlatih pernapasan di kolam dangkal, cara mengambil dan membuang napas yang tepat adalah ....",
+      "pilihan": {
+        "A": "menghirup air melalui hidung",
+        "B": "menahan napas sampai pusing",
+        "C": "bernapas cepat sambil makan",
+        "D": "menghirup udara lewat mulut di atas air, lalu mengembuskan pelan di dalam air"
+      },
+      "kunci": "D",
+      "pembahasan": "Menghirup lewat mulut di permukaan dan mengembuskan di dalam air mencegah air masuk ke hidung.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-13",
+      "indikator": "Mengetahui kebiasaan setelah berenang",
+      "soal": "Setelah selesai berenang, hal yang harus dilakukan untuk menjaga kesehatan kulit dan rambut adalah ....",
+      "pilihan": {
+        "A": "mandi bilas memakai air bersih dan sabun, lalu mengeringkan badan dengan handuk",
+        "B": "langsung tidur dengan baju renang basah",
+        "C": "membiarkan badan menggigil kedinginan",
+        "D": "tidak usah mengganti pakaian"
+      },
+      "kunci": "A",
+      "pembahasan": "Membilas badan menghilangkan sisa kaporit/kotoran kolam dan mencegah gatal atau masuk angin.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-14",
+      "indikator": "Memahami kebugaran jasmani",
+      "soal": "Seseorang dikatakan memiliki kebugaran jasmani yang baik apabila ....",
+      "pilihan": {
+        "A": "cepat lelah saat baru berjalan sebentar",
+        "B": "mampu beraktivitas sehari-hari dengan semangat tanpa mudah kelelahan",
+        "C": "selalu tidur sepanjang hari",
+        "D": "tidak pernah mau berolahraga"
+      },
+      "kunci": "B",
+      "pembahasan": "Kebugaran jasmani membuat tubuh kuat, lentur, dan tidak cepat lelah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-15",
+      "indikator": "Mengenali latihan kelenturan dan daya tahan",
+      "soal": "Contoh latihan sederhana yang melatih daya tahan jantung dan otot kaki adalah ....",
+      "pilihan": {
+        "A": "duduk diam bermain gawai 4 jam",
+        "B": "berbaring terus di sofa",
+        "C": "lari pelan (jogging) dan lompat tali",
+        "D": "makan keripik sambil menonton"
+      },
+      "kunci": "C",
+      "pembahasan": "Jogging dan lompat tali melatih kekuatan kaki serta daya tahan jantung paru.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-16",
+      "indikator": "Mengetahui waktu makan sebelum renang",
+      "soal": "Sebaiknya kita tidak langsung berenang sesaat setelah makan terlalu kenyang karena ....",
+      "pilihan": {
+        "A": "air kolam menjadi asin",
+        "B": "baju renang langsung rusak",
+        "C": "rambut menjadi kering",
+        "D": "perut bisa terasa mual atau kram saat bergerak di air"
+      },
+      "kunci": "D",
+      "pembahasan": "Beri jeda sekitar 30–60 menit setelah makan berat sebelum berolahraga di air.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-17",
+      "indikator": "Menyikapi bahaya sungai deras",
+      "soal": "Saat hujan turun deras, beberapa anak mengajak bermain air di pinggir Sungai Porong yang arusnya kencang. Tindakan paling bijak adalah ....",
+      "pilihan": {
+        "A": "menolak tegas, tidak ikut, dan mengingatkan mereka bahwa arus deras berbahaya",
+        "B": "ikut turun ke tengah sungai",
+        "C": "menunggu di tepi tebing yang licin",
+        "D": "melompat dari jembatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Sungai berarus deras dan tebing licin saat hujan sangat berbahaya bagi keselamatan anak.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-6-1-pg-18",
+      "indikator": "Tindakan menolong teman kesulitan di air",
+      "soal": "Jika kamu melihat teman kesulitan di kolam yang dalam sedangkan kamu sendiri belum mahir berenang, cara menolong paling aman adalah ....",
+      "pilihan": {
+        "A": "langsung ikut melompat ke kolam dalam",
+        "B": "segera berteriak memanggil guru/penjaga kolam dan melempar pelampung/ban dari tepi",
+        "C": "diam saja dan pergi pulang",
+        "D": "merekam dengan ponsel tanpa melapor"
+      },
+      "kunci": "B",
+      "pembahasan": "Prinsip penyelamatan: jangan ikut menjadi korban! Panggil penjaga/orang dewasa dan ulurkan alat apung dari tepi.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-6-1-pg-19",
+      "indikator": "Menyikapi tanda tubuh kedinginan",
+      "soal": "Saat berenang cukup lama, bibir Riko mulai terlihat sedikit biru dan badannya menggigil. Apa yang harus dilakukan Riko?",
+      "pilihan": {
+        "A": "Terus berenang 1 jam lagi",
+        "B": "Menyelam ke bagian paling dalam",
+        "C": "Segera naik dari kolam, mengeringkan badan dengan handuk, ganti baju hangat, dan minum hangat",
+        "D": "Berdiri di depan kipas angin"
+      },
+      "kunci": "C",
+      "pembahasan": "Menggigil adalah tanda tubuh mulai kehilangan panas; harus segera keluar dari air dan menghangatkan diri.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-6-1-pg-20",
+      "indikator": "Menganalisis pola hidup bugar seimbang",
+      "soal": "Seorang anak rajin berenang setiap minggu, tetapi selalu tidur pukul 23.00 dan jarang makan sayur. Agar kebugarannya optimal, ia perlu ....",
+      "pilihan": {
+        "A": "berhenti berenang sama sekali",
+        "B": "mengurangi minum air putih",
+        "C": "menambah waktu begadang",
+        "D": "memperbaiki jam tidur (9–10 jam) dan makan makanan bergizi seimbang"
+      },
+      "kunci": "D",
+      "pembahasan": "Kebugaran jasmani membutuhkan tiga pilar: olahraga teratur, gizi seimbang, dan istirahat cukup.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-6-1-ur-01",
+      "indikator": "Menyebutkan aturan keselamatan kolam",
+      "soal": "Tuliskan tiga aturan keselamatan yang wajib dipatuhi saat berada di kolam renang!",
+      "skor": 12,
+      "kunci": "1. Selalu diawasi guru/orang tua. 2. Dilarang berlari di tepi kolam yang licin. 3. Pilih kolam dangkal dan tidak mendorong teman.",
+      "pedoman": "Setiap aturan tepat skor 4.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pjok-6-1-ur-02",
+      "indikator": "Menjelaskan bahaya tepi kolam",
+      "soal": "Mengapa berlari dan bercanda mendorong teman di pinggir kolam renang sangat berbahaya?",
+      "skor": 10,
+      "kunci": "Karena lantai basah/licin mudah membuat terpeleset, terbentur dinding kolam, atau jatuh ke air secara tiba-tiba.",
+      "pedoman": "Penjelasan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-6-1-ur-03",
+      "indikator": "Menyebutkan perlengkapan renang",
+      "soal": "Sebutkan tiga perlengkapan yang berguna saat belajar berenang!",
+      "skor": 9,
+      "kunci": "Baju renang, kacamata renang, pelampung / papan luncur, handuk (pilih tiga).",
+      "pedoman": "Setiap item benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-6-1-ur-04",
+      "indikator": "Menjelaskan pengertian meluncur",
+      "soal": "Apa yang dimaksud dengan gerak meluncur dalam renang?",
+      "skor": 8,
+      "kunci": "Gerakan mendorong tubuh dari dinding kolam sehingga badan melaju lurus sejajar permukaan air.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-6-1-ur-05",
+      "indikator": "Mengurutkan langkah meluncur",
+      "soal": "Tuliskan tiga langkah singkat melakukan gerak meluncur di kolam dangkal!",
+      "skor": 12,
+      "kunci": "1. Berdiri membelakangi dinding, satu kaki menempel di dinding. 2. Luruskan kedua lengan ke depan sejajar telinga. 3. Bungkukkan badan lalu tolakkan kaki hingga meluncur lurus.",
+      "pedoman": "Setiap langkah tepat dan urut skor 4.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pjok-6-1-ur-06",
+      "indikator": "Menjelaskan teknik napas dasar",
+      "soal": "Bagaimana cara mengambil dan membuang napas saat berlatih di dalam air?",
+      "skor": 10,
+      "kunci": "Menghirup udara melalui mulut di atas permukaan air, lalu mengembuskannya pelan-pelan di dalam air.",
+      "pedoman": "Menghirup benar skor 5, mengembuskan benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-6-1-ur-07",
+      "indikator": "Menjelaskan kebersihan setelah renang",
+      "soal": "Apa yang sebaiknya dilakukan segera setelah selesai berenang?",
+      "skor": 8,
+      "kunci": "Membilas tubuh (mandi) dengan air bersih dan sabun, mengeringkan dengan handuk, dan berganti pakaian kering.",
+      "pedoman": "Jawaban tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-6-1-ur-08",
+      "indikator": "Menghindari bahaya sungai deras",
+      "soal": "Mengapa anak-anak tidak boleh bermain atau berenang di sungai yang arusnya deras seperti Sungai Porong?",
+      "skor": 10,
+      "kunci": "Karena arus deras dan kedalaman yang tidak terduga dapat menyeret anak dan membahayakan keselamatan jiwa.",
+      "pedoman": "Alasan keselamatan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-6-1-ur-09",
+      "indikator": "Cara menolong aman dari tepi",
+      "soal": "Jika temanmu kesulitan di kolam dalam dan kamu belum mahir berenang, apa dua tindakan paling aman yang harus kamu lakukan?",
+      "skor": 11,
+      "kunci": "1. Segera berteriak memanggil guru, orang tua, atau penjaga kolam. 2. Melempar pelampung/ban dari pinggir tanpa ikut melompat.",
+      "pedoman": "Panggil dewasa skor 6, lempar pelampung tanpa melompat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pjok-6-1-ur-10",
+      "indikator": "Menyebutkan cara jaga kebugaran",
+      "soal": "Tuliskan dua kebiasaan sehari-hari untuk menjaga kebugaran jasmani tubuhmu!",
+      "skor": 10,
+      "kunci": "1. Berolahraga teratur (senam, lari pelan, bersepeda, berenang). 2. Makan makanan bergizi seimbang, minum cukup air putih, dan tidur teratur.",
+      "pedoman": "Setiap kebiasaan tepat skor 5.",
+      "jumlahGaris": 2
+    }
+  ]
+}

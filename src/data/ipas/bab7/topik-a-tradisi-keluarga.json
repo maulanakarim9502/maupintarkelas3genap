@@ -1,0 +1,532 @@
+{
+  "id": "ipas-bab7-a",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 7,
+  "babJudul": "Cerita dari Kampung Halaman",
+  "subBabNo": 1,
+  "subBabKode": "Topik A",
+  "subBabJudul": "Tradisi Keluarga dan Masyarakat Sekitar",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku IPAS Kelas III (Amalia Fitri dkk., 2022) Bab 7 Topik A. Nomor halaman menunggu PDF buku resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mendeskripsikan keragaman budaya, tradisi, dan kearifan lokal di lingkungan keluarga serta masyarakat."
+  ],
+  "atp": [
+    "Menjelaskan pengertian tradisi dan budaya secara sederhana.",
+    "Mengidentifikasi contoh tradisi positif di keluarga dan masyarakat Sidoarjo/Jawa Timur.",
+    "Menyebutkan nilai-nilai luhur di balik tradisi dan cara melestarikannya."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tradisi",
+      "arti": "Kebiasaan baik yang dilakukan turun-temurun dari nenek moyang sampai generasi sekarang.",
+      "contoh": "Bersalaman dan sungkem kepada orang tua saat hari raya adalah tradisi keluarga kami."
+    },
+    {
+      "istilah": "Budaya",
+      "arti": "Hasil karya, cipta, dan kebiasaan masyarakat, seperti tarian, bahasa, pakaian adat, dan makanan khas.",
+      "contoh": "Tari Banjar Kemuning dan batik Jetis adalah bagian dari budaya Sidoarjo."
+    },
+    {
+      "istilah": "Lestari",
+      "arti": "Tetap terjaga, tidak rusak, dan tidak punah meskipun zaman berubah.",
+      "contoh": "Kita ikut menjaga permainan tradisional agar tetap lestari."
+    },
+    {
+      "istilah": "Silaturahmi",
+      "arti": "Kegiatan saling mengunjungi untuk menjaga hubungan persaudaraan dan kerukunan.",
+      "contoh": "Saat lebaran, keluarga kami bersilaturahmi ke rumah kerabat di Porong."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Kebiasaan baik apa yang selalu dilakukan keluargamu setiap akhir pekan atau saat hari raya?",
+    "Pernahkah kamu melihat batik khas Sidoarjo atau bermain permainan tradisional seperti congklak dan engklek?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Apa Itu Tradisi?"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Tradisi",
+      "berurut": false,
+      "item": [
+        "Tradisi adalah kebiasaan baik yang diwariskan turun-temurun dari nenek moyang dan orang tua.",
+        "Lingkup tradisi: tradisi keluarga (di rumah) dan tradisi masyarakat (bersama warga kampung/daerah)."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Contoh Tradisi di Keluarga dan Masyarakat",
+      "header": [
+        "Lingkup",
+        "Contoh Tradisi",
+        "Nilai Baik yang Diajarkan"
+      ],
+      "baris": [
+        [
+          "Keluarga",
+          "Makan malam bersama dan berdoa",
+          "Kasih sayang, syukur, dan kebersamaan"
+        ],
+        [
+          "Keluarga",
+          "Mencium tangan saat pamit sekolah",
+          "Sopan santun dan hormat pada orang tua"
+        ],
+        [
+          "Masyarakat",
+          "Kerja bakti / bersih desa",
+          "Gotong royong dan peduli lingkungan"
+        ],
+        [
+          "Masyarakat Sidoarjo",
+          "Tradisi Nyadran / syukuran hasil tambak & laut",
+          "Rasa syukur dan kebersamaan warga"
+        ],
+        [
+          "Masyarakat Sidoarjo",
+          "Mengenalkan Batik Jetis & seni lokal",
+          "Cinta budaya dan menghargai perajin"
+        ],
+        [
+          "Anak-anak",
+          "Permainan tradisional (engklek, gobak sodor, dakon)",
+          "Sportif, sehat, dan melatih kerja sama"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Cara Anak Kelas 3 Melestarikan Tradisi"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Langkah Sederhana Mencintai Budaya Sendiri",
+      "berurut": false,
+      "item": [
+        "Belajar dan ikut serta dalam tradisi positif bersama keluarga dengan senang hati.",
+        "Menggunakan bahasa daerah (seperti Bahasa Jawa) dengan sopan di rumah.",
+        "Mengenal dan bangga mencicipi makanan khas daerah seperti lontong kupang, kue lumpur, dan bandeng asap.",
+        "Bermain permainan tradisional bersama teman agar tidak terus-menerus menatap layar ponsel."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-tradisi-lokal"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Yuk Renungkan!",
+      "pertanyaan": "Mengapa permainan tradisional gobak sodor dapat melatih kekompakan dibandingkan bermain gim sendirian?",
+      "petunjuk": "Pikirkan berapa orang yang bermain gobak sodor dan bagaimana cara menangnya.",
+      "jawaban": "Karena gobak sodor dimainkan secara berkelompok sehingga pemain harus saling berkomunikasi, bekerja sama, dan jujur."
+    }
+  ],
+  "tahukahKamu": "Kampung Batik Jetis di Sidoarjo dikenal sebagai salah satu sentra batik tradisional tertua di Jawa Timur dengan motif khas bergambar udang, bandeng, beras wutah, dan flora lokal.",
+  "rangkuman": [
+    "Tradisi adalah kebiasaan turun-temurun yang hidup di keluarga maupun masyarakat.",
+    "Contoh tradisi keluarga: berpamitan sopan, makan bersama, dan silaturahmi hari raya.",
+    "Budaya khas Sidoarjo antara lain Batik Jetis, kuliner olahan tambak, dan tradisi gotong royong bersih desa.",
+    "Setiap tradisi positif menyimpan nilai luhur seperti syukur, gotong royong, dan sopan santun."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 7 Topik A (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-tradisi-lokal",
+      "file": "/src/assets/images/tradisi_gotong_royong_1796562562630.jpg",
+      "caption": "Contoh motif batik tradisional dan kegiatan permainan anak tradisional Jawa Timur.",
+      "alt": "Foto atau ilustrasi tradisi budaya lokal dan batik tradisional",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Ilustrasi Edukatif Gemini Nano Banana",
+      "lisensi": "Aset Internal Aplikasi (Dibuat untuk Pembelajaran)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-7a-pg-01",
+      "indikator": "Menjelaskan arti tradisi",
+      "soal": "Kebiasaan baik yang dilakukan secara turun-temurun di masyarakat disebut ....",
+      "pilihan": {
+        "A": "tradisi",
+        "B": "hadiah",
+        "C": "iklan",
+        "D": "aturan lalu lintas"
+      },
+      "kunci": "A",
+      "pembahasan": "Tradisi adalah kebiasaan yang diwariskan dari generasi ke generasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7a-pg-02",
+      "indikator": "Memberi contoh tradisi keluarga",
+      "soal": "Contoh tradisi baik yang biasa dilakukan di dalam keluarga adalah ....",
+      "pilihan": {
+        "A": "berebut mainan setiap pagi",
+        "B": "berpamitan dan mencium tangan orang tua sebelum berangkat sekolah",
+        "C": "membuang sisa makanan di halaman",
+        "D": "menonton televisi hingga larut malam"
+      },
+      "kunci": "B",
+      "pembahasan": "Berpamitan sopan kepada orang tua merupakan tradisi keluarga yang menanamkan rasa hormat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7a-pg-03",
+      "indikator": "Mengenali sentra batik Sidoarjo",
+      "soal": "Sentra batik tradisional yang terkenal di Kabupaten Sidoarjo bernama Kampung Batik ....",
+      "pilihan": {
+        "A": "Trusmi",
+        "B": "Laweyan",
+        "C": "Jetis",
+        "D": "Pekalongan"
+      },
+      "kunci": "C",
+      "pembahasan": "Kampung Batik Jetis adalah sentra batik tradisional khas Kabupaten Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7a-pg-04",
+      "indikator": "Memberi contoh permainan tradisional",
+      "soal": "Berikut ini yang termasuk permainan tradisional Indonesia adalah ....",
+      "pilihan": {
+        "A": "gim balap mobil di tablet",
+        "B": "menonton video daring",
+        "C": "permainan robot remote",
+        "D": "engklek, dakon, dan gobak sodor"
+      },
+      "kunci": "D",
+      "pembahasan": "Engklek, dakon (congklak), dan gobak sodor adalah permainan tradisional warisan budaya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7a-pg-05",
+      "indikator": "Menjelaskan arti lestari",
+      "soal": "Arti kata 'lestari' dalam kalimat 'mari menjaga budaya tetap lestari' adalah ....",
+      "pilihan": {
+        "A": "tetap terjaga dan tidak punah",
+        "B": "cepat dilupakan orang",
+        "C": "hilang tanpa bekas",
+        "D": "tidak boleh dipelajari"
+      },
+      "kunci": "A",
+      "pembahasan": "Lestari berarti tetap ada, terawat, dan terus diwariskan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7a-pg-06",
+      "indikator": "Menjelaskan arti silaturahmi",
+      "soal": "Kegiatan saling mengunjungi kerabat dan tetangga untuk mempererat persaudaraan disebut ....",
+      "pilihan": {
+        "A": "perlombaan",
+        "B": "silaturahmi",
+        "C": "berdagang",
+        "D": "berkemah"
+      },
+      "kunci": "B",
+      "pembahasan": "Silaturahmi menjaga hubungan baik dan kasih sayang antar keluarga dan tetangga.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7a-pg-07",
+      "indikator": "Mengenali nilai bersih desa",
+      "soal": "Tradisi kerja bakti bersih desa mengajarkan nilai utama berupa ....",
+      "pilihan": {
+        "A": "sombong",
+        "B": "malas",
+        "C": "gotong royong",
+        "D": "egois"
+      },
+      "kunci": "C",
+      "pembahasan": "Kerja bakti menumbuhkan semangat gotong royong dan kepedulian terhadap kebersihan bersama.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7a-pg-08",
+      "indikator": "Mengenali motif batik lokal",
+      "soal": "Motif hewan khas yang sering digambarkan pada Batik Jetis Sidoarjo adalah ....",
+      "pilihan": {
+        "A": "penguin dan beruang kutub",
+        "B": "kanguru dan koala",
+        "C": "jerapah dan zebra",
+        "D": "udang dan bandeng"
+      },
+      "kunci": "D",
+      "pembahasan": "Motif udang dan bandeng terinspirasi dari kekayaan tambak daerah Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7a-pg-09",
+      "indikator": "Mengidentifikasi nilai makan bersama",
+      "soal": "Tradisi makan bersama keluarga di meja makan tanpa bermain ponsel bermanfaat untuk ....",
+      "pilihan": {
+        "A": "mempererat keakraban dan saling bercerita",
+        "B": "membuat makanan cepat dingin",
+        "C": "membuat semua orang terdiam kaku",
+        "D": "menambah cucian piring tetangga"
+      },
+      "kunci": "A",
+      "pembahasan": "Makan bersama memberi waktu berkualitas bagi keluarga untuk saling mendengarkan dan bersyukur.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7a-pg-10",
+      "indikator": "Menjelaskan makna syukuran panen",
+      "soal": "Tradisi syukuran warga atas hasil tambak atau panen merupakan ungkapan ....",
+      "pilihan": {
+        "A": "kesedihan mendalam",
+        "B": "rasa syukur kepada Tuhan Yang Maha Esa",
+        "C": "kemarahan kepada tetangga",
+        "D": "pamer kekayaan semata"
+      },
+      "kunci": "B",
+      "pembahasan": "Syukuran hasil panen atau tambak adalah wujud terima kasih kepada Tuhan dan berbagi dengan sesama.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7a-pg-11",
+      "indikator": "Menentukan manfaat bermain engklek",
+      "soal": "Selain melestarikan tradisi, bermain engklek di halaman rumah bermanfaat bagi tubuh karena ....",
+      "pilihan": {
+        "A": "membuat mata lelah menatap layar",
+        "B": "membuat anak malas bergerak",
+        "C": "melatih keseimbangan dan kekuatan otot kaki",
+        "D": "membuat baju tidak pernah kotor"
+      },
+      "kunci": "C",
+      "pembahasan": "Engklek melatih gerak melompat satu kaki, keseimbangan tubuh, serta kebugaran anak.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7a-pg-12",
+      "indikator": "Menghargai tradisi daerah lain",
+      "soal": "Temanmu berasal dari daerah lain yang memiliki tradisi pernikahan berbeda dengan di Sidoarjo. Sikap yang tepat adalah ....",
+      "pilihan": {
+        "A": "menertawakan adatnya",
+        "B": "menganggap hanya tradisi sendiri yang benar",
+        "C": "melarangnya bercerita di kelas",
+        "D": "menghargai dan senang menambah pengetahuan baru"
+      },
+      "kunci": "D",
+      "pembahasan": "Setiap daerah punya tradisi unik yang memperkaya budaya Indonesia sehingga patut dihargai.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7a-pg-13",
+      "indikator": "Menyebutkan peran kakek/nenek",
+      "soal": "Cara paling mudah mengetahui sejarah tradisi keluargamu di masa lalu adalah dengan ....",
+      "pilihan": {
+        "A": "bertanya atau mewawancarai orang tua, kakek, atau nenek",
+        "B": "menebak-nebak sendiri tanpa bertanya",
+        "C": "mengarang cerita yang tidak nyata",
+        "D": "menanyakan kepada orang asing di jalan"
+      },
+      "kunci": "A",
+      "pembahasan": "Orang tua, kakek, dan nenek adalah narasumber utama cerita dan tradisi keluarga.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7a-pg-14",
+      "indikator": "Mengenali budaya pakaian daerah",
+      "soal": "Mengenakan baju batik dengan bangga saat hari batik di sekolah merupakan contoh sikap ....",
+      "pilihan": {
+        "A": "malu terhadap budaya sendiri",
+        "B": "ikut melestarikan budaya bangsa",
+        "C": "meniru budaya luar negeri",
+        "D": "membuang-buang waktu belajar"
+      },
+      "kunci": "B",
+      "pembahasan": "Memakai dan bangga terhadap batik mendukung para perajin sekaligus melestarikan warisan budaya.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7a-pg-15",
+      "indikator": "Menyebutkan cara melestarikan bahasa",
+      "soal": "Agar bahasa daerah tidak punah di kalangan anak-anak, hal yang dapat dilakukan adalah ....",
+      "pilihan": {
+        "A": "melarang siapa pun berbahasa daerah",
+        "B": "mengejek teman yang berbahasa Jawa",
+        "C": "membiasakan berbahasa daerah yang santun di rumah dan mulok",
+        "D": "hanya menghafal kata yang kasar"
+      },
+      "kunci": "C",
+      "pembahasan": "Membiasakan bahasa daerah yang santun bersama keluarga menjaga bahasa tetap hidup.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7a-pg-16",
+      "indikator": "Mengenali unsur budaya",
+      "soal": "Berikut ini yang BUKAN merupakan contoh hasil budaya daerah adalah ....",
+      "pilihan": {
+        "A": "tari tradisional",
+        "B": "rumah adat",
+        "C": "makanan khas",
+        "D": "awan mendung di langit"
+      },
+      "kunci": "D",
+      "pembahasan": "Awan mendung adalah fenomena alam, bukan hasil karya budaya manusia.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7a-pg-17",
+      "indikator": "Menganalisis tantangan pelestarian tradisi",
+      "soal": "Mengapa beberapa permainan tradisional kini jarang dimainkan anak-anak?",
+      "pilihan": {
+        "A": "Karena banyak anak lebih sering bermain gawai dan lahan bermain makin sempit",
+        "B": "Karena permainan tradisional harganya sangat mahal",
+        "C": "Karena anak-anak tidak boleh berteman",
+        "D": "Karena permainan tradisional membutuhkan listrik"
+      },
+      "kunci": "A",
+      "pembahasan": "Penggunaan gawai berlebihan dan berkurangnya lapangan bermain membuat permainan tradisional mulai jarang dimainkan.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-7a-pg-18",
+      "indikator": "Memilih sikap selektif terhadap tradisi",
+      "soal": "Tradisi di masyarakat yang wajib kita pertahankan dan teruskan adalah tradisi yang ....",
+      "pilihan": {
+        "A": "merusak tanaman dan lingkungan",
+        "B": "mengandung nilai kebaikan, rukun, dan bermanfaat bagi sesama",
+        "C": "membuat warga saling bermusuhan",
+        "D": "membahayakan keselamatan anak"
+      },
+      "kunci": "B",
+      "pembahasan": "Kita melestarikan tradisi yang bernilai luhur, aman, damai, dan mempererat persatuan.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-7a-pg-19",
+      "indikator": "Menyusun ide mengenalkan budaya lokal",
+      "soal": "Jika kelasmu mendapat tugas mengenalkan budaya Sidoarjo kepada siswa sekolah lain melalui pameran kelas, ide paling menarik adalah ....",
+      "pilihan": {
+        "A": "mengosongkan seluruh meja pameran",
+        "B": "menampilkan poster film luar negeri saja",
+        "C": "memamerkan kain batik Jetis, foto Candi Pari, dan makanan khas seperti kerupuk udang",
+        "D": "melarang pengunjung masuk ke stan"
+      },
+      "kunci": "C",
+      "pembahasan": "Memamerkan batik Jetis, informasi Candi Pari, dan kuliner lokal mengenalkan kekayaan asli Sidoarjo.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-7a-pg-20",
+      "indikator": "Menyimpulkan hubungan tradisi dan identitas",
+      "soal": "Jika suatu bangsa tidak peduli lagi pada seluruh tradisi dan budayanya sendiri, dampak yang dapat terjadi adalah ....",
+      "pilihan": {
+        "A": "budaya daerah makin terkenal di dunia",
+        "B": "jumlah perajin batik bertambah cepat",
+        "C": "semua anak fasih berbahasa daerah",
+        "D": "ciri khas dan jati diri bangsa perlahan bisa hilang"
+      },
+      "kunci": "D",
+      "pembahasan": "Tradisi dan budaya adalah jati diri bangsa; tanpa pelestarian, warisan luhur bisa punah.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-7a-ur-01",
+      "indikator": "Menjelaskan arti tradisi",
+      "soal": "Apa yang dimaksud dengan tradisi?",
+      "skor": 8,
+      "kunci": "Tradisi adalah kebiasaan baik yang dilakukan secara turun-temurun dari generasi terdahulu hingga sekarang.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7a-ur-02",
+      "indikator": "Memberi contoh tradisi keluarga",
+      "soal": "Tuliskan dua contoh tradisi positif yang dilakukan di keluargamu!",
+      "skor": 10,
+      "kunci": "Contoh: berpamitan dan mencium tangan orang tua, makan bersama, berdoa bersama, atau silaturahmi saat hari raya.",
+      "pedoman": "Setiap contoh tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7a-ur-03",
+      "indikator": "Memberi contoh tradisi masyarakat",
+      "soal": "Sebutkan dua contoh tradisi masyarakat yang masih dilakukan di lingkungan sekitar Sidoarjo/Jawa Timur!",
+      "skor": 10,
+      "kunci": "Contoh: kerja bakti bersih desa, syukuran/nyadran, halalbihalal/silaturahmi hari raya, atau peringatan 17 Agustus.",
+      "pedoman": "Setiap contoh tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7a-ur-04",
+      "indikator": "Menyebutkan batik khas daerah",
+      "soal": "Di manakah sentra batik terkenal di Sidoarjo, dan sebutkan satu motif khasnya!",
+      "skor": 10,
+      "kunci": "Kampung Batik Jetis; motif khasnya antara lain udang, bandeng, beras wutah, atau kembang tebu.",
+      "pedoman": "Nama sentra skor 5, motif tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7a-ur-05",
+      "indikator": "Menyebutkan permainan tradisional",
+      "soal": "Tuliskan tiga contoh permainan tradisional Indonesia!",
+      "skor": 9,
+      "kunci": "Engklek, dakon (congklak), gobak sodor, egrang, lompat tali, atau petak umpet.",
+      "pedoman": "Setiap permainan benar skor 3 (maksimal 9).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7a-ur-06",
+      "indikator": "Menjelaskan manfaat permainan tradisional",
+      "soal": "Sebutkan dua manfaat bermain permainan tradisional bersama teman dibandingkan bermain ponsel sendirian!",
+      "skor": 10,
+      "kunci": "1. Tubuh lebih sehat dan aktif bergerak. 2. Melatih kerja sama, sportivitas, dan memperbanyak teman.",
+      "pedoman": "Setiap manfaat tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7a-ur-07",
+      "indikator": "Menyebutkan cara melestarikan budaya",
+      "soal": "Bagaimana dua cara siswa kelas 3 ikut melestarikan budaya daerah?",
+      "skor": 10,
+      "kunci": "1. Bangga memakai batik dan mencicipi kuliner khas daerah. 2. Belajar bahasa daerah dan ikut kegiatan seni/permainan tradisional.",
+      "pedoman": "Setiap cara tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7a-ur-08",
+      "indikator": "Menjelaskan nilai tradisi silaturahmi",
+      "soal": "Apa nilai kebaikan dari tradisi bersilaturahmi ke rumah kerabat dan tetangga saat hari raya?",
+      "skor": 9,
+      "kunci": "Menjaga tali persaudaraan, saling memaafkan, dan menciptakan kerukunan.",
+      "pedoman": "Jawaban memuat persaudaraan/saling memaafkan skor 9.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7a-ur-09",
+      "indikator": "Menentukan sikap terhadap tradisi beda",
+      "soal": "Bagaimana sikapmu jika mengetahui tradisi keluarga temanmu berbeda dengan tradisi keluargamu?",
+      "skor": 12,
+      "kunci": "Tetap menghargai, tidak mengejek, dan senang mendengarkan cerita tradisinya untuk menambah wawasan.",
+      "pedoman": "Sikap menghargai dan alasan positif skor 12.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7a-ur-10",
+      "indikator": "Menyusun pertanyaan wawancara",
+      "soal": "Buatlah satu pertanyaan sopan untuk menanyakan tradisi masa kecil kepada kakek, nenek, atau orang tuamu!",
+      "skor": 12,
+      "kunci": "Contoh: 'Ibu, permainan tradisional atau tradisi apa yang paling Ibu sukai saat masih kelas 3 SD dulu?'",
+      "pedoman": "Kalimat tanya sopan, jelas, dan bertanda tanya skor 12.",
+      "jumlahGaris": 3
+    }
+  ]
+}

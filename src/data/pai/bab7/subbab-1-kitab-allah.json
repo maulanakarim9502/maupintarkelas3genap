@@ -1,0 +1,534 @@
+{
+  "id": "pai-bab7-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama dan Budi Pekerti (Islam)",
+  "agama": "islam",
+  "babNo": 7,
+  "babJudul": "Ayo Beriman Kepada Kitab-Kitab Allah Swt.",
+  "subBabNo": 1,
+  "subBabKode": "Sub Bab 1",
+  "subBabJudul": "Mengenal Kitab-Kitab Allah Swt.",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku PAI dan Budi Pekerti SD Kelas III (Kemendikbudristek) Bab 7. Nomor halaman menunggu PDF buku resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Akidah: Peserta didik memahami makna iman kepada kitab-kitab Allah Swt., nama kitab beserta rasul penerimanya, serta perilaku mencintai Al-Qur'an."
+  ],
+  "atp": [
+    "Menjelaskan kedudukan iman kepada kitab-kitab Allah Swt. sebagai rukun iman ke-3.",
+    "Menyebutkan 4 kitab Allah Swt. yang wajib diimani beserta rasul penerimanya.",
+    "Menunjukkan cara mengamalkan keimanan kepada kitab Allah, khususnya mencintai dan membaca Al-Qur'an."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Iman",
+      "arti": "Percaya dan meyakini dengan sepenuh hati, diucapkan dengan lisan, dan diamalkan dengan perbuatan.",
+      "contoh": "Beriman kepada kitab-kitab Allah adalah rukun iman ketiga."
+    },
+    {
+      "istilah": "Wahyu",
+      "arti": "Firman atau petunjuk Allah Swt. yang diturunkan kepada para nabi dan rasul melalui Malaikat Jibril.",
+      "contoh": "Al-Qur'an adalah wahyu Allah Swt. yang diturunkan kepada Nabi Muhammad saw."
+    },
+    {
+      "istilah": "Kitab Suci",
+      "arti": "Kumpulan firman Allah Swt. yang dibukukan sebagai pedoman hidup umat manusia.",
+      "contoh": "Empat kitab suci dalam Islam adalah Taurat, Zabur, Injil, dan Al-Qur'an."
+    },
+    {
+      "istilah": "Suhuf",
+      "arti": "Lembaran-lembaran wahyu Allah Swt. yang diturunkan kepada nabi tertentu dan tidak dibukukan menjadi kitab.",
+      "contoh": "Nabi Ibrahim a.s. menerima suhuf dari Allah Swt."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu mengaji Al-Qur'an atau Iqra di TPQ dekat rumahmu di Porong setiap sore?",
+    "Tahukah kamu nama kitab suci yang diturunkan sebelum Al-Qur'an?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Rukun Iman ke-3: Iman kepada Kitab-Kitab Allah Swt."
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Iman kepada Kitab-Kitab Allah Swt.",
+      "berurut": false,
+      "item": [
+        "Termasuk Rukun Iman ke-3.",
+        "Arti: meyakini sepenuh hati bahwa Allah Swt. menurunkan kitab suci kepada para rasul melalui Malaikat Jibril.",
+        "Tujuan: menjadi pedoman hidup agar manusia selamat di dunia dan akhirat."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Empat Kitab Allah Swt. dan Rasul Penerimanya",
+      "header": [
+        "No",
+        "Nama Kitab",
+        "Rasul Penerima",
+        "Bahasa / Umat Awal",
+        "Keterangan"
+      ],
+      "baris": [
+        [
+          "1",
+          "Taurat",
+          "Nabi Musa a.s.",
+          "Bahasa Ibrani / Bani Israil",
+          "Diturunkan di Bukit Tursina"
+        ],
+        [
+          "2",
+          "Zabur",
+          "Nabi Daud a.s.",
+          "Bahasa Qibti / Bani Israil",
+          "Berisi zikir, doa, dan pujian"
+        ],
+        [
+          "3",
+          "Injil",
+          "Nabi Isa a.s.",
+          "Bahasa Suryani / Bani Israil",
+          "Mengajarkan tauhid dan kasih sayang"
+        ],
+        [
+          "4",
+          "Al-Qur'an",
+          "Nabi Muhammad saw.",
+          "Bahasa Arab / Seluruh umat manusia",
+          "Kitab terakhir, penyempurna kitab sebelumnya"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Cara Mencintai Al-Qur'an dalam Kehidupan Sehari-hari"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Kebiasaan Baik Anak Muslim Kelas 3",
+      "berurut": false,
+      "item": [
+        "Rajin belajar membaca Al-Qur'an di rumah atau TPQ setiap hari.",
+        "Berwudu sebelum menyentuh mushaf Al-Qur'an dan menyimpannya di tempat tinggi yang bersih.",
+        "Mempelajari arti surat-surat pendek dan berusaha mengamalkan akhlak mulia (jujur, sabar, hormat kepada orang tua).",
+        "Tetap menghormati teman yang berbeda agama dan kitab sucinya sebagai wujud kerukunan."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-alquran-rehal"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Cocokkan Cepat!",
+      "pertanyaan": "Siapakah rasul yang menerima Kitab Zabur dan Kitab Taurat?",
+      "petunjuk": "Cek baris nomor 1 dan 2 pada tabel di atas.",
+      "jawaban": "Kitab Zabur diterima Nabi Daud a.s., sedangkan Kitab Taurat diterima Nabi Musa a.s."
+    }
+  ],
+  "tahukahKamu": "Al-Qur'an terdiri atas 30 juz dan 114 surah. Wahyu pertama yang turun kepada Nabi Muhammad saw. adalah Surah Al-'Alaq ayat 1–5 yang diawali kata 'Iqra' (Bacalah!).",
+  "rangkuman": [
+    "Iman kepada kitab-kitab Allah Swt. adalah rukun iman yang ke-3.",
+    "Semua kitab suci diturunkan melalui perantara Malaikat Jibril a.s.",
+    "Empat kitab Allah: Taurat (Nabi Musa a.s.), Zabur (Nabi Daud a.s.), Injil (Nabi Isa a.s.), dan Al-Qur'an (Nabi Muhammad saw.).",
+    "Al-Qur'an adalah kitab suci terakhir sekaligus penyempurna dan pedoman hidup umat Islam hingga akhir zaman."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD/MI Kelas III",
+      "penulis": "Moh. Ghozali & Erwin Wasti",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 7 Ayo Beriman Kepada Kitab-Kitab Allah Swt. (nomor halaman menunggu verifikasi PDF)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-alquran-rehal",
+      "file": "",
+      "caption": "Mushaf Al-Qur'an yang diletakkan rapi di atas rehal (meja kecil kayu) sebagai bentuk adab memuliakan kitab suci.",
+      "alt": "Foto mushaf Al-Qur'an di atas rehal kayu bersih",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-7-1-pg-01",
+      "indikator": "Mengetahui urutan rukun iman",
+      "soal": "Beriman kepada kitab-kitab Allah Swt. termasuk rukun iman yang ke- ....",
+      "pilihan": {
+        "A": "tiga",
+        "B": "satu",
+        "C": "dua",
+        "D": "lima"
+      },
+      "kunci": "A",
+      "pembahasan": "Rukun iman: (1) Allah, (2) Malaikat, (3) Kitab-kitab Allah, (4) Rasul, (5) Hari Akhir, (6) Qada & Qadar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-02",
+      "indikator": "Menyebutkan malaikat penyampai wahyu",
+      "soal": "Kitab-kitab Allah Swt. diturunkan kepada para rasul melalui perantara Malaikat ....",
+      "pilihan": {
+        "A": "Mikail",
+        "B": "Jibril",
+        "C": "Israfil",
+        "D": "Ridwan"
+      },
+      "kunci": "B",
+      "pembahasan": "Malaikat Jibril bertugas menyampaikan wahyu Allah Swt. kepada nabi dan rasul.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-03",
+      "indikator": "Menyebutkan penerima Kitab Taurat",
+      "soal": "Kitab Taurat diturunkan kepada Nabi ....",
+      "pilihan": {
+        "A": "Nabi Daud a.s.",
+        "B": "Nabi Isa a.s.",
+        "C": "Nabi Musa a.s.",
+        "D": "Nabi Nuh a.s."
+      },
+      "kunci": "C",
+      "pembahasan": "Kitab Taurat diturunkan kepada Nabi Musa a.s. untuk Bani Israil.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-04",
+      "indikator": "Menyebutkan penerima Kitab Zabur",
+      "soal": "Nabi Daud a.s. menerima kitab suci bernama ....",
+      "pilihan": {
+        "A": "Taurat",
+        "B": "Injil",
+        "C": "Al-Qur'an",
+        "D": "Zabur"
+      },
+      "kunci": "D",
+      "pembahasan": "Kitab Zabur diturunkan kepada Nabi Daud a.s.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-05",
+      "indikator": "Menyebutkan penerima Kitab Injil",
+      "soal": "Kitab Injil diturunkan kepada Nabi ....",
+      "pilihan": {
+        "A": "Nabi Isa a.s.",
+        "B": "Nabi Ibrahim a.s.",
+        "C": "Nabi Ismail a.s.",
+        "D": "Nabi Yusuf a.s."
+      },
+      "kunci": "A",
+      "pembahasan": "Kitab Injil diturunkan kepada Nabi Isa a.s.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-06",
+      "indikator": "Menyebutkan penerima Al-Qur'an",
+      "soal": "Kitab suci Al-Qur'an diturunkan kepada Nabi ....",
+      "pilihan": {
+        "A": "Nabi Adam a.s.",
+        "B": "Nabi Muhammad saw.",
+        "C": "Nabi Musa a.s.",
+        "D": "Nabi Sulaiman a.s."
+      },
+      "kunci": "B",
+      "pembahasan": "Al-Qur'an diturunkan kepada Nabi Muhammad saw. sebagai kitab terakhir.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-07",
+      "indikator": "Mengetahui jumlah kitab wajib diimani",
+      "soal": "Jumlah kitab suci Allah Swt. yang wajib diketahui dan diimani oleh umat Islam ada ....",
+      "pilihan": {
+        "A": "2 kitab",
+        "B": "3 kitab",
+        "C": "4 kitab",
+        "D": "6 kitab"
+      },
+      "kunci": "C",
+      "pembahasan": "Ada 4 kitab: Taurat, Zabur, Injil, dan Al-Qur'an.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-08",
+      "indikator": "Mengetahui jumlah juz Al-Qur'an",
+      "soal": "Banyaknya juz di dalam kitab suci Al-Qur'an adalah ....",
+      "pilihan": {
+        "A": "10 juz",
+        "B": "20 juz",
+        "C": "114 juz",
+        "D": "30 juz"
+      },
+      "kunci": "D",
+      "pembahasan": "Al-Qur'an terdiri atas 30 juz dan 114 surah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-09",
+      "indikator": "Mengetahui arti kata Iqra",
+      "soal": "Wahyu pertama Al-Qur'an adalah Surah Al-'Alaq ayat 1–5 yang dimulai dengan kata 'Iqra' yang artinya ....",
+      "pilihan": {
+        "A": "Bacalah!",
+        "B": "Tidurlah!",
+        "C": "Berlarilah!",
+        "D": "Diamlah!"
+      },
+      "kunci": "A",
+      "pembahasan": "'Iqra' artinya 'Bacalah!', mengajarkan pentingnya gemar membaca dan menuntut ilmu.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-10",
+      "indikator": "Memahami bahasa Al-Qur'an",
+      "soal": "Kitab suci Al-Qur'an diturunkan menggunakan bahasa ....",
+      "pilihan": {
+        "A": "Ibrani",
+        "B": "Arab",
+        "C": "Suryani",
+        "D": "Qibti"
+      },
+      "kunci": "B",
+      "pembahasan": "Al-Qur'an diturunkan dalam bahasa Arab yang indah dan terjaga keasliannya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-11",
+      "indikator": "Membedakan kitab dan suhuf",
+      "soal": "Lembaran-lembaran wahyu Allah Swt. yang tidak dibukukan menjadi kitab disebut ....",
+      "pilihan": {
+        "A": "hadis",
+        "B": "saf",
+        "C": "suhuf",
+        "D": "zikir"
+      },
+      "kunci": "C",
+      "pembahasan": "Suhuf adalah lembaran wahyu, misalnya yang diterima Nabi Ibrahim a.s. dan Nabi Musa a.s.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-12",
+      "indikator": "Mengetahui adab menyentuh Al-Qur'an",
+      "soal": "Sebelum menyentuh dan membaca mushaf Al-Qur'an, adab yang dianjurkan adalah ....",
+      "pilihan": {
+        "A": "bermain lumpur dulu",
+        "B": "meletakkannya di lantai sejajar kaki",
+        "C": "makan camilan di atas lembaran mushaf",
+        "D": "berwudu terlebih dahulu dan duduk rapi"
+      },
+      "kunci": "D",
+      "pembahasan": "Berwudu dan duduk sopan menghormati kesucian kitab Allah Swt.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-13",
+      "indikator": "Mengenali tempat turun Taurat",
+      "soal": "Tempat bersejarah saat Nabi Musa a.s. menerima wahyu Taurat dari Allah Swt. adalah ....",
+      "pilihan": {
+        "A": "Bukit Tursina",
+        "B": "Gua Hira",
+        "C": "Kota Madinah",
+        "D": "Masjidil Aqsa"
+      },
+      "kunci": "A",
+      "pembahasan": "Nabi Musa a.s. menerima Kitab Taurat di Bukit Tursina (Sinai).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-14",
+      "indikator": "Memahami kedudukan Al-Qur'an",
+      "soal": "Sebagai kitab suci terakhir, fungsi Al-Qur'an terhadap kitab-kitab sebelumnya adalah sebagai ....",
+      "pilihan": {
+        "A": "penghapus semua sejarah nabi",
+        "B": "penyempurna dan membenarkan ajaran tauhid kitab sebelumnya",
+        "C": "buku cerita biasa",
+        "D": "kitab khusus satu suku saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Al-Qur'an membenarkan dan menyempurnakan ajaran kitab-kitab terdahulu untuk seluruh umat manusia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-15",
+      "indikator": "Menghubungkan pasangan kitab dan rasul",
+      "soal": "Pasangan kitab dan rasul penerima yang TEPAT adalah ....",
+      "pilihan": {
+        "A": "Zabur — Nabi Musa a.s.",
+        "B": "Taurat — Nabi Isa a.s.",
+        "C": "Injil — Nabi Isa a.s.",
+        "D": "Al-Qur'an — Nabi Daud a.s."
+      },
+      "kunci": "C",
+      "pembahasan": "Taurat (Musa), Zabur (Daud), Injil (Isa), Al-Qur'an (Muhammad).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-16",
+      "indikator": "Mengetahui cara menyimpan mushaf",
+      "soal": "Setelah selesai mengaji di TPQ Porong, tempat terbaik meletakkan mushaf Al-Qur'an adalah ....",
+      "pilihan": {
+        "A": "di bawah tumpukan sepatu",
+        "B": "di lantai pintu keluar",
+        "C": "ditindih tas berat",
+        "D": "di rak tinggi yang bersih dan rapi"
+      },
+      "kunci": "D",
+      "pembahasan": "Meletakkan mushaf di tempat tinggi dan bersih merupakan wujud memuliakan Al-Qur'an.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-17",
+      "indikator": "Menerapkan nilai keimanan dalam akhlak",
+      "soal": "Rina rajin membaca Al-Qur'an setiap sore. Contoh sikap nyata yang menunjukkan ia mengamalkan isi Al-Qur'an di sekolah adalah ....",
+      "pilihan": {
+        "A": "berkata jujur, sopan kepada guru, dan tidak menyontek",
+        "B": "sering mengejek teman sekelas",
+        "C": "malas mengerjakan tugas piket",
+        "D": "sombong karena hafal banyak surah"
+      },
+      "kunci": "A",
+      "pembahasan": "Mencintai Al-Qur'an dibuktikan tidak hanya dengan membaca, tetapi juga mengamalkan akhlak mulia.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-7-1-pg-18",
+      "indikator": "Menunjukkan toleransi antarumat beragama",
+      "soal": "Sikap seorang muslim yang benar terhadap kitab suci dan ibadah teman yang berbeda agama adalah ....",
+      "pilihan": {
+        "A": "mengejek cara ibadahnya",
+        "B": "saling menghormati dan tetap menjaga kerukunan tanpa mencampuri akidah",
+        "C": "memaksa teman pindah agama",
+        "D": "tidak mau bermain bersama lagi"
+      },
+      "kunci": "B",
+      "pembahasan": "Islam mengajarkan toleransi (lakum dīnukum wa liya dīn) untuk hidup rukun dan damai.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-7-1-pg-19",
+      "indikator": "Menjelaskan pesan utama perintah 'Iqra'",
+      "soal": "Wahyu pertama 'Iqra' (Bacalah) memberi pelajaran penting bagi siswa kelas 3 agar ....",
+      "pilihan": {
+        "A": "hanya membaca saat dimarahi",
+        "B": "berhenti belajar setelah bisa menulis nama",
+        "C": "rajin membaca, gemar belajar, dan terus menambah ilmu yang bermanfaat",
+        "D": "menghindari buku pelajaran"
+      },
+      "kunci": "C",
+      "pembahasan": "Perintah membaca mendorong umat Islam mencintai ilmu pengetahuan sepanjang hayat.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-7-1-pg-20",
+      "indikator": "Memahami perbedaan iman pada kitab terdahulu & Al-Qur'an",
+      "soal": "Cara umat Islam mengimani kitab Taurat, Zabur, dan Injil adalah ....",
+      "pilihan": {
+        "A": "tidak percaya bahwa kitab itu pernah ada",
+        "B": "menghina kitab-kitab terdahulu",
+        "C": "mengganti Al-Qur'an dengan kitab lain",
+        "D": "meyakini bahwa Allah pernah menurunkannya, sedangkan pedoman yang diamalkan sekarang adalah Al-Qur'an"
+      },
+      "kunci": "D",
+      "pembahasan": "Umat Islam wajib meyakini turunnya kitab-kitab terdahulu, dan mengamalkan syariat Al-Qur'an sebagai kitab penyempurna.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-7-1-ur-01",
+      "indikator": "Menyebutkan urutan rukun iman",
+      "soal": "Iman kepada kitab-kitab Allah Swt. adalah rukun iman yang ke berapa, dan apa artinya?",
+      "skor": 10,
+      "kunci": "Rukun iman ke-3; artinya meyakini dengan sepenuh hati bahwa Allah Swt. menurunkan kitab suci sebagai pedoman hidup manusia.",
+      "pedoman": "Urutan benar skor 4, arti benar skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-7-1-ur-02",
+      "indikator": "Menyebutkan 4 kitab dan rasul",
+      "soal": "Tuliskan 4 kitab Allah Swt. beserta nama rasul penerimanya!",
+      "skor": 12,
+      "kunci": "1. Taurat (Nabi Musa a.s.), 2. Zabur (Nabi Daud a.s.), 3. Injil (Nabi Isa a.s.), 4. Al-Qur'an (Nabi Muhammad saw.).",
+      "pedoman": "Setiap pasangan kitab dan rasul benar skor 3 (total 12).",
+      "jumlahGaris": 4
+    },
+    {
+      "id": "pai-7-1-ur-03",
+      "indikator": "Menyebutkan malaikat pembawa wahyu",
+      "soal": "Siapakah nama malaikat yang bertugas menyampaikan wahyu kitab suci kepada para rasul?",
+      "skor": 8,
+      "kunci": "Malaikat Jibril a.s.",
+      "pedoman": "Jawaban benar skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-7-1-ur-04",
+      "indikator": "Membedakan kitab dan suhuf",
+      "soal": "Apa perbedaan antara kitab suci dan suhuf?",
+      "skor": 10,
+      "kunci": "Kitab adalah kumpulan wahyu Allah yang dibukukan, sedangkan suhuf berupa lembaran-lembaran wahyu yang tidak dibukukan.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-7-1-ur-05",
+      "indikator": "Menyebutkan jumlah juz dan surah",
+      "soal": "Ada berapa juz dan berapa surah di dalam Al-Qur'an?",
+      "skor": 8,
+      "kunci": "30 juz dan 114 surah.",
+      "pedoman": "Juz benar skor 4, surah benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-7-1-ur-06",
+      "indikator": "Menjelaskan wahyu pertama",
+      "soal": "Apa nama surah yang pertama kali turun kepada Nabi Muhammad saw., dan apa arti kata 'Iqra'?",
+      "skor": 10,
+      "kunci": "Surah Al-'Alaq ayat 1–5; 'Iqra' artinya 'Bacalah!'.",
+      "pedoman": "Nama surah skor 5, arti skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-7-1-ur-07",
+      "indikator": "Menyebutkan adab membaca Al-Qur'an",
+      "soal": "Tuliskan tiga adab baik saat hendak membaca dan menyimpan Al-Qur'an!",
+      "skor": 12,
+      "kunci": "1. Berwudu terlebih dahulu. 2. Duduk sopan/tenang dan membaca ta'awuz-basmalah. 3. Menyimpannya di rak tinggi dan bersih.",
+      "pedoman": "Setiap adab tepat skor 4.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-7-1-ur-08",
+      "indikator": "Menjelaskan tujuan turunnya kitab",
+      "soal": "Mengapa Allah Swt. menurunkan kitab suci kepada umat manusia?",
+      "skor": 10,
+      "kunci": "Sebagai petunjuk dan pedoman hidup agar manusia mengenal kebenaran, berakhlak mulia, dan selamat di dunia serta akhirat.",
+      "pedoman": "Penjelasan tepat skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-7-1-ur-09",
+      "indikator": "Menerapkan ajaran Al-Qur'an",
+      "soal": "Sebutkan dua contoh perbuatan baik di sekolah yang sesuai dengan ajaran Al-Qur'an!",
+      "skor": 10,
+      "kunci": "1. Berkata jujur dan tidak menyontek. 2. Menghormati guru serta menyayangi dan membantu teman.",
+      "pedoman": "Setiap contoh tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-7-1-ur-10",
+      "indikator": "Menjelaskan sikap terhadap agama lain",
+      "soal": "Bagaimana sikapmu terhadap teman di kelas yang memiliki agama dan kitab suci berbeda?",
+      "skor": 10,
+      "kunci": "Tetap berteman baik, saling menghormati, tidak mengejek, dan tidak mengganggu saat ia beribadah.",
+      "pedoman": "Sikap toleran dan jelas skor 10.",
+      "jumlahGaris": 3
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "id": "ipas-bab6-a",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 6,
+  "babJudul": "Aku Bagian dari Masyarakat",
+  "subBabNo": 1,
+  "subBabKode": "Topik A",
+  "subBabJudul": "Kota atau Kabupaten Tempat Aku Tinggal",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku IPAS Kelas III (Amalia Fitri dkk., 2022) Bab 6 Topik A dengan konteks Kabupaten Sidoarjo, Kecamatan Porong. Nomor halaman menunggu PDF resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mengenal wilayah tempat tinggal serta susunan lingkungan masyarakat dari RT hingga kabupaten/kota."
+  ],
+  "atp": [
+    "Menyebutkan urutan wilayah administratif dari yang terkecil (RT) sampai kabupaten/kota.",
+    "Mengenali identitas Kabupaten Sidoarjo dan Kecamatan Porong sebagai tempat tinggal.",
+    "Membedakan ciri umum wilayah kabupaten dan kota secara sederhana."
+  ],
+  "kosakata": [
+    {
+      "istilah": "RT & RW",
+      "arti": "Rukun Tetangga (kumpulan beberapa rumah/keluarga) dan Rukun Warga (kumpulan beberapa RT).",
+      "contoh": "Rumahku berada di RT 02 RW 01, Kecamatan Porong."
+    },
+    {
+      "istilah": "Desa / Kelurahan",
+      "arti": "Wilayah yang terdiri atas beberapa RW; desa umumnya dipimpin kepala desa dan kelurahan dipimpin lurah.",
+      "contoh": "Warga mengurus surat pengantar di kantor balai desa."
+    },
+    {
+      "istilah": "Kecamatan",
+      "arti": "Wilayah gabungan dari beberapa desa dan/atau kelurahan.",
+      "contoh": "Porong, Tanggulangin, dan Candi adalah contoh kecamatan di Kabupaten Sidoarjo."
+    },
+    {
+      "istilah": "Kabupaten",
+      "arti": "Daerah tingkat II yang terdiri atas beberapa kecamatan dan dipimpin oleh seorang bupati.",
+      "contoh": "Kabupaten Sidoarjo termasuk wilayah Provinsi Jawa Timur."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Tahukah kamu alamat lengkap rumahmu, mulai dari nama jalan, RT/RW, desa/kelurahan, hingga kecamatan?",
+    "Apakah Sidoarjo disebut 'Kota Sidoarjo' atau 'Kabupaten Sidoarjo'?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Urutan Wilayah Tempat Tinggal Kita"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pentingnya Susunan Wilayah",
+      "berurut": false,
+      "item": [
+        "Rumah kita tergabung dalam susunan wilayah berjenjang agar pelayanan warga berjalan tertib.",
+        "Urutan dari terkecil ke terbesar: RT → RW → Desa/Kelurahan → Kecamatan → Kabupaten/Kota → Provinsi."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tangga Susunan Wilayah di Indonesia",
+      "header": [
+        "Urutan",
+        "Tingkat Wilayah",
+        "Keterangan Singkat",
+        "Contoh di Daerah Kita"
+      ],
+      "baris": [
+        [
+          "1 (Terkecil)",
+          "Keluarga / Rumah",
+          "Ayah, ibu, anak yang tinggal serumah",
+          "Rumah masing-masing siswa"
+        ],
+        [
+          "2",
+          "RT (Rukun Tetangga)",
+          "Gabungan beberapa kepala keluarga",
+          "RT 01, RT 02, dst."
+        ],
+        [
+          "3",
+          "RW (Rukun Warga)",
+          "Gabungan beberapa RT",
+          "RW 01, RW 02, dst."
+        ],
+        [
+          "4",
+          "Desa / Kelurahan",
+          "Gabungan beberapa RW",
+          "Desa Candi Pari, Kel. Porong, dll."
+        ],
+        [
+          "5",
+          "Kecamatan",
+          "Gabungan beberapa desa/kelurahan",
+          "Kecamatan Porong"
+        ],
+        [
+          "6",
+          "Kabupaten / Kota",
+          "Gabungan beberapa kecamatan",
+          "Kabupaten Sidoarjo"
+        ],
+        [
+          "7",
+          "Provinsi",
+          "Gabungan beberapa kabupaten/kota",
+          "Provinsi Jawa Timur"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Mengenal Lambang dan Ciri Kabupaten Sidoarjo"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Identitas Kabupaten Sidoarjo & Kecamatan Porong",
+      "berurut": false,
+      "item": [
+        "Kabupaten Sidoarjo (Provinsi Jawa Timur) — lambang daerah: udang dan ikan bandeng.",
+        "Batas Kab. Sidoarjo: Utara = Kota Surabaya; Selatan = Kab. Pasuruan (Sungai Porong).",
+        "Batas Kec. Porong: Utara = Kec. Tanggulangin & Candi; Selatan = Kab. Pasuruan (Kec. Gempol); Barat = Kec. Krembung; Timur = Kec. Jabon.",
+        "Contoh desa/kelurahan di Kec. Porong: Desa Candipari, Glagahharum, Kebonagung, Kedungboto, Kesambi, Lajuk, Pamotan, Pesawahan, Plumbon, Wunut; Kel. Gedang, Juwetkenongo, Porong."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Perbedaan Sederhana Kabupaten dan Kota"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Ciri Umum Kabupaten vs Kota",
+      "berurut": false,
+      "item": [
+        "Kabupaten: wilayahnya cenderung lebih luas, masih banyak lahan sawah/tambak/kebun, terdiri atas desa dan kelurahan, dipimpin oleh Bupati (contoh: Kabupaten Sidoarjo).",
+        "Kota: wilayahnya lebih padat permukiman, gedung perkantoran, dan pusat perdagangan, terdiri atas kelurahan, dipimpin oleh Wali Kota (contoh: Kota Surabaya)."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-peta-sidoarjo"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Cek Alamat!",
+      "pertanyaan": "Antara RW dan Kecamatan, manakah wilayah yang cakupannya lebih luas?",
+      "petunjuk": "Lihat tabel tangga susunan wilayah di atas.",
+      "jawaban": "Kecamatan lebih luas, karena 1 kecamatan terdiri atas beberapa desa/kelurahan, dan 1 desa terdiri atas beberapa RW."
+    }
+  ],
+  "tahukahKamu": "Pada masa lampau sebelum berganti nama menjadi Sidoarjo pada tahun 1859, wilayah ini pernah dikenal dengan nama Sidokare.",
+  "rangkuman": [
+    "Urutan wilayah dari terkecil: Keluarga → RT → RW → Desa/Kelurahan → Kecamatan → Kabupaten/Kota → Provinsi.",
+    "Kecamatan Porong merupakan salah satu kecamatan di Kabupaten Sidoarjo, Provinsi Jawa Timur.",
+    "Kabupaten dipimpin oleh Bupati, sedangkan Kota dipimpin oleh Wali Kota.",
+    "Mengetahui alamat lengkap rumah sangat penting untuk keamanan diri dan surat-menyurat."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 6 Topik A (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-peta-sidoarjo",
+      "file": "",
+      "caption": "Peta administratif Kabupaten Sidoarjo di Provinsi Jawa Timur yang menunjukkan Kecamatan Porong di bagian selatan.",
+      "alt": "Peta wilayah Kabupaten Sidoarjo dan kecamatan-kecamatannya",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-6a-pg-01",
+      "indikator": "Mengetahui kepanjangan RT",
+      "soal": "Kepanjangan dari RT dalam susunan masyarakat adalah ....",
+      "pilihan": {
+        "A": "Rukun Tetangga",
+        "B": "Rumah Tangga",
+        "C": "Ruang Tamu",
+        "D": "Rapat Tahunan"
+      },
+      "kunci": "A",
+      "pembahasan": "RT adalah singkatan dari Rukun Tetangga, gabungan beberapa keluarga yang bertetangga.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6a-pg-02",
+      "indikator": "Mengetahui kepanjangan RW",
+      "soal": "Gabungan dari beberapa RT membentuk satu ....",
+      "pilihan": {
+        "A": "provinsi",
+        "B": "RW (Rukun Warga)",
+        "C": "negara",
+        "D": "kabupaten"
+      },
+      "kunci": "B",
+      "pembahasan": "Beberapa RT bergabung menjadi satu Rukun Warga (RW).",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6a-pg-03",
+      "indikator": "Mengenali provinsi tempat tinggal",
+      "soal": "Kabupaten Sidoarjo terletak di Provinsi ....",
+      "pilihan": {
+        "A": "Jawa Barat",
+        "B": "Jawa Tengah",
+        "C": "Jawa Timur",
+        "D": "Bali"
+      },
+      "kunci": "C",
+      "pembahasan": "Sidoarjo adalah salah satu kabupaten di Provinsi Jawa Timur.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6a-pg-04",
+      "indikator": "Mengenali lambang Sidoarjo",
+      "soal": "Dua hewan perairan yang menjadi lambang khas Kabupaten Sidoarjo adalah ....",
+      "pilihan": {
+        "A": "lele dan gurami",
+        "B": "hiu dan buaya",
+        "C": "kepiting dan cumi",
+        "D": "udang dan bandeng"
+      },
+      "kunci": "D",
+      "pembahasan": "Udang dan ikan bandeng menjadi ikon sekaligus lambang Kabupaten Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6a-pg-05",
+      "indikator": "Mengenali pemimpin kabupaten",
+      "soal": "Wilayah kabupaten dipimpin oleh seorang ....",
+      "pilihan": {
+        "A": "bupati",
+        "B": "wali kota",
+        "C": "gubernur",
+        "D": "camat"
+      },
+      "kunci": "A",
+      "pembahasan": "Kabupaten dipimpin oleh Bupati, sedangkan Kota dipimpin oleh Wali Kota.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6a-pg-06",
+      "indikator": "Mengenali pemimpin kota",
+      "soal": "Wilayah kota seperti Kota Surabaya dipimpin oleh seorang ....",
+      "pilihan": {
+        "A": "bupati",
+        "B": "wali kota",
+        "C": "lurah",
+        "D": "kepala desa"
+      },
+      "kunci": "B",
+      "pembahasan": "Pemimpin pemerintahan daerah kota disebut Wali Kota.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6a-pg-07",
+      "indikator": "Mengenali contoh kecamatan",
+      "soal": "Porong, Tanggulangin, dan Candi termasuk wilayah setingkat ....",
+      "pilihan": {
+        "A": "provinsi",
+        "B": "kabupaten",
+        "C": "kecamatan",
+        "D": "RT"
+      },
+      "kunci": "C",
+      "pembahasan": "Porong, Tanggulangin, dan Candi adalah kecamatan di dalam Kabupaten Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6a-pg-08",
+      "indikator": "Menyebutkan gabungan desa",
+      "soal": "Gabungan dari beberapa desa dan kelurahan disebut ....",
+      "pilihan": {
+        "A": "keluarga",
+        "B": "RT",
+        "C": "RW",
+        "D": "kecamatan"
+      },
+      "kunci": "D",
+      "pembahasan": "Beberapa desa dan/atau kelurahan bergabung membentuk wilayah kecamatan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6a-pg-09",
+      "indikator": "Mengurutkan wilayah terkecil ke besar",
+      "soal": "Urutan susunan wilayah yang tepat dari yang terkecil ke lebih besar adalah ....",
+      "pilihan": {
+        "A": "RT → RW → Desa → Kecamatan",
+        "B": "Desa → RT → RW → Kecamatan",
+        "C": "Kecamatan → Desa → RW → RT",
+        "D": "RW → RT → Kecamatan → Desa"
+      },
+      "kunci": "A",
+      "pembahasan": "Urutan yang benar dari kecil ke besar: RT, RW, Desa/Kelurahan, Kecamatan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6a-pg-10",
+      "indikator": "Mengetahui batas utara Sidoarjo",
+      "soal": "Di sebelah utara, Kabupaten Sidoarjo berbatasan langsung dengan ....",
+      "pilihan": {
+        "A": "Kabupaten Banyuwangi",
+        "B": "Kota Surabaya",
+        "C": "Kota Malang",
+        "D": "Pulau Madura"
+      },
+      "kunci": "B",
+      "pembahasan": "Kota Surabaya berada tepat di sisi utara Kabupaten Sidoarjo.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6a-pg-11",
+      "indikator": "Mengetahui batas selatan Sidoarjo",
+      "soal": "Sungai Porong memisahkan sisi selatan Kabupaten Sidoarjo dengan ....",
+      "pilihan": {
+        "A": "Kabupaten Gresik",
+        "B": "Kota Kediri",
+        "C": "Kabupaten Pasuruan",
+        "D": "Kabupaten Tuban"
+      },
+      "kunci": "C",
+      "pembahasan": "Di sisi selatan Sungai Porong terdapat wilayah Kabupaten Pasuruan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6a-pg-12",
+      "indikator": "Membedakan ciri kabupaten dan kota",
+      "soal": "Salah satu ciri umum wilayah kabupaten dibandingkan kota adalah ....",
+      "pilihan": {
+        "A": "hanya memiliki gedung pencakar langit",
+        "B": "tidak memiliki desa sama sekali",
+        "C": "seluruh penduduk bekerja di bandara",
+        "D": "masih memiliki banyak lahan sawah, kebun, atau tambak"
+      },
+      "kunci": "D",
+      "pembahasan": "Kabupaten umumnya lebih luas dengan kawasan pertanian, perkebunan, atau tambak yang cukup banyak.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6a-pg-13",
+      "indikator": "Mengenali tempat tinggal sendiri",
+      "soal": "Desa Candi Pari merupakan salah satu desa yang berada di Kecamatan ....",
+      "pilihan": {
+        "A": "Porong",
+        "B": "Gedangan",
+        "C": "Taman",
+        "D": "Krian"
+      },
+      "kunci": "A",
+      "pembahasan": "Desa Candi Pari terletak di Kecamatan Porong, Kabupaten Sidoarjo.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6a-pg-14",
+      "indikator": "Memahami fungsi alamat lengkap",
+      "soal": "Menghafal alamat lengkap rumah bermanfaat bagi anak kelas 3 untuk ....",
+      "pilihan": {
+        "A": "menghitung berat badan",
+        "B": "memudahkan meminta bantuan bila terpisah dari orang tua",
+        "C": "mengganti buku pelajaran",
+        "D": "menghafal nama semua bintang"
+      },
+      "kunci": "B",
+      "pembahasan": "Saat darurat atau terpisah dari orang tua di tempat umum, alamat lengkap membantu petugas mengantar pulang dengan aman.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6a-pg-15",
+      "indikator": "Mengetahui gabungan kabupaten/kota",
+      "soal": "Beberapa kabupaten dan kota di satu wilayah bergabung membentuk ....",
+      "pilihan": {
+        "A": "kelurahan",
+        "B": "kecamatan",
+        "C": "provinsi",
+        "D": "RW"
+      },
+      "kunci": "C",
+      "pembahasan": "Gabungan beberapa kabupaten dan kota membentuk satu provinsi (dipimpin gubernur).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6a-pg-16",
+      "indikator": "Mengenali produk lokal kecamatan",
+      "soal": "Kecamatan Tanggulangin di sebelah utara Porong terkenal dengan sentra kerajinan ....",
+      "pilihan": {
+        "A": "kapal selam",
+        "B": "wayang batu",
+        "C": "patung es",
+        "D": "tas, dompet, dan sepatu kulit"
+      },
+      "kunci": "D",
+      "pembahasan": "Tanggulangin adalah sentra kerajinan tas, sepatu, koper, dan produk kulit khas Sidoarjo.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6a-pg-17",
+      "indikator": "Menyimpulkan alasan pembagian wilayah",
+      "soal": "Mengapa sebuah negara yang luas dibagi menjadi provinsi, kabupaten, kecamatan, hingga RT?",
+      "pilihan": {
+        "A": "Agar pelayanan kepada warga lebih dekat, tertib, dan merata",
+        "B": "Supaya warga antar desa tidak boleh saling menyapa",
+        "C": "Agar nama daerah menjadi semakin sulit diingat",
+        "D": "Supaya setiap RT memiliki bendera negara berbeda"
+      },
+      "kunci": "A",
+      "pembahasan": "Pembagian wilayah memudahkan pemerintah melayani kebutuhan warga (pendidikan, kesehatan, jalan, surat) secara cepat dan merata.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-6a-pg-18",
+      "indikator": "Memeriksa kelengkapan alamat surat",
+      "soal": "Nadia menulis alamat amplop surat: 'Kepada Dina, Jalan Melati, Sidoarjo.' Apa yang sebaiknya ditambahkan agar pak pos lebih mudah mengantar surat?",
+      "pilihan": {
+        "A": "warna cat pintu rumah Dina saja",
+        "B": "nomor rumah, RT/RW, desa/kelurahan, kecamatan, dan kode pos",
+        "C": "daftar makanan kesukaan Dina",
+        "D": "nama guru olahraga Dina"
+      },
+      "kunci": "B",
+      "pembahasan": "Alamat surat lengkap memerlukan nomor rumah, RT/RW, desa/kelurahan, kecamatan, kabupaten, dan kode pos.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-6a-pg-19",
+      "indikator": "Menganalisis sejarah singkat nama daerah",
+      "soal": "Nama lama wilayah Sidoarjo sebelum tahun 1859 menurut catatan sejarah daerah adalah ....",
+      "pilihan": {
+        "A": "Singasari",
+        "B": "Majapahit",
+        "C": "Sidokare",
+        "D": "Kahuripan Baru"
+      },
+      "kunci": "C",
+      "pembahasan": "Wilayah Sidoarjo dahulu dikenal dengan nama Sidokare sebelum resmi menjadi Sidoarjo pada tahun 1859.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-6a-pg-20",
+      "indikator": "Menerapkan sikap warga masyarakat baik",
+      "soal": "Sebagai warga cilik di lingkungan RT, contoh peran aktif yang dapat dilakukan siswa kelas 3 adalah ....",
+      "pilihan": {
+        "A": "membuat peraturan pajak daerah",
+        "B": "mengaspal jalan raya seorang diri",
+        "C": "memilih bupati saat pemilu",
+        "D": "ikut menjaga kebersihan lingkungan dan rukun dengan tetangga"
+      },
+      "kunci": "D",
+      "pembahasan": "Anak kelas 3 dapat berperan nyata dengan menjaga kebersihan, membuang sampah pada tempatnya, dan sopan kepada tetangga.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-6a-ur-01",
+      "indikator": "Mengurutkan wilayah",
+      "soal": "Tuliskan urutan susunan wilayah dari RT sampai Provinsi!",
+      "skor": 10,
+      "kunci": "RT → RW → Desa/Kelurahan → Kecamatan → Kabupaten/Kota → Provinsi.",
+      "pedoman": "Urutan lengkap dan benar skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6a-ur-02",
+      "indikator": "Menyebutkan kepanjangan RT dan RW",
+      "soal": "Apa kepanjangan dari RT dan RW?",
+      "skor": 8,
+      "kunci": "RT = Rukun Tetangga; RW = Rukun Warga.",
+      "pedoman": "Masing-masing benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6a-ur-03",
+      "indikator": "Membedakan pemimpin kabupaten dan kota",
+      "soal": "Siapa sebutan pemimpin wilayah Kabupaten dan pemimpin wilayah Kota?",
+      "skor": 8,
+      "kunci": "Kabupaten dipimpin Bupati; Kota dipimpin Wali Kota.",
+      "pedoman": "Masing-masing benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6a-ur-04",
+      "indikator": "Menyebutkan ciri kabupaten vs kota",
+      "soal": "Tuliskan dua perbedaan sederhana antara wilayah kabupaten dan kota!",
+      "skor": 10,
+      "kunci": "1. Kabupaten cenderung lebih luas dengan banyak sawah/tambak, sedangkan kota lebih padat gedung/perkantoran. 2. Kabupaten punya desa dan dipimpin bupati, kota terdiri atas kelurahan dan dipimpin wali kota.",
+      "pedoman": "Setiap perbedaan tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6a-ur-05",
+      "indikator": "Menyebutkan lambang daerah",
+      "soal": "Hewan apa yang terdapat pada lambang Kabupaten Sidoarjo, dan apa maknanya?",
+      "skor": 10,
+      "kunci": "Udang dan ikan bandeng, yang melambangkan hasil tambak andalan masyarakat Sidoarjo.",
+      "pedoman": "Menyebut kedua hewan skor 5, makna tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6a-ur-06",
+      "indikator": "Menyebutkan batas wilayah",
+      "soal": "Sebutkan daerah yang berbatasan dengan Kabupaten Sidoarjo di sebelah utara dan sebelah selatan!",
+      "skor": 10,
+      "kunci": "Utara: Kota Surabaya. Selatan: Kabupaten Pasuruan.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6a-ur-07",
+      "indikator": "Menyebutkan kecamatan di Sidoarjo",
+      "soal": "Tuliskan tiga nama kecamatan yang ada di Kabupaten Sidoarjo!",
+      "skor": 9,
+      "kunci": "Contoh: Porong, Tanggulangin, Candi, Sidoarjo, Buduran, Waru, Krian, Taman, Sedati, dll.",
+      "pedoman": "Setiap nama kecamatan benar skor 3 (maksimal 9).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6a-ur-08",
+      "indikator": "Menjelaskan pentingnya alamat",
+      "soal": "Mengapa seorang anak perlu menghafal alamat lengkap rumahnya sendiri?",
+      "skor": 11,
+      "kunci": "Agar bisa meminta pertolongan dengan tepat jika tersesat atau terpisah dari orang tua, serta berguna saat mengisi data sekolah.",
+      "pedoman": "Alasan keamanan dan kejelasan identitas skor 11.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6a-ur-09",
+      "indikator": "Menyebutkan alasan pembagian wilayah",
+      "soal": "Mengapa sebuah kabupaten dibagi menjadi beberapa kecamatan dan desa?",
+      "skor": 12,
+      "kunci": "Agar pelayanan kepada masyarakat lebih cepat, dekat, tertib, dan pembangunan bisa merata sampai ke kampung-kampung.",
+      "pedoman": "Jawaban logis dan lengkap skor 12.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6a-ur-10",
+      "indikator": "Menulis peran sebagai warga",
+      "soal": "Tuliskan dua hal baik yang bisa kamu lakukan sebagai bagian dari warga di lingkungan RT-mu!",
+      "skor": 12,
+      "kunci": "1. Menyapa tetangga dengan ramah. 2. Ikut menjaga kebersihan jalan/halaman dan membuang sampah pada tempatnya.",
+      "pedoman": "Setiap contoh relevan skor 6.",
+      "jumlahGaris": 3
+    }
+  ]
+}

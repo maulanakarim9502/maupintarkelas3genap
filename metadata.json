@@ -1,0 +1,6 @@
+{
+  "name": "Dunia Belajar Kotak — Mau Pintar",
+  "description": "Aplikasi belajar interaktif SD/MI Kelas 3 Semester Genap Kurikulum Merdeka (Fase B) konteks Kabupaten Sidoarjo dan Kecamatan Porong oleh Mau Pintar Bimbingan Belajar. Dilengkapi materi bacaan lengkap, kuis pilihan ganda 20 soal, soal uraian 10 soal, dan pusat cetak A4 Times New Roman 11 pt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

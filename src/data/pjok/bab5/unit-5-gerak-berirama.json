@@ -1,0 +1,527 @@
+{
+  "id": "pjok-bab5-1",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+  "babNo": 5,
+  "babJudul": "Aktivitas Gerak Berirama",
+  "subBabNo": 1,
+  "subBabKode": "Unit 5",
+  "subBabJudul": "Langkah Kaki dan Ayunan Lengan Berirama",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada Buku Panduan Guru PJOK SD/MI Kelas III (Kemendikbudristek, 2022) dan SK BSKAP No. 032/H/KR/2024. Nomor halaman menunggu PDF buku guru.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B PJOK: Peserta didik memahami dan mempraktikkan variasi pola gerak dasar langkah dan ayunan lengan mengikuti irama (ketukan/musik) secara mandiri dan berkelompok."
+  ],
+  "atp": [
+    "Menjelaskan pengertian dan manfaat aktivitas gerak berirama (senam irama).",
+    "Mengidentifikasi macam-macam pengiring gerak berirama (musik, ketukan, tepukan, hitungan).",
+    "Menjelaskan cara melakukan langkah biasa, langkah rapat, serta ayunan satu dan dua lengan sesuai irama.",
+    "Memahami pentingnya pemanasan sebelum olahraga dan pendinginan setelahnya."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Gerak Berirama",
+      "arti": "Gerakan senam yang dilakukan dengan mengikuti irama musik, ketukan, tepukan tangan, atau hitungan.",
+      "contoh": "Setiap Jumat pagi siswa di Porong melakukan senam gerak berirama bersama."
+    },
+    {
+      "istilah": "Koordinasi",
+      "arti": "Kemampuan memadukan beberapa gerakan tubuh (misalnya kaki dan tangan) secara serasi dan kompak.",
+      "contoh": "Senam irama melatih koordinasi langkah kaki dan ayunan lengan."
+    },
+    {
+      "istilah": "Pemanasan",
+      "arti": "Gerakan ringan sebelum olahraga utama agar otot siap dan tidak mudah cedera.",
+      "contoh": "Sebelum senam, kami melakukan pemanasan selama 5–10 menit."
+    },
+    {
+      "istilah": "Pendinginan",
+      "arti": "Gerakan pelan dan peregangan setelah olahraga agar detak jantung kembali normal.",
+      "contoh": "Tarik napas dalam-dalam saat pendinginan selesai berolahraga."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu ikut senam pagi bersama di halaman sekolahmu? Mengapa senam terasa lebih seru jika diiringi musik?",
+    "Apa yang akan terjadi pada otot kaki jika kita langsung melompat kencang tanpa pemanasan?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengenal Aktivitas Gerak Berirama"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Aktivitas Gerak Berirama",
+      "berurut": false,
+      "item": [
+        "Gerak berirama (senam irama) adalah rangkaian gerak tubuh secara luwes, kompak, dan teratur mengikuti irama.",
+        "Pengiring: hitungan (1–8), tepukan tangan, ketukan, nyanyian lagu anak, atau musik."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Variasi Gerak Dasar Langkah Kaki & Ayunan Lengan",
+      "header": [
+        "Jenis Gerak",
+        "Nama Gerakan",
+        "Cara Singkat Melakukan"
+      ],
+      "baris": [
+        [
+          "Langkah Kaki",
+          "Langkah Biasa",
+          "Langkahkan kaki kiri dan kanan bergantian santai seperti berjalan mengikuti hitungan"
+        ],
+        [
+          "Langkah Kaki",
+          "Langkah Rapat",
+          "Langkahkan satu kaki ke depan/samping, lalu rapatkan kaki lainnya di sebelahnya"
+        ],
+        [
+          "Langkah Kaki",
+          "Jalan di Tempat",
+          "Angkat lutut bergantian di tempat dengan badan tegak sesuai ketukan"
+        ],
+        [
+          "Ayunan Lengan",
+          "Ayunan Satu Lengan",
+          "Ayunkan lengan kanan atau kiri ke depan-belakang atau samping secara bergantian"
+        ],
+        [
+          "Ayunan Lengan",
+          "Ayunan Dua Lengan",
+          "Ayunkan kedua lengan bersama-sama ke atas, depan, samping, atau memutar pelan"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Tiga Tahap Aman Berolahraga"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Urutan Wajib Saat Senam",
+      "berurut": true,
+      "item": [
+        "Pemanasan (5–10 menit): melemaskan sendi leher, bahu, pinggang, dan kaki agar tidak cedera/kram.",
+        "Gerakan Inti: memadukan langkah kaki dan ayunan lengan mengikuti musik atau hitungan 1–8.",
+        "Pendinginan (5 menit): menurunkan tempo gerak, peregangan ringan, dan mengatur napas teratur."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-senam-irama"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Ayo Praktik Ringan!",
+      "pertanyaan": "Jika tidak ada speaker musik di kelas, sebutkan dua cara lain untuk memberi irama saat senam bersama!",
+      "petunjuk": "Bisa menggunakan suara atau bagian tubuh kita sendiri.",
+      "jawaban": "Menggunakan hitungan suara (1 sampai 8), tepukan tangan berirama, atau menyanyikan lagu anak bersama."
+    }
+  ],
+  "tahukahKamu": "Berolahraga gerak berirama selama 20–30 menit membuat jantung lebih sehat, melatih daya ingat urutan gerak, sekaligus membuat suasana hati lebih gembira!",
+  "rangkuman": [
+    "Gerak berirama adalah senam yang gerakannya mengikuti irama musik, hitungan, ketukan, atau tepukan.",
+    "Gerak dasarnya meliputi variasi langkah kaki (biasa, rapat, jalan di tempat) dan ayunan lengan (satu atau dua lengan).",
+    "Kombinasi kaki dan tangan melatih koordinasi, kelenturan, keseimbangan, dan kekompakan.",
+    "Urutan aman berolahraga: pemanasan → gerakan inti → pendinginan."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD/MI Kelas III",
+      "penulis": "Muhajir & Agus Gunawan",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 5 Aktivitas Gerak Berirama (nomor halaman menunggu verifikasi PDF)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-senam-irama",
+      "file": "",
+      "caption": "Ilustrasi rangkaian gerakan langkah kaki dan ayunan lengan berirama bersama kelompok.",
+      "alt": "Ilustrasi gerakan senam irama langkah kaki dan ayunan lengan",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pjok-5-1-pg-01",
+      "indikator": "Memahami pengertian gerak berirama",
+      "soal": "Gerakan senam yang dilakukan mengikuti irama musik, ketukan, atau hitungan disebut ....",
+      "pilihan": {
+        "A": "gerak berirama",
+        "B": "lari jarak jauh",
+        "C": "lempar lembing",
+        "D": "angkat beban"
+      },
+      "kunci": "A",
+      "pembahasan": "Gerak berirama (senam irama) selalu memadukan gerak tubuh dengan irama pengiring.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-02",
+      "indikator": "Mengenali pengiring gerak berirama",
+      "soal": "Selain musik dari speaker, gerak berirama dapat diiringi dengan ....",
+      "pilihan": {
+        "A": "suara petir",
+        "B": "hitungan 1–8, ketukan, atau tepukan tangan",
+        "C": "diam tanpa bunyi sama sekali",
+        "D": "klakson mobil di jalan"
+      },
+      "kunci": "B",
+      "pembahasan": "Hitungan, tepukan tangan, ketukan tongkat, atau nyanyian bisa menjadi pengiring irama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-03",
+      "indikator": "Mengetahui tujuan pemanasan",
+      "soal": "Tujuan utama melakukan pemanasan sebelum senam adalah ....",
+      "pilihan": {
+        "A": "agar cepat lelah dan pulang",
+        "B": "supaya baju langsung basah",
+        "C": "menyiapkan otot dan sendi agar terhindar dari cedera",
+        "D": "membuat detak jantung berhenti"
+      },
+      "kunci": "C",
+      "pembahasan": "Pemanasan meningkatkan suhu otot dan kelenturan sendi sehingga mencegah cedera atau kram.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-04",
+      "indikator": "Mengenali gerakan pendinginan",
+      "soal": "Tahap terakhir setelah melakukan gerakan inti olahraga disebut ....",
+      "pilihan": {
+        "A": "pemanasan",
+        "B": "pendaftaran",
+        "C": "perlombaan",
+        "D": "pendinginan"
+      },
+      "kunci": "D",
+      "pembahasan": "Urutan olahraga: pemanasan → gerakan inti → pendinginan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-05",
+      "indikator": "Mengenali pakaian olahraga",
+      "soal": "Saat praktik senam di halaman sekolah di Porong, alas kaki yang paling aman dipakai adalah ....",
+      "pilihan": {
+        "A": "sepatu olahraga yang pas dan bertali rapi",
+        "B": "sandal jepit licin",
+        "C": "sepatu hak tinggi",
+        "D": "bertelanjang kaki di aspal panas"
+      },
+      "kunci": "A",
+      "pembahasan": "Sepatu olahraga melindungi telapak kaki, tidak licin, dan meredam hentakan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-06",
+      "indikator": "Mengetahui sikap awal berdiri",
+      "soal": "Posisi badan yang benar saat sikap awal senam berdiri tegak adalah ....",
+      "pilihan": {
+        "A": "membungkuk ke depan",
+        "B": "tegak, bahu rileks, dan pandangan lurus ke depan",
+        "C": "miring ke kiri",
+        "D": "kepala menunduk melihat tanah terus"
+      },
+      "kunci": "B",
+      "pembahasan": "Sikap awal yang baik adalah berdiri tegak, rileks, dan pandangan lurus ke depan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-07",
+      "indikator": "Mengenali variasi langkah kaki",
+      "soal": "Melangkahkan kaki kiri ke samping lalu merapatkan kaki kanan di sebelahnya disebut langkah ....",
+      "pilihan": {
+        "A": "langkah lari",
+        "B": "langkah lompat jauh",
+        "C": "langkah rapat",
+        "D": "langkah jongkok"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada langkah rapat, kaki kedua selalu dirapatkan di sebelah kaki pertama yang melangkah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-08",
+      "indikator": "Mengetahui hitungan standar senam",
+      "soal": "Hitungan satu rangkaian gerak senam irama umumnya dihitung dari 1 sampai ....",
+      "pilihan": {
+        "A": "3",
+        "B": "5",
+        "C": "12",
+        "D": "8"
+      },
+      "kunci": "D",
+      "pembahasan": "Dalam senam irama, ketukan standar menggunakan pola hitungan 1–8.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-09",
+      "indikator": "Memahami arti koordinasi",
+      "soal": "Kemampuan memadukan gerakan langkah kaki dan ayunan lengan secara serasi disebut ....",
+      "pilihan": {
+        "A": "koordinasi",
+        "B": "tidur nyenyak",
+        "C": "kesejukan",
+        "D": "keheningan"
+      },
+      "kunci": "A",
+      "pembahasan": "Koordinasi adalah kerja sama yang serasi antara beberapa bagian tubuh saat bergerak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-10",
+      "indikator": "Membedakan manfaat senam kelompok",
+      "soal": "Melakukan gerak berirama secara berkelompok bersama teman sekelas melatih sikap ....",
+      "pilihan": {
+        "A": "egois dan ingin cepat sendiri",
+        "B": "kekompakan, disiplin, dan kerja sama",
+        "C": "malas bergerak",
+        "D": "saling menyalahkan"
+      },
+      "kunci": "B",
+      "pembahasan": "Senam berkelompok menuntut setiap anggota menyelaraskan gerakan sesuai irama bersama.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-11",
+      "indikator": "Mengetahui cara mengatur jarak barisan",
+      "soal": "Sebelum mulai mengayunkan kedua lengan di lapangan, siswa merentangkan kedua tangan ke samping dengan tujuan ....",
+      "pilihan": {
+        "A": "bermain pesawat-pesawatan",
+        "B": "menutup jalan keluar",
+        "C": "mengatur jarak aman agar tidak saling menyenggol teman",
+        "D": "menghitung tinggi badan"
+      },
+      "kunci": "C",
+      "pembahasan": "Merentangkan tangan memberi ruang gerak yang cukup sehingga tidak saling bertabrakan saat senam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-12",
+      "indikator": "Memilih ciri gerakan senam irama",
+      "soal": "Unsur penting dalam gerak berirama selain ketepatan irama adalah ....",
+      "pilihan": {
+        "A": "gerakan kaku dan terputus-putus",
+        "B": "berlari secepat kilat",
+        "C": "berteriak terus-menerus",
+        "D": "keluwesan, keseimbangan, dan kesinambungan gerak"
+      },
+      "kunci": "D",
+      "pembahasan": "Senam irama menekankan ketepatan irama, keluwesan (fleksibilitas), dan kontinuitas gerak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-13",
+      "indikator": "Mengenali jenis ayunan lengan",
+      "soal": "Gerakan mengayunkan lengan kanan ke depan sambil lengan kiri ke belakang secara bergantian termasuk ....",
+      "pilihan": {
+        "A": "ayunan lengan bergantian (depan-belakang)",
+        "B": "push up",
+        "C": "sit up",
+        "D": "guling depan"
+      },
+      "kunci": "A",
+      "pembahasan": "Tangan kanan dan kiri berayun berlawanan arah secara teratur.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-14",
+      "indikator": "Mengetahui manfaat pendinginan",
+      "soal": "Mengapa setelah senam yang berkeringat kita perlu melakukan pendinginan, bukan langsung duduk diam?",
+      "pilihan": {
+        "A": "Supaya keringat makin deras",
+        "B": "Membantu detak jantung dan pernapasan kembali normal secara bertahap",
+        "C": "Agar otot terasa semakin kaku",
+        "D": "Untuk memulai lari sprint baru"
+      },
+      "kunci": "B",
+      "pembahasan": "Pendinginan menurunkan kerja jantung perlahan dan mencegah otot kaku/pegal.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-15",
+      "indikator": "Memilih minuman setelah olahraga",
+      "soal": "Minuman paling sehat untuk mengganti cairan tubuh setelah selesai berolahraga adalah ....",
+      "pilihan": {
+        "A": "minuman bersoda dingin berlebihan",
+        "B": "kopi kental",
+        "C": "air putih bersih secukupnya",
+        "D": "sirup sangat kental"
+      },
+      "kunci": "C",
+      "pembahasan": "Air putih adalah cairan terbaik dan paling aman untuk menghidrasi tubuh anak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-16",
+      "indikator": "Mengetahui posisi jalan di tempat",
+      "soal": "Saat melakukan jalan di tempat, paha diangkat rata-rata air dan kedua tangan ....",
+      "pilihan": {
+        "A": "dimasukkan ke dalam saku celana",
+        "B": "disilangkan di belakang punggung",
+        "C": "ditempel kaku di paha",
+        "D": "diayunkan rileks di samping badan seirama langkah kaki"
+      },
+      "kunci": "D",
+      "pembahasan": "Ayunan tangan rileks seirama langkah membantu keseimbangan tubuh.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-17",
+      "indikator": "Menganalisis kesalahan tempo kelompok",
+      "soal": "Dalam latihan senam kelompok, Dito bergerak terlalu cepat mendahului musik sedangkan teman lainnya sesuai hitungan. Apa yang harus dilakukan Dito?",
+      "pilihan": {
+        "A": "Mendengarkan ketukan/hitungan pemimpin dengan saksama dan menyamakan tempo",
+        "B": "Meminta seluruh kelas berlari mengikuti temponya",
+        "C": "Berhenti total di tengah barisan",
+        "D": "Mematikan musik tanpa izin guru"
+      },
+      "kunci": "A",
+      "pembahasan": "Ketepatan irama adalah kunci kekompakan senam kelompok.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-5-1-pg-18",
+      "indikator": "Menilai keselamatan saat pusing",
+      "soal": "Jika di tengah kegiatan senam di lapangan panas seorang teman merasa pusing dan lemas, tindakan terbaik adalah ....",
+      "pilihan": {
+        "A": "memaksanya terus melompat sampai selesai",
+        "B": "segera melapor ke guru, membawanya berteduh, duduk istirahat, dan minum air",
+        "C": "menertawakannya bersama teman lain",
+        "D": "membiarkannya berdiri di bawah terik matahari"
+      },
+      "kunci": "B",
+      "pembahasan": "Keselamatan siswa utama; segera hentikan aktivitas, berteduh, dan lapor guru/UKS.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-5-1-pg-19",
+      "indikator": "Memilih jenis alat bantu senam irama",
+      "soal": "Alat bantu ringan yang aman digunakan untuk memperindah gerak berirama anak SD antara lain ....",
+      "pilihan": {
+        "A": "batu besar dan besi berat",
+        "B": "benda tajam dan kaca",
+        "C": "pita, simpai (hula hoop), atau bola plastik ringan",
+        "D": "kursi kayu kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Pita, simpai, dan bola ringan adalah alat standar yang aman untuk senam irama.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-5-1-pg-20",
+      "indikator": "Menyimpulkan manfaat rutin olahraga",
+      "soal": "Kebiasaan melakukan senam pagi secara teratur, makan bergizi, dan tidur cukup akan membuat siswa ....",
+      "pilihan": {
+        "A": "mudah mengantuk di kelas",
+        "B": "sering lupa membawa buku",
+        "C": "tubuh terasa lemas sepanjang hari",
+        "D": "bugar, sehat, bersemangat, dan lebih fokus saat belajar"
+      },
+      "kunci": "D",
+      "pembahasan": "Gaya hidup aktif dan sehat meningkatkan kebugaran jasmani serta konsentrasi belajar.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-5-1-ur-01",
+      "indikator": "Menjelaskan gerak berirama",
+      "soal": "Apa yang dimaksud dengan aktivitas gerak berirama (senam irama)?",
+      "skor": 8,
+      "kunci": "Rangkaian gerakan senam (langkah kaki dan ayunan lengan) yang dilakukan secara teratur dan luwes mengikuti irama musik, hitungan, atau ketukan.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-5-1-ur-02",
+      "indikator": "Menyebutkan pengiring irama",
+      "soal": "Sebutkan tiga contoh pengiring yang dapat digunakan saat melakukan gerak berirama!",
+      "skor": 9,
+      "kunci": "Musik/lagu, hitungan (1–8), tepukan tangan, atau ketukan.",
+      "pedoman": "Setiap contoh benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-5-1-ur-03",
+      "indikator": "Menyebutkan 3 tahap olahraga",
+      "soal": "Tuliskan tiga tahap berolahraga secara berurutan dari awal sampai akhir!",
+      "skor": 9,
+      "kunci": "1. Pemanasan, 2. Gerakan inti, 3. Pendinginan.",
+      "pedoman": "Urutan lengkap benar skor 9 (3 per tahap).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-5-1-ur-04",
+      "indikator": "Menjelaskan tujuan pemanasan",
+      "soal": "Mengapa kita wajib melakukan pemanasan sebelum mulai berolahraga?",
+      "skor": 10,
+      "kunci": "Untuk menyiapkan otot, sendi, dan detak jantung agar tubuh lebih lentur dan terhindar dari cedera atau kram.",
+      "pedoman": "Penjelasan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-5-1-ur-05",
+      "indikator": "Menyebutkan tujuan pendinginan",
+      "soal": "Apa manfaat melakukan pendinginan setelah selesai senam?",
+      "skor": 10,
+      "kunci": "Menurunkan detak jantung dan pernapasan secara bertahap agar kembali normal serta mencegah otot menjadi kaku/pegal.",
+      "pedoman": "Penjelasan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-5-1-ur-06",
+      "indikator": "Menyebutkan variasi langkah kaki",
+      "soal": "Sebutkan tiga contoh gerak dasar langkah kaki pada senam irama!",
+      "skor": 9,
+      "kunci": "Langkah biasa, langkah rapat, jalan di tempat, atau langkah samping.",
+      "pedoman": "Setiap contoh benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-5-1-ur-07",
+      "indikator": "Menjelaskan merentangkan tangan",
+      "soal": "Mengapa sebelum senam di lapangan kita perlu merentangkan kedua tangan ke samping?",
+      "skor": 10,
+      "kunci": "Untuk mengatur jarak aman antar siswa agar tidak saling menyenggol atau bertabrakan saat bergerak.",
+      "pedoman": "Jawaban tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-5-1-ur-08",
+      "indikator": "Menyebutkan perlengkapan aman",
+      "soal": "Tuliskan dua perlengkapan yang sebaiknya dipakai dan dibawa saat pelajaran PJOK di lapangan!",
+      "skor": 10,
+      "kunci": "1. Pakaian olahraga yang menyerap keringat dan sepatu olahraga. 2. Botol minum berisi air putih bersih (atau handuk kecil/topi).",
+      "pedoman": "Setiap item tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-5-1-ur-09",
+      "indikator": "Menjelaskan manfaat senam kelompok",
+      "soal": "Sebutkan dua manfaat melakukan gerak berirama bersama teman-teman sekelas!",
+      "skor": 12,
+      "kunci": "1. Menyehatkan tubuh dan melatih koordinasi kaki-tangan. 2. Melatih kekompakan, disiplin, dan membuat suasana hati gembira.",
+      "pedoman": "Setiap manfaat tepat skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pjok-5-1-ur-10",
+      "indikator": "Tindakan saat teman pusing",
+      "soal": "Apa yang harus kamu lakukan jika melihat temanmu tiba-tiba pusing saat senam di lapangan?",
+      "skor": 13,
+      "kunci": "Segera melapor kepada guru PJOK, membantu teman berhenti dan berteduh di tempat sejuk, duduk istirahat, serta memberinya minum air putih bila sadar baik.",
+      "pedoman": "Lapor guru (5), berteduh/istirahat (5), sikap peduli (3).",
+      "jumlahGaris": 3
+    }
+  ]
+}

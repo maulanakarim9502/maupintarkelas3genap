@@ -1,0 +1,567 @@
+{
+  "id": "bjw-w5-1",
+  "mapelId": "bahasa-jawa",
+  "mapel": "Bahasa Jawa (Muatan Lokal Jatim)",
+  "babNo": 5,
+  "babJudul": "Unggah-Ungguh Basa lan Pacelathon",
+  "subBabNo": 1,
+  "subBabKode": "Pasinaon 1",
+  "subBabJudul": "Basa Ngoko lan Krama ing Padinan",
+  "verifikasi": false,
+  "catatanVerifikasi": "Muatan lokal wajib Provinsi Jawa Timur. Materi unggah-ungguh basa ngoko dan krama disesuaikan untuk kelas 3 SD di Sidoarjo/Porong. Nomor wulangan dan halaman buku pegangan sekolah perlu dikonfirmasi dengan buku Tantri Basa / buku sekolah.",
+  "cp": [
+    "Muatan Lokal Bahasa Jawa Provinsi Jawa Timur Fase B: Peserta didik mampu memahami dan menggunakan unggah-ungguh basa (ngoko dan krama) secara santun dalam percakapan sehari-hari."
+  ],
+  "atp": [
+    "Membedakan penggunaan basa ngoko dan basa krama sesuai lawan bicara.",
+    "Mengenali kosakata dasar basa ngoko dan padanan basa kramanya.",
+    "Membaca dan memahami isi percakapan (pacelathon) santun antara anak dan orang tua.",
+    "Mempraktikkan kalimat pamit dan terima kasih dalam basa krama sederhana."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Unggah-ungguh",
+      "arti": "Tata krama atau sopan santun dalam berbicara dan bersikap kepada orang lain.",
+      "contoh": "Bocah SD ing Porong kudu ngerti unggah-ungguh nalika matur marang guru."
+    },
+    {
+      "istilah": "Basa Ngoko",
+      "arti": "Tingkatan bahasa Jawa yang akrab, digunakan kepada teman sebaya atau orang yang lebih muda.",
+      "contoh": "\"Ayo dolan menyang lapangan!\" iku tuladhane basa ngoko."
+    },
+    {
+      "istilah": "Basa Krama",
+      "arti": "Tingkatan bahasa Jawa yang halus dan sopan, digunakan kepada orang tua, guru, atau orang yang lebih tua.",
+      "contoh": "\"Bu, kula badhe bidhal sekolah rumiyin.\""
+    },
+    {
+      "istilah": "Pacelathon",
+      "arti": "Percakapan atau dialog antara dua orang atau lebih.",
+      "contoh": "Dina lan ibune nindakake pacelathon ing teras omah."
+    },
+    {
+      "istilah": "Matur nuwun",
+      "arti": "Ungkapan terima kasih yang sopan dalam bahasa Jawa krama.",
+      "contoh": "\"Matur nuwun, Pak, sampun maringi buku.\""
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana caramu berpamitan kepada ayah dan ibu dalam Bahasa Jawa sebelum berangkat ke sekolah di Porong?",
+    "Apakah cara kita berbicara kepada teman sebaya sama dengan cara berbicara kepada kakek, nenek, atau guru?",
+    "Kata sopan apa yang biasa kamu ucapkan ketika dibantu orang lain?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Bedane Basa Ngoko lan Basa Krama"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Unggah-Ungguh Basa (Mulok Jatim)",
+      "berurut": false,
+      "item": [
+        "Unggah-ungguh basa yaiku tata krama utawa sopan santun nalika guneman nganggo basa Jawa.",
+        "Pamilihing tembung (ngoko/krama) kudu dicocogake karo sapa sing diajak guneman."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Aturan Sederhana Penggunaan Bahasa",
+      "berurut": false,
+      "item": [
+        "Basa Ngoko: dipakai untuk berbicara dengan teman sebaya, sahabat akrab, atau adik (yang lebih muda).",
+        "Basa Krama: dipakai untuk berbicara (matur) kepada ayah, ibu, kakek, nenek, guru, tetangga yang lebih tua, atau orang yang baru dikenal agar sopan."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Kamus Cilik: Ngoko — Krama — Bahasa Indonesia"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Daftar Kosakata Padinan (Sehari-hari) Kelas 3",
+      "header": [
+        "Basa Ngoko",
+        "Basa Krama / Krama Inggil",
+        "Artinya (Bahasa Indonesia)"
+      ],
+      "baris": [
+        [
+          "aku",
+          "kula",
+          "saya"
+        ],
+        [
+          "kowe",
+          "sampeyan / panjenengan",
+          "kamu / Anda (hormat)"
+        ],
+        [
+          "mangan",
+          "nedha (untuk diri sendiri) / dhahar (untuk orang tua)",
+          "makan"
+        ],
+        [
+          "ngombe",
+          "nginum / ngunjuk (untuk orang tua)",
+          "minum"
+        ],
+        [
+          "turu",
+          "tilem (untuk diri sendiri) / sare (untuk orang tua)",
+          "tidur"
+        ],
+        [
+          "lunga / budhal",
+          "kesah / bidhal",
+          "pergi / berangkat"
+        ],
+        [
+          "mulih",
+          "wangsul / kondur (untuk orang tua)",
+          "pulang"
+        ],
+        [
+          "tuku",
+          "tumbas / mundhut (untuk orang tua)",
+          "membeli"
+        ],
+        [
+          "omah",
+          "griya / dalem",
+          "rumah"
+        ],
+        [
+          "suwun",
+          "matur nuwun",
+          "terima kasih"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Tuladha Pacelathon (Contoh Dialog): Pamit Sekolah"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Pacelathon: Galih Pamit marang Ibu",
+      "isi": "Galih: \"Bu, kula badhe bidhal sekolah rumiyin.\" | Ibu: \"Iya, Le. Wis sarapan durung?\" | Galih: \"Sampun, Bu. Wonten sangu bandeng goreng.\" | Ibu: \"Ati-ati ing dalan ya, aja mlayu-mlayu.\" | Galih: \"Inggih, Bu. Nyuwun pangestu. Assalāmu'alaikum.\" | Ibu: \"Wa'alaikumussalām.\""
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-unggah-ungguh"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Ayo Nyoba!",
+      "pertanyaan": "Jika kamu ingin mengatakan 'Ibu sedang tidur' dengan sopan kepada ayah, mana yang tepat: 'Ibu lagi turu' atau 'Ibu nembe sare'?",
+      "petunjuk": "Lihat tabel kamus cilik di atas untuk kata 'tidur' bagi orang yang lebih tua.",
+      "jawaban": "Yang tepat dan sopan adalah 'Ibu nembe sare'."
+    }
+  ],
+  "tahukahKamu": "Kata 'dhahar' (makan) dan 'sare' (tidur) adalah krama inggil yang hanya digunakan untuk menghormati orang lain yang lebih tua — bukan untuk diri sendiri! Untuk diri sendiri kita memakai 'nedha' dan 'tilem'.",
+  "rangkuman": [
+    "Unggah-ungguh basa adalah tata krama berbahasa Jawa agar komunikasi terasa sopan dan saling menghormati.",
+    "Basa ngoko dipakai kepada teman sebaya atau adik; basa krama dipakai kepada orang tua, guru, dan orang yang lebih tua.",
+    "Pacelathon adalah percakapan antara dua orang atau lebih.",
+    "Krama inggil (dhahar, sare, kondur, mundhut) digunakan untuk orang yang dihormati, sedangkan untuk diri sendiri memakai krama madya/lugu (nedha, tilem, wangsul, tumbas)."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 3 SD/MI (Pedoman Muatan Lokal Bahasa Jawa Provinsi Jawa Timur)",
+      "penulis": "Tim Penyusun Dinas Pendidikan Provinsi Jawa Timur",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "kurikulum": "Muatan Lokal Jawa Timur (penyelarasan Fase B)",
+      "halaman": "Wulangan Unggah-Ungguh (nomor halaman menunggu verifikasi buku sekolah)",
+      "url": "https://dindik.jatimprov.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-unggah-ungguh",
+      "file": "",
+      "caption": "Ilustrasi siswa berpamitan dan mencium tangan orang tua sebelum berangkat ke sekolah sebagai wujud unggah-ungguh.",
+      "alt": "Ilustrasi anak bersalaman pamit kepada orang tua dengan sopan",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)",
+      "catatan": "Dicatat di CATATAN_VERIFIKASI.md sesuai aturan gambar Bagian 6."
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bjw-5-1-pg-01",
+      "indikator": "Memahami arti unggah-ungguh",
+      "soal": "Tata krama utawa sopan santun nalika guneman ing basa Jawa diarani ....",
+      "pilihan": {
+        "A": "unggah-ungguh",
+        "B": "tembang dolanan",
+        "C": "paribasan",
+        "D": "cangkriman"
+      },
+      "kunci": "A",
+      "pembahasan": "Unggah-ungguh basa berarti tata krama dan sopan santun saat berbicara serta bersikap.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-1-pg-02",
+      "indikator": "Memahami arti pacelathon",
+      "soal": "Rembugan utawa percakapan antarane wong loro utawa luwih diarani ....",
+      "pilihan": {
+        "A": "geguritan",
+        "B": "pacelathon",
+        "C": "dongeng",
+        "D": "aksara"
+      },
+      "kunci": "B",
+      "pembahasan": "Pacelathon dalam Bahasa Indonesia artinya percakapan atau dialog.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-1-pg-03",
+      "indikator": "Menentukan penggunaan basa krama",
+      "soal": "Nalika matur marang Bapak lan Ibu Guru ing sekolah, kita kudu nganggo basa ....",
+      "pilihan": {
+        "A": "ngoko kasar",
+        "B": "basa sandi",
+        "C": "krama sing alus lan sopan",
+        "D": "swara banter"
+      },
+      "kunci": "C",
+      "pembahasan": "Kepada guru dan orang yang lebih tua, kita wajib menggunakan basa krama yang halus dan sopan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-1-pg-04",
+      "indikator": "Mengetahui padanan kata 'aku'",
+      "soal": "Basa kramane tembung 'aku' yaiku ....",
+      "pilihan": {
+        "A": "kowe",
+        "B": "panjenengan",
+        "C": "dheweke",
+        "D": "kula"
+      },
+      "kunci": "D",
+      "pembahasan": "Dalam basa krama, 'aku' (saya) menjadi 'kula'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-1-pg-05",
+      "indikator": "Mengetahui padanan kata 'terima kasih'",
+      "soal": "Sawise ditulungi kanca utawa wong tuwa, kita ngucapake ....",
+      "pilihan": {
+        "A": "matur nuwun",
+        "B": "nyuwun sewu",
+        "C": "sugeng enjang",
+        "D": "sugeng dalu"
+      },
+      "kunci": "A",
+      "pembahasan": "'Matur nuwun' artinya terima kasih dalam Bahasa Jawa krama.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-1-pg-06",
+      "indikator": "Mengetahui padanan kata 'omah'",
+      "soal": "Basa kramane tembung 'omah' (rumah) yaiku ....",
+      "pilihan": {
+        "A": "pasar",
+        "B": "griya",
+        "C": "sekolahan",
+        "D": "dalan"
+      },
+      "kunci": "B",
+      "pembahasan": "Kata 'omah' dalam basa krama adalah 'griya' (atau 'dalem' untuk krama inggil).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-1-pg-07",
+      "indikator": "Menentukan penggunaan basa ngoko",
+      "soal": "Basa ngoko lumrahe digunakake nalika guneman karo ....",
+      "pilihan": {
+        "A": "kepala sekolah",
+        "B": "simbah kakung",
+        "C": "kanca sakelas sing akrab",
+        "D": "pak lurah"
+      },
+      "kunci": "C",
+      "pembahasan": "Basa ngoko digunakan kepada teman sebaya yang akrab atau adik yang lebih muda.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-1-pg-08",
+      "indikator": "Mengetahui arti 'sugeng enjang'",
+      "soal": "Ukaran 'Sugeng enjang, Bu Guru!' tegese ing Basa Indonesia yaiku ....",
+      "pilihan": {
+        "A": "Selamat malam, Bu Guru!",
+        "B": "Selamat tidur, Bu Guru!",
+        "C": "Selamat sore, Bu Guru!",
+        "D": "Selamat pagi, Bu Guru!"
+      },
+      "kunci": "D",
+      "pembahasan": "'Enjang' artinya pagi, jadi 'Sugeng enjang' berarti Selamat pagi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-1-pg-09",
+      "indikator": "Memilih kata krama untuk 'berangkat'",
+      "soal": "\"Bu, kula badhe ___ sekolah rumiyin.\" Tembung sing trep kanggo ngisi ceceg-ceceg yaiku ....",
+      "pilihan": {
+        "A": "bidhal",
+        "B": "sare",
+        "C": "dhahar",
+        "D": "mundhut"
+      },
+      "kunci": "A",
+      "pembahasan": "'Bidhal' adalah basa krama dari 'budhal' (berangkat).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-1-pg-10",
+      "indikator": "Memilih kata krama inggil untuk 'tidur'",
+      "soal": "Simbah wis kesel, saiki simbah nembe ....",
+      "pilihan": {
+        "A": "turu",
+        "B": "sare",
+        "C": "tilem",
+        "D": "mlayu"
+      },
+      "kunci": "B",
+      "pembahasan": "Untuk menghormati simbah (kakek/nenek), kata tidur menggunakan krama inggil 'sare'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-1-pg-11",
+      "indikator": "Memilih kata krama untuk diri sendiri ('makan')",
+      "soal": "\"Kula sampun ___ sekul lan bandeng goreng, Bu.\" Tembung sing bener kanggo awake dhewe yaiku ....",
+      "pilihan": {
+        "A": "dhahar",
+        "B": "mangan",
+        "C": "nedha",
+        "D": "ngunjuk"
+      },
+      "kunci": "C",
+      "pembahasan": "Untuk diri sendiri (kula), kita memakai 'nedha', bukan 'dhahar' (karena 'dhahar' khusus untuk orang yang dihormati).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-1-pg-12",
+      "indikator": "Memilih kata krama inggil untuk 'membeli'",
+      "soal": "Ibu ___ kerupuk urang ing Pasar Porong. Tembung krama inggil sing trep yaiku ....",
+      "pilihan": {
+        "A": "tuku",
+        "B": "tumbas",
+        "C": "nyilih",
+        "D": "mundhut"
+      },
+      "kunci": "D",
+      "pembahasan": "'Mundhut' adalah krama inggil dari 'tuku' (membeli) untuk orang tua seperti Ibu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-1-pg-13",
+      "indikator": "Memahami arti 'nyuwun pangapunten'",
+      "soal": "Nalika ora sengaja nyenggol buku kanca utawa gawe salah marang wong tuwa, kita ngucap ....",
+      "pilihan": {
+        "A": "nyuwun pangapunten",
+        "B": "matur nuwun sanget",
+        "C": "sugeng siang",
+        "D": "monggo dhahar"
+      },
+      "kunci": "A",
+      "pembahasan": "'Nyuwun pangapunten' artinya mohon maaf.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-1-pg-14",
+      "indikator": "Memilih kata krama inggil untuk 'pulang'",
+      "soal": "Bapak nembe ___ saking kantor jam papat sore.",
+      "pilihan": {
+        "A": "mulih",
+        "B": "kondur",
+        "C": "wangsul",
+        "D": "lunga"
+      },
+      "kunci": "B",
+      "pembahasan": "'Kondur' adalah krama inggil dari 'pulang' untuk Bapak/Ibu/guru.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-1-pg-15",
+      "indikator": "Memilih kata sapaan permisi",
+      "soal": "Nalika arep liwat ing ngarepe wong tuwa sing lagi lungguh, kita mbungkuk sethithik karo ngucap ....",
+      "pilihan": {
+        "A": "minggir sik!",
+        "B": "cepetan!",
+        "C": "ndherek langkung / nyuwun sewu",
+        "D": "ayo budhal!"
+      },
+      "kunci": "C",
+      "pembahasan": "Mengucapkan 'ndherek langkung' atau 'nyuwun sewu' sambil sedikit membungkuk adalah tata krama Jawa yang sopan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-1-pg-16",
+      "indikator": "Memahami isi pacelathon",
+      "soal": "Ing pacelathon materi, Galih nggawa sangu panganan apa menyang sekolah?",
+      "pilihan": {
+        "A": "sate ayam",
+        "B": "roti coklat",
+        "C": "mi goreng",
+        "D": "bandeng goreng"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada dialog di materi, Galih menjawab: 'Sampun, Bu. Wonten sangu bandeng goreng.'",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-1-pg-17",
+      "indikator": "Menganalisis kesalahan penggunaan krama inggil",
+      "soal": "Siti matur marang gurune: \"Bu, kula sampun dhahar.\" Ukara mau kurang trep. Mbenerake sing bener yaiku ....",
+      "pilihan": {
+        "A": "Bu, kula sampun nedha.",
+        "B": "Bu, aku wis mangan.",
+        "C": "Bu, panjenengan sampun nedha.",
+        "D": "Bu, kula sampun sare."
+      },
+      "kunci": "A",
+      "pembahasan": "Untuk diri sendiri (kula), kata 'dhahar' diganti 'nedha' agar sesuai aturan unggah-ungguh.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-5-1-pg-18",
+      "indikator": "Mengubah kalimat ngoko ke krama sederhana",
+      "soal": "Ukara ngoko 'Aku tuku buku' yen diowahi dadi basa krama sing bener yaiku ....",
+      "pilihan": {
+        "A": "Kula mundhut buku",
+        "B": "Kula tumbas buku",
+        "C": "Panjenengan tuku buku",
+        "D": "Sampeyan tumbas buku"
+      },
+      "kunci": "B",
+      "pembahasan": "Aku → kula, tuku (untuk diri sendiri) → tumbas. Jadi 'Kula tumbas buku'.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-5-1-pg-19",
+      "indikator": "Menentukan kalimat tanya sopan kepada guru",
+      "soal": "Bimo arep izin menyang jedhing (kamar mandi) nalika pelajaran. Ukara sing paling sopan marang Pak Guru yaiku ....",
+      "pilihan": {
+        "A": "Pak, aku arep nang jedhing!",
+        "B": "Pak, kowe tunggu sedhela ya.",
+        "C": "Nyuwun sewu, Pak, kula badhe nyuwun izin dhateng wingking.",
+        "D": "Pak, kula badhe kondur saiki."
+      },
+      "kunci": "C",
+      "pembahasan": "Dalam tata krama Jawa, izin ke kamar mandi biasa disebut dengan halus 'dhateng wingking' (ke belakang).",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-5-1-pg-20",
+      "indikator": "Menyimpulkan manfaat unggah-ungguh",
+      "soal": "Apa manfaate bocah kelas 3 sinau lan nindakake unggah-ungguh basa Jawa ing saben dina?",
+      "pilihan": {
+        "A": "Supaya diwedi karo kanca-kancane",
+        "B": "Supaya ora tau diajak ngomong",
+        "C": "Supaya lali karo Basa Indonesia",
+        "D": "Nglatih sopan santun, ngajeni wong liya, lan nguri-uri budaya daerah"
+      },
+      "kunci": "D",
+      "pembahasan": "Memakai unggah-ungguh menumbuhkan budi pekerti santun, rasa hormat, sekaligus melestarikan (nguri-uri) budaya Jawa.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjw-5-1-ur-01",
+      "indikator": "Menjelaskan arti unggah-ungguh",
+      "soal": "Apa tegese (artine) unggah-ungguh basa?",
+      "skor": 8,
+      "kunci": "Tata krama utawa sopan santun nalika guneman (berbicara) lan tumindak marang wong liya.",
+      "pedoman": "Jawaban menyebutkan tata krama/sopan santun berbahasa mendapat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-1-ur-02",
+      "indikator": "Membedakan pemakaian ngoko dan krama",
+      "soal": "Sebutna marang sapa wae kita nganggo: (a) basa ngoko, lan (b) basa krama!",
+      "skor": 10,
+      "kunci": "(a) Basa ngoko: kanca sebaya utawa adhik. (b) Basa krama: wong tuwa, simbah, guru, utawa wong sing luwih tuwa.",
+      "pedoman": "Masing-masing benar mendapat skor 5 (total 10).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-5-1-ur-03",
+      "indikator": "Mengubah kosakata ngoko ke krama",
+      "soal": "Tulisen basa kramane tembung-tembung iki: (a) aku, (b) omah!",
+      "skor": 8,
+      "kunci": "(a) kula, (b) griya / dalem.",
+      "pedoman": "Setiap kata benar mendapat skor 4 (total 8).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-1-ur-04",
+      "indikator": "Mengartikan ungkapan sopan",
+      "soal": "Apa artine ukara iki ing Basa Indonesia: (a) Matur nuwun, (b) Nyuwun pangapunten?",
+      "skor": 8,
+      "kunci": "(a) Terima kasih, (b) Mohon maaf.",
+      "pedoman": "Setiap arti benar mendapat skor 4 (total 8).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-1-ur-05",
+      "indikator": "Membedakan nedha dan dhahar",
+      "soal": "Apa bedane panggunaane tembung 'nedha' lan 'dhahar'?",
+      "skor": 12,
+      "kunci": "'Nedha' digunakake kanggo awake dhewe (kula), dene 'dhahar' digunakake kanggo wong sing luwih tuwa utawa diajeni (kayata bapak, ibu, simbah, guru).",
+      "pedoman": "Penjelasan 'nedha' skor 6, penjelasan 'dhahar' skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-5-1-ur-06",
+      "indikator": "Menjelaskan arti pacelathon",
+      "soal": "Apa sing diarani pacelathon? Sebutna tuladhane ing omah!",
+      "skor": 10,
+      "kunci": "Pacelathon yaiku percakapan antarane wong loro utawa luwih. Tuladhane: anak pamit sekolah marang ibu.",
+      "pedoman": "Definisi benar skor 5, contoh relevan skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-5-1-ur-07",
+      "indikator": "Melengkapi kalimat krama",
+      "soal": "Isinen nganggo tembung krama inggil sing bener: 'Bapak nembe ___ (pulang) saking Sidoarjo, lajeng ___ (tidur).'",
+      "skor": 10,
+      "kunci": "kondur; sare.",
+      "pedoman": "'kondur' skor 5, 'sare' skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-1-ur-08",
+      "indikator": "Mengubah kalimat ngoko ke krama",
+      "soal": "Owahana (ubahlah) ukara ngoko iki dadi basa krama: 'Aku tuku tas ing Tanggulangin.'",
+      "skor": 10,
+      "kunci": "Kula tumbas tas wonten ing (utawa ing) Tanggulangin.",
+      "pedoman": "'Kula' skor 3, 'tumbas' skor 4, susunan utuh rapi skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-1-ur-09",
+      "indikator": "Menjelaskan sikap lewat di depan orang tua",
+      "soal": "Kepriye sikap lan ucapanmu sing sopan nalika arep liwat ing ngarepe simbah sing lagi lenggah (duduk)?",
+      "skor": 12,
+      "kunci": "Mlaku alon, mbungkukake awak sethithik, lan ngucap 'ndherek langkung' utawa 'nyuwun sewu, Mbah'.",
+      "pedoman": "Sikap sopan skor 6, ucapan krama tepat skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-5-1-ur-10",
+      "indikator": "Menulis kalimat pamit sekolah",
+      "soal": "Gawea rong (2) ukara basa krama kanggo pamit marang bapak utawa ibu sadurunge budhal sekolah!",
+      "skor": 12,
+      "kunci": "Tuladha: 'Bu, kula badhe bidhal sekolah rumiyin. Nyuwun pangestunipun, Bu.'",
+      "pedoman": "Dua kalimat runtut, sopan, dan menggunakan basa krama yang tepat mendapat skor 12.",
+      "jumlahGaris": 3
+    }
+  ]
+}

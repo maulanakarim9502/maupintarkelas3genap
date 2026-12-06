@@ -1,0 +1,555 @@
+{
+  "id": "pp-bab3-1",
+  "mapelId": "pendidikan-pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 3,
+  "babJudul": "Berbeda Itu Indah",
+  "subBabNo": 1,
+  "subBabKode": "Sub Bab 1",
+  "subBabJudul": "Menghargai Keragaman di Sekitarku",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku Pendidikan Pancasila SD/MI Kelas III (Kemendikbudristek) Bab 3 Berbeda Itu Indah dan SK BSKAP 032/H/KR/2024. Nomor halaman menunggu PDF buku resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Bhinneka Tunggal Ika: Peserta didik membedakan dan menghargai identitas diri, keluarga, dan teman-temannya sesuai budaya, suku bangsa, bahasa, agama dan kepercayaannya di lingkungan rumah, sekolah, dan masyarakat."
+  ],
+  "atp": [
+    "Mengenali ragam identitas suku bangsa, bahasa daerah, makanan khas, dan agama di lingkungan sekitar.",
+    "Menjelaskan makna semboyan Bhinneka Tunggal Ika.",
+    "Menunjukkan contoh sikap saling menghargai dan hidup rukun di sekolah serta masyarakat Sidoarjo.",
+    "Mengidentifikasi peran bahasa Indonesia sebagai bahasa persatuan."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Keragaman",
+      "arti": "Keadaan bermacam-macam atau berbeda-beda, misalnya berbeda suku, bahasa, makanan khas, atau hobi.",
+      "contoh": "Keragaman teman di kelas membuat kami belajar banyak hal baru."
+    },
+    {
+      "istilah": "Bhinneka Tunggal Ika",
+      "arti": "Semboyan bangsa Indonesia yang artinya 'berbeda-beda tetapi tetap satu jua'.",
+      "contoh": "Semboyan Bhinneka Tunggal Ika tertulis pada pita yang dicengkeram Garuda Pancasila."
+    },
+    {
+      "istilah": "Toleransi",
+      "arti": "Sikap saling menghormati, menghargai, dan menerima perbedaan orang lain.",
+      "contoh": "Kami menunjukkan toleransi dengan tidak mengganggu teman yang sedang beribadah."
+    },
+    {
+      "istilah": "Gotong Royong",
+      "arti": "Bekerja bersama-sama secara sukarela untuk mencapai tujuan bersama.",
+      "contoh": "Warga desa di Porong bergotong royong membersihkan selokan menjelang musim hujan."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apakah semua teman di kelasmu berasal dari daerah yang sama dan menyukai makanan yang sama?",
+    "Jika kamu bertemu teman baru yang belum lancar berbahasa Jawa, bahasa apa yang sebaiknya kamu gunakan agar kalian saling mengerti?",
+    "Mengapa perbedaan justru membuat kehidupan kita menjadi lebih indah?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Kaya Budaya di Lingkungan Kita"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Keragaman di Indonesia & Sidoarjo",
+      "berurut": false,
+      "item": [
+        "Keragaman adalah perbedaan yang memperkaya bangsa (suku, bahasa daerah, budaya, agama).",
+        "Contoh suku di Sidoarjo: Jawa, Madura, Sunda, Batak, Minang, Bugis, Bali, Tionghoa — hidup rukun berdampingan."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Contoh Keragaman Budaya di Indonesia",
+      "header": [
+        "Asal Daerah",
+        "Suku / Budaya",
+        "Makanan Khas",
+        "Bahasa Daerah"
+      ],
+      "baris": [
+        [
+          "Jawa Timur (Sidoarjo)",
+          "Jawa, Madura, Osing, Tengger",
+          "Lontong kupang, bandeng asap, rujak cingur",
+          "Bahasa Jawa, Bahasa Madura"
+        ],
+        [
+          "Jawa Barat",
+          "Sunda",
+          "Karedok, peuyeum, nasi timbel",
+          "Bahasa Sunda"
+        ],
+        [
+          "Sumatera Barat",
+          "Minangkabau",
+          "Rendang, sate padang",
+          "Bahasa Minang"
+        ],
+        [
+          "Bali",
+          "Bali",
+          "Ayam betutu, sate lilit",
+          "Bahasa Bali"
+        ],
+        [
+          "Sulawesi Selatan",
+          "Bugis, Makassar, Toraja",
+          "Coto makassar, pisang epe",
+          "Bahasa Bugis, Makassar"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-garuda-semboyan"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Makna Semboyan Bhinneka Tunggal Ika"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Makna Bhinneka Tunggal Ika",
+      "berurut": false,
+      "item": [
+        "Letak: tertulis pada pita putih yang dicengkeram Garuda Pancasila.",
+        "Sumber: Kitab Sutasoma karya Mpu Tantular (masa Kerajaan Majapahit).",
+        "Arti: \"Berbeda-beda tetapi tetap satu jua.\""
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Bahasa Indonesia Pemersatu Bangsa",
+      "isi": "Di rumah kita boleh berbahasa daerah seperti Bahasa Jawa. Namun, ketika berbicara dengan teman yang berbeda suku bangsa, kita menggunakan Bahasa Indonesia agar semua orang paham dan merasa dihargai."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Contoh Sikap Menghargai Perbedaan"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Sikap Terpuji di Rumah, Sekolah, dan Masyarakat",
+      "berurut": false,
+      "item": [
+        "Bermain bersama semua teman tanpa memilih-milih suku, warna kulit, atau asal daerah.",
+        "Tidak mengejek logat bicara, nama, atau makanan khas daerah teman.",
+        "Memberi kesempatan dan menjaga ketenangan saat teman menjalankan ibadah sesuai agamanya.",
+        "Ikut kerja bakti dan piket kelas bersama dengan gembira."
+      ]
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Refleksi Singkat",
+      "pertanyaan": "Made adalah siswa pindahan dari Bali di sekolahmu di Porong. Saat istirahat, ia membawa bekal sate lilit dan belum paham arti beberapa kata Bahasa Jawa. Apa yang sebaiknya kamu lakukan?",
+      "petunjuk": "Ingat sikap ramah, toleransi, dan penggunaan bahasa persatuan.",
+      "jawaban": "Menyapanya dengan ramah memakai Bahasa Indonesia, menghargai makanan khas daerahnya, dan mengajaknya bermain bersama."
+    }
+  ],
+  "tahukahKamu": "Semboyan Bhinneka Tunggal Ika ditulis oleh Mpu Tantular dalam Kitab Sutasoma pada masa Kerajaan Majapahit — kerajaan yang juga meninggalkan Candi Pari di Porong, Sidoarjo!",
+  "rangkuman": [
+    "Keragaman suku, bahasa, budaya, dan agama adalah kekayaan bangsa Indonesia yang patut disyukuri.",
+    "Semboyan Bhinneka Tunggal Ika berarti 'berbeda-beda tetapi tetap satu jua'.",
+    "Bahasa Indonesia adalah bahasa persatuan yang memudahkan warga dari berbagai suku berkomunikasi.",
+    "Sikap toleransi, tidak mengejek, dan gotong royong membuat hidup di sekolah dan masyarakat menjadi rukun."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SD/MI Kelas III",
+      "penulis": "Ressi Kartika Dewi, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2023,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 3 Berbeda Itu Indah (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-garuda-semboyan",
+      "file": "",
+      "caption": "Lambang negara Garuda Pancasila dengan pita bertuliskan Bhinneka Tunggal Ika.",
+      "alt": "Ilustrasi lambang negara Garuda Pancasila dan semboyan Bhinneka Tunggal Ika",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)",
+      "catatan": "Dicatat di CATATAN_VERIFIKASI.md sesuai aturan gambar Bagian 6."
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pp-3-1-pg-01",
+      "indikator": "Menjelaskan arti Bhinneka Tunggal Ika",
+      "soal": "Arti semboyan Bhinneka Tunggal Ika adalah ....",
+      "pilihan": {
+        "A": "berbeda-beda tetapi tetap satu jua",
+        "B": "bersatu hanya jika sama suku",
+        "C": "sama semua tanpa perbedaan",
+        "D": "berlomba menjadi paling hebat"
+      },
+      "kunci": "A",
+      "pembahasan": "Bhinneka Tunggal Ika berarti berbeda-beda (suku, budaya, bahasa, agama), tetapi tetap satu bangsa Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-3-1-pg-02",
+      "indikator": "Mengenali letak semboyan negara",
+      "soal": "Tulisan 'Bhinneka Tunggal Ika' terdapat pada pita putih yang dicengkeram oleh ....",
+      "pilihan": {
+        "A": "Harimau Sumatera",
+        "B": "Garuda Pancasila",
+        "C": "Burung Cenderawasih",
+        "D": "Komodo"
+      },
+      "kunci": "B",
+      "pembahasan": "Semboyan Bhinneka Tunggal Ika dicengkeram oleh kaki Garuda Pancasila, lambang negara Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-3-1-pg-03",
+      "indikator": "Mengenali bahasa persatuan",
+      "soal": "Bahasa persatuan yang digunakan agar seluruh suku bangsa di Indonesia dapat saling berkomunikasi adalah ....",
+      "pilihan": {
+        "A": "Bahasa Inggris",
+        "B": "Bahasa Jawa",
+        "C": "Bahasa Indonesia",
+        "D": "Bahasa Sunda"
+      },
+      "kunci": "C",
+      "pembahasan": "Bahasa Indonesia adalah bahasa persatuan dan bahasa negara Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-3-1-pg-04",
+      "indikator": "Menjelaskan arti toleransi",
+      "soal": "Sikap saling menghormati dan menghargai perbedaan antar sesama disebut ....",
+      "pilihan": {
+        "A": "egois",
+        "B": "sombong",
+        "C": "iri hati",
+        "D": "toleransi"
+      },
+      "kunci": "D",
+      "pembahasan": "Toleransi adalah sikap menghormati dan menerima perbedaan orang lain dengan lapang dada.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-3-1-pg-05",
+      "indikator": "Mengenali makanan khas Sidoarjo",
+      "soal": "Makanan khas yang terkenal berasal dari Kabupaten Sidoarjo, Jawa Timur adalah ....",
+      "pilihan": {
+        "A": "rendang",
+        "B": "lontong kupang",
+        "C": "papeda",
+        "D": "pempek"
+      },
+      "kunci": "B",
+      "pembahasan": "Lontong kupang dan bandeng asap adalah kuliner khas Kabupaten Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-3-1-pg-06",
+      "indikator": "Mengenali suku dan daerah asal",
+      "soal": "Suku Sunda dan makanan khas karedok berasal dari provinsi ....",
+      "pilihan": {
+        "A": "Jawa Barat",
+        "B": "Sumatera Utara",
+        "C": "Sulawesi Selatan",
+        "D": "Bali"
+      },
+      "kunci": "A",
+      "pembahasan": "Suku Sunda berasal dari Jawa Barat dengan bahasa daerah Bahasa Sunda.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-3-1-pg-07",
+      "indikator": "Mengenali arti gotong royong",
+      "soal": "Kegiatan warga membersihkan lingkungan kampung bersama-sama secara sukarela disebut ....",
+      "pilihan": {
+        "A": "persaingan",
+        "B": "pertengkaran",
+        "C": "gotong royong",
+        "D": "bermain sendiri"
+      },
+      "kunci": "C",
+      "pembahasan": "Gotong royong adalah bekerja bersama-sama untuk kepentingan bersama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-3-1-pg-08",
+      "indikator": "Mengenali asal kitab semboyan",
+      "soal": "Semboyan Bhinneka Tunggal Ika diambil dari Kitab Sutasoma yang ditulis oleh ....",
+      "pilihan": {
+        "A": "Mpu Gandring",
+        "B": "Patih Gajah Mada",
+        "C": "Raden Wijaya",
+        "D": "Mpu Tantular"
+      },
+      "kunci": "D",
+      "pembahasan": "Mpu Tantular menulis Kitab Sutasoma pada masa Kerajaan Majapahit.",
+      "level": "mudah"
+    },
+    {
+      "id": "pp-3-1-pg-09",
+      "indikator": "Menerapkan sikap menghargai agama lain",
+      "soal": "Saat tetangga yang berbeda agama sedang merayakan hari besarnya, sikap yang tepat adalah ....",
+      "pilihan": {
+        "A": "menghormati dan menjaga ketenangan lingkungan",
+        "B": "menyalakan musik sangat keras di depan rumahnya",
+        "C": "mengejek pakaian ibadahnya",
+        "D": "melarang mereka berkumpul bersama keluarga"
+      },
+      "kunci": "A",
+      "pembahasan": "Menghormati dan menjaga ketenangan saat umat lain beribadah merupakan wujud toleransi beragama.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-3-1-pg-10",
+      "indikator": "Menerapkan sikap menghargai logat bicara",
+      "soal": "Di kelas 3 SD Porong ada teman baru dari Sumatera Barat yang logat bicaranya sedikit berbeda. Sikap kita sebaiknya ....",
+      "pilihan": {
+        "A": "menirukan logatnya untuk ditertawakan",
+        "B": "tetap ramah dan mendengarkannya dengan sopan",
+        "C": "menjauhinya saat jam istirahat",
+        "D": "memintanya tidak usah berbicara di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Setiap daerah memiliki logat bicara yang khas dan harus dihargai, bukan diejek.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-3-1-pg-11",
+      "indikator": "Menghubungkan keragaman dengan sila Pancasila",
+      "soal": "Hidup rukun dan bersatu meskipun berbeda suku dan budaya sesuai dengan pengamalan Pancasila sila ke- ....",
+      "pilihan": {
+        "A": "satu",
+        "B": "dua",
+        "C": "tiga",
+        "D": "empat"
+      },
+      "kunci": "C",
+      "pembahasan": "Sila ke-3 Pancasila berbunyi 'Persatuan Indonesia' yang mengajarkan kita menjaga persatuan dalam keragaman.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-3-1-pg-12",
+      "indikator": "Mengenali makanan khas Minangkabau",
+      "soal": "Pasangan daerah dan makanan khas yang tepat adalah ....",
+      "pilihan": {
+        "A": "Bali — Coto Makassar",
+        "B": "Jawa Timur — Karedok",
+        "C": "Sulawesi Selatan — Ayam Betutu",
+        "D": "Sumatera Barat — Rendang"
+      },
+      "kunci": "D",
+      "pembahasan": "Rendang adalah makanan khas dari Sumatera Barat (Minangkabau).",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-3-1-pg-13",
+      "indikator": "Menyebutkan manfaat hidup rukun",
+      "soal": "Salah satu manfaat hidup rukun dalam keragaman di sekolah adalah ....",
+      "pilihan": {
+        "A": "suasana belajar menjadi nyaman dan punya banyak teman",
+        "B": "pekerjaan piket menjadi lebih lambat selesai",
+        "C": "sering terjadi perselisihan antar kelompok",
+        "D": "siswa menjadi takut bertanya kepada guru"
+      },
+      "kunci": "A",
+      "pembahasan": "Kerukunan menciptakan rasa aman, nyaman, dan mempererat persahabatan di sekolah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-3-1-pg-14",
+      "indikator": "Memilih sikap saat pembagian kelompok",
+      "soal": "Bu Guru membagi kelompok piket kelas secara acak. Sikap yang menunjukkan menghargai perbedaan adalah ....",
+      "pilihan": {
+        "A": "hanya mau satu kelompok dengan teman sebangku",
+        "B": "menerima pembagian kelompok dan bekerja sama dengan baik",
+        "C": "pulang lebih awal agar tidak ikut piket",
+        "D": "menyuruh teman yang berbeda suku bekerja sendiri"
+      },
+      "kunci": "B",
+      "pembahasan": "Bekerja sama dengan siapa saja tanpa membeda-bedakan adalah cerminan persatuan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-3-1-pg-15",
+      "indikator": "Melestarikan bahasa daerah dan nasional",
+      "soal": "Sikap yang benar terhadap bahasa daerah dan bahasa Indonesia adalah ....",
+      "pilihan": {
+        "A": "melupakan bahasa daerah agar terlihat modern",
+        "B": "hanya mau memakai bahasa daerah di seluruh Indonesia",
+        "C": "melestarikan bahasa daerah dan memakai bahasa Indonesia sebagai pemersatu",
+        "D": "mengejek bahasa daerah milik teman"
+      },
+      "kunci": "C",
+      "pembahasan": "Kita bangga melestarikan bahasa daerah sekaligus menggunakan bahasa Indonesia sebagai bahasa persatuan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-3-1-pg-16",
+      "indikator": "Mengenali identitas diri di kelas",
+      "soal": "Perbedaan hobi antara Rino (suka sepak bola) dan Dita (suka menggambar) sebaiknya disikapi dengan ....",
+      "pilihan": {
+        "A": "memaksa Dita bermain sepak bola setiap hari",
+        "B": "menganggap menggambar tidak berguna",
+        "C": "tidak mau berteman karena hobi beda",
+        "D": "saling mendukung dan menghargai kegemaran masing-masing"
+      },
+      "kunci": "D",
+      "pembahasan": "Setiap anak memiliki minat dan bakat berbeda yang patut saling dihargai.",
+      "level": "sedang"
+    },
+    {
+      "id": "pp-3-1-pg-17",
+      "indikator": "Menyelesaikan konflik perbedaan pendapat",
+      "soal": "Saat berdiskusi memilih tarian untuk pentas seni, separuh kelas memilih tari dari Jawa Timur dan separuh lain memilih tari dari Bali. Cara penyelesaian terbaik adalah ....",
+      "pilihan": {
+        "A": "bermusyawarah bersama dengan tenang untuk mencapai mufakat",
+        "B": "berdebat keras sampai ada yang menangis",
+        "C": "membatalkan seluruh acara pentas seni",
+        "D": "memutuskan sepihak tanpa bertanya ke teman lain"
+      },
+      "kunci": "A",
+      "pembahasan": "Musyawarah untuk mufakat adalah cara bijak dan adil menyelesaikan perbedaan pendapat.",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-3-1-pg-18",
+      "indikator": "Menganalisis akibat tidak menghargai perbedaan",
+      "soal": "Jika siswa di sebuah sekolah saling mengejek suku dan asal daerah temannya, akibat yang paling mungkin terjadi adalah ....",
+      "pilihan": {
+        "A": "persahabatan semakin erat",
+        "B": "timbul perpecahan, pertengkaran, dan suasana tidak nyaman",
+        "C": "kelas menjadi lebih bersih dan rapi",
+        "D": "semua siswa mendapat nilai sempurna"
+      },
+      "kunci": "B",
+      "pembahasan": "Mengejek perbedaan melukai perasaan orang lain dan dapat memicu perpecahan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-3-1-pg-19",
+      "indikator": "Menggunakan bahasa Indonesia saat teman baru datang",
+      "soal": "Ayu, Siska, dan Udin sedang berbincang memakai Bahasa Jawa. Tiba-tiba datang Frans, teman baru dari Papua yang belum paham Bahasa Jawa. Tindakan paling santun adalah ....",
+      "pilihan": {
+        "A": "tetap berbicara Bahasa Jawa sambil berbisik",
+        "B": "pergi meninggalkan Frans sendirian",
+        "C": "beralih memakai Bahasa Indonesia agar Frans ikut mengerti",
+        "D": "meminta Frans langsung hafal Bahasa Jawa hari itu juga"
+      },
+      "kunci": "C",
+      "pembahasan": "Beralih ke Bahasa Indonesia menunjukkan sikap santun, inklusif, dan menghargai teman baru.",
+      "level": "sulit"
+    },
+    {
+      "id": "pp-3-1-pg-20",
+      "indikator": "Menyimpulkan kekayaan budaya dalam festival",
+      "soal": "Pada peringatan Hari Kemerdekaan di Porong, siswa mengenakan pakaian adat dari berbagai provinsi. Makna positif dari kegiatan tersebut adalah ....",
+      "pilihan": {
+        "A": "memamerkan pakaian paling mahal",
+        "B": "memisahkan siswa berdasarkan daerah asalnya",
+        "C": "menentukan pakaian adat mana yang paling buruk",
+        "D": "menumbuhkan rasa cinta dan bangga terhadap keragaman budaya Indonesia"
+      },
+      "kunci": "D",
+      "pembahasan": "Mengenakan pakaian adat beragam melatih anak mengenal, menghormati, dan mencintai budaya bangsa.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pp-3-1-ur-01",
+      "indikator": "Menjelaskan arti Bhinneka Tunggal Ika",
+      "soal": "Tuliskan arti dari semboyan Bhinneka Tunggal Ika!",
+      "skor": 8,
+      "kunci": "Berbeda-beda tetapi tetap satu jua.",
+      "pedoman": "Jawaban tepat dan lengkap skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pp-3-1-ur-02",
+      "indikator": "Menyebutkan asal kitab dan pengarang",
+      "soal": "Dari kitab apakah semboyan Bhinneka Tunggal Ika berasal dan siapa pengarangnya?",
+      "skor": 10,
+      "kunci": "Berasal dari Kitab Sutasoma karya Mpu Tantular.",
+      "pedoman": "Nama kitab benar skor 5, nama pengarang benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pp-3-1-ur-03",
+      "indikator": "Menyebutkan jenis keragaman",
+      "soal": "Sebutkan empat bentuk keragaman yang ada di Indonesia!",
+      "skor": 8,
+      "kunci": "Keragaman suku bangsa, bahasa daerah, agama/kepercayaan, makanan khas, pakaian adat, atau tarian daerah.",
+      "pedoman": "Setiap bentuk keragaman benar mendapat skor 2 (maksimal 8).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pp-3-1-ur-04",
+      "indikator": "Menyebutkan peran Bahasa Indonesia",
+      "soal": "Mengapa kita perlu menggunakan Bahasa Indonesia saat berbicara dengan teman dari suku berbeda?",
+      "skor": 10,
+      "kunci": "Karena Bahasa Indonesia adalah bahasa persatuan sehingga semua orang dapat saling memahami dan merasa dihargai.",
+      "pedoman": "Skor 10 jika menyebut bahasa persatuan dan saling memahami.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pp-3-1-ur-05",
+      "indikator": "Memberi contoh toleransi di sekolah",
+      "soal": "Tuliskan dua contoh sikap menghargai perbedaan di lingkungan sekolah!",
+      "skor": 10,
+      "kunci": "1. Bermain dengan semua teman tanpa membeda-bedakan suku atau agama. 2. Tidak mengejek logat bicara atau bekal makanan teman.",
+      "pedoman": "Setiap contoh tepat mendapat skor 5 (maksimal 10).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pp-3-1-ur-06",
+      "indikator": "Memberi contoh makanan khas dan daerah",
+      "soal": "Sebutkan dua makanan khas daerah di Indonesia beserta provinsi asalnya!",
+      "skor": 10,
+      "kunci": "Contoh: Lontong kupang dari Jawa Timur (Sidoarjo), rendang dari Sumatera Barat, karedok dari Jawa Barat, atau ayam betutu dari Bali.",
+      "pedoman": "Setiap pasangan makanan dan daerah yang benar mendapat skor 5 (total 10).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pp-3-1-ur-07",
+      "indikator": "Menjelaskan manfaat gotong royong",
+      "soal": "Tuliskan dua manfaat bergotong royong membersihkan kelas bersama teman-teman!",
+      "skor": 10,
+      "kunci": "1. Pekerjaan terasa lebih ringan dan cepat selesai. 2. Mempererat persahabatan dan kerukunan antar teman.",
+      "pedoman": "Setiap manfaat tepat mendapat skor 5 (total 10).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pp-3-1-ur-08",
+      "indikator": "Menjelaskan arti toleransi beragama",
+      "soal": "Apa yang sebaiknya kamu lakukan jika melihat temanmu sedang beribadah sesuai agamanya?",
+      "skor": 10,
+      "kunci": "Menghormatinya, tidak mengganggu, dan menjaga suasana tetap tenang hingga ia selesai beribadah.",
+      "pedoman": "Skor 10 jika menyebutkan sikap menghormati dan tidak mengganggu.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pp-3-1-ur-09",
+      "indikator": "Memecahkan masalah perbedaan pendapat",
+      "soal": "Dua temanmu bertengkar karena berbeda pilihan permainan saat jam istirahat. Bagaimana saran bijak yang dapat kamu berikan kepada mereka?",
+      "skor": 12,
+      "kunci": "Mengajak mereka berdiskusi dengan tenang, lalu bermain bergantian (misalnya hari ini permainan A, besok permainan B) agar semua senang.",
+      "pedoman": "Skor 12 jika solusi adil, damai, dan tidak memihak secara kasar.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pp-3-1-ur-10",
+      "indikator": "Menyimpulkan keindahan keragaman",
+      "soal": "Menurut pendapatmu, mengapa perbedaan suku dan budaya disebut sebagai sesuatu yang indah?",
+      "skor": 12,
+      "kunci": "Karena perbedaan membuat kita bisa mengenal banyak makanan, bahasa, tarian, dan kebiasaan baik baru, seperti pelangi yang indah karena memiliki banyak warna.",
+      "pedoman": "Skor 12 jika menjelaskan nilai positif keragaman dengan bahasa ramah dan runtut.",
+      "jumlahGaris": 3
+    }
+  ]
+}

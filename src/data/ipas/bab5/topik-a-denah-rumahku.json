@@ -1,0 +1,628 @@
+{
+  "id": "ipas-bab5-a",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 5,
+  "babJudul": "Aku dan Lingkungan Sekitarku",
+  "subBabNo": 1,
+  "subBabKode": "Topik A",
+  "subBabJudul": "Denah Rumahku",
+  "verifikasi": false,
+  "catatanVerifikasi": "Judul bab dan topik mengacu pada buku IPAS Kelas III (Amalia Fitri dkk., 2022). Nomor halaman tepat perlu dicocokkan saat PDF buku siswa diunggah. Gambar pendukung menunggu unduhan berkas berlisensi terbuka.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu membaca dan membuat denah sederhana serta mengenal arah mata angin untuk menunjukkan letak suatu tempat."
+  ],
+  "atp": [
+    "Menjelaskan pengertian dan manfaat denah bagi kehidupan sehari-hari.",
+    "Mengenali delapan arah mata angin dan simbol arah utara pada denah.",
+    "Membaca letak ruangan pada denah rumah sederhana dengan tepat.",
+    "Merancang sketsa denah rumah sendiri dengan rapi dan berlabel."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Denah",
+      "arti": "Gambar datar sederhana yang menunjukkan letak ruangan, bangunan, atau jalan dari tampak atas.",
+      "contoh": "Raka menggambar denah rumahnya agar teman sekelas mudah menemukan ruang belajar."
+    },
+    {
+      "istilah": "Arah Mata Angin",
+      "arti": "Penunjuk arah seperti utara, timur, selatan, dan barat yang membantu kita mengetahui posisi.",
+      "contoh": "Matahari terbit di arah timur dan terbenam di arah barat."
+    },
+    {
+      "istilah": "Kompas",
+      "arti": "Alat penunjuk arah mata angin yang jarumnya selalu mengarah ke utara dan selatan.",
+      "contoh": "Saat kegiatan pramuka di lapangan Porong, kami belajar memakai kompas."
+    },
+    {
+      "istilah": "Legenda",
+      "arti": "Daftar keterangan arti simbol atau warna yang dipakai di dalam denah atau peta.",
+      "contoh": "Menurut legenda denah, gambar pohon kecil menandakan taman rumah."
+    },
+    {
+      "istilah": "Tampak Atas",
+      "arti": "Sudut pandang melihat benda atau bangunan lurus dari bagian atas, seperti dilihat burung yang terbang.",
+      "contoh": "Denah rumah selalu digambar menggunakan sudut pandang tampak atas."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Jika sepupumu dari luar kota baru pertama kali berkunjung ke rumahmu di Porong, bagaimana caramu menjelaskan letak ruang tamu dan kamar mandi?",
+    "Dari jendela mana sinar matahari pagi masuk ke rumahmu? Arah apakah itu?",
+    "Mengapa pada kartu undangan hajatan sering dicantumkan gambar denah lokasi?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Apa Itu Denah?"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Pengertian Denah",
+      "berurut": false,
+      "item": [
+        "Denah adalah gambar sederhana yang menunjukkan letak suatu tempat atau ruangan.",
+        "Sudut pandang: digambar tampak atas (datar dan jelas).",
+        "Skala: tidak harus rumit, yang penting letak dan ukuran antarruangan sesuai."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Manfaat & Contoh Penerapan Denah",
+      "berurut": false,
+      "item": [
+        "Memudahkan tamu atau orang baru menemukan ruangan tanpa bingung.",
+        "Membantu merencanakan tata letak perabot rumah.",
+        "Contoh di Sidoarjo/Porong: papan denah di sekolah, balai desa, pasar, dan kawasan Candi Pari."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Manfaat Denah dalam Kehidupan Sehari-hari",
+      "berurut": false,
+      "item": [
+        "Memudahkan kita menemukan letak ruangan atau bangunan tertentu.",
+        "Menghemat waktu perjalanan karena kita tahu jalan yang paling dekat.",
+        "Membantu petugas atau keluarga mengetahui jalur keluar yang aman saat keadaan darurat.",
+        "Menjadi panduan bagi tukang bangunan saat merancang atau merapikan rumah."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-denah-rumah"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Mengenal Arah Mata Angin"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Aturan Arah Mata Angin pada Denah",
+      "berurut": false,
+      "item": [
+        "Penunjuk arah mata angin mencegah tertukar antara kiri dan kanan.",
+        "Panah ke atas bertanda huruf U selalu menunjukkan arah Utara.",
+        "4 arah utama: Utara (U), Timur (T), Selatan (S), Barat (B)."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Arah Mata Angin Utama dan Antara",
+      "header": [
+        "Kelompok",
+        "Nama Arah",
+        "Singkatan",
+        "Posisi Singkat"
+      ],
+      "baris": [
+        [
+          "Arah Utama",
+          "Utara",
+          "U",
+          "Umumnya di bagian atas denah"
+        ],
+        [
+          "Arah Utama",
+          "Timur",
+          "T",
+          "Di sebelah kanan Utara (arah matahari terbit)"
+        ],
+        [
+          "Arah Utama",
+          "Selatan",
+          "S",
+          "Berlawanan dengan Utara (bagian bawah denah)"
+        ],
+        [
+          "Arah Utama",
+          "Barat",
+          "B",
+          "Berlawanan dengan Timur (arah matahari terbenam)"
+        ],
+        [
+          "Arah Antara",
+          "Timur Laut",
+          "TL",
+          "Di antara Utara dan Timur"
+        ],
+        [
+          "Arah Antara",
+          "Tenggara",
+          "TG",
+          "Di antara Timur dan Selatan"
+        ],
+        [
+          "Arah Antara",
+          "Barat Daya",
+          "BD",
+          "Di antara Selatan dan Barat"
+        ],
+        [
+          "Arah Antara",
+          "Barat Laut",
+          "BL",
+          "Di antara Barat dan Utara"
+        ]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Trik Mudah Menghafal Arah",
+      "isi": "Berdirilah menghadap matahari terbit pada pagi hari. Wajahmu menghadap Timur, punggungmu menghadap Barat, tangan kirimu menunjuk Utara, dan tangan kananmu menunjuk Selatan."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Bagian-Bagian Penting pada Denah"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Unsur penting denah agar mudah dibaca (wajib dicantumkan):"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Langkah Menggambar Denah Rumah Sederhana",
+      "berurut": true,
+      "item": [
+        "Berilah judul yang jelas di bagian atas, misalnya 'Denah Rumah Sinta di Porong'.",
+        "Amati seluruh ruangan di rumahmu, mulai dari teras, ruang tamu, kamar tidur, dapur, hingga kamar mandi.",
+        "Gambarlah bentuk tiap ruangan memakai kotak atau persegi panjang sesuai urutan letaknya.",
+        "Tambahkan tanda pintu dan jendela supaya jalur masuk ruangan terlihat jelas.",
+        "Tuliskan nama setiap ruangan dengan rapi, tambahkan arah mata angin (U), dan buat legenda jika memakai simbol."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-kompas-arah"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Coba Cek Cepat!",
+      "pertanyaan": "Jika rumah Dimas di Kecamatan Porong menghadap ke arah Selatan, lalu dapur terletak di bagian paling belakang rumah, ke arah manakah letak dapur dari ruang tamu?",
+      "petunjuk": "Ingat arah yang berlawanan dengan Selatan pada arah mata angin utama.",
+      "jawaban": "Dapur terletak di sebelah Utara dari ruang tamu, karena Utara berlawanan dengan Selatan."
+    }
+  ],
+  "tahukahKamu": "Pada zaman dahulu sebelum ada kompas modern dan peta digital di ponsel, para pelaut Nusantara mengamati letak matahari pada siang hari dan rasi bintang pada malam hari untuk menentukan arah mata angin.",
+  "rangkuman": [
+    "Denah adalah gambar sederhana dari tampak atas yang menunjukkan letak ruangan, bangunan, atau jalan.",
+    "Denah membantu kita mencari lokasi lebih cepat dan tidak tersesat.",
+    "Ada empat arah mata angin utama (Utara, Timur, Selatan, Barat) dan empat arah antara (Timur Laut, Tenggara, Barat Daya, Barat Laut).",
+    "Kompas adalah alat penunjuk arah mata angin; pada denah, huruf U biasanya menunjuk ke atas.",
+    "Denah yang baik memiliki judul, gambar ruangan, nama ruangan, tanda pintu, arah mata angin, dan legenda."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 5 Topik A (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP Nomor 032/H/KR/2024 tentang Capaian Pembelajaran pada Kurikulum Merdeka",
+      "penerbit": "Kemendikbudristek",
+      "tahun": 2024,
+      "halaman": "Lampiran II Fase B",
+      "url": "https://kurikulum.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-denah-rumah",
+      "file": "",
+      "caption": "Contoh sketsa denah rumah sederhana tampak atas lengkap dengan nama ruangan dan penunjuk arah utara.",
+      "alt": "Ilustrasi denah rumah sederhana tampak atas dengan ruang tamu, kamar tidur, dapur, dan kamar mandi",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)",
+      "catatan": "Dicatat di CATATAN_VERIFIKASI.md sesuai aturan gambar Bagian 6."
+    },
+    {
+      "id": "img-kompas-arah",
+      "file": "",
+      "caption": "Diagram delapan arah mata angin utama dan antara yang digunakan untuk membaca denah.",
+      "alt": "Diagram kompas delapan arah mata angin",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)",
+      "catatan": "Dicatat di CATATAN_VERIFIKASI.md sesuai aturan gambar Bagian 6."
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-5a-pg-01",
+      "indikator": "Menjelaskan pengertian denah",
+      "soal": "Gambar sederhana yang menunjukkan letak ruangan atau bangunan dari sudut pandang atas disebut ....",
+      "pilihan": {
+        "A": "denah",
+        "B": "poster",
+        "C": "lukisan",
+        "D": "iklan"
+      },
+      "kunci": "A",
+      "pembahasan": "Denah adalah gambar datar sederhana tampak atas yang menunjukkan letak ruangan, bangunan, atau jalan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5a-pg-02",
+      "indikator": "Mengidentifikasi sudut pandang denah",
+      "soal": "Saat menggambar denah rumah, kita membayangkan melihat rumah dari arah ....",
+      "pilihan": {
+        "A": "samping kiri",
+        "B": "bawah tanah",
+        "C": "tampak atas",
+        "D": "belakang pintu"
+      },
+      "kunci": "C",
+      "pembahasan": "Denah selalu digambar dari tampak atas agar posisi seluruh ruangan terlihat jelas sekaligus.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5a-pg-03",
+      "indikator": "Menyebutkan alat penunjuk arah mata angin",
+      "soal": "Alat yang memiliki jarum penunjuk arah utara dan selatan disebut ....",
+      "pilihan": {
+        "A": "penggaris",
+        "B": "kompas",
+        "C": "termometer",
+        "D": "timbangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Kompas adalah alat penunjuk arah mata angin. Penggaris untuk panjang, termometer untuk suhu, dan timbangan untuk berat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5a-pg-04",
+      "indikator": "Mengenali arah matahari terbit",
+      "soal": "Setiap pagi, cahaya matahari masuk ke halaman SD di Porong dari arah ....",
+      "pilihan": {
+        "A": "Barat",
+        "B": "Selatan",
+        "C": "Utara",
+        "D": "Timur"
+      },
+      "kunci": "D",
+      "pembahasan": "Matahari selalu terbit di arah Timur pada pagi hari dan terbenam di arah Barat pada sore hari.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5a-pg-05",
+      "indikator": "Mengenali simbol huruf arah pada denah",
+      "soal": "Pada tanda panah mata angin di denah, huruf U merupakan singkatan dari arah ....",
+      "pilihan": {
+        "A": "Utama",
+        "B": "Utara",
+        "C": "Ujung",
+        "D": "Umum"
+      },
+      "kunci": "B",
+      "pembahasan": "Huruf U pada denah berarti Utara, T berarti Timur, S berarti Selatan, dan B berarti Barat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5a-pg-06",
+      "indikator": "Menjelaskan arti legenda pada denah",
+      "soal": "Daftar keterangan yang menjelaskan arti simbol-simbol pada denah disebut ....",
+      "pilihan": {
+        "A": "judul",
+        "B": "catatan",
+        "C": "daftar isi",
+        "D": "legenda"
+      },
+      "kunci": "D",
+      "pembahasan": "Legenda memuat arti simbol atau warna pada denah sehingga pembaca tidak salah menafsirkan gambar.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5a-pg-07",
+      "indikator": "Menyebutkan jumlah arah mata angin utama",
+      "soal": "Banyaknya arah mata angin utama adalah ....",
+      "pilihan": {
+        "A": "4 arah",
+        "B": "3 arah",
+        "C": "6 arah",
+        "D": "2 arah"
+      },
+      "kunci": "A",
+      "pembahasan": "Ada 4 arah mata angin utama, yaitu Utara, Timur, Selatan, dan Barat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5a-pg-08",
+      "indikator": "Mengenali arah lawan Timur",
+      "soal": "Arah mata angin yang berlawanan dengan Timur adalah ....",
+      "pilihan": {
+        "A": "Utara",
+        "B": "Selatan",
+        "C": "Barat",
+        "D": "Tenggara"
+      },
+      "kunci": "C",
+      "pembahasan": "Barat berlawanan langsung dengan Timur, sedangkan Selatan berlawanan dengan Utara.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5a-pg-09",
+      "indikator": "Menentukan arah mata angin antara",
+      "soal": "Arah mata angin yang berada tepat di antara Utara dan Timur disebut ....",
+      "pilihan": {
+        "A": "Tenggara",
+        "B": "Timur Laut",
+        "C": "Barat Laut",
+        "D": "Barat Daya"
+      },
+      "kunci": "B",
+      "pembahasan": "Timur Laut (TL) terletak di antara Utara dan Timur.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5a-pg-10",
+      "indikator": "Menentukan arah mata angin antara",
+      "soal": "Singkatan BD pada kompas menunjukkan arah di antara ....",
+      "pilihan": {
+        "A": "Selatan dan Barat",
+        "B": "Utara dan Barat",
+        "C": "Timur dan Selatan",
+        "D": "Utara dan Timur"
+      },
+      "kunci": "A",
+      "pembahasan": "BD adalah singkatan dari Barat Daya yang terletak di antara Selatan dan Barat.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5a-pg-11",
+      "indikator": "Memahami manfaat denah",
+      "soal": "Keluarga Ibu Sari mencetak denah pada undangan syukuran rumah baru di Sidoarjo. Tujuan utama pemasangan denah tersebut adalah ....",
+      "pilihan": {
+        "A": "membuat kertas undangan lebih berat",
+        "B": "menghias bagian dalam amplop saja",
+        "C": "menambah jumlah halaman undangan",
+        "D": "membantu tamu menemukan alamat dengan mudah"
+      },
+      "kunci": "D",
+      "pembahasan": "Denah pada undangan berfungsi menuntun tamu menemukan lokasi acara dengan cepat tanpa tersesat.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5a-pg-12",
+      "indikator": "Menentukan posisi dengan tubuh menghadap matahari pagi",
+      "soal": "Pada pagi hari, Bima berdiri menghadap matahari terbit. Tangan kanan Bima menunjuk ke arah ....",
+      "pilihan": {
+        "A": "Utara",
+        "B": "Barat",
+        "C": "Selatan",
+        "D": "Timur Laut"
+      },
+      "kunci": "C",
+      "pembahasan": "Saat menghadap Timur (matahari terbit), tangan kanan menunjuk Selatan dan tangan kiri menunjuk Utara.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5a-pg-13",
+      "indikator": "Membaca hubungan antarruangan pada denah",
+      "soal": "Di rumah Lani, ruang keluarga berada di tengah. Kamar tidur berada di sebelah kiri (Barat), sedangkan ruang makan di sebelah kanan (Timur). Jika Lani berjalan dari kamar tidur ke ruang makan, ia bergerak ke arah ....",
+      "pilihan": {
+        "A": "Timur",
+        "B": "Barat",
+        "C": "Selatan",
+        "D": "Utara"
+      },
+      "kunci": "A",
+      "pembahasan": "Kamar tidur di Barat dan ruang makan di Timur, jadi berjalan dari Barat menuju Timur berarti bergerak ke arah Timur.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5a-pg-14",
+      "indikator": "Mengidentifikasi kelengkapan denah",
+      "soal": "Berikut ini yang merupakan bagian penting saat menggambar denah rumah adalah ....",
+      "pilihan": {
+        "A": "harga cat dinding setiap ruangan",
+        "B": "judul, nama ruangan, dan arah mata angin",
+        "C": "daftar makanan kesukaan pemilik rumah",
+        "D": "jumlah sepatu yang disimpan di rak"
+      },
+      "kunci": "B",
+      "pembahasan": "Denah yang informatif memerlukan judul, gambar dan nama ruangan, tanda pintu, arah mata angin, serta legenda jika ada simbol.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5a-pg-15",
+      "indikator": "Menentukan simbol pintu pada denah",
+      "soal": "Mengapa tanda pintu penting digambar pada denah ruangan rumah?",
+      "pilihan": {
+        "A": "Supaya warna kertas terlihat penuh",
+        "B": "Untuk menghitung tinggi atap rumah",
+        "C": "Agar pembaca tahu jalan masuk dan keluar ruangan",
+        "D": "Untuk menunjukkan bahan kayu yang dipakai"
+      },
+      "kunci": "C",
+      "pembahasan": "Tanda pintu menunjukkan akses penghubung antarruangan serta jalur masuk dan keluar rumah.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5a-pg-16",
+      "indikator": "Menentukan arah antara Tenggara",
+      "soal": "Pada arah mata angin, arah Tenggara terletak tepat di antara ....",
+      "pilihan": {
+        "A": "Barat dan Utara",
+        "B": "Utara dan Timur",
+        "C": "Selatan dan Barat",
+        "D": "Timur dan Selatan"
+      },
+      "kunci": "D",
+      "pembahasan": "Tenggara (TG) berada di antara arah Timur (T) dan Selatan (S).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5a-pg-17",
+      "indikator": "Menganalisis perubahan arah hadap",
+      "soal": "Siti sedang menghadap ke arah Utara di halaman rumahnya. Ia kemudian berputar ke kanan seperempat putaran (90 derajat). Sekarang Siti menghadap ke arah ....",
+      "pilihan": {
+        "A": "Timur",
+        "B": "Barat",
+        "C": "Selatan",
+        "D": "Barat Daya"
+      },
+      "kunci": "A",
+      "pembahasan": "Dari Utara, berputar ke kanan seperempat putaran akan menghadap ke arah Timur.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-5a-pg-18",
+      "indikator": "Memecahkan masalah denah tanpa mata angin",
+      "soal": "Andi membuat denah kelasnya, tetapi lupa menuliskan tanda panah arah Utara. Apa kendala yang mungkin dialami pembaca denah tersebut?",
+      "pilihan": {
+        "A": "Pembaca tidak bisa membaca nama kelas",
+        "B": "Pembaca kesulitan memastikan arah posisi ruangan sebenarnya",
+        "C": "Meja dan kursi di kelas menjadi tidak rapi",
+        "D": "Ukuran kertas denah menjadi terlalu kecil"
+      },
+      "kunci": "B",
+      "pembahasan": "Tanpa penunjuk arah mata angin, pembaca tidak tahu mana sisi Utara, Selatan, Timur, atau Barat pada denah.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-5a-pg-19",
+      "indikator": "Menyimpulkan posisi relatif tiga ruangan",
+      "soal": "Pada denah rumah Pak Budi di Porong, teras berada di paling Selatan. Di sebelah Utara teras ada ruang tamu. Di sebelah Timur ruang tamu ada kamar utama, dan di sebelah Utara ruang tamu ada dapur. Ruangan yang paling dekat dengan teras adalah ....",
+      "pilihan": {
+        "A": "dapur",
+        "B": "kamar utama",
+        "C": "ruang tamu",
+        "D": "halaman belakang"
+      },
+      "kunci": "C",
+      "pembahasan": "Urutan dari Selatan ke Utara adalah teras, lalu langsung ruang tamu, kemudian dapur. Jadi yang langsung berbatasan dengan teras adalah ruang tamu.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-5a-pg-20",
+      "indikator": "Menerapkan arah saat sore hari",
+      "soal": "Pada sore hari pukul 17.00, Edo bersepeda menuju arah matahari terbenam di jalan kampung. Jika Edo ingin berbelok ke arah Utara, ia harus berbelok ke ....",
+      "pilihan": {
+        "A": "kiri",
+        "B": "belakang",
+        "C": "lurus terus",
+        "D": "kanan"
+      },
+      "kunci": "D",
+      "pembahasan": "Matahari terbenam berada di arah Barat. Saat menghadap Barat, sebelah kanan adalah Utara dan sebelah kiri adalah Selatan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-5a-ur-01",
+      "indikator": "Menjelaskan pengertian denah",
+      "soal": "Apa yang dimaksud dengan denah?",
+      "skor": 8,
+      "kunci": "Denah adalah gambar sederhana dari tampak atas yang menunjukkan letak ruangan, bangunan, atau jalan.",
+      "pedoman": "Skor 8 jika menyebut gambar sederhana/datar, tampak atas, dan fungsi menunjukkan letak. Skor 4 jika hanya menyebut gambar letak tempat.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5a-ur-02",
+      "indikator": "Menyebutkan 4 arah mata angin utama",
+      "soal": "Sebutkan empat arah mata angin utama beserta singkatannya!",
+      "skor": 8,
+      "kunci": "Utara (U), Timur (T), Selatan (S), dan Barat (B).",
+      "pedoman": "Setiap arah beserta singkatan yang benar mendapat skor 2 (total 8).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5a-ur-03",
+      "indikator": "Menyebutkan 4 arah mata angin antara",
+      "soal": "Sebutkan empat arah mata angin antara!",
+      "skor": 8,
+      "kunci": "Timur Laut (TL), Tenggara (TG), Barat Daya (BD), dan Barat Laut (BL).",
+      "pedoman": "Setiap arah antara yang benar mendapat skor 2 (total 8).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5a-ur-04",
+      "indikator": "Menjelaskan fungsi kompas",
+      "soal": "Mengapa kompas sangat berguna saat kita pergi ke tempat yang baru?",
+      "skor": 10,
+      "kunci": "Karena kompas membantu kita mengetahui arah mata angin (terutama utara dan selatan) sehingga tidak mudah tersesat.",
+      "pedoman": "Skor 10 jika menjelaskan fungsi penunjuk arah dan mencegah tersesat. Skor 5 jika jawaban terlalu singkat.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5a-ur-05",
+      "indikator": "Menyebutkan manfaat denah",
+      "soal": "Tuliskan dua manfaat denah bagi keluarga di rumah!",
+      "skor": 10,
+      "kunci": "1. Memudahkan tamu menemukan ruangan. 2. Membantu anggota keluarga mengetahui jalur keluar aman saat darurat (atau mempermudah menata ruangan).",
+      "pedoman": "Masing-masing manfaat yang tepat mendapat skor 5 (maksimal 10).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5a-ur-06",
+      "indikator": "Menjelaskan cara menentukan arah tanpa kompas",
+      "soal": "Bagaimana cara menentukan arah Utara dan Selatan pada pagi hari jika kamu tidak membawa kompas?",
+      "skor": 10,
+      "kunci": "Berdiri menghadap matahari terbit (Timur). Tangan kiri menunjuk ke arah Utara, sedangkan tangan kanan menunjuk ke arah Selatan.",
+      "pedoman": "Skor 10 jika menyebut menghadap matahari terbit, tangan kiri Utara, dan tangan kanan Selatan. Skor 6 jika ada satu bagian kurang tepat.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5a-ur-07",
+      "indikator": "Menyebutkan bagian penting denah",
+      "soal": "Sebutkan empat bagian penting yang harus ada pada gambar denah rumah!",
+      "skor": 10,
+      "kunci": "Judul denah, gambar dan nama ruangan, tanda pintu/jendela, penunjuk arah mata angin, serta legenda (jika menggunakan simbol).",
+      "pedoman": "Setiap komponen benar mendapat skor 2,5 (maksimal 10 untuk 4 komponen benar).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5a-ur-08",
+      "indikator": "Menentukan arah dari soal cerita",
+      "soal": "Nadia berjalan dari ruang tamu ke kamar mandi yang berada di arah Barat. Setelah selesai, ia kembali ke ruang tamu. Ke arah manakah Nadia berjalan saat kembali? Jelaskan alasanmu!",
+      "skor": 12,
+      "kunci": "Ke arah Timur, karena Timur adalah arah yang berlawanan dengan Barat.",
+      "pedoman": "Jawaban arah benar skor 6, alasan yang tepat skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5a-ur-09",
+      "indikator": "Menerapkan fungsi legenda",
+      "soal": "Di denah halaman rumah Riko ada gambar kotak biru kecil. Mengapa Riko perlu menuliskan arti kotak biru itu pada legenda?",
+      "skor": 12,
+      "kunci": "Agar pembaca denah mengetahui pasti arti simbol tersebut (misalnya kolam ikan atau bak air) dan tidak salah menebak.",
+      "pedoman": "Skor 12 jika menjelaskan kejelasan arti simbol bagi pembaca beserta contoh logis.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5a-ur-10",
+      "indikator": "Mendeskripsikan letak ruangan rumah sendiri",
+      "soal": "Ceritakan letak tiga ruangan di rumahmu menggunakan kata arah mata angin (Utara, Timur, Selatan, atau Barat)!",
+      "skor": 12,
+      "kunci": "Jawaban bervariasi sesuai kondisi rumah siswa, misalnya: Ruang tamu di depan (Selatan), kamar tidurku di sebelah Timur ruang tamu, dan dapur di sebelah Utara ruang keluarga.",
+      "pedoman": "Setiap ruangan yang dijelaskan dengan arah mata angin yang runtut dan logis mendapat skor 4 (total 12).",
+      "jumlahGaris": 4
+    }
+  ]
+}

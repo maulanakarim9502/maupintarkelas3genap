@@ -1,0 +1,590 @@
+{
+  "id": "ipas-bab5-c",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 5,
+  "babJudul": "Aku dan Lingkungan Sekitarku",
+  "subBabNo": 3,
+  "subBabKode": "Topik C",
+  "subBabJudul": "Kenampakan Alam dan Buatan di Daerahku",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada IPAS Kelas III (Amalia Fitri dkk., 2022) dan data sejarah Candi Pari (1371 M, masa Raja Hayam Wuruk, Majapahit). Nomor halaman buku menunggu verifikasi PDF resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mengenal ragam kenampakan alam dan buatan di lingkungan sekitar serta keterkaitannya dengan kegiatan masyarakat."
+  ],
+  "atp": [
+    "Membedakan kenampakan alam dan kenampakan buatan dengan tepat.",
+    "Mengidentifikasi contoh kenampakan alam dan buatan di Kabupaten Sidoarjo dan Kecamatan Porong.",
+    "Menjelaskan manfaat Sungai Porong, tambak bandeng, dan Candi Pari bagi masyarakat sekitar.",
+    "Menyebutkan cara sederhana menjaga kebersihan dan kelestarian lingkungan sekitar."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kenampakan Alam",
+      "arti": "Segala sesuatu di permukaan bumi yang terbentuk secara alami tanpa dibuat manusia.",
+      "contoh": "Sungai Porong dan pesisir timur Sidoarjo merupakan contoh kenampakan alam."
+    },
+    {
+      "istilah": "Kenampakan Buatan",
+      "arti": "Segala sesuatu di permukaan bumi yang sengaja dibangun oleh manusia untuk memenuhi kebutuhan.",
+      "contoh": "Tambak bandeng, jembatan, sekolah, dan Candi Pari termasuk kenampakan buatan."
+    },
+    {
+      "istilah": "Delta",
+      "arti": "Daratan rendah yang terbentuk di antara percabangan sungai dekat muara laut.",
+      "contoh": "Kabupaten Sidoarjo dijuluki Kota Delta karena terletak di antara dua cabang Sungai Brantas."
+    },
+    {
+      "istilah": "Tambak",
+      "arti": "Kolam buatan di daerah pesisir yang digunakan untuk memelihara ikan bandeng atau udang.",
+      "contoh": "Banyak petani tambak di Sidoarjo memanen ikan bandeng dan udang segar."
+    },
+    {
+      "istilah": "Cagar Budaya",
+      "arti": "Bangunan atau benda peninggalan masa lalu yang dilindungi karena bernilai sejarah tinggi.",
+      "contoh": "Candi Pari di Kecamatan Porong adalah cagar budaya dari masa Kerajaan Majapahit."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu melihat Sungai Porong atau tambak bandeng di Sidoarjo? Menurutmu, mana yang terbentuk alami dan mana yang dibuat manusia?",
+    "Mengapa Kabupaten Sidoarjo sering disebut sebagai Kota Delta?",
+    "Bagaimana cara kita ikut menjaga Candi Pari dan sungai di daerah kita tetap bersih?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengenal Kabupaten Sidoarjo, Kota Delta"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Profil Singkat Kabupaten Sidoarjo",
+      "berurut": false,
+      "item": [
+        "Letak: daerah dataran rendah di Provinsi Jawa Timur.",
+        "Julukan: Kota Delta — diapit dua cabang Sungai Brantas, yaitu Sungai Mas (utara) dan Sungai Porong (selatan)."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Dua Jenis Kenampakan Bumi",
+      "berurut": false,
+      "item": [
+        "Kenampakan alam adalah bentuk permukaan bumi yang terbentuk secara alami (ciptaan Tuhan).",
+        "Kenampakan buatan adalah segala sesuatu yang sengaja dibangun manusia untuk memenuhi kebutuhan hidup."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Perbedaan Kenampakan Alam dan Kenampakan Buatan"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Kenampakan Alam dan Buatan di Sidoarjo/Porong",
+      "header": [
+        "Aspek",
+        "Kenampakan Alam",
+        "Kenampakan Buatan"
+      ],
+      "baris": [
+        [
+          "Asal terbentuk",
+          "Terbentuk secara alami oleh Tuhan/alam",
+          "Dibuat dan dirancang oleh manusia"
+        ],
+        [
+          "Contoh di daratan",
+          "Dataran rendah, gunung, bukit",
+          "Rumah, sekolah, jalan raya, pasar tradisional, Candi Pari"
+        ],
+        [
+          "Contoh di perairan",
+          "Sungai Porong, laut, pantai timur Sidoarjo",
+          "Tambak bandeng/udang, saluran irigasi, kolam renang"
+        ],
+        [
+          "Tujuan/Manfaat",
+          "Sumber air, udara segar, tempat hidup makhluk hidup",
+          "Memudahkan tempat tinggal, transportasi, ekonomi, dan wisata"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-candi-pari"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Mengenal Candi Pari dan Tambak di Daerah Kita"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Cagar Budaya Kecamatan Porong (Kenampakan Buatan)",
+      "berurut": false,
+      "item": [
+        "Candi Pari (Desa Candipari, Porong): peninggalan Kerajaan Majapahit berbahan batu bata merah, dibangun tahun 1371 M (1293 Saka) pada masa Raja Hayam Wuruk dengan gaya Majapahit–Campa.",
+        "Candi Sumur: terletak ±100–200 m di barat daya Candi Pari; di dalam biliknya terdapat sumur kuno.",
+        "Keduanya termasuk kenampakan buatan bernilai sejarah tinggi yang wajib kita jaga."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Potensi Tambak & Olahan Khas Sidoarjo",
+      "berurut": false,
+      "item": [
+        "Hasil utama tambak (kenampakan buatan): ikan bandeng dan udang.",
+        "Produk olahan khas: bandeng asap, kerupuk udang, dan petis udang."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-tambak-bandeng"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "4. Cara Menjaga Lingkungan Sekitar"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Kebiasaan Baik Siswa Kelas 3",
+      "berurut": false,
+      "item": [
+        "Tidak membuang sampah ke Sungai Porong atau selokan depan rumah agar aliran air lancar.",
+        "Tidak mencoret-coret atau memanjat dinding batu bata Candi Pari saat berkunjung.",
+        "Menanam dan menyiram tanaman di halaman sekolah supaya udara sejuk.",
+        "Merawat fasilitas umum seperti taman, halte, jembatan, dan ruang kelas."
+      ]
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Kelompokkan Benda Ini!",
+      "pertanyaan": "Manakah yang termasuk kenampakan buatan: Sungai Porong, Jembatan Porong, Pantai, atau Tambak Udang?",
+      "petunjuk": "Pilih yang dibangun oleh manusia.",
+      "jawaban": "Jembatan Porong dan Tambak Udang adalah kenampakan buatan. Sungai Porong dan Pantai adalah kenampakan alam."
+    }
+  ],
+  "tahukahKamu": "Arsitektur Candi Pari di Porong terlihat unik dan berbentuk kotak padat karena memadukan gaya bangunan Majapahit dengan pengaruh gaya Campa dari Asia Tenggara daratan.",
+  "rangkuman": [
+    "Kenampakan alam terbentuk secara alami tanpa campur tangan manusia, contohnya Sungai Porong, dataran rendah, dan laut.",
+    "Kenampakan buatan dibangun oleh manusia untuk memenuhi kebutuhan hidup, contohnya tambak, jembatan, pasar, sekolah, dan Candi Pari.",
+    "Sidoarjo dijuluki Kota Delta karena diapit Sungai Mas dan Sungai Porong.",
+    "Candi Pari di Porong didirikan pada tahun 1371 Masehi pada masa Raja Hayam Wuruk (Kerajaan Majapahit).",
+    "Kita wajib menjaga kenampakan alam dan buatan agar tetap bersih, lestari, dan bermanfaat."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 5 Topik C (nomor halaman menunggu verifikasi PDF resmi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Profil Cagar Budaya Candi Pari, Kecamatan Porong, Kabupaten Sidoarjo",
+      "penerbit": "Portal Pemerintah Provinsi Jawa Timur / Referensi Sejarah Nasional",
+      "tahun": 2024,
+      "halaman": "Daring",
+      "tanggalAkses": "2026-12-06",
+      "url": "https://jatimprov.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-candi-pari",
+      "file": "/src/assets/images/candi_pari_porong_1796562558813.jpg",
+      "caption": "Candi Pari di Kecamatan Porong, Sidoarjo — bangunan bata merah peninggalan Kerajaan Majapahit tahun 1371 M.",
+      "alt": "Foto bangunan Candi Pari dari batu bata merah di Porong, Sidoarjo",
+      "sumberUrl": "https://commons.wikimedia.org/wiki/Category:Candi_Pari",
+      "pembuat": "Ilustrasi Edukatif Gemini Nano Banana",
+      "lisensi": "Aset Internal Aplikasi (Dibuat untuk Pembelajaran)",
+      "catatan": "Dicatat di CATATAN_VERIFIKASI.md sesuai aturan gambar Bagian 6."
+    },
+    {
+      "id": "img-tambak-bandeng",
+      "file": "/src/assets/images/tambak_sidoarjo_1796562559030.jpg",
+      "caption": "Hamparan tambak ikan bandeng dan udang sebagai contoh kenampakan buatan di pesisir Sidoarjo.",
+      "alt": "Foto tambak budidaya ikan bandeng di dataran rendah pesisir",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Ilustrasi Edukatif Gemini Nano Banana",
+      "lisensi": "Aset Internal Aplikasi (Dibuat untuk Pembelajaran)",
+      "catatan": "Dicatat di CATATAN_VERIFIKASI.md sesuai aturan gambar Bagian 6."
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-5c-pg-01",
+      "indikator": "Memahami pengertian kenampakan alam",
+      "soal": "Bagian permukaan bumi yang terbentuk secara alami tanpa dibuat oleh manusia disebut ....",
+      "pilihan": {
+        "A": "kenampakan buatan",
+        "B": "kenampakan alam",
+        "C": "bangunan modern",
+        "D": "karya kerajinan"
+      },
+      "kunci": "B",
+      "pembahasan": "Kenampakan alam terbentuk secara alami, misalnya sungai, gunung, dataran rendah, dan laut.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5c-pg-02",
+      "indikator": "Mengenali julukan Kabupaten Sidoarjo",
+      "soal": "Kabupaten Sidoarjo dikenal dengan julukan Kota ....",
+      "pilihan": {
+        "A": "Delta",
+        "B": "Kembang",
+        "C": "Hujan",
+        "D": "Pelajar"
+      },
+      "kunci": "A",
+      "pembahasan": "Sidoarjo dijuluki Kota Delta karena wilayahnya berada di antara dua percabangan Sungai Brantas (Sungai Mas dan Sungai Porong).",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5c-pg-03",
+      "indikator": "Memberi contoh kenampakan alam perairan",
+      "soal": "Contoh kenampakan alam perairan yang mengalir di wilayah selatan Sidoarjo adalah ....",
+      "pilihan": {
+        "A": "Pasar Porong",
+        "B": "Jalan Tol",
+        "C": "Sungai Porong",
+        "D": "Candi Pari"
+      },
+      "kunci": "C",
+      "pembahasan": "Sungai Porong adalah aliran air alami (cabang Sungai Brantas), sedangkan pasar, jalan tol, dan candi adalah buatan manusia.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5c-pg-04",
+      "indikator": "Memberi contoh kenampakan buatan",
+      "soal": "Manakah di bawah ini yang termasuk kenampakan buatan?",
+      "pilihan": {
+        "A": "Laut",
+        "B": "Gunung",
+        "C": "Sungai",
+        "D": "Tambak bandeng"
+      },
+      "kunci": "D",
+      "pembahasan": "Tambak bandeng dibuat oleh manusia untuk membudidayakan ikan bandeng dan udang.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5c-pg-05",
+      "indikator": "Mengenali lokasi Candi Pari",
+      "soal": "Candi Pari merupakan bangunan bersejarah yang terletak di Kecamatan ....",
+      "pilihan": {
+        "A": "Porong",
+        "B": "Tarik",
+        "C": "Waru",
+        "D": "Sedati"
+      },
+      "kunci": "A",
+      "pembahasan": "Candi Pari terletak di Kecamatan Porong, Kabupaten Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5c-pg-06",
+      "indikator": "Mengenali bahan utama Candi Pari",
+      "soal": "Bahan bangunan utama yang digunakan untuk mendirikan Candi Pari adalah ....",
+      "pilihan": {
+        "A": "kayu jati",
+        "B": "bambu kuning",
+        "C": "batu bata merah",
+        "D": "besi baja"
+      },
+      "kunci": "C",
+      "pembahasan": "Seperti banyak candi di Jawa Timur pada era Majapahit, Candi Pari dibangun memakai batu bata merah.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5c-pg-07",
+      "indikator": "Menyebutkan hasil tambak khas Sidoarjo",
+      "soal": "Dua hasil perikanan tambak yang paling terkenal dari Kabupaten Sidoarjo adalah ....",
+      "pilihan": {
+        "A": "salmon dan tuna",
+        "B": "bandeng dan udang",
+        "C": "paus dan lumba-lumba",
+        "D": "hiu dan pari"
+      },
+      "kunci": "B",
+      "pembahasan": "Bandeng dan udang merupakan hasil tambak unggulan Kabupaten Sidoarjo yang bahkan menjadi lambang daerah.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5c-pg-08",
+      "indikator": "Mengetahui jenis olahan lokal",
+      "soal": "Kerupuk udang dan petis udang dibuat dari hasil panen yang berasal dari ....",
+      "pilihan": {
+        "A": "puncak gunung",
+        "B": "hutan pinus",
+        "C": "padang pasir",
+        "D": "tambak udang"
+      },
+      "kunci": "D",
+      "pembahasan": "Udang hasil budidaya tambak di Sidoarjo banyak diolah warga menjadi kerupuk udang dan petis.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-5c-pg-09",
+      "indikator": "Mengidentifikasi masa pendirian Candi Pari",
+      "soal": "Candi Pari didirikan pada tahun 1371 Masehi pada masa pemerintahan Raja Hayam Wuruk dari Kerajaan ....",
+      "pilihan": {
+        "A": "Majapahit",
+        "B": "Sriwijaya",
+        "C": "Kutai",
+        "D": "Tarumanegara"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdasarkan angka tahun 1293 Saka (1371 M), Candi Pari dibangun pada masa kejayaan Kerajaan Majapahit.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5c-pg-10",
+      "indikator": "Memahami alasan julukan Kota Delta",
+      "soal": "Wilayah Kabupaten Sidoarjo disebut delta karena terletak di antara dua cabang sungai, yaitu ....",
+      "pilihan": {
+        "A": "Sungai Bengawan Solo dan Sungai Ciliwung",
+        "B": "Sungai Mas dan Sungai Porong",
+        "C": "Sungai Kapuas dan Sungai Mahakam",
+        "D": "Sungai Musi dan Sungai Siak"
+      },
+      "kunci": "B",
+      "pembahasan": "Sidoarjo diapit oleh Sungai Mas di sisi utara dan Sungai Porong di sisi selatan, keduanya cabang Sungai Brantas.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5c-pg-11",
+      "indikator": "Membedakan kelompok kenampakan buatan",
+      "soal": "Pasangan berikut yang keduanya merupakan kenampakan buatan adalah ....",
+      "pilihan": {
+        "A": "pantai dan jembatan",
+        "B": "sungai dan sawah",
+        "C": "sekolah dan pasar tradisional",
+        "D": "bukit dan saluran irigasi"
+      },
+      "kunci": "C",
+      "pembahasan": "Sekolah dan pasar tradisional sama-sama sengaja dibangun oleh manusia.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5c-pg-12",
+      "indikator": "Menjelaskan tujuan pembangunan jembatan",
+      "soal": "Manusia membangun jembatan di atas Sungai Porong dengan tujuan utama untuk ....",
+      "pilihan": {
+        "A": "menghentikan aliran air sungai",
+        "B": "menghalangi ikan berenang",
+        "C": "mempersempit jalan kampung",
+        "D": "memudahkan penyeberangan orang dan kendaraan"
+      },
+      "kunci": "D",
+      "pembahasan": "Jembatan adalah kenampakan buatan yang menghubungkan dua sisi wilayah yang dipisahkan sungai.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5c-pg-13",
+      "indikator": "Menentukan kategori Candi Pari",
+      "soal": "Meskipun sudah berusia ratusan tahun, Candi Pari tetap termasuk kenampakan buatan karena ....",
+      "pilihan": {
+        "A": "dibangun oleh manusia pada masa lalu",
+        "B": "terbentuk sendiri akibat hujan",
+        "C": "berada di daerah dataran rendah",
+        "D": "dikelilingi rumput dan pepohonan"
+      },
+      "kunci": "A",
+      "pembahasan": "Usia bangunan tidak mengubah kategorinya; segala bangunan hasil karya manusia adalah kenampakan buatan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5c-pg-14",
+      "indikator": "Menjelaskan arti cagar budaya",
+      "soal": "Bangunan peninggalan masa lalu yang dilindungi negara karena memiliki nilai sejarah disebut ....",
+      "pilihan": {
+        "A": "pusat belanja",
+        "B": "cagar budaya",
+        "C": "kebun raya",
+        "D": "terminal kota"
+      },
+      "kunci": "B",
+      "pembahasan": "Cagar budaya adalah warisan budaya bersifat kebendaan yang dilestarikan karena nilai sejarah, ilmu pengetahuan, dan budayanya.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5c-pg-15",
+      "indikator": "Menentukan sikap menjaga sungai",
+      "soal": "Sikap yang benar untuk menjaga kelestarian Sungai Porong adalah ....",
+      "pilihan": {
+        "A": "membuang bungkus jajanan ke sungai",
+        "B": "menumpuk ranting kering di selokan",
+        "C": "membuang sampah pada tempatnya",
+        "D": "mengalirkan sisa cat langsung ke sungai"
+      },
+      "kunci": "C",
+      "pembahasan": "Membuang sampah pada tempatnya menjaga air sungai tetap bersih dan mengalir lancar.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5c-pg-16",
+      "indikator": "Menghubungkan bentang alam dengan pekerjaan",
+      "soal": "Karena wilayah timur Sidoarjo berupa dataran rendah dekat pantai, banyak warga bekerja sebagai ....",
+      "pilihan": {
+        "A": "pemetik daun teh di pegunungan",
+        "B": "penambang salju",
+        "C": "pemandu pendakian gunung es",
+        "D": "petani tambak dan pengolah hasil laut"
+      },
+      "kunci": "D",
+      "pembahasan": "Dataran rendah pesisir sangat cocok untuk budidaya tambak bandeng, udang, dan usaha pengolahan hasil perikanan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-5c-pg-17",
+      "indikator": "Menganalisis sikap saat wisata sejarah",
+      "soal": "Saat karyawisata ke Candi Pari, Rani melihat seorang pengunjung hendak mencoret dinding bata candi dengan kapur. Tindakan terbaik yang dilakukan Rani adalah ....",
+      "pilihan": {
+        "A": "mengingatkan dengan sopan atau melapor kepada guru/petugas",
+        "B": "ikut menuliskan namanya di sebelah coretan itu",
+        "C": "menertawakannya lalu membiarkannya saja",
+        "D": "mengambil batu bata candi untuk dibawa pulang"
+      },
+      "kunci": "A",
+      "pembahasan": "Cagar budaya harus dilindungi bersama. Mengingatkan dengan sopan atau melapor ke petugas adalah tindakan bijak dan aman bagi anak.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-5c-pg-18",
+      "indikator": "Menganalisis akibat tersumbatnya saluran air",
+      "soal": "Jika banyak sampah plastik menyumbat saluran irigasi dan selokan saat musim hujan, akibat yang paling mungkin terjadi adalah ....",
+      "pilihan": {
+        "A": "air selokan menjadi semakin jernih",
+        "B": "aliran air terhambat sehingga muncul genangan",
+        "C": "jalan kampung berubah menjadi tambak udang",
+        "D": "tanaman hias tumbuh lebih tinggi dalam sehari"
+      },
+      "kunci": "B",
+      "pembahasan": "Sampah plastik menyumbat aliran air sehingga air meluap ke jalan atau halaman dan menimbulkan genangan.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-5c-pg-19",
+      "indikator": "Membandingkan keunikan arsitektur Candi Pari",
+      "soal": "Bentuk Candi Pari tampak kotak dan tambun karena arsitekturnya memadukan gaya Majapahit dengan pengaruh gaya ....",
+      "pilihan": {
+        "A": "Eropa Utara",
+        "B": "Mesir Kuno",
+        "C": "Campa (Asia Tenggara daratan)",
+        "D": "Amerika Selatan"
+      },
+      "kunci": "C",
+      "pembahasan": "Arsitektur Candi Pari dipengaruhi gaya Campa, menandakan hubungan persahabatan dan perdagangan Majapahit dengan wilayah Asia Tenggara daratan.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-5c-pg-20",
+      "indikator": "Menyimpulkan hubungan alam dan buatan",
+      "soal": "Pak Hasan memanfaatkan air payau dari dekat pantai untuk mengisi tambak bandeng buatannya. Hal ini menunjukkan bahwa ....",
+      "pilihan": {
+        "A": "kenampakan buatan tidak memerlukan alam sama sekali",
+        "B": "manusia tidak perlu menjaga kebersihan air laut",
+        "C": "ikan bandeng hanya hidup di puncak bukit",
+        "D": "manusia memanfaatkan kenampakan alam untuk mendukung kenampakan buatan"
+      },
+      "kunci": "D",
+      "pembahasan": "Tambak (buatan) bergantung pada pasokan air bersih dari pantai dan sungai (alam), sehingga keduanya perlu dijaga bersama.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-5c-ur-01",
+      "indikator": "Menjelaskan perbedaan kenampakan alam dan buatan",
+      "soal": "Jelaskan perbedaan antara kenampakan alam dan kenampakan buatan!",
+      "skor": 10,
+      "kunci": "Kenampakan alam terbentuk secara alami tanpa dibuat manusia, sedangkan kenampakan buatan sengaja dibangun oleh manusia.",
+      "pedoman": "Skor 5 untuk definisi kenampakan alam, skor 5 untuk definisi kenampakan buatan.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5c-ur-02",
+      "indikator": "Menyebutkan contoh kenampakan alam",
+      "soal": "Tuliskan tiga contoh kenampakan alam!",
+      "skor": 8,
+      "kunci": "Sungai (misalnya Sungai Porong), pantai/laut, dataran rendah, gunung, atau bukit.",
+      "pedoman": "Tiga contoh benar mendapat skor 8 (2 benar skor 5, 1 benar skor 3).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5c-ur-03",
+      "indikator": "Menyebutkan contoh kenampakan buatan",
+      "soal": "Tuliskan tiga contoh kenampakan buatan yang ada di sekitar tempat tinggalmu!",
+      "skor": 8,
+      "kunci": "Rumah, sekolah, jalan raya, jembatan, pasar tradisional, tambak, atau Candi Pari.",
+      "pedoman": "Tiga contoh benar mendapat skor 8 (2 benar skor 5, 1 benar skor 3).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5c-ur-04",
+      "indikator": "Menjelaskan julukan Kota Delta",
+      "soal": "Mengapa Kabupaten Sidoarjo dijuluki sebagai Kota Delta?",
+      "skor": 10,
+      "kunci": "Karena wilayah Kabupaten Sidoarjo terletak di antara dua percabangan Sungai Brantas, yaitu Sungai Mas di utara dan Sungai Porong di selatan.",
+      "pedoman": "Skor 10 jika menyebut letak di antara Sungai Mas dan Sungai Porong. Skor 6 jika hanya menyebut diapit dua sungai.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5c-ur-05",
+      "indikator": "Menyebutkan informasi dasar Candi Pari",
+      "soal": "Pada tahun berapakah Candi Pari didirikan dan di masa kerajaan apa?",
+      "skor": 10,
+      "kunci": "Tahun 1371 Masehi (1293 Saka) pada masa Kerajaan Majapahit (Raja Hayam Wuruk).",
+      "pedoman": "Tahun benar skor 5, nama kerajaan benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5c-ur-06",
+      "indikator": "Menyebutkan olahan khas hasil tambak",
+      "soal": "Sebutkan dua makanan khas Sidoarjo yang dibuat dari hasil tambak!",
+      "skor": 8,
+      "kunci": "Bandeng asap, bandeng presto, kerupuk udang, atau petis udang.",
+      "pedoman": "Masing-masing contoh benar mendapat skor 4 (maksimal 8).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-5c-ur-07",
+      "indikator": "Menjelaskan manfaat sungai",
+      "soal": "Tuliskan dua manfaat sungai bagi kehidupan masyarakat sekitar!",
+      "skor": 10,
+      "kunci": "1. Sumber air untuk mengairi sawah atau tambak. 2. Tempat hidup ikan dan makhluk air (atau membantu mengalirkan air hujan menuju laut).",
+      "pedoman": "Setiap manfaat tepat mendapat skor 5 (maksimal 10).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5c-ur-08",
+      "indikator": "Menyebutkan cara menjaga cagar budaya",
+      "soal": "Bagaimana dua cara yang dapat dilakukan siswa untuk menjaga kelestarian Candi Pari saat berkunjung?",
+      "skor": 12,
+      "kunci": "1. Tidak mencoret-coret atau merusak batu bata candi. 2. Membuang sampah di tempat sampah dan menaati aturan petugas.",
+      "pedoman": "Setiap cara tepat dan relevan mendapat skor 6 (maksimal 12).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5c-ur-09",
+      "indikator": "Menganalisis kategori tambak",
+      "soal": "Tambak berisi air dan ikan seperti sungai. Mengapa tambak digolongkan sebagai kenampakan buatan, bukan kenampakan alam?",
+      "skor": 12,
+      "kunci": "Karena kolam tambak dan tanggulnya sengaja digali serta dibuat oleh manusia untuk memelihara ikan atau udang.",
+      "pedoman": "Skor 12 jika menjelaskan proses pembuatan oleh manusia secara jelas.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-5c-ur-10",
+      "indikator": "Menyusun ajakan menjaga kebersihan lingkungan",
+      "soal": "Buatlah satu kalimat ajakan yang ramah untuk mengajak teman-temanmu tidak membuang sampah ke sungai!",
+      "skor": 12,
+      "kunci": "Contoh: Ayo kita buang sampah di tempatnya agar Sungai Porong tetap bersih dan sehat!",
+      "pedoman": "Skor 12 jika memuat kata ajakan (ayo/mari), pesan jelas, dan bahasa santun ramah anak.",
+      "jumlahGaris": 3
+    }
+  ]
+}

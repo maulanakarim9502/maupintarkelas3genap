@@ -1,0 +1,519 @@
+{
+  "id": "pai-bab8-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama dan Budi Pekerti (Islam)",
+  "agama": "islam",
+  "babNo": 8,
+  "babJudul": "Aku Senang Berkalimah Ṭayyibah",
+  "subBabNo": 1,
+  "subBabKode": "Sub Bab 1",
+  "subBabJudul": "Mengenal dan Mengucapkan Kalimah Ṭayyibah",
+  "verifikasi": false,
+  "catatanVerifikasi": "Mengacu pada buku PAI dan Budi Pekerti SD Kelas III (Kemendikbudristek) Bab 8. Nomor halaman menunggu PDF buku resmi.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Akhlak: Peserta didik membiasakan pengucapan kalimah ṭayyibah (Subhānallāh, Māsyāallāh, Insyāallāh, Allāhu Akbar) pada waktu yang tepat dalam kehidupan sehari-hari."
+  ],
+  "atp": [
+    "Menjelaskan arti kalimah ṭayyibah.",
+    "Mengartikan kalimat Subhānallāh, Māsyāallāh, Insyāallāh, dan Allāhu Akbar.",
+    "Mencocokkan setiap kalimah ṭayyibah dengan waktu/peristiwa pengucapannya yang tepat."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kalimah Ṭayyibah",
+      "arti": "Ucapan atau kalimat-kalimat yang baik untuk mengingat dan memuji Allah Swt.",
+      "contoh": "Mengucapkan Subhānallāh dan Allāhu Akbar termasuk kalimah ṭayyibah."
+    },
+    {
+      "istilah": "Tasbih",
+      "arti": "Sebutan untuk bacaan 'Subhānallāh' (Maha Suci Allah).",
+      "contoh": "Kita membaca tasbih saat takjub melihat keindahan alam ciptaan Allah."
+    },
+    {
+      "istilah": "Takbir",
+      "arti": "Sebutan untuk bacaan 'Allāhu Akbar' (Allah Maha Besar).",
+      "contoh": "Gema takbir berkumandang pada malam Hari Raya Idulfitri di Porong."
+    },
+    {
+      "istilah": "Zikir",
+      "arti": "Mengingat dan menyebut nama Allah Swt. dengan hati dan lisan agar hati menjadi tenang.",
+      "contoh": "Setelah salat berjemaah, kami berzikir bersama dengan khusyuk."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Kalimat baik apa yang biasa kamu ucapkan saat melihat pelangi yang indah setelah hujan?",
+    "Jika kamu berjanji akan datang ke rumah teman besok sore, kalimat apa yang sebaiknya diucapkan?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Empat Kalimah Ṭayyibah, Arti, dan Waktu Mengucapkannya"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Panduan Kalimah Ṭayyibah Kelas 3",
+      "header": [
+        "Kalimah Ṭayyibah",
+        "Sebutan",
+        "Arti",
+        "Waktu Tepat Mengucapkan"
+      ],
+      "baris": [
+        [
+          "Subhānallāh",
+          "Tasbih",
+          "Maha Suci Allah",
+          "Saat melihat kebesaran/keindahan alam, atau mengingatkan imam salat lupa"
+        ],
+        [
+          "Māsyāallāh",
+          "—",
+          "Atas kehendak Allah / sungguh indah kehendak Allah",
+          "Saat mengagumi sesuatu yang indah, prestasi teman, atau hal menakjubkan"
+        ],
+        [
+          "Insyāallāh",
+          "—",
+          "Jika Allah menghendaki",
+          "Saat berjanji atau merencanakan sesuatu di masa yang akan datang"
+        ],
+        [
+          "Allāhu Akbar",
+          "Takbir",
+          "Allah Maha Besar",
+          "Saat azan, memulai salat (takbiratul ihram), zikir, dan malam hari raya"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Hikmah Membiasakan Kalimah Ṭayyibah"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Manfaat Menjaga Lisan dengan Ucapan Baik",
+      "berurut": false,
+      "item": [
+        "Hati menjadi lebih tenang, tentram, dan selalu ingat kepada Allah Swt.",
+        "Mendapat pahala karena ucapan baik adalah bentuk ibadah dan zikir.",
+        "Terhindar dari kebiasaan berkata kasar, sombong, atau menyakiti teman.",
+        "Menumbuhkan rasa rendah hati bahwa segala sesuatu terjadi atas izin Allah Swt."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-kalimah-tayyibah"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Pilih Kalimat yang Tepat!",
+      "pertanyaan": "Temanmu berkata, 'Besok kita belajar kelompok Matematika di rumahku ya!' Kalimat ṭayyibah apa yang kamu ucapkan saat menyanggupi?",
+      "petunjuk": "Rencana untuk hari esok (masa depan).",
+      "jawaban": "'Insyāallāh' (jika Allah menghendaki), lalu berusaha sungguh-sungguh menepati janji."
+    }
+  ],
+  "tahukahKamu": "Mengucapkan 'Insyāallāh' bukan alasan untuk membatalkan janji dengan sengaja! Kita tetap harus berusaha keras menepati janji sambil menyerahkan hasilnya kepada Allah Swt.",
+  "rangkuman": [
+    "Kalimah ṭayyibah artinya ucapan-ucapan yang baik untuk mengingat dan mengagungkan Allah Swt.",
+    "Subhānallāh (tasbih) = Maha Suci Allah; Allāhu Akbar (takbir) = Allah Maha Besar.",
+    "Māsyāallāh diucapkan saat kagum akan keindahan atau kebaikan yang terjadi atas kehendak Allah.",
+    "Insyāallāh diucapkan saat berjanji atau membuat rencana untuk waktu yang akan datang."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD/MI Kelas III",
+      "penulis": "Moh. Ghozali & Erwin Wasti",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 8 Aku Senang Berkalimah Ṭayyibah (nomor halaman menunggu verifikasi PDF)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-kalimah-tayyibah",
+      "file": "",
+      "caption": "Kaligrafi sederhana kalimah ṭayyibah (Subhānallāh dan Allāhu Akbar).",
+      "alt": "Ilustrasi kaligrafi kalimah tayyibah",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-8-1-pg-01",
+      "indikator": "Menjelaskan arti kalimah tayyibah",
+      "soal": "Arti dari istilah 'kalimah ṭayyibah' adalah ....",
+      "pilihan": {
+        "A": "kalimat atau ucapan yang baik",
+        "B": "kalimat yang panjang",
+        "C": "kalimat perintah saja",
+        "D": "kalimat bercanda"
+      },
+      "kunci": "A",
+      "pembahasan": "Ṭayyibah artinya baik. Kalimah ṭayyibah adalah ucapan baik untuk mengingat dan memuji Allah Swt.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-02",
+      "indikator": "Mengartikan Subhanallah",
+      "soal": "Bacaan 'Subhānallāh' memiliki arti ....",
+      "pilihan": {
+        "A": "Segala puji bagi Allah",
+        "B": "Maha Suci Allah",
+        "C": "Allah Maha Besar",
+        "D": "Jika Allah menghendaki"
+      },
+      "kunci": "B",
+      "pembahasan": "Subhānallāh (tasbih) berarti Maha Suci Allah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-03",
+      "indikator": "Mengartikan Allahu Akbar",
+      "soal": "Arti dari kalimat takbir 'Allāhu Akbar' adalah ....",
+      "pilihan": {
+        "A": "Maha Suci Allah",
+        "B": "Aku mohon ampun kepada Allah",
+        "C": "Allah Maha Besar",
+        "D": "Dengan nama Allah"
+      },
+      "kunci": "C",
+      "pembahasan": "Allāhu Akbar berarti Allah Maha Besar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-04",
+      "indikator": "Mengartikan Insyaallah",
+      "soal": "Kalimat 'Insyāallāh' artinya ....",
+      "pilihan": {
+        "A": "Maha Suci Allah",
+        "B": "Allah Maha Pengasih",
+        "C": "Segala puji bagi Allah",
+        "D": "Jika Allah menghendaki"
+      },
+      "kunci": "D",
+      "pembahasan": "Insyāallāh berarti jika Allah menghendaki.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-05",
+      "indikator": "Mengenali sebutan tasbih",
+      "soal": "Bacaan 'Subhānallāh' dikenal juga dengan sebutan bacaan ....",
+      "pilihan": {
+        "A": "tasbih",
+        "B": "takbir",
+        "C": "tahmid",
+        "D": "tahlil"
+      },
+      "kunci": "A",
+      "pembahasan": "Subhānallāh = tasbih, Alhamdulillāh = tahmid, Allāhu Akbar = takbir.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-06",
+      "indikator": "Mengenali sebutan takbir",
+      "soal": "Sebutan untuk kalimat 'Allāhu Akbar' adalah ....",
+      "pilihan": {
+        "A": "tasbih",
+        "B": "takbir",
+        "C": "istigfar",
+        "D": "basmalah"
+      },
+      "kunci": "B",
+      "pembahasan": "Allāhu Akbar disebut kalimat takbir.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-07",
+      "indikator": "Mengetahui arti zikir",
+      "soal": "Mengingat dan menyebut nama Allah Swt. dengan hati dan lisan disebut ....",
+      "pilihan": {
+        "A": "wudu",
+        "B": "puasa",
+        "C": "zikir",
+        "D": "infak"
+      },
+      "kunci": "C",
+      "pembahasan": "Zikir artinya mengingat Allah Swt. sehingga hati menjadi tenang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-08",
+      "indikator": "Mencocokkan waktu Insyaallah",
+      "soal": "Kalimat ṭayyibah yang tepat diucapkan ketika kita berjanji untuk datang besok adalah ....",
+      "pilihan": {
+        "A": "Astaghfirullāh",
+        "B": "Allāhu Akbar",
+        "C": "Innā lillāhi",
+        "D": "Insyāallāh"
+      },
+      "kunci": "D",
+      "pembahasan": "Saat berjanji atau merencanakan hal di masa depan, kita mengucapkan Insyāallāh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-09",
+      "indikator": "Mencocokkan waktu Masyallah",
+      "soal": "Melihat teman sekelas berhasil menjadi juara lomba menggambar dengan karya yang sangat indah, kita mengucapkan ....",
+      "pilihan": {
+        "A": "Māsyāallāh, indah sekali gambarmu!",
+        "B": "Insyāallāh kemarin",
+        "C": "biasa saja tidak bagus",
+        "D": "terserah kamu saja"
+      },
+      "kunci": "A",
+      "pembahasan": "Māsyāallāh diucapkan ketika mengagumi keindahan, prestasi, atau nikmat yang terjadi atas kehendak Allah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-10",
+      "indikator": "Mencocokkan waktu takbir di hari raya",
+      "soal": "Pada malam Hari Raya Idulfitri dan Iduladha, umat Islam di masjid-masjid Porong mengumandangkan kalimat ....",
+      "pilihan": {
+        "A": "Insyāallāh terus-menerus",
+        "B": "Allāhu Akbar (takbir)",
+        "C": "nyanyian keras",
+        "D": "tepuk tangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Malam hari raya disunnahkan mengumandangkan takbir (Allāhu Akbar).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-11",
+      "indikator": "Mengetahui gerakan awal salat",
+      "soal": "Gerakan mengangkat kedua tangan sambil membaca 'Allāhu Akbar' saat memulai salat disebut ....",
+      "pilihan": {
+        "A": "rukuk",
+        "B": "sujud",
+        "C": "takbiratul ihram",
+        "D": "tasyahud akhir"
+      },
+      "kunci": "C",
+      "pembahasan": "Salat diawali dengan takbiratul ihram, yaitu mengucap Allāhu Akbar.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-12",
+      "indikator": "Menyebutkan hitungan zikir salat",
+      "soal": "Setelah salat fardu, umat Islam biasa membaca tasbih (Subhānallāh) sebanyak .... kali.",
+      "pilihan": {
+        "A": "5",
+        "B": "10",
+        "C": "12",
+        "D": "33"
+      },
+      "kunci": "D",
+      "pembahasan": "Zikir sunnah setelah salat adalah membaca tasbih, tahmid, dan takbir masing-masing 33 kali.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-13",
+      "indikator": "Mencocokkan waktu Subhanallah",
+      "soal": "Saat melihat pemandangan matahari terbit yang memukau di pesisir timur Sidoarjo, kita dianjurkan mengucap ....",
+      "pilihan": {
+        "A": "Subhānallāh",
+        "B": "Insyāallāh",
+        "C": "permisi",
+        "D": "wah gawat"
+      },
+      "kunci": "A",
+      "pembahasan": "Subhānallāh mengungkapkan ketakjuban atas kesucian dan kebesaran ciptaan Allah Swt.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-14",
+      "indikator": "Mengetahui hikmah berkalimah tayyibah",
+      "soal": "Manfaat yang dirasakan hati ketika kita rajin berzikir dan mengucapkan kalimah ṭayyibah adalah ....",
+      "pilihan": {
+        "A": "gelisah dan mudah marah",
+        "B": "tenang, damai, dan dekat dengan Allah Swt.",
+        "C": "menjadi sombong pada teman",
+        "D": "lupa mengerjakan tugas"
+      },
+      "kunci": "B",
+      "pembahasan": "Mengingat Allah Swt. (zikir) menjadikan hati tenang dan tentram.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-15",
+      "indikator": "Mengenali pengingat imam lupa",
+      "soal": "Ketika salat berjemaah dan imam lupa rakaat, makmum laki-laki mengucapkan kalimah ṭayyibah ....",
+      "pilihan": {
+        "A": "Insyāallāh",
+        "B": "Māsyāallāh",
+        "C": "Subhānallāh",
+        "D": "Alhamdulillāh"
+      },
+      "kunci": "C",
+      "pembahasan": "Makmum laki-laki mengingatkan imam dengan bertasbih (Subhānallāh).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-16",
+      "indikator": "Mengenali bacaan Alhamdulillah",
+      "soal": "Selain empat kalimat di atas, ketika selesai makan atau mendapat nikmat kita mengucapkan ....",
+      "pilihan": {
+        "A": "Subhānallāh saja",
+        "B": "Insyāallāh",
+        "C": "Allāhu Akbar",
+        "D": "Alhamdulillāh (tahmid)"
+      },
+      "kunci": "D",
+      "pembahasan": "Alhamdulillāh (segala puji bagi Allah) adalah ungkapan syukur atas nikmat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-17",
+      "indikator": "Meluruskan salah paham tentang Insyaallah",
+      "soal": "Fani diajak belajar kelompok besok. Sebenarnya ia malas dan tidak berniat datang, tetapi ia menjawab 'Insyāallāh'. Sikap Fani ....",
+      "pilihan": {
+        "A": "kurang tepat, karena Insyāallāh harus diiringi niat tulus dan usaha menepati janji",
+        "B": "sangat cerdas untuk menghindari teman",
+        "C": "diperbolehkan agar bisa berbohong",
+        "D": "sudah paling benar"
+      },
+      "kunci": "A",
+      "pembahasan": "Insyāallāh bukan alasan untuk mengingkari janji. Jika memang tidak bisa datang, sampaikan dengan jujur dan sopan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-8-1-pg-18",
+      "indikator": "Memahami makna rendah hati dalam takbir",
+      "soal": "Orang yang menghayati makna 'Allāhu Akbar' (Allah Maha Besar) tidak akan bersikap sombong karena ia sadar bahwa ....",
+      "pilihan": {
+        "A": "dirinya lebih hebat dari semua orang",
+        "B": "hanya Allah yang Maha Besar, sedangkan manusia adalah makhluk yang kecil dan lemah",
+        "C": "kekayaan tidak akan pernah habis",
+        "D": "tidak perlu menghormati orang tua"
+      },
+      "kunci": "B",
+      "pembahasan": "Menyadari kebesaran Allah membuat kita rendah hati dan tidak meremehkan sesama.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-8-1-pg-19",
+      "indikator": "Memilih reaksi lisan saat terkejut",
+      "soal": "Saat bermain lalu tiba-tiba melihat bunga mekar sangat cantik, anak yang terbiasa menjaga lisan akan mengganti kata umpatan kasar dengan ....",
+      "pilihan": {
+        "A": "berteriak marah-marah",
+        "B": "kata-kata yang menyakiti teman",
+        "C": "ucapan baik seperti Subhānallāh atau Māsyāallāh",
+        "D": "mengejek tanaman tersebut"
+      },
+      "kunci": "C",
+      "pembahasan": "Membiasakan kalimah ṭayyibah menjaga lisan tetap santun dan bernilai pahala.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-8-1-pg-20",
+      "indikator": "Menerapkan doa dan syukur atas prestasi",
+      "soal": "Jika kamu mendapat nilai 100 pada kuis IPAS, lalu temanmu memuji 'Māsyāallāh, kamu pintar!', jawaban rendah hati yang tepat adalah ....",
+      "pilihan": {
+        "A": "Tentu saja, aku memang paling hebat!",
+        "B": "Kamu tidak akan bisa sepertiku.",
+        "C": "Itu semua tanpa bantuan siapa pun.",
+        "D": "Alhamdulillāh, terima kasih doanya. Ayo kita belajar bersama lagi!"
+      },
+      "kunci": "D",
+      "pembahasan": "Bersyukur (Alhamdulillāh), berterima kasih, dan tetap rendah hati mencerminkan akhlak terpuji.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-8-1-ur-01",
+      "indikator": "Menjelaskan arti kalimah tayyibah",
+      "soal": "Apa yang dimaksud dengan kalimah ṭayyibah?",
+      "skor": 8,
+      "kunci": "Kalimat atau ucapan-ucapan yang baik untuk mengingat, memuji, dan mengagungkan Allah Swt.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-8-1-ur-02",
+      "indikator": "Menyebutkan 4 kalimah tayyibah",
+      "soal": "Tuliskan empat kalimah ṭayyibah yang kamu pelajari pada bab ini!",
+      "skor": 8,
+      "kunci": "Subhānallāh, Māsyāallāh, Insyāallāh, dan Allāhu Akbar.",
+      "pedoman": "Setiap kalimat benar skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-8-1-ur-03",
+      "indikator": "Mengartikan tasbih dan takbir",
+      "soal": "Tuliskan arti dari: (a) Subhānallāh, (b) Allāhu Akbar!",
+      "skor": 10,
+      "kunci": "(a) Maha Suci Allah. (b) Allah Maha Besar.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-8-1-ur-04",
+      "indikator": "Mengartikan Masyallah dan Insyaallah",
+      "soal": "Tuliskan arti dari: (a) Māsyāallāh, (b) Insyāallāh!",
+      "skor": 10,
+      "kunci": "(a) Atas kehendak Allah / sungguh indah kehendak Allah. (b) Jika Allah menghendaki.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-8-1-ur-05",
+      "indikator": "Menyebutkan waktu Subhanallah",
+      "soal": "Kapan kita dianjurkan mengucapkan 'Subhānallāh'? Beri dua contoh!",
+      "skor": 10,
+      "kunci": "1. Saat melihat keindahan/kebesaran alam ciptaan Allah. 2. Saat berzikir setelah salat atau mengingatkan imam yang lupa.",
+      "pedoman": "Setiap contoh tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-8-1-ur-06",
+      "indikator": "Menyebutkan waktu Allahu Akbar",
+      "soal": "Tuliskan dua waktu ketika kita mengucapkan 'Allāhu Akbar'!",
+      "skor": 10,
+      "kunci": "1. Saat takbiratul ihram memulai salat / azan. 2. Saat malam hari raya (takbiran) atau zikir setelah salat.",
+      "pedoman": "Setiap contoh tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-8-1-ur-07",
+      "indikator": "Menjelaskan penggunaan Insyaallah",
+      "soal": "Mengapa kita tidak boleh mengucapkan 'Insyāallāh' hanya sebagai alasan untuk membatalkan janji?",
+      "skor": 12,
+      "kunci": "Karena Insyāallāh artinya kita berniat sungguh-sungguh menepati janji jika Allah mengizinkan, bukan untuk berbohong atau menghindar.",
+      "pedoman": "Penjelasan jujur dan tepat skor 12.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-8-1-ur-08",
+      "indikator": "Menyebutkan hikmah zikir",
+      "soal": "Sebutkan dua manfaat membiasakan mengucapkan kalimah ṭayyibah dalam kehidupan sehari-hari!",
+      "skor": 10,
+      "kunci": "1. Hati menjadi tenang dan mendapat pahala. 2. Lisan terjaga dari ucapan kasar dan menumbuhkan sikap rendah hati.",
+      "pedoman": "Setiap manfaat tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-8-1-ur-09",
+      "indikator": "Mencocokkan situasi dialog",
+      "soal": "Lengkapi dialog berikut dengan kalimah ṭayyibah yang tepat: 'Besok sore aku datang mengembalikan bukumu ya, ___.'",
+      "skor": 10,
+      "kunci": "Insyāallāh.",
+      "pedoman": "Jawaban tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-8-1-ur-10",
+      "indikator": "Menulis contoh kalimat pujian",
+      "soal": "Buatlah satu kalimat pujian yang ramah untuk temanmu yang meraih juara lomba memakai kata 'Māsyāallāh'!",
+      "skor": 12,
+      "kunci": "Contoh: 'Māsyāallāh, selamat ya atas juara lomba membacamu! Aku ikut senang.'",
+      "pedoman": "Menggunakan Māsyāallāh dengan sopan dan ramah skor 12.",
+      "jumlahGaris": 3
+    }
+  ]
+}
