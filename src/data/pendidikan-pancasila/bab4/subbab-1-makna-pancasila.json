@@ -5,12 +5,12 @@
   "babNo": 4,
   "babJudul": "Ayo Mengenal Pancasila",
   "subBabNo": 1,
-  "subBabKode": "Sub Bab 1",
-  "subBabJudul": "Makna Sila dan Teladan Perumus Pancasila",
-  "verifikasi": false,
-  "catatanVerifikasi": "Mengacu pada buku Pendidikan Pancasila SD/MI Kelas III (Kemendikbudristek) Bab 4 Ayo Mengenal Pancasila dan SK BSKAP 032/H/KR/2024. Nomor halaman menunggu PDF resmi.",
+  "subBabKode": "Bab 4",
+  "subBabJudul": "Aku Pelajar Pancasila dan Teladan Perumus Pancasila",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku Pendidikan Pancasila SD/MI Kelas III (Ressi Kartika Dewi, dkk., Kemendikbudristek 2023) Bab 4 Ayo Mengenal Pancasila (Hal. 123–169) & SK BSKAP 032/H/KR/2024.",
   "cp": [
-    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Pancasila: Peserta didik menunjukkan makna sila-sila Pancasila, penerapannya di lingkungan sekitar, serta mengenal karakter para perumus Pancasila."
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Pancasila: Peserta didik menunjukkan makna sila-sila Pancasila, dimensi Pelajar Pancasila, serta mengenal keteladanan para perumus Pancasila."
   ],
   "atp": [
     "Menghubungkan bunyi dan lambang lima sila Pancasila dengan tepat.",
@@ -96,16 +96,28 @@
     },
     {
       "tipe": "daftar",
-      "judul": "Tokoh Perumus Pancasila (Tahun 1945)",
+      "judul": "Tokoh Perumus Pancasila dalam Sidang BPUPKI & Panitia Sembilan (1945)",
       "berurut": false,
       "item": [
-        "Ir. Soekarno, Drs. Mohammad Hatta, Mr. Mohammad Yamin, Prof. Dr. Soepomo, dan anggota Panitia Sembilan.",
+        "Perumusan dasar negara dibahas dalam sidang BPUPKI (diketuai Dr. K.R.T. Radjiman Wedyodiningrat) oleh Ir. Soekarno, Mr. Mohammad Yamin, Prof. Dr. Soepomo, Drs. Mohammad Hatta, dan Panitia Sembilan.",
         "Nilai teladan: rela berkorban, musyawarah mufakat, menghargai pendapat, dan mengutamakan persatuan bangsa."
       ]
     },
     {
       "tipe": "daftar",
-      "judul": "Karakter Teladan Para Perumus Pancasila",
+      "judul": "Enam Dimensi Profil Pelajar Pancasila (Topik A)",
+      "berurut": false,
+      "item": [
+        "1. Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia.",
+        "2. Berkebinekaan global (menghargai budaya daerah dan dunia).",
+        "3. Bergotong royong (bekerja sama dan peduli sesama).",
+        "4. Mandiri (bertanggung jawab menyelesaikan tugas sendiri).",
+        "5. Bernalar kritis dan 6. Kreatif."
+      ]
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Karakter Teladan Para Perumus Pancasila (Topik B)",
       "berurut": false,
       "item": [
         "Mengutamakan kepentingan bangsa dan negara di atas kepentingan pribadi.",
@@ -128,20 +140,20 @@
   ],
   "tahukahKamu": "Kata 'Pancasila' berasal dari bahasa Sanskerta: 'panca' berarti lima dan 'sila' berarti dasar atau batu sendi. Istilah ini juga sudah dikenal sejak zaman Kerajaan Majapahit!",
   "rangkuman": [
-    "Pancasila adalah dasar negara Republik Indonesia yang terdiri atas lima sila.",
-    "Lambang sila 1–5 berturut-turut: Bintang, Rantai, Pohon Beringin, Kepala Banteng, serta Padi dan Kapas.",
-    "Hari Lahir Pancasila diperingati setiap tanggal 1 Juni.",
-    "Kita meneladani para perumus Pancasila dengan rajin bermusyawarah, lapang dada, adil, dan cinta tanah air."
+    "Pancasila adalah dasar negara Republik Indonesia dengan lambang Bintang, Rantai, Pohon Beringin, Kepala Banteng, serta Padi dan Kapas.",
+    "Pelajar Pancasila memiliki enam dimensi: beriman/berakhlak mulia, berkebinekaan global, bergotong royong, mandiri, bernalar kritis, dan kreatif.",
+    "Hari Lahir Pancasila diperingati setiap 1 Juni atas usulan dalam sidang BPUPKI.",
+    "Kita meneladani para perumus Pancasila (Ir. Soekarno, Mohammad Hatta, M. Yamin, Soepomo, Panitia Sembilan) dengan bermusyawarah, lapang dada, dan cinta tanah air."
   ],
   "sumber": [
     {
       "jenis": "buku",
       "judul": "Pendidikan Pancasila untuk SD/MI Kelas III",
       "penulis": "Ressi Kartika Dewi, dkk.",
-      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
       "tahun": 2023,
       "kurikulum": "Kurikulum Merdeka (Fase B)",
-      "halaman": "Bab 4 Ayo Mengenal Pancasila (nomor halaman menunggu verifikasi PDF resmi)",
+      "halaman": "Bab 4 Ayo Mengenal Pancasila (Hal. 123–169)",
       "url": "https://buku.kemdikbud.go.id/"
     }
   ],

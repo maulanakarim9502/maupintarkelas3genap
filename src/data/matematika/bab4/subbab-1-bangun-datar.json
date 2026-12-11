@@ -1,0 +1,552 @@
+{
+  "id": "mat-bab4-1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 4,
+  "babJudul": "Unsur-Unsur Bangun Datar",
+  "subBabNo": 1,
+  "subBabKode": "Bab 4",
+  "subBabJudul": "Sisi, Sudut, Garis Sejajar, dan Tegak Lurus",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada Matematika untuk SD/MI Kelas III (Susanto, dkk., Kemendikbudristek 2022) Bab 4 Hal. 143–190 dan SK BSKAP No. 032/H/KR/2024 Fase B Elemen Geometri.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Geometri: Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segi banyak) serta mengenal sisi, sudut, dan hubungan antargaris."
+  ],
+  "atp": [
+    "Menentukan banyak sisi, sudut, dan titik sudut pada berbagai bangun datar.",
+    "Membedakan jenis sudut: sudut siku-siku, sudut lancip, dan sudut tumpul.",
+    "Mengidentifikasi pasangan garis sejajar dan garis tegak lurus pada benda di kelas.",
+    "Mengenali sifat bangun persegi, persegi panjang, segitiga, serta bangun datar terbuka dan tertutup."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Sisi (Ruas Garis)",
+      "arti": "Garis lurus yang membatasi bagian luar suatu bangun datar.",
+      "contoh": "Bangun persegi dan persegi panjang memiliki tepat 4 sisi."
+    },
+    {
+      "istilah": "Sudut",
+      "arti": "Daerah yang terbentuk oleh pertemuan dua garis lurus pada satu titik pangkal (titik sudut).",
+      "contoh": "Pojok papan tulis dan buku gambar membentuk sudut siku-siku."
+    },
+    {
+      "istilah": "Sudut Siku-Siku",
+      "arti": "Sudut yang besarnya tepat 90° dan berbentuk seperti pojok kertas atau penggaris siku.",
+      "contoh": "Keempat sudut pada persegi panjang adalah sudut siku-siku."
+    },
+    {
+      "istilah": "Garis Sejajar",
+      "arti": "Dua garis lurus pada bidang datar yang jaraknya selalu sama dan tidak akan pernah berpotongan.",
+      "contoh": "Rel kereta api di Stasiun Porong adalah contoh garis sejajar."
+    },
+    {
+      "istilah": "Garis Tegak Lurus",
+      "arti": "Dua garis yang saling berpotongan membentuk sudut siku-siku.",
+      "contoh": "Pertemuan sisi bawah dan sisi samping pintu kelas membentuk garis tegak lurus."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Perhatikan papan tulis, penggaris segitiga, dan ubin kelasmu. Berapa banyak sisi dan pojok sudutnya?",
+    "Mengapa dua rel kereta api di Stasiun Porong tidak boleh saling bertemu atau berpotongan?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Sisi, Sudut, dan Titik Sudut Bangun Datar"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Unsur Pokok Bangun Datar (Buku Paket Hal. 143–160)",
+      "berurut": false,
+      "item": [
+        "Bangun datar adalah bentuk bidang rata dua dimensi (memiliki panjang dan lebar, tidak memiliki ketebalan).",
+        "Sisi (ruas garis): garis lurus yang membentuk tepi bangun datar.",
+        "Titik sudut: titik pojok tempat bertemunya dua sisi.",
+        "Banyak sisi pada segi banyak selalu SAMA dengan banyak sudut dan titik sudutnya (segitiga = 3, segiempat = 4, segilima = 5)."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ciri Bangun Datar Utama Kelas 3",
+      "header": [
+        "Nama Bangun",
+        "Banyak Sisi",
+        "Banyak Sudut",
+        "Ciri Khas Penting"
+      ],
+      "baris": [
+        [
+          "Segitiga",
+          "3",
+          "3",
+          "Tiga sisi lurus tertutup; jenis sudut bisa lancip, siku-siku, atau tumpul"
+        ],
+        [
+          "Persegi",
+          "4",
+          "4",
+          "Keempat sisinya SAMA PANJANG dan keempat sudutnya siku-siku"
+        ],
+        [
+          "Persegi Panjang",
+          "4",
+          "4",
+          "Dua pasang sisi berhadapan sama panjang; keempat sudutnya siku-siku"
+        ],
+        [
+          "Lingkaran",
+          "1 sisi lengkung",
+          "0",
+          "Tidak memiliki pojok atau titik sudut"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Tiga Jenis Sudut (Siku-Siku, Lancip, Tumpul)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Cara Membedakan Jenis Sudut (Memakai Pojok Kertas)",
+      "berurut": false,
+      "item": [
+        "Sudut Siku-Siku: tepat sama dengan pojok kertas/buku (membentuk huruf L tegak).",
+        "Sudut Lancip: lebih kecil atau lebih sempit daripada sudut siku-siku (ujungnya runcing).",
+        "Sudut Tumpul: lebih besar atau lebih lebar daripada sudut siku-siku."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-bangun-datar-sudut"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Garis Sejajar dan Garis Tegak Lurus"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Hubungan Dua Garis pada Bidang Datar",
+      "berurut": false,
+      "item": [
+        "Garis Sejajar: jarak kedua garis selalu sama, walau diperpanjang tidak pernah bertemu (contoh: sisi kiri & kanan papan tulis, rel kereta api).",
+        "Garis Tegak Lurus: dua garis bertemu/berpotongan membentuk sudut siku-siku (contoh: sisi mendatar dan sisi tegak bingkai jendela)."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Tips Cek Sudut ala Modul SIBER",
+      "isi": "Gunakan pojok kartu atau penggaris segitiga siku-siku! Tempelkan ke sudut gambar: jika pas persis = Siku-Siku; jika tertutup/lebih sempit = Lancip; jika terbuka lebih lebar = Tumpul."
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Uji Ciri Bangun Datar!",
+      "pertanyaan": "Jika sebuah bangun datar memiliki 4 sisi sama panjang dan 4 sudut siku-siku, apa nama bangun datar tersebut?",
+      "petunjuk": "Bandingkan persegi dan persegi panjang di tabel atas.",
+      "jawaban": "Persegi (bujur sangkar)."
+    }
+  ],
+  "tahukahKamu": "Pada jam dinding, saat jarum menunjukkan tepat pukul 03.00 atau 09.00, kedua jarum jam membentuk sudut siku-siku! Sedangkan pukul 02.00 membentuk sudut lancip dan pukul 04.00 membentuk sudut tumpul.",
+  "rangkuman": [
+    "Unsur bangun datar segi banyak meliputi sisi (ruas garis), sudut, dan titik sudut.",
+    "Segitiga memiliki 3 sisi dan 3 sudut; persegi dan persegi panjang memiliki 4 sisi dan 4 sudut siku-siku.",
+    "Sudut dibagi tiga: sudut siku-siku (pas pojok buku), sudut lancip (lebih kecil dari siku-siku), dan sudut tumpul (lebih besar dari siku-siku).",
+    "Garis sejajar tidak pernah berpotongan meski diperpanjang, sedangkan garis tegak lurus berpotongan membentuk sudut siku-siku."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas III",
+      "penulis": "Susanto, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 4 Unsur-Unsur Bangun Datar (Hal. 143–190)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-bangun-datar-sudut",
+      "file": "",
+      "caption": "Diagram unsur bangun datar (segitiga, persegi, persegi panjang) beserta tiga jenis sudut (lancip, siku-siku, tumpul) dan garis sejajar-tegak lurus.",
+      "alt": "Ilustrasi sisi, sudut siku-siku, lancip, tumpul, garis sejajar, dan garis tegak lurus",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "mat-4-1-pg-01",
+      "indikator": "Menghitung sisi segitiga",
+      "soal": "Banyaknya sisi pada sebuah bangun datar segitiga adalah ....",
+      "pilihan": {
+        "A": "3 sisi",
+        "B": "4 sisi",
+        "C": "5 sisi",
+        "D": "6 sisi"
+      },
+      "kunci": "A",
+      "pembahasan": "Sesuai namanya, segitiga dibentuk oleh tepat 3 ruas garis lurus (sisi).",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-4-1-pg-02",
+      "indikator": "Menghitung sudut segiempat",
+      "soal": "Bangun persegi panjang memiliki titik sudut sebanyak ....",
+      "pilihan": {
+        "A": "2",
+        "B": "4",
+        "C": "3",
+        "D": "6"
+      },
+      "kunci": "B",
+      "pembahasan": "Persegi panjang adalah segiempat yang memiliki 4 sisi dan 4 titik sudut.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-4-1-pg-03",
+      "indikator": "Mengenal pengertian sudut",
+      "soal": "Daerah yang terbentuk akibat pertemuan dua garis lurus pada satu titik pangkal disebut ....",
+      "pilihan": {
+        "A": "keliling",
+        "B": "volume",
+        "C": "sudut",
+        "D": "berat"
+      },
+      "kunci": "C",
+      "pembahasan": "Sudut terbentuk dari dua kaki sudut (garis lurus) yang bertemu di satu titik sudut.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-4-1-pg-04",
+      "indikator": "Mengenali sudut siku-siku",
+      "soal": "Sudut yang ukurannya tepat sama dengan pojok kertas buku tulis adalah ....",
+      "pilihan": {
+        "A": "sudut lancip",
+        "B": "sudut tumpul",
+        "C": "sudut lengkung",
+        "D": "sudut siku-siku"
+      },
+      "kunci": "D",
+      "pembahasan": "Pojok kertas buku tulis atau ubin persegi membentuk sudut siku-siku.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-4-1-pg-05",
+      "indikator": "Mengenali ciri persegi",
+      "soal": "Bangun datar yang keempat sisinya sama panjang dan keempat sudutnya siku-siku adalah ....",
+      "pilihan": {
+        "A": "persegi",
+        "B": "segitiga sembarang",
+        "C": "lingkaran",
+        "D": "trapesium"
+      },
+      "kunci": "A",
+      "pembahasan": "Persegi memiliki 4 sisi sama panjang dan 4 sudut siku-siku.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-4-1-pg-06",
+      "indikator": "Mengenali sudut lancip",
+      "soal": "Sudut yang besarnya LEBIH KECIL (lebih sempit) daripada sudut siku-siku disebut ....",
+      "pilihan": {
+        "A": "sudut tumpul",
+        "B": "sudut lancip",
+        "C": "sudut lurus",
+        "D": "sudut siku-siku"
+      },
+      "kunci": "B",
+      "pembahasan": "Sudut lancip ujungnya runcing dan lebih sempit daripada sudut siku-siku.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-4-1-pg-07",
+      "indikator": "Mengenali sudut tumpul",
+      "soal": "Sudut yang bukaannya LEBIH LEBAR daripada sudut siku-siku disebut ....",
+      "pilihan": {
+        "A": "sudut lancip",
+        "B": "sudut siku-siku",
+        "C": "sudut tumpul",
+        "D": "sudut nol"
+      },
+      "kunci": "C",
+      "pembahasan": "Sudut tumpul lebih lebar daripada sudut siku-siku.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-4-1-pg-08",
+      "indikator": "Mengenali titik sudut lingkaran",
+      "soal": "Bangun datar yang dibatasi satu sisi lengkung dan tidak mempunyai titik sudut adalah ....",
+      "pilihan": {
+        "A": "persegi",
+        "B": "segitiga",
+        "C": "segilima",
+        "D": "lingkaran"
+      },
+      "kunci": "D",
+      "pembahasan": "Lingkaran memiliki 1 sisi lengkung tertutup dan 0 titik sudut.",
+      "level": "mudah"
+    },
+    {
+      "id": "mat-4-1-pg-09",
+      "indikator": "Mengidentifikasi garis sejajar",
+      "soal": "Contoh pasangan garis sejajar dalam kehidupan sehari-hari di Porong adalah ....",
+      "pilihan": {
+        "A": "dua rel kereta api yang lurus berdampingan",
+        "B": "pertemuan dua jalan di perempatan",
+        "C": "huruf L pada papan nama",
+        "D": "dua jarum jam pada pukul 03.00"
+      },
+      "kunci": "A",
+      "pembahasan": "Rel kereta api selalu berjarak sama dan tidak berpotongan, sehingga merupakan garis sejajar.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-4-1-pg-10",
+      "indikator": "Mengenali garis tegak lurus",
+      "soal": "Dua garis dikatakan saling tegak lurus apabila keduanya berpotongan dan membentuk ....",
+      "pilihan": {
+        "A": "lingkaran",
+        "B": "sudut siku-siku",
+        "C": "garis sejajar",
+        "D": "sudut lancip"
+      },
+      "kunci": "B",
+      "pembahasan": "Perpotongan garis tegak lurus selalu membentuk sudut siku-siku.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-4-1-pg-11",
+      "indikator": "Menentukan jenis sudut pada persegi panjang",
+      "soal": "Keempat sudut pada papan tulis berbentuk persegi panjang semuanya merupakan sudut ....",
+      "pilihan": {
+        "A": "lancip",
+        "B": "tumpul",
+        "C": "siku-siku",
+        "D": "sejajar"
+      },
+      "kunci": "C",
+      "pembahasan": "Setiap pojok persegi panjang membentuk sudut siku-siku.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-4-1-pg-12",
+      "indikator": "Menentukan jumlah sisi segilima",
+      "soal": "Jika sebuah bangun datar tertutup mempunyai 5 sudut, maka banyak sisinya adalah ....",
+      "pilihan": {
+        "A": "3 sisi",
+        "B": "4 sisi",
+        "C": "6 sisi",
+        "D": "5 sisi"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada bangun segi banyak tertutup, jumlah sisi selalu sama dengan jumlah sudutnya, yaitu 5.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-4-1-pg-13",
+      "indikator": "Membaca jenis sudut jarum jam",
+      "soal": "Ketika jam dinding kelas menunjukkan pukul 03.00 tepat, kedua jarum jam membentuk sudut ....",
+      "pilihan": {
+        "A": "siku-siku",
+        "B": "lancip",
+        "C": "tumpul",
+        "D": "lurus"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada pukul 03.00, jarum pendek mengarah ke angka 3 dan jarum panjang ke 12 sehingga membentuk sudut siku-siku.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-4-1-pg-14",
+      "indikator": "Membedakan persegi dan persegi panjang",
+      "soal": "Persamaan antara bangun persegi dan persegi panjang adalah keduanya sama-sama memiliki ....",
+      "pilihan": {
+        "A": "3 sisi lurus",
+        "B": "4 sisi dan 4 sudut siku-siku",
+        "C": "semua sisi selalu sama panjang",
+        "D": "1 sisi lengkung"
+      },
+      "kunci": "B",
+      "pembahasan": "Baik persegi maupun persegi panjang sama-sama memiliki 4 sisi dan 4 sudut siku-siku; bedanya pada panjang sisinya.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-4-1-pg-15",
+      "indikator": "Membaca jenis sudut pada pukul 02.00",
+      "soal": "Pada pukul 02.00 tepat, jarum pendek di angka 2 dan jarum panjang di angka 12 membentuk sudut ....",
+      "pilihan": {
+        "A": "siku-siku",
+        "B": "tumpul",
+        "C": "lancip",
+        "D": "lurus"
+      },
+      "kunci": "C",
+      "pembahasan": "Bukaan jarum pada pukul 02.00 lebih sempit daripada pukul 03.00 (siku-siku), sehingga disebut sudut lancip.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-4-1-pg-16",
+      "indikator": "Membaca jenis sudut pada pukul 05.00",
+      "soal": "Pada pukul 05.00 tepat, sudut terkecil antara jarum jam dan jarum menit lebih besar dari sudut siku-siku, disebut sudut ....",
+      "pilihan": {
+        "A": "lancip",
+        "B": "siku-siku",
+        "C": "nol",
+        "D": "tumpul"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada pukul 05.00 bukaannya lebih lebar dari pukul 03.00 (siku-siku), sehingga membentuk sudut tumpul.",
+      "level": "sedang"
+    },
+    {
+      "id": "mat-4-1-pg-17",
+      "indikator": "Menganalisis sisi berhadapan persegi panjang",
+      "soal": "Sebuah bingkai foto persegi panjang mempunyai sisi atas sepanjang 20 cm dan sisi kanan 15 cm. Panjang sisi bawah bingkai tersebut adalah ....",
+      "pilihan": {
+        "A": "20 cm",
+        "B": "15 cm",
+        "C": "35 cm",
+        "D": "5 cm"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada persegi panjang, sisi yang berhadapan sama panjang dan sejajar. Sisi bawah sejajar dan sama panjang dengan sisi atas = 20 cm.",
+      "level": "sulit"
+    },
+    {
+      "id": "mat-4-1-pg-18",
+      "indikator": "Menghitung keliling persegi sederhana",
+      "soal": "Panjang satu sisi ubin berbentuk persegi adalah 30 cm. Berapakah jumlah panjang keempat sisinya?",
+      "pilihan": {
+        "A": "60 cm",
+        "B": "120 cm",
+        "C": "90 cm",
+        "D": "34 cm"
+      },
+      "kunci": "B",
+      "pembahasan": "Keempat sisi persegi sama panjang: 30 + 30 + 30 + 30 = 120 cm.",
+      "level": "sulit"
+    },
+    {
+      "id": "mat-4-1-pg-19",
+      "indikator": "Mengidentifikasi sifat sisi sejajar pada trapesium/persegi panjang",
+      "soal": "Pada bangun datar persegi panjang, sisi kiri dan sisi kanan tidak akan pernah bertemu bila diperpanjang karena keduanya saling ....",
+      "pilihan": {
+        "A": "berpotongan",
+        "B": "tegak lurus",
+        "C": "sejajar",
+        "D": "membentuk sudut lancip"
+      },
+      "kunci": "C",
+      "pembahasan": "Sisi yang berhadapan pada persegi panjang memiliki jarak selalu tetap sehingga saling sejajar.",
+      "level": "sulit"
+    },
+    {
+      "id": "mat-4-1-pg-20",
+      "indikator": "Menyimpulkan hubungan garis dan sudut",
+      "soal": "Dina menggambar sebuah bangun dengan 3 sisi lurus yang ujung-ujungnya bertemu rapat dan memiliki 1 sudut siku-siku. Bangun yang digambar Dina adalah ....",
+      "pilihan": {
+        "A": "persegi panjang",
+        "B": "lingkaran",
+        "C": "segienam",
+        "D": "segitiga siku-siku"
+      },
+      "kunci": "D",
+      "pembahasan": "Bangun dengan 3 sisi dan 1 sudut siku-siku adalah segitiga siku-siku.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "mat-4-1-ur-01",
+      "indikator": "Menjelaskan arti sisi dan sudut",
+      "soal": "Apa perbedaan antara sisi dan titik sudut pada sebuah bangun datar?",
+      "skor": 10,
+      "kunci": "Sisi adalah ruas garis lurus yang membentuk tepi bangun datar, sedangkan titik sudut adalah titik pojok tempat bertemunya dua sisi.",
+      "pedoman": "Pengertian sisi skor 5, titik sudut skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "mat-4-1-ur-02",
+      "indikator": "Menyebutkan unsur persegi",
+      "soal": "Tuliskan jumlah sisi dan jumlah sudut pada bangun persegi!",
+      "skor": 8,
+      "kunci": "Memiliki 4 sisi sama panjang dan 4 sudut siku-siku.",
+      "pedoman": "Jumlah sisi benar skor 4, jumlah sudut benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-4-1-ur-03",
+      "indikator": "Membedakan persegi dan persegi panjang",
+      "soal": "Apa perbedaan utama antara bangun persegi dan persegi panjang?",
+      "skor": 10,
+      "kunci": "Pada persegi keempat sisinya sama panjang, sedangkan pada persegi panjang hanya sisi yang berhadapan yang sama panjang (ada sisi panjang dan sisi lebar).",
+      "pedoman": "Penjelasan ciri panjang sisi kedua bangun tepat skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "mat-4-1-ur-04",
+      "indikator": "Menyebutkan 3 jenis sudut",
+      "soal": "Sebutkan tiga jenis sudut berdasarkan besar bukaannya!",
+      "skor": 9,
+      "kunci": "Sudut siku-siku, sudut lancip, dan sudut tumpul.",
+      "pedoman": "Setiap jenis sudut benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-4-1-ur-05",
+      "indikator": "Menjelaskan cara mengecek sudut siku-siku",
+      "soal": "Bagaimana cara mudah mengecek apakah suatu sudut termasuk sudut siku-siku, lancip, atau tumpul menggunakan pojok buku tulis?",
+      "skor": 10,
+      "kunci": "Tempelkan pojok buku ke sudut yang dicek: jika pas persis = siku-siku, jika lebih sempit = lancip, jika lebih lebar = tumpul.",
+      "pedoman": "Tepat menjelaskan ketiga kemungkinan skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "mat-4-1-ur-06",
+      "indikator": "Menentukan sudut pada jam dinding",
+      "soal": "Tentukan jenis sudut terkecil yang dibentuk jarum jam pada: (a) pukul 03.00, (b) pukul 02.00!",
+      "skor": 10,
+      "kunci": "(a) Sudut siku-siku. (b) Sudut lancip.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-4-1-ur-07",
+      "indikator": "Menjelaskan garis sejajar",
+      "soal": "Apa yang dimaksud dengan dua garis sejajar? Berikan 1 contohnya di sekitar kita!",
+      "skor": 10,
+      "kunci": "Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan meski diperpanjang. Contoh: rel kereta api / tepi atas dan bawah papan tulis.",
+      "pedoman": "Pengertian skor 6, contoh skor 4.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "mat-4-1-ur-08",
+      "indikator": "Menjelaskan garis tegak lurus",
+      "soal": "Kapan dua garis disebut saling tegak lurus?",
+      "skor": 9,
+      "kunci": "Ketika dua garis bertemu atau berpotongan dan membentuk sudut siku-siku.",
+      "pedoman": "Menyebutkan berpotongan dan membentuk sudut siku-siku skor 9.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-4-1-ur-09",
+      "indikator": "Menentukan sisi persegi panjang",
+      "soal": "Sebuah buku gambar berbentuk persegi panjang mempunyai panjang sisi atas 28 cm dan sisi kiri 20 cm. Berapa panjang sisi bawah dan sisi kanannya?",
+      "skor": 12,
+      "kunci": "Sisi bawah = 28 cm, sisi kanan = 20 cm (karena sisi yang berhadapan sama panjang).",
+      "pedoman": "Masing-masing ukuran benar skor 6.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "mat-4-1-ur-10",
+      "indikator": "Menghitung total panjang sisi segitiga",
+      "soal": "Sebuah penggaris segitiga memiliki panjang ketiga sisinya masing-masing 12 cm, 16 cm, dan 20 cm. Berapa cm jumlah panjang seluruh sisinya?",
+      "skor": 12,
+      "kunci": "12 + 16 + 20 = 48 cm.",
+      "pedoman": "Langkah penjumlahan skor 6, hasil 48 cm skor 6.",
+      "jumlahGaris": 2
+    }
+  ]
+}

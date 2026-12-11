@@ -31,6 +31,19 @@ const SUPPORTED_IDS = new Set([
   'img-senam-irama',
   'img-keselamatan-air',
   'img-prepositions-place',
+  'img-tugas-pemimpin',
+  'img-sejarah-tradisi',
+  'img-nilai-tradisi',
+  'img-adaptasi-alam',
+  'img-bangun-datar-sudut',
+  'img-salat-rawatib',
+  'img-hemat-energi-jawa',
+  'img-aksara-jawa-legena',
+  'img-kebugaran-jasmani',
+  'img-tekstur-3d',
+  'img-apresiasi-karya',
+  'img-classroom-clean',
+  'img-twenty-books',
 ]);
 
 export function LessonDiagramSvg({ id, compact = false }: LessonDiagramSvgProps) {
@@ -659,6 +672,334 @@ export function LessonDiagramSvg({ id, compact = false }: LessonDiagramSvgProps)
             <text x="42" y="132" textAnchor="middle" fontSize="12" fontWeight="800" fill="#0f172a">between</text>
             <text x="42" y="148" textAnchor="middle" fontSize="10" fill="#475569">di antara</text>
           </g>
+        </svg>
+      );
+
+    case 'img-tugas-pemimpin':
+      return (
+        <svg viewBox="0 0 600 240" className={cls} role="img" aria-label="Bagan tugas pemimpin masyarakat dari RT hingga Bupati">
+          <rect width="600" height="240" fill="#fbfaf5" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#14532d">TUGAS PEMIMPIN DI DAERAHKU (KAB. SIDOARJO)</text>
+          {[
+            { title: 'Bupati & Wakil', desc1: 'Memimpin kabupaten', desc2: 'Jalan, sekolah, RSUD', x: 24, bg: '#bbf7d0' },
+            { title: 'Camat (Porong)', desc1: 'Koordinasi kecamatan', desc2: 'Pelayanan surat warga', x: 166, bg: '#dbeafe' },
+            { title: 'Kades / Lurah', desc1: 'Pimpin desa/kelurahan', desc2: 'Posyandu & jalan desa', x: 308, bg: '#fef3c7' },
+            { title: 'Ketua RT / RW', desc1: 'Urus warga terdekat', desc2: 'Ronda & kerja bakti', x: 450, bg: '#ffedd5' },
+          ].map((c) => (
+            <g key={c.title} transform={`translate(${c.x}, 48)`}>
+              <rect width="126" height="156" fill={c.bg} stroke="#1f2328" strokeWidth="2.5" />
+              <text x="63" y="34" textAnchor="middle" fontSize="12" fontWeight="800" fill="#0f172a">{c.title}</text>
+              <line x1="12" y1="48" x2="114" y2="48" stroke="#1f2328" strokeWidth="1.5" />
+              <text x="63" y="82" textAnchor="middle" fontSize="10.5" fontWeight="700" fill="#1e293b">{c.desc1}</text>
+              <text x="63" y="114" textAnchor="middle" fontSize="10" fill="#475569">{c.desc2}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'img-sejarah-tradisi':
+      return (
+        <svg viewBox="0 0 600 230" className={cls} role="img" aria-label="Peta sejarah tradisi dan warisan budaya lokal">
+          <rect width="600" height="230" fill="#fffbeb" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#78350f">SEJARAH TRADISI &amp; WARISAN BUDAYA</text>
+          {[
+            { name: 'Candi Pari (Porong)', era: 'Majapahit (1371 M)', makna: 'Syukur hasil panen padi', x: 24, bg: '#ffedd5' },
+            { name: 'Lelang Bandeng', era: 'Tradisi Sidoarjo', makna: 'Rayakan Maulid & sedekah', x: 214, bg: '#dbeafe' },
+            { name: 'Nyadran Kupang', era: 'Nelayan Balongdowo', makna: 'Doa selamat di laut', x: 404, bg: '#dcfce7' },
+          ].map((t) => (
+            <g key={t.name} transform={`translate(${t.x}, 48)`}>
+              <rect width="172" height="146" fill={t.bg} stroke="#1f2328" strokeWidth="2.5" />
+              <text x="86" y="36" textAnchor="middle" fontSize="12.5" fontWeight="800" fill="#0f172a">{t.name}</text>
+              <line x1="16" y1="50" x2="156" y2="50" stroke="#1f2328" strokeWidth="1.5" />
+              <text x="86" y="80" textAnchor="middle" fontSize="11" fontWeight="700" fill="#92400e">{t.era}</text>
+              <text x="86" y="112" textAnchor="middle" fontSize="10.5" fill="#1e293b">{t.makna}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'img-nilai-tradisi':
+      return (
+        <svg viewBox="0 0 600 220" className={cls} role="img" aria-label="Empat nilai luhur tradisi Indonesia">
+          <rect width="600" height="220" fill="#f0fdf4" />
+          <text x="300" y="28" textAnchor="middle" fontSize="14" fontWeight="800" fill="#14532d">NILAI-NILAI LUHUR DALAM TRADISI INDONESIA</text>
+          {[
+            { k: 'Gotong Royong', d: 'Bekerja bersama ringan', x: 26, bg: '#bbf7d0' },
+            { k: 'Rasa Syukur', d: 'Berterima kasih pada Tuhan', x: 166, bg: '#fef3c7' },
+            { k: 'Musyawarah', d: 'Mufakat damai bersama', x: 306, bg: '#dbeafe' },
+            { k: 'Toleransi', d: 'Hargai perbedaan adat', x: 446, bg: '#fce7f3' },
+          ].map((n) => (
+            <g key={n.k} transform={`translate(${n.x}, 52)`}>
+              <rect width="128" height="132" fill={n.bg} stroke="#1f2328" strokeWidth="2.5" />
+              <text x="64" y="54" textAnchor="middle" fontSize="13" fontWeight="800" fill="#0f172a">{n.k}</text>
+              <line x1="14" y1="70" x2="114" y2="70" stroke="#1f2328" strokeWidth="1.5" />
+              <text x="64" y="96" textAnchor="middle" fontSize="10" fontWeight="700" fill="#334155">{n.d}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'img-adaptasi-alam':
+      return (
+        <svg viewBox="0 0 600 230" className={cls} role="img" aria-label="Adaptasi pakaian, rumah, dan pekerjaan di pantai, dataran rendah, dan pegunungan">
+          <rect width="600" height="230" fill="#f8fafc" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#0f172a">ADAPTASI MANUSIA DENGAN BENTANG ALAM</text>
+          {[
+            { area: 'Pantai / Pesisir', rumah: 'Rumah panggung / atap tinggi', baju: 'Pakaian tipis & menyerap', kerja: 'Nelayan, petambak, garam', x: 24, bg: '#e0f2fe' },
+            { area: 'Dataran Rendah', rumah: 'Genteng lebar & berventilasi', baju: 'Pakaian katun ringan', kerja: 'Petani, pabrik, pedagang', x: 214, bg: '#dcfce7' },
+            { area: 'Dataran Tinggi', rumah: 'Atap rendah & dinding rapat', baju: 'Jaket / pakaian tebal', kerja: 'Petani teh, sayur, stroberi', x: 404, bg: '#fef3c7' },
+          ].map((a) => (
+            <g key={a.area} transform={`translate(${a.x}, 46)`}>
+              <rect width="172" height="162" fill={a.bg} stroke="#1f2328" strokeWidth="2.5" />
+              <text x="86" y="30" textAnchor="middle" fontSize="12.5" fontWeight="800" fill="#0f172a">{a.area}</text>
+              <line x1="12" y1="42" x2="160" y2="42" stroke="#1f2328" strokeWidth="1.5" />
+              <text x="14" y="66" fontSize="10" fontWeight="700" fill="#1e293b">Rumah:</text>
+              <text x="14" y="80" fontSize="10" fill="#334155">{a.rumah}</text>
+              <text x="14" y="102" fontSize="10" fontWeight="700" fill="#1e293b">Pakaian:</text>
+              <text x="14" y="116" fontSize="10" fill="#334155">{a.baju}</text>
+              <text x="14" y="138" fontSize="10" fontWeight="700" fill="#1e293b">Pekerjaan:</text>
+              <text x="14" y="152" fontSize="10" fill="#334155">{a.kerja}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'img-bangun-datar-sudut':
+      return (
+        <svg viewBox="0 0 600 280" className={cls} role="img" aria-label="Diagram unsur bangun datar: sisi, titik sudut, jenis sudut, garis sejajar, dan tegak lurus">
+          <rect width="600" height="280" fill="#fbfaf5" />
+          <text x="300" y="24" textAnchor="middle" fontSize="14" fontWeight="800" fill="#1e3a8a">UNSUR-UNSUR BANGUN DATAR &amp; HUBUNGAN GARIS</text>
+          {/* Box 1: Persegi Panjang (Sisi, Sudut, Titik Sudut) */}
+          <rect x="20" y="42" width="180" height="114" fill="#ffffff" stroke="#1f2328" strokeWidth="2" />
+          <text x="110" y="60" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#0f172a">Sisi &amp; Titik Sudut</text>
+          <rect x="52" y="72" width="116" height="62" fill="#dbeafe" stroke="#1d4ed8" strokeWidth="3" />
+          {/* Right angle marker */}
+          <polyline points="52,84 64,84 64,72" fill="none" stroke="#dc2626" strokeWidth="2" />
+          {/* Vertices */}
+          <circle cx="52" cy="72" r="4.5" fill="#dc2626" />
+          <circle cx="168" cy="72" r="4.5" fill="#dc2626" />
+          <circle cx="52" cy="134" r="4.5" fill="#dc2626" />
+          <circle cx="168" cy="134" r="4.5" fill="#dc2626" />
+          <text x="110" y="149" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#1e293b">4 sisi · 4 titik sudut · 4 sudut siku-siku</text>
+
+          {/* Box 2: Jenis Sudut */}
+          <rect x="210" y="42" width="180" height="114" fill="#ffffff" stroke="#1f2328" strokeWidth="2" />
+          <text x="300" y="60" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#0f172a">3 Jenis Sudut Utama</text>
+          {/* Lancip */}
+          <polyline points="262,88 228,124 274,124" fill="none" stroke="#16a34a" strokeWidth="3" />
+          <text x="250" y="146" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#166534">Lancip (&lt;90°)</text>
+          {/* Siku-siku */}
+          <polyline points="292,82 292,124 328,124" fill="none" stroke="#2563eb" strokeWidth="3" />
+          <polyline points="292,114 302,114 302,124" fill="none" stroke="#2563eb" strokeWidth="1.5" />
+          <text x="308" y="146" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#1d4ed8">Siku (90°)</text>
+          {/* Tumpul */}
+          <polyline points="344,92 362,124 384,124" fill="none" stroke="#d97706" strokeWidth="3" />
+          <text x="364" y="146" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#b45309">Tumpul (&gt;90°)</text>
+
+          {/* Box 3: Segitiga */}
+          <rect x="400" y="42" width="180" height="114" fill="#ffffff" stroke="#1f2328" strokeWidth="2" />
+          <text x="490" y="60" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#0f172a">Segitiga</text>
+          <polygon points="490,72 440,132 540,132" fill="#dcfce7" stroke="#15803d" strokeWidth="3" />
+          <circle cx="490" cy="72" r="4" fill="#dc2626" />
+          <circle cx="440" cy="132" r="4" fill="#dc2626" />
+          <circle cx="540" cy="132" r="4" fill="#dc2626" />
+          <text x="490" y="149" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#14532d">3 sisi · 3 sudut · 3 titik sudut</text>
+
+          {/* Bottom Box 4: Garis Sejajar */}
+          <rect x="20" y="168" width="272" height="94" fill="#eff6ff" stroke="#1f2328" strokeWidth="2" />
+          <text x="156" y="188" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#1e3a8a">Garis Sejajar (//)</text>
+          <line x1="65" y1="208" x2="247" y2="208" stroke="#1d4ed8" strokeWidth="3.5" />
+          <line x1="65" y1="230" x2="247" y2="230" stroke="#1d4ed8" strokeWidth="3.5" />
+          <text x="156" y="250" textAnchor="middle" fontSize="10" fill="#1e40af">Jarak selalu sama, tidak pernah berpotongan</text>
+
+          {/* Bottom Box 5: Garis Tegak Lurus */}
+          <rect x="308" y="168" width="272" height="94" fill="#fef2f2" stroke="#1f2328" strokeWidth="2" />
+          <text x="444" y="188" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#991b1b">Garis Tegak Lurus (⊥)</text>
+          <line x1="444" y1="196" x2="444" y2="240" stroke="#dc2626" strokeWidth="3.5" />
+          <line x1="380" y1="238" x2="508" y2="238" stroke="#dc2626" strokeWidth="3.5" />
+          <polyline points="444,226 456,226 456,238" fill="none" stroke="#1f2328" strokeWidth="2" />
+          <text x="444" y="254" textAnchor="middle" fontSize="10" fill="#991b1b">Berpotongan membentuk sudut siku-siku (90°)</text>
+        </svg>
+      );
+
+    case 'img-salat-rawatib':
+      return (
+        <svg viewBox="0 0 600 240" className={cls} role="img" aria-label="Bagan salat sunah rawatib qabliyah dan badiyah muakkad">
+          <rect width="600" height="240" fill="#ecfdf5" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#065f46">SALAT SUNAH RAWATIB MU&apos;AKKAD (10 ATAU 12 RAKAAT)</text>
+          {[
+            { w: 'Subuh', q: '2 Rakaat (Qabliyah)', b: '—', x: 20 },
+            { w: 'Zuhur', q: '2 / 4 Rakaat (Qabliyah)', b: '2 Rakaat (Ba\'diyah)', x: 136 },
+            { w: 'Asar', q: 'Ghairu Mu\'akkad', b: '—', x: 252 },
+            { w: 'Magrib', q: 'Ghairu Mu\'akkad', b: '2 Rakaat (Ba\'diyah)', x: 368 },
+            { w: 'Isya', q: 'Ghairu Mu\'akkad', b: '2 Rakaat (Ba\'diyah)', x: 484 },
+          ].map((s) => (
+            <g key={s.w} transform={`translate(${s.x}, 48)`}>
+              <rect width="100" height="162" fill="#ffffff" stroke="#047857" strokeWidth="2.5" />
+              <rect width="100" height="30" fill="#047857" />
+              <text x="50" y="20" textAnchor="middle" fontSize="12" fontWeight="800" fill="#ffffff">{s.w}</text>
+              <text x="50" y="54" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#065f46">Sebelum (Qabliyah)</text>
+              <text x="50" y="72" textAnchor="middle" fontSize="9" fill="#1e293b">{s.q.slice(0, 18)}</text>
+              <line x1="10" y1="96" x2="90" y2="96" stroke="#cbd5e1" strokeWidth="1.5" />
+              <text x="50" y="116" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#0369a1">Sesudah (Ba&apos;diyah)</text>
+              <text x="50" y="136" textAnchor="middle" fontSize="9" fill="#1e293b">{s.b.slice(0, 18)}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'img-hemat-energi-jawa':
+      return (
+        <svg viewBox="0 0 600 220" className={cls} role="img" aria-label="Cara hemat energi dan jenis kalimat bahasa Jawa">
+          <rect width="600" height="220" fill="#fefce8" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#78350f">HEMAT ENERGI LAN JENISING UKARA (BASA JAWA)</text>
+          <rect x="24" y="46" width="268" height="150" fill="#dcfce7" stroke="#166534" strokeWidth="2.5" />
+          <text x="158" y="70" textAnchor="middle" fontSize="12.5" fontWeight="800" fill="#14532d">Tindakan Hemat Energi</text>
+          <text x="40" y="96" fontSize="11" fontWeight="700" fill="#1e293b">1. Mateni lampu yen awan / ora dienggo</text>
+          <text x="40" y="122" fontSize="11" fontWeight="700" fill="#1e293b">2. Nutup kran banyu sawise adus</text>
+          <text x="40" y="148" fontSize="11" fontWeight="700" fill="#1e293b">3. Gunakake briket / areng bathok</text>
+          <text x="40" y="174" fontSize="11" fontWeight="700" fill="#1e293b">4. Mlaku utawa sepedaan menyang cedhak</text>
+
+          <rect x="308" y="46" width="268" height="150" fill="#ffedd5" stroke="#9a3412" strokeWidth="2.5" />
+          <text x="442" y="70" textAnchor="middle" fontSize="12.5" fontWeight="800" fill="#7c2d12">Telung Jenis Ukara</text>
+          <text x="324" y="98" fontSize="11" fontWeight="700" fill="#1e293b">• Andharan (berita): tanda titik (.)</text>
+          <text x="324" y="126" fontSize="11" fontWeight="700" fill="#1e293b">• Pitakon (tanya): tanda tanya (?)</text>
+          <text x="324" y="154" fontSize="11" fontWeight="700" fill="#1e293b">• Pakon (perintah): tanda seru (!)</text>
+        </svg>
+      );
+
+    case 'img-aksara-jawa-legena':
+      return (
+        <svg viewBox="0 0 600 260" className={cls} role="img" aria-label="Tabel dua puluh aksara Jawa legena ha sampai nga">
+          <rect width="600" height="260" fill="#fffbeb" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#78350f">20 AKSARA JAWA LEGENA (DENTAWYANJANA / CARAKAN)</text>
+          {[
+            ['ꦲ', 'ha'], ['ꦤ', 'na'], ['ꦕ', 'ca'], ['ꦫ', 'ra'], ['ꦏ', 'ka'],
+            ['ꦢ', 'da'], ['ꦠ', 'ta'], ['ꦱ', 'sa'], ['ꦮ', 'wa'], ['ꦭ', 'la'],
+            ['ꦥ', 'pa'], ['ꦣ', 'dha'], ['ꦗ', 'ja'], ['ꦪ', 'ya'], ['ꦚ', 'nya'],
+            ['ꦩ', 'ma'], ['ꦒ', 'ga'], ['ꦧ', 'ba'], ['ꦛ', 'tha'], ['ꦔ', 'nga'],
+          ].map(([glyph, latin], idx) => {
+            const col = idx % 5;
+            const row = Math.floor(idx / 5);
+            const x = 40 + col * 106;
+            const y = 42 + row * 50;
+            return (
+              <g key={latin} transform={`translate(${x}, ${y})`}>
+                <rect width="94" height="42" fill="#ffffff" stroke="#78350f" strokeWidth="2" />
+                <text x="28" y="29" textAnchor="middle" fontSize="22" fontWeight="700" fill="#1f2328">{glyph}</text>
+                <text x="68" y="27" textAnchor="middle" fontSize="13" fontWeight="800" fill="#92400e">{latin}</text>
+              </g>
+            );
+          })}
+        </svg>
+      );
+
+    case 'img-kebugaran-jasmani':
+      return (
+        <svg viewBox="0 0 600 220" className={cls} role="img" aria-label="Empat unsur latihan kebugaran jasmani anak">
+          <rect width="600" height="220" fill="#f0f9ff" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#0369a1">LATIHAN KEBUGARAN JASMANI UNTUK KESEHATAN</text>
+          {[
+            { t: 'Kekuatan Otot', ex: 'Push-up lutut, tarik tambang', x: 24, bg: '#dbeafe' },
+            { t: 'Kelentukan', ex: 'Cium lutut, kayang ringan', x: 166, bg: '#dcfce7' },
+            { t: 'Daya Tahan', ex: 'Jogging santai, lompat tali', x: 308, bg: '#fef3c7' },
+            { t: 'Keseimbangan', ex: 'Berdiri 1 kaki sikap bangau', x: 450, bg: '#fce7f3' },
+          ].map((k) => (
+            <g key={k.t} transform={`translate(${k.x}, 50)`}>
+              <rect width="126" height="136" fill={k.bg} stroke="#1f2328" strokeWidth="2.5" />
+              <text x="63" y="44" textAnchor="middle" fontSize="12.5" fontWeight="800" fill="#0f172a">{k.t}</text>
+              <line x1="12" y1="60" x2="114" y2="60" stroke="#1f2328" strokeWidth="1.5" />
+              <text x="63" y="90" textAnchor="middle" fontSize="10" fontWeight="700" fill="#334155">{k.ex.split(',')[0]}</text>
+              <text x="63" y="110" textAnchor="middle" fontSize="10" fill="#475569">{k.ex.split(',')[1] || ''}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'img-tekstur-3d':
+      return (
+        <svg viewBox="0 0 600 220" className={cls} role="img" aria-label="Perbedaan tekstur nyata dan semu serta karya 3 dimensi">
+          <rect width="600" height="220" fill="#fffbeb" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#78350f">TEKSTUR NYATA vs SEMU &amp; BENTUK 3 DIMENSI</text>
+          <rect x="24" y="46" width="176" height="148" fill="#ffffff" stroke="#1f2328" strokeWidth="2" />
+          <text x="112" y="70" textAnchor="middle" fontSize="12" fontWeight="800" fill="#166534">Tekstur Nyata</text>
+          <text x="112" y="92" textAnchor="middle" fontSize="10" fill="#334155">Diraba &amp; dilihat sama</text>
+          <text x="112" y="118" textAnchor="middle" fontSize="10.5" fontWeight="700" fill="#0f172a">Kulit kayu, batu, pasir</text>
+          <text x="112" y="140" textAnchor="middle" fontSize="10" fill="#475569">Teknik: kolase bahan alam</text>
+
+          <rect x="212" y="46" width="176" height="148" fill="#ffffff" stroke="#1f2328" strokeWidth="2" />
+          <text x="300" y="70" textAnchor="middle" fontSize="12" fontWeight="800" fill="#1d4ed8">Tekstur Semu</text>
+          <text x="300" y="92" textAnchor="middle" fontSize="10" fill="#334155">Tampak kasar, diraba licin</text>
+          <text x="300" y="118" textAnchor="middle" fontSize="10.5" fontWeight="700" fill="#0f172a">Gambar arsiran / frottage</text>
+          <text x="300" y="140" textAnchor="middle" fontSize="10" fill="#475569">Teknik: gosok koin/daun</text>
+
+          <rect x="400" y="46" width="176" height="148" fill="#fef3c7" stroke="#1f2328" strokeWidth="2" />
+          <text x="488" y="70" textAnchor="middle" fontSize="12" fontWeight="800" fill="#92400e">Bentuk 3 Dimensi (3D)</text>
+          <polygon points="462,102 504,102 518,90 476,90" fill="#fbbf24" stroke="#1f2328" strokeWidth="2" />
+          <rect x="462" y="102" width="42" height="42" fill="#f59e0b" stroke="#1f2328" strokeWidth="2" />
+          <polygon points="504,102 518,90 518,132 504,144" fill="#d97706" stroke="#1f2328" strokeWidth="2" />
+          <text x="488" y="170" textAnchor="middle" fontSize="10" fontWeight="700" fill="#0f172a">Punya panjang, lebar, tinggi</text>
+        </svg>
+      );
+
+    case 'img-apresiasi-karya':
+      return (
+        <svg viewBox="0 0 600 210" className={cls} role="img" aria-label="Langkah apresiasi karya seni dan jurnal visual siswa">
+          <rect width="600" height="210" fill="#fbfaf5" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#92400e">4 LANGKAH APRESIASI KARYA &amp; JURNAL VISUAL</text>
+          {[
+            { no: '1. Amati', desc: 'Lihat warna, garis, & bentuk', x: 24, bg: '#dbeafe' },
+            { no: '2. Pahami', desc: 'Tanyakan bahan & tekniknya', x: 166, bg: '#dcfce7' },
+            { no: '3. Hargai', desc: 'Beri pujian tulus & saran sopan', x: 308, bg: '#fef3c7' },
+            { no: '4. Catat', desc: 'Simpan sketsa di jurnal visual', x: 450, bg: '#fce7f3' },
+          ].map((a) => (
+            <g key={a.no} transform={`translate(${a.x}, 50)`}>
+              <rect width="126" height="126" fill={a.bg} stroke="#1f2328" strokeWidth="2.5" />
+              <text x="63" y="42" textAnchor="middle" fontSize="14" fontWeight="800" fill="#0f172a">{a.no}</text>
+              <line x1="14" y1="58" x2="112" y2="58" stroke="#1f2328" strokeWidth="1.5" />
+              <text x="63" y="88" textAnchor="middle" fontSize="10" fontWeight="700" fill="#334155">{a.desc}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'img-classroom-clean':
+      return (
+        <svg viewBox="0 0 600 220" className={cls} role="img" aria-label="Diagram kata sifat kondisi kelas dalam Bahasa Inggris">
+          <rect width="600" height="220" fill="#f0f9ff" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#0369a1">ADJECTIVES AT SCHOOL (Kata Sifat Ruangan)</text>
+          {[
+            { en: 'Clean ↔ Dirty', id: 'Bersih ↔ Kotor', x: 24, bg: '#dcfce7' },
+            { en: 'Tidy ↔ Messy', id: 'Rapi ↔ Berantakan', x: 166, bg: '#dbeafe' },
+            { en: 'Big ↔ Small', id: 'Besar ↔ Kecil', x: 308, bg: '#fef3c7' },
+            { en: 'Bright ↔ Dark', id: 'Terang ↔ Gelap', x: 450, bg: '#ffedd5' },
+          ].map((w) => (
+            <g key={w.en} transform={`translate(${w.x}, 52)`}>
+              <rect width="126" height="132" fill={w.bg} stroke="#1f2328" strokeWidth="2.5" />
+              <text x="63" y="54" textAnchor="middle" fontSize="13" fontWeight="800" fill="#0f172a">{w.en}</text>
+              <line x1="14" y1="70" x2="112" y2="70" stroke="#1f2328" strokeWidth="1.5" />
+              <text x="63" y="98" textAnchor="middle" fontSize="10.5" fontWeight="700" fill="#334155">{w.id}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'img-twenty-books':
+      return (
+        <svg viewBox="0 0 600 220" className={cls} role="img" aria-label="Penggunaan There is dan There are serta angka 11 sampai 20">
+          <rect width="600" height="220" fill="#fbfaf5" />
+          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="800" fill="#0369a1">THERE IS / THERE ARE &amp; NUMBERS (11–20)</text>
+          <rect x="24" y="46" width="268" height="148" fill="#dbeafe" stroke="#1d4ed8" strokeWidth="2.5" />
+          <text x="158" y="72" textAnchor="middle" fontSize="13" fontWeight="800" fill="#1e3a8a">There is (Tunggal = 1)</text>
+          <text x="158" y="102" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0f172a">There is ONE whiteboard.</text>
+          <text x="158" y="128" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0f172a">There is A globe on the table.</text>
+          <text x="158" y="162" textAnchor="middle" fontSize="10.5" fill="#1e40af">Pakai &quot;is&quot; untuk benda berjumlah 1</text>
+
+          <rect x="308" y="46" width="268" height="148" fill="#dcfce7" stroke="#15803d" strokeWidth="2.5" />
+          <text x="442" y="72" textAnchor="middle" fontSize="13" fontWeight="800" fill="#14532d">There are (Jamak ≥ 2)</text>
+          <text x="442" y="102" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0f172a">There are TWENTY books.</text>
+          <text x="442" y="128" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0f172a">There are TWELVE pencils.</text>
+          <text x="442" y="162" textAnchor="middle" fontSize="10.5" fill="#166534">Pakai &quot;are&quot; + akhiran -s untuk jamak</text>
         </svg>
       );
 

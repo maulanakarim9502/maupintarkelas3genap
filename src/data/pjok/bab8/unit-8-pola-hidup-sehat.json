@@ -1,0 +1,529 @@
+{
+  "id": "pjok-bab8-1",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+  "babNo": 8,
+  "babJudul": "Aktivitas Fisik, Istirahat, dan Makanan Bergizi",
+  "subBabNo": 1,
+  "subBabKode": "Unit 8",
+  "subBabJudul": "Pola Hidup Sehat, Istirahat, dan Gizi Seimbang",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada Buku Panduan Guru PJOK SD/MI Kelas III (Muhajir & Agus Gunawan, Kemendikbudristek 2022) Unit 8, Pedoman Isi Piringku Kemenkes RI, & SK BSKAP 032/H/KR/2024.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B PJOK: Peserta didik memahami kebutuhan aktivitas fisik harian, istirahat yang berkualitas, pemanfaatan waktu luang positif, dan makanan bergizi seimbang."
+  ],
+  "atp": [
+    "Menjelaskan manfaat aktivitas fisik rutin minimal 60 menit sehari serta membatasi waktu layar gawai.",
+    "Menyebutkan durasi dan manfaat tidur serta istirahat yang cukup bagi anak usia 9 tahun.",
+    "Mengidentifikasi empat bagian utama makanan bergizi seimbang sesuai panduan Isi Piringku.",
+    "Memberikan contoh menu makanan bergizi seimbang khas keluarga di Sidoarjo."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Aktivitas Fisik",
+      "arti": "Setiap gerakan tubuh yang mengeluarkan tenaga, seperti berjalan kaki, bersepeda, menyapu, dan bermain di luar.",
+      "contoh": "Anak kelas 3 dianjurkan melakukan aktivitas fisik yang menyenangkan minimal 60 menit setiap hari."
+    },
+    {
+      "istilah": "Istirahat Berkualitas",
+      "arti": "Menghentikan aktivitas berat agar tubuh dan otak pulih kembali, terutama melalui tidur malam yang nyenyak.",
+      "contoh": "Siswa SD sebaiknya tidur 9–11 jam setiap malam dan tidak tidur terlalu larut."
+    },
+    {
+      "istilah": "Isi Piringku",
+      "arti": "Panduan gizi seimbang dari Kementerian Kesehatan RI untuk mengatur porsi sekali makan.",
+      "contoh": "Isi Piringku terdiri atas makanan pokok, lauk-pauk, sayuran, dan buah-buahan, ditambah minum air putih."
+    },
+    {
+      "istilah": "Gizi Seimbang",
+      "arti": "Susunan makanan sehari-hari yang mengandung zat tenaga, zat pembangun, dan zat pengatur sesuai kebutuhan tubuh.",
+      "contoh": "Nasi, ikan bandeng, sayur bayam, dan jeruk merupakan contoh menu gizi seimbang."
+    },
+    {
+      "istilah": "Waktu Luang Positif",
+      "arti": "Waktu senggang di luar jam sekolah yang diisi kegiatan sehat, aman, dan bermanfaat.",
+      "contoh": "Membantu menyiram tanaman atau bermain gobak sodor adalah pengisi waktu luang positif."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu mengantuk dan sulit berkonsentrasi di kelas karena malam sebelumnya terlalu lama bermain gawai?",
+    "Coba ingat menu makan siangmu hari ini: apakah sudah lengkap ada nasi, lauk, sayur, dan buahnya?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Aktivitas Fisik, Waktu Luang, dan Istirahat Cukup"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Keseimbangan Gerak dan Istirahat Anak Usia 9 Tahun",
+      "berurut": false,
+      "item": [
+        "Aktivitas fisik harian: minimal 60 menit/hari (bermain aktif di halaman, bersepeda, membantu pekerjaan rumah, senam).",
+        "Waktu layar (HP/TV/gim): batasi maksimal 1–2 jam per hari agar mata sehat dan tubuh tidak malas bergerak.",
+        "Tidur malam cukup: 9–11 jam per malam (misalnya tidur pukul 20.30 dan bangun pukul 05.30 untuk salat Subuh dan bersiap sekolah).",
+        "Istirahat siang singkat (30–60 menit) membantu memulihkan tenaga setelah pulang sekolah."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Mengenal Panduan Gizi Seimbang: Isi Piringku"
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-isi-piringku"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Pembagian Porsi Makan Bergizi Seimbang (Isi Piringku Kemenkes)",
+      "header": [
+        "Kelompok Makanan",
+        "Porsi di Piring",
+        "Fungsi Utama",
+        "Contoh Menu Dekat Anak Sidoarjo"
+      ],
+      "baris": [
+        [
+          "Makanan Pokok (Karbohidrat)",
+          "1/3 piring (sepertiga)",
+          "Sumber tenaga utama",
+          "Nasi putih/merah, jagung, kentang, ubi"
+        ],
+        [
+          "Sayuran (Vitamin & Serat)",
+          "1/3 piring (sepertiga)",
+          "Menjaga pencernaan & daya tahan",
+          "Sayur bayam, kangkung, wortel, capcay"
+        ],
+        [
+          "Lauk-Pauk (Protein)",
+          "1/6 piring (seperenam)",
+          "Zat pembangun pertumbuhan & otot",
+          "Ikan bandeng, telur, ayam, tahu, tempe"
+        ],
+        [
+          "Buah-Buahan (Vitamin & Mineral)",
+          "1/6 piring (seperenam)",
+          "Menjaga tubuh tetap segar & tidak mudah sakit",
+          "Pisang, pepaya, jeruk, semangka"
+        ]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Tiga Kebiasaan Pelengkap Isi Piringku",
+      "isi": "1. Biasakan sarapan pagi sebelum berangkat sekolah. 2. Cuci tangan pakai sabun dengan air mengalir sebelum makan. 3. Minum air putih 6–8 gelas sehari dan kurangi jajanan terlalu manis, asin, atau berminyak!"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Susun Menu Piring Sehat!",
+      "pertanyaan": "Andi hanya makan nasi putih dengan kerupuk dan minum teh manis kemasan setiap hari. Zat gizi apa yang masih sangat kurang dari piring Andi?",
+      "petunjuk": "Bandingkan piring Andi dengan empat kelompok pada Isi Piringku!",
+      "jawaban": "Kurang lauk berprotein (seperti ikan/telur/tempe), kurang sayuran, kurang buah-buahan, serta lebih baik mengganti teh kemasan manis dengan air putih."
+    }
+  ],
+  "tahukahKamu": "Ikan bandeng yang banyak dibudidayakan di tambak-tambak Kabupaten Sidoarjo kaya akan protein dan asam lemak baik (Omega-3) yang sangat membantu pertumbuhan tulang, otot, dan kecerdasan otak anak-anak!",
+  "rangkuman": [
+    "Pola hidup sehat memerlukan keseimbangan antara aktivitas fisik (≥60 menit/hari), istirahat cukup (tidur 9–11 jam), dan gizi seimbang.",
+    "Waktu luang sebaiknya diisi permainan aktif, membantu orang tua, atau membaca daripada menatap layar gawai seharian.",
+    "Panduan Isi Piringku terdiri atas sepertiga makanan pokok, sepertiga sayuran, seperenam lauk-pauk berprotein, dan seperenam buah-buahan.",
+    "Lengkapi makanan bergizi dengan sarapan sehat, cuci tangan sebelum makan, serta minum 6–8 gelas air putih sehari."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD/MI Kelas III",
+      "penulis": "Muhajir & Agus Gunawan",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 8 Aktivitas Fisik, Istirahat, dan Makanan Bergizi",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-isi-piringku",
+      "file": "/src/assets/images/isi_piringku_gizi_1796986171373.jpg",
+      "caption": "Ilustrasi sajian piring makan bergizi seimbang berisi nasi, ikan/telur, sayuran hijau, buah potong, dan air putih.",
+      "alt": "Ilustrasi piring makan sehat gizi seimbang untuk anak SD",
+      "sumberUrl": "https://gemini.google.com/",
+      "pembuat": "Ilustrasi Edukatif Nano Banana (Aset Aplikasi)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pjok-8-1-pg-01",
+      "indikator": "Mengetahui durasi aktivitas fisik harian",
+      "soal": "Waktu aktivitas fisik yang dianjurkan bagi anak usia sekolah dasar setiap harinya adalah minimal ....",
+      "pilihan": {
+        "A": "60 menit (1 jam)",
+        "B": "2 menit saja",
+        "C": "10 jam tanpa berhenti",
+        "D": "tidak perlu bergerak sama sekali"
+      },
+      "kunci": "A",
+      "pembahasan": "Anak usia SD dianjurkan bergerak aktif minimal 60 menit per hari lewat bermain, olahraga, dan bantu orang tua.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-02",
+      "indikator": "Mengetahui jam tidur anak kelas 3",
+      "soal": "Kebutuhan tidur malam yang sehat bagi anak kelas 3 SD (usia 9 tahun) rata-rata adalah ....",
+      "pilihan": {
+        "A": "3–4 jam",
+        "B": "9–11 jam",
+        "C": "18 jam terus-terusan",
+        "D": "1 jam saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Tidur malam 9–11 jam memberi kesempatan tubuh tumbuh dan otak memulihkan konsentrasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-03",
+      "indikator": "Mengenali jenis istirahat utama",
+      "soal": "Cara istirahat yang paling efektif mengembalikan tenaga tubuh dan kesegaran otak adalah ....",
+      "pilihan": {
+        "A": "bermain gim hingga larut malam",
+        "B": "berteriak-teriak di halaman",
+        "C": "tidur dengan nyenyak dan teratur",
+        "D": "berlari memutari lapangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Tidur nyenyak adalah istirahat utama yang memulihkan sel tubuh dan menyimpan energi untuk esok hari.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-04",
+      "indikator": "Mengenali fungsi karbohidrat",
+      "soal": "Nasi, jagung, kentang, dan ubi pada panduan Isi Piringku berfungsi utama sebagai sumber ....",
+      "pilihan": {
+        "A": "rasa asin",
+        "B": "pewarna makanan",
+        "C": "kalsium kaca",
+        "D": "tenaga (karbohidrat)"
+      },
+      "kunci": "D",
+      "pembahasan": "Makanan pokok mengandung karbohidrat yang memberi tenaga untuk bergerak dan belajar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-05",
+      "indikator": "Mengenali fungsi protein",
+      "soal": "Ikan bandeng, telur, tahu, dan tempe merupakan contoh lauk-pauk yang kaya zat pembangun berupa ....",
+      "pilihan": {
+        "A": "protein",
+        "B": "garam dapur",
+        "C": "gula pasir",
+        "D": "pewarna buatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Protein dari lauk hewani dan nabati membangun otot, memperbaiki jaringan tubuh, dan membantu pertumbuhan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-06",
+      "indikator": "Mengenali manfaat sayuran dan buah",
+      "soal": "Sayuran seperti bayam dan buah seperti pepaya sangat bermanfaat bagi tubuh karena mengandung banyak ....",
+      "pilihan": {
+        "A": "lemak jenuh",
+        "B": "vitamin, mineral, dan serat",
+        "C": "karbon dioksida",
+        "D": "pemanis buatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Vitamin, mineral, dan serat dalam sayur dan buah melancarkan pencernaan dan menjaga daya tahan tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-07",
+      "indikator": "Memilih pengisi waktu luang positif",
+      "soal": "Contoh kegiatan pengisi waktu luang yang sehat dan positif sepulang sekolah adalah ....",
+      "pilihan": {
+        "A": "jajan minuman bersoda setiap jam",
+        "B": "menonton televisi 6 jam nonstop",
+        "C": "bermain lompat tali bersama teman atau membantu menyiram tanaman",
+        "D": "bertengkar dengan adik"
+      },
+      "kunci": "C",
+      "pembahasan": "Waktu luang positif membuat tubuh tetap bergerak, pikiran senang, dan bermanfaat bagi keluarga.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-08",
+      "indikator": "Mengetahui adab kebersihan sebelum makan",
+      "soal": "Kebiasaan wajib sebelum menyentuh makanan agar terhindar dari sakit perut adalah ....",
+      "pilihan": {
+        "A": "langsung makan tanpa mencuci tangan",
+        "B": "mengelap tangan ke baju kotor",
+        "C": "meniup-niup makanan terlalu lama",
+        "D": "mencuci tangan memakai sabun dengan air mengalir"
+      },
+      "kunci": "D",
+      "pembahasan": "Mencuci tangan pakai sabun membunuh kuman dan kotoran yang menempel di telapak tangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-09",
+      "indikator": "Menjelaskan manfaat sarapan",
+      "soal": "Mengapa siswa kelas 3 dianjurkan sarapan pagi bergizi sebelum berangkat ke sekolah?",
+      "pilihan": {
+        "A": "Memberi tenaga dan membantu berkonsentrasi menyimak pelajaran",
+        "B": "Supaya cepat mengantuk saat upacara",
+        "C": "Agar tidak perlu minum air putih seharian",
+        "D": "Supaya tas sekolah menjadi berat"
+      },
+      "kunci": "A",
+      "pembahasan": "Sarapan memberi energi awal setelah semalaman tidur sehingga murid siap belajar dan beraktivitas.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-10",
+      "indikator": "Membatasi waktu layar gawai",
+      "soal": "Batas waktu wajar anak kelas 3 menatap layar gawai/TV untuk hiburan dalam sehari adalah maksimal ....",
+      "pilihan": {
+        "A": "8 jam terus-menerus",
+        "B": "1–2 jam sehari dengan pendampingan orang tua",
+        "C": "sepanjang malam sampai subuh",
+        "D": "12 jam setiap akhir pekan"
+      },
+      "kunci": "B",
+      "pembahasan": "Membatasi screen time 1–2 jam mencegah mata lelah, kurang gerak, dan gangguan tidur.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-11",
+      "indikator": "Mengenali porsi Isi Piringku",
+      "soal": "Dalam panduan Isi Piringku, dua kelompok makanan yang masing-masing mengisi SEPERTIGA (1/3) bagian piring paling besar adalah ....",
+      "pilihan": {
+        "A": "kerupuk dan permen",
+        "B": "saus sambal dan garam",
+        "C": "makanan pokok dan sayuran",
+        "D": "cokelat dan es krim"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada Isi Piringku, separuh piring diisi buah & sayur (terutama 1/3 sayur, 1/6 buah), dan separuh lainnya makanan pokok (1/3) & lauk (1/6).",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-12",
+      "indikator": "Memilih bekal sehat sekolah",
+      "soal": "Manakah pilihan bekal makan siang sekolah berikut yang paling memenuhi prinsip gizi seimbang?",
+      "pilihan": {
+        "A": "Mi instan kering dan minuman soda kaleng",
+        "B": "Donat cokelat dua potong dan permen kapas",
+        "C": "Keripik kentang pedas kemasan plastik besar",
+        "D": "Nasi, telur dadar, tumis buncis wortel, buah pisang, dan sebotol air putih"
+      },
+      "kunci": "D",
+      "pembahasan": "Bekal tersebut lengkap mengandung karbohidrat (nasi), protein (telur), sayur (buncis-wortel), buah (pisang), dan air putih.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-13",
+      "indikator": "Mengenali sumber protein nabati",
+      "soal": "Bahan pangan yang menjadi sumber protein nabati (berasal dari tumbuhan) dan mudah ditemukan di pasar Porong adalah ....",
+      "pilihan": {
+        "A": "tahu, tempe, dan kacang hijau",
+        "B": "gula pasir dan garam",
+        "C": "minyak goreng dan mentega",
+        "D": "tepung terigu saja"
+      },
+      "kunci": "A",
+      "pembahasan": "Tahu, tempe, dan kacang-kacangan merupakan sumber protein nabati yang bergizi tinggi dan terjangkau.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-14",
+      "indikator": "Memahami akibat kurang tidur",
+      "soal": "Siswa yang sering tidur pukul 24.00 malam biasanya akan mengalami akibat di sekolah berupa ....",
+      "pilihan": {
+        "A": "semangat lari paling cepat",
+        "B": "mengantuk, lesu, dan sulit memahami penjelasan guru",
+        "C": "tulisan langsung menjadi rapi",
+        "D": "daya tahan tubuh semakin kebal"
+      },
+      "kunci": "B",
+      "pembahasan": "Kurang tidur mengganggu pemulihan otak dan membuat siswa mudah lelah, mengantuk, serta kurang fokus.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-15",
+      "indikator": "Mengenali jenis makanan tinggi GGL",
+      "soal": "Dalam pedoman gizi seimbang, kita dianjurkan membatasi GGL setiap hari. GGL adalah singkatan dari ....",
+      "pilihan": {
+        "A": "Gizi, Gerak, Lari",
+        "B": "Garam, Gandum, Lauk",
+        "C": "Gula, Garam, dan Lemak berlebih",
+        "D": "Gelas, Garpu, Labu"
+      },
+      "kunci": "C",
+      "pembahasan": "Terlalu banyak gula, garam, dan lemak jenuh berisiko menyebabkan kegemukan dan penyakit di masa depan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-16",
+      "indikator": "Mengetahui jumlah air putih harian",
+      "soal": "Agar tubuh tidak kekurangan cairan (dehidrasi), anak sekolah dianjurkan minum air putih bersih sekitar ....",
+      "pilihan": {
+        "A": "1 gelas kecil seminggu",
+        "B": "setengah gelas sehari",
+        "C": "hanya kalau makan pedas",
+        "D": "6–8 gelas setiap hari"
+      },
+      "kunci": "D",
+      "pembahasan": "Minum 6–8 gelas air putih membantu pencernaan, sirkulasi darah, dan menjaga suhu tubuh.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-17",
+      "indikator": "Menganalisis kebiasaan gaya hidup pasif",
+      "soal": "Fajar setiap pulang sekolah langsung berbaring di sofa bermain gim sampai malam, tidak pernah membantu di rumah, dan jarang makan sayur. Kebiasaan itu membuat Fajar rentan mengalami ....",
+      "pilihan": {
+        "A": "kelebihan berat badan, cepat lelah, dan mudah terserang penyakit",
+        "B": "otot kaki sangat kuat untuk lari maraton",
+        "C": "kebugaran jasmani tingkat atlet",
+        "D": "postur tubuh paling lentur"
+      },
+      "kunci": "A",
+      "pembahasan": "Gaya hidup kurang gerak (sedentari) dan kurang gizi menyebabkan kebugaran menurun dan berat badan berisiko naik tidak sehat.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-8-1-pg-18",
+      "indikator": "Memilih jajanan sehat di kantin",
+      "soal": "Di kantin sekolah tersedia: (1) lemper isi ayam terbungkus daun bersih, (2) gorengan terbuka yang dihinggapi lalat, (3) potongan pepaya dingin dalam wadah tertutup, (4) minuman sirup warna merah menyala. Pilihan jajanan sehat paling aman adalah ....",
+      "pilihan": {
+        "A": "(2) dan (4)",
+        "B": "(1) dan (3)",
+        "C": "(2) dan (3)",
+        "D": "(1) dan (4)"
+      },
+      "kunci": "B",
+      "pembahasan": "Makanan tertutup bersih tanpa lalat dan buah segar merupakan jajanan sehat yang aman dikonsumsi.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-8-1-pg-19",
+      "indikator": "Mengevaluasi jadwal harian siswa",
+      "soal": "Perhatikan jadwal malam Beni: 18.30 mengaji & makan malam bergizi, 19.15 belajar menyiapkan tas besok, 20.30 cuci kaki lalu tidur malam. Jadwal Beni mencerminkan pola hidup sehat karena ....",
+      "pilihan": {
+        "A": "Beni lupa sarapan besok pagi",
+        "B": "Beni makan sambil tidur",
+        "C": "Beni disiplin mengatur makan, belajar, kebersihan, dan waktu tidur cukup (9 jam hingga pukul 05.30)",
+        "D": "Beni bermain HP sampai tengah malam"
+      },
+      "kunci": "C",
+      "pembahasan": "Tidur pukul 20.30 sampai pukul 05.30 memberi durasi tidur tepat 9 jam dan menjaga kebiasaan disiplin.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-8-1-pg-20",
+      "indikator": "Menyimpulkan hubungan 3 pilar sehat",
+      "soal": "Mengapa hanya rajin berolahraga saja TIDAK cukup untuk membuat anak tumbuh sehat apabila ia sering begadang dan tidak mau makan sayur?",
+      "pilihan": {
+        "A": "Karena olahraga tidak ada manfaatnya",
+        "B": "Karena sayuran hanya dimakan kelinci",
+        "C": "Karena anak tidak perlu tidur malam",
+        "D": "Karena kesehatan tubuh membutuhkan kerja sama olahraga, tidur cukup untuk pemulihan, dan gizi seimbang sebagai bahan bakar"
+      },
+      "kunci": "D",
+      "pembahasan": "Aktivitas fisik, istirahat berkualitas, dan gizi seimbang merupakan satu kesatuan pola hidup sehat yang saling melengkapi.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-8-1-ur-01",
+      "indikator": "Menyebutkan contoh aktivitas fisik harian",
+      "soal": "Sebutkan tiga contoh aktivitas fisik ringan yang dapat kamu lakukan setiap hari di rumah atau sekolah!",
+      "skor": 9,
+      "kunci": "Berjalan kaki atau bersepeda santai, menyapu halaman, bermain lompat tali/petak umpet, atau senam pagi (pilih tiga).",
+      "pedoman": "Setiap contoh tepat skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-8-1-ur-02",
+      "indikator": "Mengetahui jam tidur anak kelas 3",
+      "soal": "Berapa jam waktu tidur malam yang baik bagi anak kelas 3 SD, dan jam berapa sebaiknya mulai tidur?",
+      "skor": 10,
+      "kunci": "Sekitar 9–11 jam setiap malam; sebaiknya mulai tidur sekitar pukul 20.00–20.30 WIB agar bisa bangun segar pukul 05.30.",
+      "pedoman": "Durasi 9–11 jam skor 5, jam tidur wajar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-8-1-ur-03",
+      "indikator": "Menjelaskan akibat kurang tidur",
+      "soal": "Tuliskan dua akibat buruk jika seorang anak sering tidur terlalu larut malam karena bermain gawai!",
+      "skor": 10,
+      "kunci": "1. Mudah mengantuk dan sulit berkonsentrasi belajar di sekolah. 2. Mata cepat lelah serta daya tahan tubuh menurun.",
+      "pedoman": "Setiap akibat tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-8-1-ur-04",
+      "indikator": "Menyebutkan komponen Isi Piringku",
+      "soal": "Sebutkan empat komponen makanan pokok dalam panduan gizi seimbang 'Isi Piringku'!",
+      "skor": 12,
+      "kunci": "1. Makanan pokok (karbohidrat). 2. Lauk-pauk (protein). 3. Sayuran. 4. Buah-buahan.",
+      "pedoman": "Setiap komponen tepat skor 3 (total 12).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pjok-8-1-ur-05",
+      "indikator": "Menyebutkan fungsi makanan pokok dan lauk",
+      "soal": "Apa perbedaan fungsi utama makanan pokok (nasi/jagung) dan lauk-pauk (ikan/tempe) bagi tubuh?",
+      "skor": 10,
+      "kunci": "Makanan pokok memberi tenaga (energi) untuk beraktivitas, sedangkan lauk-pauk berprotein berfungsi membangun otot dan membantu pertumbuhan.",
+      "pedoman": "Fungsi makanan pokok skor 5, fungsi lauk-pauk skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-8-1-ur-06",
+      "indikator": "Menyusun menu sehat khas Sidoarjo",
+      "soal": "Buatlah satu contoh menu makan siang bergizi seimbang lengkap dengan minuman untuk anak di Sidoarjo!",
+      "skor": 10,
+      "kunci": "Contoh: Nasi putih hangat, ikan bandeng goreng/bakar dan tempe, sayur bayam bening, potongan pepaya/jeruk, dan segelas air putih.",
+      "pedoman": "Memuat karbohidrat, protein, sayur, buah, dan air putih skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pjok-8-1-ur-07",
+      "indikator": "Menjelaskan pentingnya sarapan pagi",
+      "soal": "Mengapa kita perlu sarapan pagi sebelum berangkat ke sekolah?",
+      "skor": 9,
+      "kunci": "Karena sarapan memberi energi bagi tubuh dan otak setelah tidur semalaman sehingga kita semangat dan fokus saat belajar.",
+      "pedoman": "Jawaban tepat skor 9.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-8-1-ur-08",
+      "indikator": "Mengetahui ciri jajanan tidak sehat",
+      "soal": "Sebutkan dua ciri jajanan di pinggir jalan yang sebaiknya tidak dibeli!",
+      "skor": 10,
+      "kunci": "1. Tidak tertutup rapat sehingga dihinggapi lalat atau debu. 2. Warnanya terlalu mencolok, berbau tengik, atau terlalu manis/asin.",
+      "pedoman": "Setiap ciri tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-8-1-ur-09",
+      "indikator": "Memilih aktivitas waktu luang",
+      "soal": "Berikan dua contoh cara memanfaatkan waktu luang di sore hari agar tubuh tetap sehat dan bermanfaat!",
+      "skor": 10,
+      "kunci": "1. Bermain permainan tradisional atau bersepeda bersama teman. 2. Membantu orang tua menyiram tanaman atau merapikan halaman.",
+      "pedoman": "Setiap contoh tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-8-1-ur-10",
+      "indikator": "Menjelaskan minum air putih",
+      "soal": "Mengapa air putih jauh lebih baik diminum setiap hari daripada minuman kemasan yang sangat manis?",
+      "skor": 10,
+      "kunci": "Karena air putih murni menghidrasi tubuh tanpa gula berlebih atau pengawet yang dapat merusak gigi dan kesehatan.",
+      "pedoman": "Alasan tepat skor 10.",
+      "jumlahGaris": 2
+    }
+  ]
+}

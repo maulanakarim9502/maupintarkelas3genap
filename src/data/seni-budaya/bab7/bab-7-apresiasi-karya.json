@@ -1,0 +1,523 @@
+{
+  "id": "seni-bab7-1",
+  "mapelId": "seni-budaya",
+  "mapel": "Seni dan Budaya (Seni Rupa)",
+  "babNo": 7,
+  "babJudul": "Apresiasi Karya dan Jurnal Visual",
+  "subBabNo": 1,
+  "subBabKode": "Bab 7",
+  "subBabJudul": "Apresiasi Karya Seni dan Jurnal Visual",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada Buku Panduan Guru Seni Rupa SD/MI Kelas III (Rizki Raindriati, Kemendikbudristek 2022) Unit 10 Apresiasi Karya & Jurnal Visual serta SK BSKAP 032/H/KR/2024.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Seni Rupa: Peserta didik mampu merefleksikan dan mengapresiasi karya seni rupa sendiri maupun teman dengan bahasa santun serta mendokumentasikan gagasan dalam jurnal visual."
+  ],
+  "atp": [
+    "Menjelaskan pengertian apresiasi karya seni rupa dengan bahasa sederhana.",
+    "Memberikan pujian tulus dan saran membangun secara sopan terhadap karya teman.",
+    "Mengenal fungsi jurnal visual (sketchbook) untuk menyimpan sketsa, ide, bahan, dan catatan refleksi.",
+    "Mempersiapkan pameran mini hasil karya kelas 3 dengan rapi dan tertib."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Apresiasi Seni",
+      "arti": "Kegiatan mengamati, memahami, menilai, dan menghargai suatu karya seni dengan tulus dan santun.",
+      "contoh": "Siswa kelas 3 berlatih apresiasi seni saat memajang gambar teman di papan karya."
+    },
+    {
+      "istilah": "Jurnal Visual",
+      "arti": "Buku catatan bergambar (sketchbook) berisi sketsa ide, percobaan warna, catatan bahan, dan refleksi diri saat berkarya.",
+      "contoh": "Di jurnal visualnya, Dito menggambar rancangan celengan sebelum membuatnya dari kardus."
+    },
+    {
+      "istilah": "Pameran Kelas",
+      "arti": "Kegiatan memajang dan menampilkan hasil karya seni siswa agar dapat dilihat serta diapresiasi bersama.",
+      "contoh": "Di akhir semester genap, kelas 3 mengadakan pameran mini untuk karya 2D dan 3D."
+    },
+    {
+      "istilah": "Kritik Membangun",
+      "arti": "Saran atau masukan yang disampaikan dengan lembut dan sopan agar karya teman bisa menjadi lebih baik lagi.",
+      "contoh": "'Kombinasi warnanya sudah cerah! Mungkin garis tepinya bisa ditebalkan supaya makin jelas.'"
+    },
+    {
+      "istilah": "Refleksi Diri",
+      "arti": "Menengok kembali proses belajar kita: apa yang sudah baik, kesulitan yang ditemui, dan hal yang ingin diperbaiki nanti.",
+      "contoh": "Setelah menggambar pemandangan Porong, Rani menuliskan perasaan senangnya di jurnal visual."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana perasaanmu jika lukisan yang sudah kamu kerjakan berjam-jam dipuji teman karena warnanya serasi?",
+    "Mengapa para pelukis dan perancang baju selalu membawa buku sketsa ke mana pun mereka pergi?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Langkah Apresiasi Karya Seni Secara Santun"
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-apresiasi-karya"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Empat Langkah Mengapresiasi Karya Teman",
+      "berurut": true,
+      "item": [
+        "Amati dengan saksama: perhatikan warna, bentuk, garis, tekstur, dan kerapian karya.",
+        "Pahami cerita atau bahan yang dipakai: tanyakan dengan ramah ide di balik karya temanmu.",
+        "Berikan pujian yang jujur dan tulus: sebutkan bagian yang paling kamu suka atau paling unik.",
+        "Beri saran membangun bila diminta: sampaikan dengan kata santun, DILARANG mengejek atau menertawakan!"
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Contoh Kalimat Apresiasi Santun vs Kalimat yang Harus Dihindari",
+      "header": [
+        "Sikap",
+        "Contoh Kalimat Saat Melihat Karya Teman",
+        "Dampak bagi Teman"
+      ],
+      "baris": [
+        [
+          "Apresiasi Santun",
+          "'Wah, perpaduan warna biru dan hijau di lukisanmu sejuk sekali! Boleh aku lihat cara kamu mewarnai awannya?'",
+          "Teman merasa dihargai, bangga, dan semangat terus berkarya"
+        ],
+        [
+          "Saran Membangun",
+          "'Bentuk rumahnya sudah rapi! Kalau atapnya diberi warna kontras pasti makin menonjol.'",
+          "Teman mendapat ide perbaikan tanpa sakit hati"
+        ],
+        [
+          "Sikap Buruk (Hindari)",
+          "'Gambarmu jelek sekali, tidak mirip sama sekali!'",
+          "Menyakiti hati teman dan membuat teman takut berkarya lagi"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Mengenal Jurnal Visual dan Pameran Mini Kelas"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Isi Jurnal Visual Siswa & Persiapan Pameran",
+      "berurut": false,
+      "item": [
+        "Isi jurnal visual: (1) judul proyek & tanggal, (2) sketsa/coretan ide awal, (3) daftar alat-bahan, (4) catatan kendala & solusi, (5) refleksi perasaan.",
+        "Adab pameran kelas: pasang label nama pembuat & judul karya, jaga kebersihan ruang, dan TIDAK menyentuh karya 3D teman sembarangan."
+      ]
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Pilih Kalimat Apresiasi Terbaik!",
+      "pertanyaan": "Jika temanmu membuat kolase biji jagung yang sedikit berlubang di sudut kanan tetapi gambar kupu-kupunya sangat simetris, bagaimana cara kamu memberi apresiasi?",
+      "petunjuk": "Mulai dengan pujian bagian terbaik, lalu beri saran lembut di akhir.",
+      "jawaban": "'Kupu-kupu dari biji jagungmu rapi dan simetris sekali! Sudut kanan itu kalau diisi beberapa biji lagi pasti jadi makin penuh dan bagus.'"
+    }
+  ],
+  "tahukahKamu": "Seniman terkenal dunia seperti Raden Saleh dan Affandi dari Indonesia selalu membuat banyak sketsa di buku catatan sebelum melukis di kanvas besar. Di Sidoarjo, banyak perajin Batik Jetis juga menggambar pola di kertas pola dulu sebelum membatik kain!",
+  "rangkuman": [
+    "Apresiasi seni adalah sikap mengamati, memahami, dan menghargai karya seni rupa sendiri maupun orang lain.",
+    "Saat mengapresiasi karya teman, gunakan bahasa yang sopan, beri pujian tulus, saran membangun, dan jangan pernah mengejek.",
+    "Jurnal visual adalah buku catatan sketsa, rencana alat-bahan, dan refleksi perjalanan berkarya siswa.",
+    "Dalam pameran kelas, pengunjung wajib menjaga kerapian, memberi label nama pada karya, dan tidak merusak karya yang dipamerkan."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD/MI Kelas III",
+      "penulis": "Rizki Raindriati",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 10 Apresiasi Karya & Jurnal Visual",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-apresiasi-karya",
+      "file": "",
+      "caption": "Empat langkah mengapresiasi karya seni rupa secara santun serta fungsi jurnal visual.",
+      "alt": "Diagram langkah amati, pahami, hargai, dan catat di jurnal visual",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "seni-7-1-pg-01",
+      "indikator": "Memahami arti apresiasi seni",
+      "soal": "Kegiatan mengamati, memahami, dan menghargai hasil karya seni milik sendiri maupun teman disebut ....",
+      "pilihan": {
+        "A": "apresiasi seni",
+        "B": "menghapus gambar",
+        "C": "berlomba lari",
+        "D": "membuang karya"
+      },
+      "kunci": "A",
+      "pembahasan": "Apresiasi berarti menghargai keunikan dan usaha di balik suatu karya seni.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-02",
+      "indikator": "Memahami arti jurnal visual",
+      "soal": "Buku catatan khusus berisi sketsa rancangan, percobaan warna, dan cerita pengalaman berkarya disebut ....",
+      "pilihan": {
+        "A": "daftar hadir",
+        "B": "jurnal visual",
+        "C": "kamus berhitung",
+        "D": "buku kas kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Jurnal visual membantu siswa menyimpan ide dan merefleksikan proses belajar seni rupa.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-03",
+      "indikator": "Memahami tujuan pameran kelas",
+      "soal": "Tujuan diadakannya pameran mini karya seni di akhir semester adalah ....",
+      "pilihan": {
+        "A": "menjual semua buku pelajaran",
+        "B": "mengotori dinding sekolah",
+        "C": "menampilkan dan mengapresiasi bersama karya-karya terbaik siswa",
+        "D": "menyembunyikan hasil gambar"
+      },
+      "kunci": "C",
+      "pembahasan": "Pameran kelas menumbuhkan rasa percaya diri siswa dan melatih saling menghargai karya teman.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-04",
+      "indikator": "Mengetahui larangan saat apresiasi",
+      "soal": "Sikap yang DILARANG saat melihat hasil lukisan atau kerajinan teman adalah ....",
+      "pilihan": {
+        "A": "tersenyum ramah",
+        "B": "bertanya tentang bahan yang dipakai",
+        "C": "memuji perpaduan warnanya",
+        "D": "mengejek, menertawakan, atau mencoret-coret karya teman"
+      },
+      "kunci": "D",
+      "pembahasan": "Mengejek dan merusak karya melukai perasaan teman serta melanggar adab apresiasi seni.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-05",
+      "indikator": "Mengenali isi label karya pameran",
+      "soal": "Kertas label kecil di dekat karya yang dipamerkan sebaiknya mencantumkan informasi ....",
+      "pilihan": {
+        "A": "nama pembuat, kelas, judul karya, dan bahan yang digunakan",
+        "B": "harga makanan di kantin",
+        "C": "nomor sepatu pengunjung",
+        "D": "daftar ulangan matematika"
+      },
+      "kunci": "A",
+      "pembahasan": "Label karya memudahkan pengunjung mengenal siapa penciptanya dan apa judul serta teknik karyanya.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-06",
+      "indikator": "Mengenali fungsi sketsa awal",
+      "soal": "Sebelum membuat karya besar atau patung 3 dimensi, kita membuat sketsa di jurnal visual agar ....",
+      "pilihan": {
+        "A": "kertas cepat habis",
+        "B": "memiliki bayangan rancangan bentuk, ukuran, dan bahan yang dibutuhkan",
+        "C": "tidak perlu menggunakan pensil",
+        "D": "karya selesai tanpa bahan"
+      },
+      "kunci": "B",
+      "pembahasan": "Sketsa awal menjadi panduan agar pembuatan karya lebih terarah dan rapi.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-07",
+      "indikator": "Mengetahui adab menjaga karya 3D",
+      "soal": "Saat mengunjungi pameran kelas yang memajang celengan tanah liat atau miniatur kardus, tangan kita sebaiknya ....",
+      "pilihan": {
+        "A": "memegang-megang dan memutar semua patung tanpa izin",
+        "B": "menjatuhkan karya di meja",
+        "C": "mengamati dari jarak aman tanpa menyentuh karya tanpa izin",
+        "D": "mengambil karya milik kelas lain"
+      },
+      "kunci": "C",
+      "pembahasan": "Menjaga jarak aman mencegah karya rapuh terjatuh atau berubah bentuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-08",
+      "indikator": "Memahami arti refleksi diri",
+      "soal": "Menuliskan hal apa yang sudah bagus dan apa yang terasa sulit setelah membuat karya di jurnal visual disebut ....",
+      "pilihan": {
+        "A": "berbohong",
+        "B": "menyontek",
+        "C": "memamerkan uang",
+        "D": "refleksi diri"
+      },
+      "kunci": "D",
+      "pembahasan": "Refleksi diri membantu kita mengenali kelebihan dan hal yang dapat ditingkatkan pada karya berikutnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-09",
+      "indikator": "Memilih kalimat pujian santun",
+      "soal": "Manakah kalimat apresiasi yang paling santun untuk karya stempel daun buatan temanmu?",
+      "pilihan": {
+        "A": "'Susunan daun cetakanmu rapi dan warnanya cerah sekali!'",
+        "B": "'Ah, warna daunnya tidak jelas dan berantakan.'",
+        "C": "'Kenapa kamu cuma pakai daun mangga, tidak kreatif?'",
+        "D": "'Karyaku pasti lebih mahal dari punyamu.'"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat A tulus menyebutkan kelebihan nyata pada karya teman secara sopan.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-10",
+      "indikator": "Mengenali langkah pertama apresiasi",
+      "soal": "Langkah pertama yang kita lakukan sebelum memberi pendapat terhadap sebuah lukisan di papan pajangan adalah ....",
+      "pilihan": {
+        "A": "langsung memberi kritik tanpa melihat gambar",
+        "B": "mengamati gambar tersebut dengan cermat (warna, garis, bentuk, dan temanya)",
+        "C": "berbalik badan membelakangi lukisan",
+        "D": "bertanya kepada teman yang tidak ikut menggambar"
+      },
+      "kunci": "B",
+      "pembahasan": "Mengamati dengan cermat adalah dasar agar komentar dan pujian kita tepat sasaran.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-11",
+      "indikator": "Mengenali keunikan setiap karya",
+      "soal": "Dalam satu kelas seluruh siswa diminta menggambar Candi Pari Porong, ternyata hasilnya berbeda-beda gaya dan warnanya. Hal itu menunjukkan bahwa ....",
+      "pilihan": {
+        "A": "hanya satu gambar yang boleh disebut benar",
+        "B": "siswa tidak mau belajar bersama",
+        "C": "setiap anak memiliki ciri khas imajinasi dan kreativitas unik yang patut dihargai",
+        "D": "semua anak salah menggambar"
+      },
+      "kunci": "C",
+      "pembahasan": "Seni rupa menghargai keunikan cara pandang dan gaya pribadi masing-masing anak.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-12",
+      "indikator": "Membedakan karya sendiri untuk pameran",
+      "soal": "Jika kamu diminta menata hasil karya di meja pameran kelas, cara penataan yang paling baik adalah ....",
+      "pilihan": {
+        "A": "menumpuk semua lukisan dalam satu kardus tertutup",
+        "B": "meletakkan karya basah di atas buku teman",
+        "C": "menaruh label nama secara terbalik",
+        "D": "menyusun karya sejajar rapi dengan jarak cukup, terang, dan diberi label jelas"
+      },
+      "kunci": "D",
+      "pembahasan": "Penataan rapi dan pencahayaan baik membuat pengunjung nyaman mengamati setiap karya.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-13",
+      "indikator": "Menyikapi karya sendiri yang belum sempurna",
+      "soal": "Warna cat air di gambarmu sedikit meleber melewati garis tepi. Sikap terbaik untuk refleksi dirimu adalah ....",
+      "pilihan": {
+        "A": "tidak berkecil hati, mencatatnya sebagai pengalaman agar besok memakai lebih sedikit air",
+        "B": "merobek buku gambar di depan teman-teman",
+        "C": "berhenti menggambar selamanya",
+        "D": "menyalahkan kuas milik teman"
+      },
+      "kunci": "A",
+      "pembahasan": "Kesalahan kecil adalah bagian alami proses belajar seni rupa untuk menjadi lebih terampil.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-14",
+      "indikator": "Menyebutkan contoh isi jurnal visual",
+      "soal": "Selain sketsa gambar, benda berikut yang dapat ditempel atau dicatat di dalam jurnal visual adalah ....",
+      "pilihan": {
+        "A": "makanan berkuah panas",
+        "B": "sampel potongan kertas warna, hasil percobaan warna, dan catatan bahan",
+        "C": "batu bata utuh seberat 2 kg",
+        "D": "air mineral satu botol"
+      },
+      "kunci": "B",
+      "pembahasan": "Potongan sampel warna, pola cetak kecil, dan catatan ide mudah disimpan rapi di jurnal visual.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-15",
+      "indikator": "Menanggapi apresiasi teman",
+      "soal": "Saat temanmu memuji kerapian kolase biji-bijian buatanmu di pameran, tanggapan santun yang sebaiknya kamu ucapkan adalah ....",
+      "pilihan": {
+        "A": "'Ah, memang cuma punyaku yang paling hebat!'",
+        "B": "'Jangan lihat punyaku, pergi sana!'",
+        "C": "'Terima kasih banyak! Karyamu juga bagus sekali warnanya.'",
+        "D": "diam dan membuang muka"
+      },
+      "kunci": "C",
+      "pembahasan": "Mengucapkan terima kasih dan balik mengapresiasi karya teman menumbuhkan suasana akrab di kelas.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-16",
+      "indikator": "Memahami alasan melestarikan karya budaya",
+      "soal": "Mengunjungi pameran batik tulis Jetis Sidoarjo bersama guru dan teman merupakan bentuk apresiasi terhadap ....",
+      "pilihan": {
+        "A": "makanan cepat saji",
+        "B": "permainan daring",
+        "C": "alat kebersihan plastik",
+        "D": "warisan seni dan budaya perajin daerah sendiri"
+      },
+      "kunci": "D",
+      "pembahasan": "Apresiasi terhadap kerajinan lokal menumbuhkan rasa bangga serta membantu pelestarian budaya daerah.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-17",
+      "indikator": "Memberi saran membangun tanpa menyinggung",
+      "soal": "Gambar poster temanmu sudah sangat bagus, tetapi tulisan judulnya terlalu kecil dan berwarna kuning muda di atas kertas putih sehingga agak sulit dibaca. Kalimat saran terbaik adalah ....",
+      "pilihan": {
+        "A": "'Gambar postermu menarik sekali! Jika judulnya diperbesar atau diberi warna gelap pasti makin jelas terbaca dari jauh.'",
+        "B": "'Judulmu tidak kelihatan sama sekali, kamu salah pilih warna!'",
+        "C": "'Poster seperti ini tidak boleh dipajang.'",
+        "D": "'Kertasmu terlalu putih, ganti saja semuanya.'"
+      },
+      "kunci": "A",
+      "pembahasan": "Saran membangun selalu diawali penghargaan terhadap bagian baiknya lalu diikuti usulan konkret yang sopan.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-7-1-pg-18",
+      "indikator": "Menganalisis kegunaan catatan jurnal visual",
+      "soal": "Dua bulan lalu Sari berhasil mencampur warna cat sehingga menghasilkan warna ungu kecokelatan yang sangat unik, namun hari ini ia lupa takaran campurannya. Masalah ini bisa dicegah bila sejak awal Sari ....",
+      "pilihan": {
+        "A": "membuang semua kuasnya",
+        "B": "mencatat percobaan campuran warna tersebut di jurnal visualnya",
+        "C": "membeli kaleng cat baru tiap hari",
+        "D": "melarang teman bertanya"
+      },
+      "kunci": "B",
+      "pembahasan": "Jurnal visual berperan sebagai catatan arsip teknik dan percobaan warna agar bisa dipakai lagi nanti.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-7-1-pg-19",
+      "indikator": "Menyusun tata cara pameran ramah pengunjung",
+      "soal": "Panitia pameran kelas 3 ingin pengunjung mudah memberi komentar positif atas karya teman-temannya. Ide kreatif yang paling sesuai adalah ....",
+      "pilihan": {
+        "A": "menutup seluruh ruangan dengan kain hitam",
+        "B": "melarang siapa pun berbicara selama pameran",
+        "C": "menyediakan kotak atau papan catatan 'Pesan Pujian untuk Karyamu' berisi kertas tempel warna",
+        "D": "mematikan seluruh lampu kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Papan komentar positif melatih siswa terbiasa menulis kalimat apresiasi secara santun dan menyenangkan.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-7-1-pg-20",
+      "indikator": "Menyimpulkan sikap menghargai hasil usaha",
+      "soal": "Mengapa dalam apresiasi seni kita tetap menghargai karya teman meskipun bentuknya sederhana?",
+      "pilihan": {
+        "A": "Karena hanya karya mahal yang bagus",
+        "B": "Karena gambar sederhana dibuat dalam waktu satu detik",
+        "C": "Karena semua anak harus meniru satu bentuk yang sama persis",
+        "D": "Karena setiap karya mencerminkan kejujuran ide, ketekunan waktu, dan usaha terbaik pembuatnya"
+      },
+      "kunci": "D",
+      "pembahasan": "Apresiasi menghargai proses, ketekunan, dan keunikan ekspresi anak, bukan sekadar kesempurnaan teknik.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-7-1-ur-01",
+      "indikator": "Menjelaskan arti apresiasi seni",
+      "soal": "Apa yang dimaksud dengan apresiasi karya seni rupa?",
+      "skor": 8,
+      "kunci": "Kegiatan mengamati, memahami, menilai dengan adil, dan menghargai karya seni rupa sendiri maupun orang lain dengan tulus.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-7-1-ur-02",
+      "indikator": "Menyebutkan 4 langkah apresiasi",
+      "soal": "Tuliskan empat langkah cara mengapresiasi karya seni teman di pameran kelas!",
+      "skor": 12,
+      "kunci": "1. Amati karya dengan cermat (warna, bentuk, tekstur). 2. Pahami ide dan bahan yang digunakan. 3. Berikan pujian yang tulus. 4. Beri saran membangun secara sopan tanpa mengejek.",
+      "pedoman": "Setiap langkah tepat skor 3 (total 12).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "seni-7-1-ur-03",
+      "indikator": "Menulis kalimat pujian santun",
+      "soal": "Tuliskan satu contoh kalimat pujian yang sopan dan tulus untuk karya temanmu!",
+      "skor": 10,
+      "kunci": "Contoh: 'Wah, perpaduan warna biru dan kuning di lukisan lautmu serasi sekali dan tampak sangat ceria!'",
+      "pedoman": "Kalimat pujian tulus, sopan, dan menyebut kelebihan karya skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-7-1-ur-04",
+      "indikator": "Menulis saran membangun santun",
+      "soal": "Bagaimana cara menyampaikan saran yang sopan jika karya temanmu terlihat agak kurang rapi di salah satu bagian?",
+      "skor": 10,
+      "kunci": "Puji dahulu kelebihan karyanya, lalu sampaikan saran perbaikan dengan kata-kata lembut (misalnya: 'Bentuk rumahnya bagus! Kalau potongan kertas atapnya dirapikan sedikit pasti makin keren').",
+      "pedoman": "Ada pujian awal dan saran lembut skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "seni-7-1-ur-05",
+      "indikator": "Menjelaskan arti jurnal visual",
+      "soal": "Apakah kegunaan buku jurnal visual (sketchbook) bagi siswa saat belajar seni rupa?",
+      "skor": 10,
+      "kunci": "Sebagai tempat menyimpan sketsa rancangan ide, mencoba warna/tekstur, mencatat alat bahan, serta menuliskan refleksi pengalaman berkarya.",
+      "pedoman": "Menyebut minimal 2 fungsi utama skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-7-1-ur-06",
+      "indikator": "Menyebutkan 3 hal catatan refleksi",
+      "soal": "Tuliskan dua pertanyaan yang bisa kamu jawab saat melakukan refleksi diri setelah selesai membuat karya seni!",
+      "skor": 10,
+      "kunci": "Contoh: 1. Bagian mana dari karyaku yang paling aku sukai? 2. Kesulitan apa yang aku temui dan bagaimana aku ingin memperbaikinya lain kali?",
+      "pedoman": "Setiap pertanyaan refleksi tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-7-1-ur-07",
+      "indikator": "Menyebutkan persiapan pameran mini",
+      "soal": "Sebutkan tiga hal yang perlu disiapkan kelasmu sebelum mengadakan pameran mini hasil karya!",
+      "skor": 9,
+      "kunci": "1. Memilih dan menata karya 2D/3D di meja atau papan pajang. 2. Memasang label nama pembuat dan judul karya. 3. Menjaga kebersihan dan kerapian ruang kelas.",
+      "pedoman": "Setiap persiapan tepat skor 3.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "seni-7-1-ur-08",
+      "indikator": "Mengetahui adab pengunjung pameran",
+      "soal": "Sebutkan dua aturan sopan yang harus dipatuhi pengunjung saat melihat karya 3 dimensi milik teman!",
+      "skor": 10,
+      "kunci": "1. Tidak menyentuh, memindahkan, atau merusak karya tanpa izin. 2. Tidak mengejek dan tetap tertib berjalan bergantian.",
+      "pedoman": "Setiap aturan tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-7-1-ur-09",
+      "indikator": "Menyikapi komentar teman dengan lapang dada",
+      "soal": "Apa yang sebaiknya kamu ucapkan dan lakukan jika ada teman yang memberi saran membangun terhadap karyamu?",
+      "skor": 10,
+      "kunci": "Mengucapkan terima kasih dengan senyum, mendengarkan sarannya dengan lapang dada, dan menggunakannya untuk perbaikan karya berikutnya.",
+      "pedoman": "Sikap sopan dan terbuka menerima saran skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-7-1-ur-10",
+      "indikator": "Menjelaskan alasan tidak mengejek",
+      "soal": "Mengapa kita tidak boleh menertawakan atau mengejek karya seni teman meskipun terlihat berbeda dari milik kita?",
+      "skor": 11,
+      "kunci": "Karena setiap anak punya kreativitas unik yang berbeda dan sudah berusaha keras; mengejek akan melukai hati serta mematahkan semangat teman.",
+      "pedoman": "Menghargai usaha/keunikan dan menjaga perasaan teman skor 11.",
+      "jumlahGaris": 3
+    }
+  ]
+}

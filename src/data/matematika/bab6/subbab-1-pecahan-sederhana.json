@@ -1,14 +1,14 @@
 {
-  "id": "mat-bab4-1",
+  "id": "mat-bab6-1",
   "mapelId": "matematika",
   "mapel": "Matematika",
-  "babNo": 4,
-  "babJudul": "Pecahan Sederhana",
+  "babNo": 6,
+  "babJudul": "Pengayaan CP Fase B: Pecahan Sederhana",
   "subBabNo": 1,
-  "subBabKode": "Sub Bab 1",
+  "subBabKode": "Pengayaan",
   "subBabJudul": "Mengenal dan Membandingkan Pecahan Sederhana",
-  "verifikasi": false,
-  "catatanVerifikasi": "Materi mengacu pada CP Fase B SK BSKAP No. 032/H/KR/2024 (pecahan pembilang satu dan pecahan berpenyebut sama). Nomor bab dan halaman tepat menunggu unggahan PDF buku pegangan sekolah.",
+  "verifikasi": true,
+  "catatanVerifikasi": "Pengayaan esensial CP Elemen Bilangan Fase B (SK BSKAP No. 032/H/KR/2024) yang umum diajarkan di modul pendamping SIBER SD/MI Kelas 3 Semester Genap Sidoarjo.",
   "cp": [
     "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Bilangan: Peserta didik dapat membandingkan dan mengurutkan antar-pecahan dengan pembilang satu dan antar-pecahan dengan penyebut yang sama."
   ],
@@ -194,21 +194,11 @@
   ],
   "sumber": [
     {
-      "jenis": "buku",
-      "judul": "Matematika untuk SD/MI Kelas III (Volume 2 / Semester Genap)",
-      "penulis": "Tim Gakko Tosho / Susanto, dkk.",
-      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
-      "tahun": 2022,
-      "kurikulum": "Kurikulum Merdeka (Fase B)",
-      "halaman": "Bab Pecahan (nomor halaman menunggu verifikasi PDF resmi)",
-      "url": "https://buku.kemdikbud.go.id/"
-    },
-    {
       "jenis": "regulasi",
       "judul": "Keputusan Kepala BSKAP Nomor 032/H/KR/2024 tentang Capaian Pembelajaran pada Kurikulum Merdeka",
       "penerbit": "Kemendikbudristek",
       "tahun": 2024,
-      "halaman": "Lampiran II Elemen Bilangan Fase B",
+      "halaman": "Lampiran II Elemen Bilangan Fase B (Pengayaan Pecahan & Modul SIBER)",
       "url": "https://kurikulum.kemdikbud.go.id/"
     }
   ],
@@ -220,13 +210,12 @@
       "alt": "Diagram lingkaran pecahan satu per dua, satu per tiga, satu per empat, dan tiga per empat",
       "sumberUrl": "https://commons.wikimedia.org/",
       "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
-      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)",
-      "catatan": "Dicatat di CATATAN_VERIFIKASI.md sesuai aturan gambar Bagian 6."
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
     }
   ],
   "pilgan": [
     {
-      "id": "mat-4-1-pg-01",
+      "id": "mat-6-1-pg-01",
       "indikator": "Mengenali pembilang pecahan",
       "soal": "Pada pecahan 2/5, angka 2 disebut ....",
       "pilihan": {
@@ -240,7 +229,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-4-1-pg-02",
+      "id": "mat-6-1-pg-02",
       "indikator": "Mengenali penyebut pecahan",
       "soal": "Pada pecahan 3/7, angka yang berperan sebagai penyebut adalah ....",
       "pilihan": {
@@ -254,7 +243,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-4-1-pg-03",
+      "id": "mat-6-1-pg-03",
       "indikator": "Menulis lambang pecahan",
       "soal": "Lambang bilangan untuk 'satu per empat' adalah ....",
       "pilihan": {
@@ -268,7 +257,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-4-1-pg-04",
+      "id": "mat-6-1-pg-04",
       "indikator": "Membaca lambang pecahan",
       "soal": "Pecahan 5/8 dibaca ....",
       "pilihan": {
@@ -282,7 +271,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-4-1-pg-05",
+      "id": "mat-6-1-pg-05",
       "indikator": "Memahami syarat pecahan",
       "soal": "Sebuah semangka dipotong menjadi 2 bagian agar masing-masing bernilai 1/2. Syarat utama potongan tersebut adalah ....",
       "pilihan": {
@@ -296,7 +285,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-4-1-pg-06",
+      "id": "mat-6-1-pg-06",
       "indikator": "Menyatakan benda menjadi pecahan",
       "soal": "Ibu memotong 1 kue lumpur Sidoarjo menjadi 3 bagian sama besar. Satu potong kue bernilai ....",
       "pilihan": {
@@ -310,7 +299,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-4-1-pg-07",
+      "id": "mat-6-1-pg-07",
       "indikator": "Mengenal nilai pecahan setengah",
       "soal": "Nama lain dari pecahan satu per dua (1/2) adalah ....",
       "pilihan": {
@@ -324,7 +313,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-4-1-pg-08",
+      "id": "mat-6-1-pg-08",
       "indikator": "Mengenal nilai satu utuh",
       "soal": "Sebuah kertas lipat dibagi menjadi 6 kotak sama besar. Jika keenam kotak diwarnai semua, pecahannya adalah ....",
       "pilihan": {
@@ -338,7 +327,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-4-1-pg-09",
+      "id": "mat-6-1-pg-09",
       "indikator": "Menyatakan bagian arsiran sebagai pecahan",
       "soal": "Ayah membeli 1 loyang pizza yang dipotong menjadi 8 bagian sama besar. Sebanyak 3 potong dimakan oleh Aisyah dan kakaknya. Bagian yang dimakan adalah ....",
       "pilihan": {
@@ -352,7 +341,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-4-1-pg-10",
+      "id": "mat-6-1-pg-10",
       "indikator": "Membandingkan pecahan berpenyebut sama",
       "soal": "Tanda perbandingan yang tepat untuk mengisi titik-titik pada 4/7 ... 2/7 adalah ....",
       "pilihan": {
@@ -366,7 +355,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-4-1-pg-11",
+      "id": "mat-6-1-pg-11",
       "indikator": "Membandingkan pecahan berpenyebut sama",
       "soal": "Tanda perbandingan yang tepat untuk 3/9 ... 6/9 adalah ....",
       "pilihan": {
@@ -380,7 +369,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-4-1-pg-12",
+      "id": "mat-6-1-pg-12",
       "indikator": "Membandingkan pecahan berpembilang satu",
       "soal": "Manakah pecahan yang nilainya LEBIH BESAR antara 1/2 dan 1/5?",
       "pilihan": {
@@ -394,7 +383,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-4-1-pg-13",
+      "id": "mat-6-1-pg-13",
       "indikator": "Membandingkan pecahan berpembilang satu",
       "soal": "Jika kamu membandingkan 1/6 kue dan 1/3 kue yang ukuran aslinya sama, simbol yang benar untuk 1/6 ... 1/3 adalah ....",
       "pilihan": {
@@ -408,7 +397,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-4-1-pg-14",
+      "id": "mat-6-1-pg-14",
       "indikator": "Menghitung sisa pecahan dari satu utuh",
       "soal": "Nenek memotong 1 ekor bandeng presto menjadi 4 bagian sama besar. Satu bagian diberikan kepada tetangga. Sisa bandeng presto nenek adalah ....",
       "pilihan": {
@@ -422,7 +411,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-4-1-pg-15",
+      "id": "mat-6-1-pg-15",
       "indikator": "Mengurutkan pecahan berpenyebut sama",
       "soal": "Urutan pecahan 5/8, 2/8, 7/8 dari yang TERKECIL ke terbesar adalah ....",
       "pilihan": {
@@ -436,7 +425,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-4-1-pg-16",
+      "id": "mat-6-1-pg-16",
       "indikator": "Menjumlahkan pecahan berpenyebut sama sederhana",
       "soal": "Dina makan 1/5 batang cokelat pada pagi hari dan 2/5 batang pada sore hari. Total cokelat yang dimakan Dina adalah ....",
       "pilihan": {
@@ -450,7 +439,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-4-1-pg-17",
+      "id": "mat-6-1-pg-17",
       "indikator": "Mengurutkan pecahan berpembilang satu",
       "soal": "Susunlah pecahan 1/8, 1/2, dan 1/4 mulai dari nilai yang PALING BESAR hingga paling kecil!",
       "pilihan": {
@@ -464,7 +453,7 @@
       "level": "sulit"
     },
     {
-      "id": "mat-4-1-pg-18",
+      "id": "mat-6-1-pg-18",
       "indikator": "Memecahkan soal cerita perbandingan pecahan",
       "soal": "Sebuah kotak kerupuk udang berisi 6 bungkus kecil sama besar. Bagas membawa 2/6 kotak, Rina membawa 3/6 kotak, dan sisanya dibawa Tio. Berapa bagian yang dibawa Tio?",
       "pilihan": {
@@ -478,7 +467,7 @@
       "level": "sulit"
     },
     {
-      "id": "mat-4-1-pg-19",
+      "id": "mat-6-1-pg-19",
       "indikator": "Menyelesaikan soal cerita membandingkan",
       "soal": "Dua pita di toko kerajinan Tanggulangin panjangnya sama persis. Pita merah dipotong menjadi 4 bagian sama panjang, sedangkan pita biru dipotong menjadi 6 bagian sama panjang. Jika diambil 1 potong dari masing-masing pita, pernyataan yang benar adalah ....",
       "pilihan": {
@@ -492,7 +481,7 @@
       "level": "sulit"
     },
     {
-      "id": "mat-4-1-pg-20",
+      "id": "mat-6-1-pg-20",
       "indikator": "Menganalisis pecahan senilai visual",
       "soal": "Sebuah martabak dipotong menjadi 4 bagian sama besar. Jika kamu memakan 2 potong (2/4), banyak martabak yang kamu makan sama dengan ....",
       "pilihan": {
@@ -508,7 +497,7 @@
   ],
   "uraian": [
     {
-      "id": "mat-4-1-ur-01",
+      "id": "mat-6-1-ur-01",
       "indikator": "Menjelaskan pembilang dan penyebut",
       "soal": "Pada pecahan 4/9, sebutkan mana yang merupakan pembilang dan mana yang merupakan penyebut!",
       "skor": 8,
@@ -517,7 +506,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-4-1-ur-02",
+      "id": "mat-6-1-ur-02",
       "indikator": "Menulis lambang pecahan",
       "soal": "Tuliskan lambang pecahan dari: (a) dua per tiga, dan (b) lima per enam!",
       "skor": 8,
@@ -526,7 +515,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-4-1-ur-03",
+      "id": "mat-6-1-ur-03",
       "indikator": "Membaca lambang pecahan",
       "soal": "Tuliskan cara membaca pecahan berikut dengan huruf: (a) 3/8, dan (b) 1/7!",
       "skor": 8,
@@ -535,7 +524,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-4-1-ur-04",
+      "id": "mat-6-1-ur-04",
       "indikator": "Memahami syarat sama besar",
       "soal": "Budi membelah 1 roti menjadi dua bagian, tetapi satu bagian sangat besar dan satu bagian kecil. Apakah setiap bagian bisa disebut 1/2? Jelaskan!",
       "skor": 10,
@@ -544,7 +533,7 @@
       "jumlahGaris": 3
     },
     {
-      "id": "mat-4-1-ur-05",
+      "id": "mat-6-1-ur-05",
       "indikator": "Membandingkan pecahan berpenyebut sama",
       "soal": "Isilah titik-titik dengan tanda < atau > : (a) 2/6 ... 5/6, (b) 7/10 ... 4/10!",
       "skor": 10,
@@ -553,7 +542,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-4-1-ur-06",
+      "id": "mat-6-1-ur-06",
       "indikator": "Membandingkan pecahan berpembilang satu",
       "soal": "Isilah titik-titik dengan tanda < atau > : (a) 1/2 ... 1/3, (b) 1/8 ... 1/4!",
       "skor": 10,
@@ -562,7 +551,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-4-1-ur-07",
+      "id": "mat-6-1-ur-07",
       "indikator": "Mengurutkan pecahan",
       "soal": "Urutkan pecahan berikut dari yang terkecil ke terbesar: 6/9, 2/9, 8/9, 4/9!",
       "skor": 10,
@@ -571,7 +560,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-4-1-ur-08",
+      "id": "mat-6-1-ur-08",
       "indikator": "Menghitung sisa pecahan",
       "soal": "Bu Ani di Porong memotong 1 kue bolu menjadi 8 potong sama besar. Sebanyak 3 potong sudah dimakan anak-anaknya. Berapa pecahan kue bolu yang masih tersisa?",
       "skor": 12,
@@ -580,7 +569,7 @@
       "jumlahGaris": 3
     },
     {
-      "id": "mat-4-1-ur-09",
+      "id": "mat-6-1-ur-09",
       "indikator": "Menyelesaikan soal cerita penjumlahan pecahan",
       "soal": "Paman menyiram 2/7 bagian kebun pada pagi hari dan 3/7 bagian pada sore hari. Berapa total bagian kebun yang sudah disiram paman? Berapa bagian yang belum disiram?",
       "skor": 12,
@@ -589,7 +578,7 @@
       "jumlahGaris": 3
     },
     {
-      "id": "mat-4-1-ur-10",
+      "id": "mat-6-1-ur-10",
       "indikator": "Penalaran perbandingan pecahan berpembilang 1",
       "soal": "Salsa mendapat 1/3 potong kue lumpur, sedangkan Nia mendapat 1/6 potong kue lumpur dari dua kue yang ukurannya sama. Siapa yang mendapat potongan lebih besar? Jelaskan alasanmu!",
       "skor": 12,

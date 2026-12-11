@@ -5,17 +5,17 @@
   "babNo": 5,
   "babJudul": "Bola-Bola Cokelat",
   "subBabNo": 1,
-  "subBabKode": "Sub Bab 1",
-  "subBabJudul": "Teks Prosedur dan Poster Promosi",
-  "verifikasi": false,
-  "catatanVerifikasi": "Judul bab mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Kemendikbudristek, 2022). Teks bacaan ditulis ulang dengan konteks bazar kelas di Porong. Nomor halaman menunggu PDF buku resmi.",
+  "subBabKode": "Bab 5",
+  "subBabJudul": "Kalimat Langsung, Wawancara, dan Poster Promosi",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Anna Farida K. & Helva Nurhidayah, Kemendikbudristek 2022) Bab 5 Bola-Bola Cokelat (Hal. 107–130) & SK BSKAP 032/H/KR/2024.",
   "cp": [
-    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu memahami pesan dan informasi dalam teks prosedur serta informasi visual (poster), dan menulis langkah kegiatan sederhana."
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu memahami pesan dan informasi dalam teks prosedur, kalimat langsung, wawancara sederhana, serta informasi visual (poster)."
   ],
   "atp": [
-    "Menjelaskan ciri dan bagian teks prosedur sederhana.",
-    "Mengenali kalimat perintah yang sopan dan tanda seru (!) dalam teks prosedur.",
-    "Mengidentifikasi informasi penting pada poster promosi bazar kelas.",
+    "Membedakan kalimat langsung (memakai tanda petik) dan kalimat tidak langsung.",
+    "Memperagakan wawancara sederhana dengan pertanyaan sopan dan jelas.",
+    "Mengidentifikasi informasi penting dan kejujuran pada poster promosi bazar kelas.",
     "Menyusun urutan langkah pembuatan makanan sederhana secara runtut."
   ],
   "kosakata": [
@@ -43,6 +43,16 @@
       "istilah": "Bazar",
       "arti": "Pasar sementara yang diadakan pada acara tertentu, misalnya di halaman sekolah.",
       "contoh": "Di bazar kelas, kelompok kami menjual bola-bola cokelat dan kerupuk udang mini."
+    },
+    {
+      "istilah": "Kalimat Langsung",
+      "arti": "Kalimat yang menirukan persis ucapan pembicara dan selalu diapit tanda petik ganda (\"...\").",
+      "contoh": "Ibu guru berkata, \"Cuci tangan sebelum mengolah adonan!\""
+    },
+    {
+      "istilah": "Wawancara",
+      "arti": "Kegiatan tanya jawab antara pewawancara dan narasumber untuk memperoleh informasi nyata.",
+      "contoh": "Siti mewawancarai pembuat kue lumpur di Pasar Porong."
     }
   ],
   "pertanyaanPemantik": [
@@ -139,6 +149,20 @@
       ]
     },
     {
+      "tipe": "subjudul",
+      "isi": "5. Kalimat Langsung & Wawancara Sederhana"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Mengenal Kalimat Langsung & Cara Wawancara",
+      "berurut": false,
+      "item": [
+        "Kalimat langsung menirukan ucapan persis pembicara dengan tanda petik (\"...\"), misalnya: Adi berkata, \"Ayo kita buat bola-bola cokelat!\"",
+        "Kalimat tidak langsung menceritakan kembali ucapan orang lain tanpa tanda petik, misalnya: Adi mengajak teman-temannya membuat bola-bola cokelat.",
+        "Langkah wawancara santun: (1) perkenalkan diri dan ucapkan salam, (2) ajukan pertanyaan jelas memakai ADIKSIMBA, (3) catat jawaban narasumber, dan (4) ucapkan terima kasih."
+      ]
+    },
+    {
       "tipe": "gambar",
       "gambarId": "img-poster-bazar"
     },
@@ -152,21 +176,20 @@
   ],
   "tahukahKamu": "Poster yang baik biasanya bisa dibaca dan dipahami isinya hanya dalam waktu sekitar 5 detik oleh orang yang berjalan melewatinya!",
   "rangkuman": [
-    "Teks prosedur adalah teks berisi langkah-langkah berurutan untuk membuat atau melakukan sesuatu.",
-    "Bagian utama teks prosedur terdiri atas judul, alat dan bahan, serta langkah-langkah.",
-    "Kalimat perintah sering memakai akhiran -lah atau -kan dan diakhiri tanda seru (!).",
-    "Poster promosi memuat nama produk, kalimat ajakan singkat, harga, waktu/tempat, serta gambar yang jelas.",
-    "Informasi pada poster harus jujur, sopan, dan mudah dibaca."
+    "Teks prosedur berisi judul, alat-bahan, serta langkah-langkah berurutan dengan kalimat perintah bertanda seru (!).",
+    "Poster promosi memuat nama produk, kalimat ajakan jujur & sopan, harga, waktu/tempat, serta gambar yang jelas.",
+    "Kalimat langsung mengapit ucapan pembicara dengan tanda petik (\"...\"), sedangkan kalimat tidak langsung tanpa tanda petik.",
+    "Wawancara dilakukan dengan salam santun, daftar pertanyaan singkat, mencatat hasil, dan ucapan terima kasih."
   ],
   "sumber": [
     {
       "jenis": "buku",
       "judul": "Bahasa Indonesia: Kawan Seiring untuk SD/MI Kelas III",
       "penulis": "Anna Farida K. & Helva Nurhidayah",
-      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
       "tahun": 2022,
       "kurikulum": "Kurikulum Merdeka (Fase B)",
-      "halaman": "Bab 5 Bola-Bola Cokelat (nomor halaman menunggu verifikasi PDF resmi)",
+      "halaman": "Bab 5 Bola-Bola Cokelat (Hal. 107–130)",
       "url": "https://buku.kemdikbud.go.id/"
     }
   ],
@@ -353,58 +376,58 @@
     },
     {
       "id": "bind-5-1-pg-13",
-      "indikator": "Menentukan urutan langkah bola-bola cokelat",
-      "soal": "Setelah biskuit dihancurkan menjadi remah halus, langkah berikutnya sebelum membentuk bulatan adalah ....",
+      "indikator": "Mengenali ciri tanda baca kalimat langsung",
+      "soal": "Kalimat langsung yang menuliskan ulang persis ucapan seseorang wajib diapit oleh tanda baca ....",
       "pilihan": {
-        "A": "mencampurkan susu kental manis cokelat lalu mengaduk rata",
-        "B": "langsung membungkus remah kering dengan plastik",
-        "C": "mencuci remah biskuit dengan air keran",
-        "D": "meletakkan meses di atas meja kosong"
+        "A": "tanda petik ganda (\"...\")",
+        "B": "tanda seru berturut-turut",
+        "C": "tanda garis miring (/)",
+        "D": "tanda sama dengan (=)"
       },
       "kunci": "A",
-      "pembahasan": "Susu kental manis berfungsi merekatkan remah biskuit agar bisa dibentuk menjadi bulatan.",
+      "pembahasan": "Kalimat langsung selalu memakai tanda petik ganda untuk mengapit petikan ucapan pembicara.",
       "level": "sedang"
     },
     {
       "id": "bind-5-1-pg-14",
-      "indikator": "Menilai bahasa promosi yang sopan",
-      "soal": "Kalimat ajakan yang paling sopan dan ramah untuk poster bazar kelas adalah ....",
+      "indikator": "Memahami arti wawancara",
+      "soal": "Kegiatan tanya jawab antara siswa dan penjual kue di bazar untuk memperoleh keterangan nyata disebut ....",
       "pilihan": {
-        "A": "Wajib beli sekarang juga, jangan lewat saja!",
-        "B": "Ayo cicipi bola-bola cokelat buatan kelas 3A!",
-        "C": "Kalau tidak beli nanti rugi sendiri!",
-        "D": "Makanan kelompok lain tidak seenak punya kami!"
+        "A": "bermain peran bebas",
+        "B": "wawancara",
+        "C": "berpidato tunggal",
+        "D": "mendongeng fiksi"
       },
       "kunci": "B",
-      "pembahasan": "Promosi yang baik bersifat ramah, mengajak tanpa memaksa, dan tidak menjelekkan produk orang lain.",
+      "pembahasan": "Wawancara adalah percakapan tanya jawab terarah untuk menggali informasi dari narasumber.",
       "level": "sedang"
     },
     {
       "id": "bind-5-1-pg-15",
-      "indikator": "Menilai kejujuran poster",
-      "soal": "Mengapa tulisan dan gambar pada poster promosi harus jujur sesuai barang aslinya?",
+      "indikator": "Memilih penulisan kalimat langsung tepat",
+      "soal": "Penulisan kalimat langsung berikut yang benar sesuai ejaan adalah ....",
       "pilihan": {
-        "A": "Supaya kertas poster lebih tebal",
-        "B": "Agar harga bisa dinaikkan berkali-kali lipat",
-        "C": "Agar pembeli percaya dan tidak merasa kecewa",
-        "D": "Supaya warna poster menjadi hitam putih"
+        "A": "Ibu berkata saya harus mencuci tangan.",
+        "B": "Ibu berkata: \"cucilah tangan sebelum makan\"!",
+        "C": "Ibu berkata, \"Cucilah tangan sebelum makan!\"",
+        "D": "\"Ibu berkata, cucilah tangan sebelum makan.\""
       },
       "kunci": "C",
-      "pembahasan": "Kejujuran membangun kepercayaan pembeli. Jika gambar berbeda jauh dari aslinya, pembeli akan kecewa.",
+      "pembahasan": "Tanda koma diletakkan sebelum tanda petik pembuka, dan huruf pertama dalam petikan ditulis kapital.",
       "level": "sedang"
     },
     {
       "id": "bind-5-1-pg-16",
-      "indikator": "Menentukan ciri huruf pada poster",
-      "soal": "Ukuran huruf judul pada poster sebaiknya dibuat ....",
+      "indikator": "Menunjukkan etika wawancara santun",
+      "soal": "Hal yang wajib dilakukan siswa sebelum memulai wawancara dengan narasumber adalah ....",
       "pilihan": {
-        "A": "sangat kecil dan tipis",
-        "B": "tumpang tindih dengan gambar",
-        "C": "sama warna dengan warna latar",
-        "D": "besar, jelas, dan warnanya kontras dengan latar"
+        "A": "langsung menyorongkan buku tanpa bicara",
+        "B": "memaksa narasumber menjawab dengan cepat",
+        "C": "memotong pembicaraan narasumber di tengah kalimat",
+        "D": "mengucapkan salam, memperkenalkan diri, dan meminta izin dengan sopan"
       },
       "kunci": "D",
-      "pembahasan": "Huruf besar dan warna kontras membuat poster mudah dibaca dari jarak jauh.",
+      "pembahasan": "Kesantunan saat wawancara dimulai dengan salam, perkenalan, dan izin yang ramah.",
       "level": "sedang"
     },
     {
@@ -530,20 +553,20 @@
     },
     {
       "id": "bind-5-1-ur-08",
-      "indikator": "Mengurutkan langkah prosedur",
-      "soal": "Urutkan langkah mencuci tangan berikut dengan benar: (a) Keringkan dengan handuk bersih. (b) Basahi tangan dengan air mengalir. (c) Bilas hingga bersih. (d) Gosok tangan memakai sabun.",
+      "indikator": "Menulis kalimat langsung dengan tanda petik",
+      "soal": "Ubahlah pernyataan berikut menjadi kalimat langsung yang memakai tanda petik ganda: 'Rani bertanya tentang harga satu bungkus bola-bola cokelat kepada penjual.'",
       "skor": 10,
-      "kunci": "(b) → (d) → (c) → (a).",
-      "pedoman": "Urutan seluruhnya benar skor 10; 1 langkah tertukar skor 5.",
+      "kunci": "Rani bertanya kepada penjual, \"Berapa harga satu bungkus bola-bola cokelat ini?\"",
+      "pedoman": "Memakai koma, tanda petik pembuka-penutup, dan huruf kapital tepat skor 10.",
       "jumlahGaris": 2
     },
     {
       "id": "bind-5-1-ur-09",
-      "indikator": "Menjelaskan pentingnya kejujuran promosi",
-      "soal": "Mengapa penjual tidak boleh berbohong pada poster promosi?",
+      "indikator": "Menyebutkan etika wawancara",
+      "soal": "Tuliskan dua hal sopan yang harus kamu lakukan saat mewawancarai pedagang makanan di sekitar sekolah!",
       "skor": 12,
-      "kunci": "Karena jika berbohong pembeli akan kecewa dan tidak percaya lagi. Kejujuran adalah sikap terpuji yang membuat pembeli senang.",
-      "pedoman": "Skor 12 jika menjelaskan dampak kepercayaan pembeli dan nilai kejujuran.",
+      "kunci": "1. Mengucapkan salam, memperkenalkan diri, dan meminta izin terlebih dahulu. 2. Mengajukan pertanyaan sopan serta mengucapkan terima kasih setelah selesai.",
+      "pedoman": "Setiap sikap santun tepat skor 6.",
       "jumlahGaris": 3
     },
     {

@@ -1,0 +1,526 @@
+{
+  "id": "seni-bab6-1",
+  "mapelId": "seni-budaya",
+  "mapel": "Seni dan Budaya (Seni Rupa)",
+  "babNo": 6,
+  "babJudul": "Eksplorasi Tekstur dan Bentuk 3 Dimensi",
+  "subBabNo": 1,
+  "subBabKode": "Bab 6",
+  "subBabJudul": "Tekstur Nyata-Semu dan Karya 3 Dimensi",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada Buku Panduan Guru Seni Rupa SD/MI Kelas III (Rizki Raindriati, Kemendikbudristek 2022) Unit 5, 8, & 9 serta SK BSKAP 032/H/KR/2024.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Seni Rupa: Peserta didik mengeksplorasi unsur tekstur nyata dan semu serta menciptakan bentuk tiga dimensi sederhana menggunakan bahan sekitar."
+  ],
+  "atp": [
+    "Membedakan tekstur nyata (diraba langsung) dan tekstur semu (tampak bertekstur pada gambar datar).",
+    "Mengenal teknik gosok (frottage) dan kolase bahan alam untuk menghasilkan tekstur.",
+    "Mengidentifikasi karya seni 2 dimensi (2D) dan 3 dimensi (3D) yang memiliki panjang, lebar, dan tinggi/volume.",
+    "Menyebutkan contoh karya 3D sederhana dari plastisin, tanah liat, atau kardus bekas."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tekstur",
+      "arti": "Sifat permukaan suatu benda ketika diraba atau dilihat, seperti halus, licin, kasar, atau berbulu.",
+      "contoh": "Kulit buah nanas memiliki tekstur kasar, sedangkan kaca memiliki tekstur halus."
+    },
+    {
+      "istilah": "Tekstur Nyata",
+      "arti": "Tekstur yang bentuk kekasarannya benar-benar terasa saat diraba dengan jari tangan sama seperti yang terlihat mata.",
+      "contoh": "Kolase biji jagung dan daun kering pada karton memiliki tekstur nyata."
+    },
+    {
+      "istilah": "Tekstur Semu",
+      "arti": "Tekstur yang terlihat kasar atau bergerigi saat dilihat mata, tetapi tetap licin/rata saat diraba.",
+      "contoh": "Gambar batang pohon yang diarsir di atas kertas halus termasuk tekstur semu."
+    },
+    {
+      "istilah": "Teknik Frottage",
+      "arti": "Teknik mencetak tekstur benda dengan meletakkan kertas di atas benda bertekstur (koin/daun) lalu menggosoknya dengan pensil atau krayon.",
+      "contoh": "Menggosok kertas di atas uang logam memunculkan jejak pola gambar koin."
+    },
+    {
+      "istilah": "Bentuk 3 Dimensi (3D)",
+      "arti": "Karya seni yang memiliki ukuran panjang, lebar, tinggi (volume/ruang), dan dapat dilihat dari berbagai arah.",
+      "contoh": "Patung tanah liat, celengan kardus, kubus, dan kendi gerabah adalah benda 3 dimensi."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu menempelkan kertas di atas uang logam Rp500 lalu menggosoknya pelan dengan pensil? Pola apa yang muncul di kertas?",
+    "Apa bedanya lukisan gambar kendi di buku tulis dengan kendi gerabah sungguhan yang diletakkan di atas meja?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Membedakan Tekstur Nyata dan Tekstur Semu"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Tekstur Nyata vs Tekstur Semu",
+      "header": [
+        "Jenis Tekstur",
+        "Saat Dilihat Mata",
+        "Saat Diraba Tangan",
+        "Contoh Karya Seni Rupa"
+      ],
+      "baris": [
+        [
+          "Tekstur Nyata",
+          "Tampak kasar, bergelombang, atau timbul",
+          "Terasa nyata kasar/timbul saat disentuh jari",
+          "Kolase biji-bijian, tempelan pasir/kulit kayu, anyaman bambu"
+        ],
+        [
+          "Tekstur Semu",
+          "Tampak seperti kasar, bersisik, atau bergaris",
+          "Tetap terasa datar/halus seperti permukaan kertas",
+          "Lukisan batu dengan arsiran pensil, teknik gosok (frottage)"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-tekstur-3d"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Cara Membuat Tekstur: Frottage & Kolase"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Teknik Eksplorasi Tekstur untuk Siswa Kelas 3",
+      "berurut": false,
+      "item": [
+        "Teknik Frottage (Gosok): letakkan kertas putih tipis di atas permukaan bertekstur (uang koin, tulang daun, kulit kayu, ubin), lalu gosok merata memakai pensil 2B/krayon miring.",
+        "Teknik Kolase Bahan Alam: menempelkan bahan bertekstur asli (daun kering, beras, kacang hijau, kulit telur, serbuk kayu) memakai lem pada sketsa gambar.",
+        "Teknik Grattage (Gores): mewarnai kertas berlapis krayon lalu menggores garis tekstur dengan batang kayu tumpul."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Mengenal Bangun dan Karya 3 Dimensi (3D)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Ciri Karya 3 Dimensi vs 2 Dimensi",
+      "berurut": false,
+      "item": [
+        "Karya 2 Dimensi (2D): hanya punya panjang dan lebar, hanya terlihat dari depan (gambar, lukisan, poster).",
+        "Karya 3 Dimensi (3D): punya panjang, lebar, serta tinggi/ruang (volume) dan dapat dinikmati dari segala sisi (depan, samping, belakang).",
+        "Bentuk dasar 3D: kubus (dadu), balok (kotak pasta gigi), tabung (gelas/celengan), bola (kelereng), kerucut (topi ulang tahun).",
+        "Bahan aman kelas 3: tanah liat, plastisin, sabun batangan, atau kardus/botol bekas (daur ulang)."
+      ]
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Tebak Jenis Karya!",
+      "pertanyaan": "Rani membuat miniatur rumah-rumahan dari kardus bekas lengkap dengan atap dan jendela yang bisa berdiri tegak di meja. Termasuk karya 2D atau 3D?",
+      "petunjuk": "Apakah miniatur itu memiliki panjang, lebar, tinggi, serta bisa dilihat dari samping dan belakang?",
+      "jawaban": "Karya 3 Dimensi (3D), karena memiliki ruang/volume dan dapat dilihat dari berbagai sisi."
+    }
+  ],
+  "tahukahKamu": "Di Pulau Jawa, banyak perajin membuat guci dan gerabah 3 dimensi dari tanah liat dengan teknik pijit (pinching), pilin (coiling), atau roda putar — kerajinan tradisional yang mengasah keluwesan tangan!",
+  "rangkuman": [
+    "Tekstur adalah sifat halus atau kasarnya permukaan suatu benda.",
+    "Tekstur nyata terasa langsung saat diraba (misalnya kolase biji-bijian), sedangkan tekstur semu hanya tampak bertekstur di gambar (misalnya arsiran dan frottage).",
+    "Teknik frottage dibuat dengan meletakkan kertas di atas benda bertekstur lalu menggosoknya dengan pensil atau krayon.",
+    "Karya 3 dimensi memiliki panjang, lebar, tinggi/volume, serta bisa dibuat dari kardus bekas, tanah liat, atau plastisin."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD/MI Kelas III",
+      "penulis": "Rizki Raindriati",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 5, Unit 8, & Unit 9 (Tekstur dan Bentuk 3 Dimensi)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-tekstur-3d",
+      "file": "",
+      "caption": "Perbedaan tekstur nyata, tekstur semu, dan ciri bangun bentuk 3 dimensi (3D).",
+      "alt": "Diagram tekstur nyata, tekstur semu, dan bentuk kubus 3 dimensi",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "seni-6-1-pg-01",
+      "indikator": "Memahami arti tekstur",
+      "soal": "Nilai raba atau sifat halus-kasarnya permukaan suatu benda disebut ....",
+      "pilihan": {
+        "A": "tekstur",
+        "B": "nada lagu",
+        "C": "tempo musik",
+        "D": "kalimat utama"
+      },
+      "kunci": "A",
+      "pembahasan": "Dalam seni rupa, sifat permukaan benda (halus, licin, kasar, berkerut) disebut tekstur.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-02",
+      "indikator": "Memberi contoh permukaan kasar alami",
+      "soal": "Benda di alam yang memiliki permukaan bertekstur kasar adalah ....",
+      "pilihan": {
+        "A": "cermin kaca",
+        "B": "kulit kayu pohon dan buah nanas",
+        "C": "kertas HVS putih baru",
+        "D": "permukaan air tenang"
+      },
+      "kunci": "B",
+      "pembahasan": "Kulit batang pohon dan kulit buah nanas terasa kasar bila diraba.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-03",
+      "indikator": "Memahami tekstur nyata",
+      "soal": "Tekstur yang bentuk kasarnya dapat diraba langsung oleh tangan sama seperti yang terlihat oleh mata disebut ....",
+      "pilihan": {
+        "A": "tekstur bayangan",
+        "B": "tekstur semu",
+        "C": "tekstur nyata",
+        "D": "tekstur garis lurus"
+      },
+      "kunci": "C",
+      "pembahasan": "Tekstur nyata memiliki tonjolan atau kekasaran fisik yang langsung terasa saat disentuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-04",
+      "indikator": "Memahami tekstur semu",
+      "soal": "Gambar batang pohon yang tampak kasar pada kertas gambar licin termasuk contoh ....",
+      "pilihan": {
+        "A": "tekstur batu bata",
+        "B": "patung 3 dimensi",
+        "C": "kolase pasir",
+        "D": "tekstur semu"
+      },
+      "kunci": "D",
+      "pembahasan": "Saat diraba kertas gambar tetap licin, sehingga kesan kasar hanya terlihat secara visual (tekstur semu).",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-05",
+      "indikator": "Mengenali teknik frottage",
+      "soal": "Cara memindahkan pola permukaan uang koin atau tulang daun dengan menaruh kertas di atasnya lalu digosok pensil disebut teknik ....",
+      "pilihan": {
+        "A": "frottage (teknik gosok)",
+        "B": "mencetak beton",
+        "C": "menyulam benang",
+        "D": "melipat origami"
+      },
+      "kunci": "A",
+      "pembahasan": "Frottage berasal dari bahasa Prancis yang berarti menggosok untuk merekam jejak tekstur benda ke atas kertas.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-06",
+      "indikator": "Memahami ciri karya 3 dimensi",
+      "soal": "Karya seni rupa 3 dimensi (3D) memiliki tiga ukuran ruang, yaitu ....",
+      "pilihan": {
+        "A": "panjang dan warna saja",
+        "B": "panjang, lebar, dan tinggi/ketebalan (volume)",
+        "C": "garis dan titik saja",
+        "D": "suara dan bau"
+      },
+      "kunci": "B",
+      "pembahasan": "Benda 3D mempunyai panjang, lebar, serta tinggi sehingga menempati ruang dan bervolume.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-07",
+      "indikator": "Memberi contoh karya 3D",
+      "soal": "Di antara karya seni berikut, yang termasuk karya 3 dimensi adalah ....",
+      "pilihan": {
+        "A": "lukisan pemandangan di kanvas",
+        "B": "poster hari kemerdekaan",
+        "C": "celengan berbentuk rumah dari kardus bekas dan patung tanah liat",
+        "D": "gambar batik di buku gambar"
+      },
+      "kunci": "C",
+      "pembahasan": "Celengan kardus dan patung tanah liat memiliki volume serta dapat dilihat dari segala arah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-08",
+      "indikator": "Mengenali bentuk dasar 3D",
+      "soal": "Dadu permainan ular tangga berbentuk bangun 3 dimensi berupa ....",
+      "pilihan": {
+        "A": "kerucut",
+        "B": "bola",
+        "C": "tabung",
+        "D": "kubus"
+      },
+      "kunci": "D",
+      "pembahasan": "Dadu memiliki enam sisi berbentuk persegi yang sama besar, yaitu kubus.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-09",
+      "indikator": "Mengenali teknik kolase tekstur nyata",
+      "soal": "Saat membuat gambar burung hantu dengan menempelkan biji jagung, kacang hijau, dan daun kering di kertas karton, kita membuat ....",
+      "pilihan": {
+        "A": "karya kolase bertekstur nyata",
+        "B": "lukisan cat air halus",
+        "C": "musik perkusi",
+        "D": "patung logam"
+      },
+      "kunci": "A",
+      "pembahasan": "Menempel bahan alam timbul seperti biji dan daun kering menghasilkan karya kolase bertekstur nyata.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-10",
+      "indikator": "Mengenali alat terbaik untuk frottage",
+      "soal": "Agar hasil gosokan (frottage) pada permukaan daun terlihat jelas dan rapi, posisi pensil atau krayon sebaiknya ....",
+      "pilihan": {
+        "A": "ditekan tegak lurus sampai kertas sobek",
+        "B": "dimiringkan sedikit dan digosok perlahan merata",
+        "C": "dicelupkan ke dalam minyak goreng",
+        "D": "hanya dipegang tanpa menyentuh kertas"
+      },
+      "kunci": "B",
+      "pembahasan": "Menggosok dengan sisi pensil/krayon yang dimiringkan merekam tonjolan tulang daun secara halus tanpa merobek kertas.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-11",
+      "indikator": "Membedakan bahan plastis 3D",
+      "soal": "Bahan lunak berikut yang mudah dibentuk dengan cara dipijit dan dipilin menjadi patung hewan kecil oleh siswa kelas 3 adalah ....",
+      "pilihan": {
+        "A": "batu kali keras dan besi baja",
+        "B": "potongan kaca bening",
+        "C": "plastisin (lilin mainan) atau tanah liat",
+        "D": "kertas tisu basah"
+      },
+      "kunci": "C",
+      "pembahasan": "Plastisin dan tanah liat bersifat lunak plastis sehingga mudah dibentuk anak-anak dengan aman.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-12",
+      "indikator": "Menghubungkan bentuk tabung",
+      "soal": "Kaleng susu bekas dan botol plastik air mineral dapat diubah menjadi tempat pensil 3 dimensi berbentuk bangun ....",
+      "pilihan": {
+        "A": "segitiga datar",
+        "B": "persegi datar",
+        "C": "piramida",
+        "D": "tabung"
+      },
+      "kunci": "D",
+      "pembahasan": "Kaleng dan botol memiliki alas lingkaran serta badan bulat memanjang yang disebut tabung.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-13",
+      "indikator": "Mengenal bahan daur ulang 3D",
+      "soal": "Membuat miniatur mobil atau robot dari kotak pasta gigi dan tutup botol bekas memberi manfaat tambahan yaitu ....",
+      "pilihan": {
+        "A": "mengurangi sampah rumah tangga sekaligus melatih kreativitas",
+        "B": "memperbanyak limbah plastik di sungai",
+        "C": "menghabiskan uang saku secara boros",
+        "D": "membuat ruang kelas menjadi berantakan"
+      },
+      "kunci": "A",
+      "pembahasan": "Memanfaatkan barang bekas (daur ulang) mendukung pelestarian lingkungan sekaligus menghasilkan karya seni 3D.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-14",
+      "indikator": "Mengenali teknik pijit tanah liat",
+      "soal": "Cara membentuk mangkuk kecil dari segumpal tanah liat dengan menekan bagian tengah memakai ibu jari dan jari telunjuk disebut teknik ....",
+      "pilihan": {
+        "A": "mengecat",
+        "B": "pijit (pinching)",
+        "C": "menggunting",
+        "D": "menyablon"
+      },
+      "kunci": "B",
+      "pembahasan": "Teknik pijit adalah cara paling dasar membuat wadah gerabah dari tanah liat maupun plastisin.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-15",
+      "indikator": "Mengenali perbedaan karya 2D vs 3D",
+      "soal": "Dari sudut manakah kita hanya bisa menikmati gambar lukisan 2 dimensi di dinding?",
+      "pilihan": {
+        "A": "Dari sisi bawah papan",
+        "B": "Dari bagian belakang bingkai",
+        "C": "Dari arah depan saja",
+        "D": "Dari bagian dalam tembok"
+      },
+      "kunci": "C",
+      "pembahasan": "Karya 2 dimensi datar sehingga hanya tampak gambarnya dari sisi depan.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-16",
+      "indikator": "Mengenali bentuk kerucut",
+      "soal": "Jika kamu menggulung kertas karton setengah lingkaran menjadi atap menara yang ujung atasnya lancip dan alasnya bulat, bentuk 3 dimensi itu disebut ....",
+      "pilihan": {
+        "A": "kubus",
+        "B": "balok",
+        "C": "bola",
+        "D": "kerucut"
+      },
+      "kunci": "D",
+      "pembahasan": "Kerucut memiliki alas berbentuk lingkaran dan puncak meruncing seperti topi ulang tahun atau tumpeng.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-17",
+      "indikator": "Menganalisis kegagalan teknik frottage",
+      "soal": "Maya mencoba teknik frottage di atas uang koin, tetapi memakai kardus tebal sebagai alas gambarnya, bukan kertas HVS tipis. Akibatnya ....",
+      "pilihan": {
+        "A": "pola koin tidak tercetak karena kardus terlalu tebal untuk meneruskan bentuk permukaan koin",
+        "B": "uang koin berubah menjadi plastisin",
+        "C": "hasil gambar menjadi sangat tajam sekali",
+        "D": "pensil berubah warna menjadi merah"
+      },
+      "kunci": "A",
+      "pembahasan": "Frottage membutuhkan kertas tipis agar lekukan permukaan benda di bawahnya bisa terasa dan tercetak saat digosok.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-6-1-pg-18",
+      "indikator": "Memilih bahan perekat kolase",
+      "soal": "Bimo membuat kolase bentuk rumah adat dari ranting kecil dan biji kedelai di atas kardus. Agar tempelan kuat dan tidak mudah lepas, perekat yang paling tepat digunakan adalah ....",
+      "pilihan": {
+        "A": "air putih biasa",
+        "B": "lem putih (PVA) atau lem kayu secukupnya",
+        "C": "minyak goreng",
+        "D": "bedak tabur"
+      },
+      "kunci": "B",
+      "pembahasan": "Lem putih/PVA merekat kuat untuk menempel biji-bijian dan bahan alam padat pada permukaan karton.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-6-1-pg-19",
+      "indikator": "Mengevaluasi kerapian patung plastisin",
+      "soal": "Surya membuat patung kura-kura dari plastisin, namun bagian kepala dan kaki sering lepas dari tempurungnya saat disentuh. Perbaikan terbaik yang harus dilakukan Surya adalah ....",
+      "pilihan": {
+        "A": "menyiram plastisin dengan air mendidih",
+        "B": "melempar patung ke lantai",
+        "C": "menekan dan memadukan sambungan plastisin perlahan dengan jari hingga menyatu kuat (atau memakai penyangga lidi tumpul)",
+        "D": "menggantinya dengan kertas koran"
+      },
+      "kunci": "C",
+      "pembahasan": "Sambungan antarbagian plastisin/tanah liat harus ditekan dan dihaluskan menyatu agar kokoh berdiri.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-6-1-pg-20",
+      "indikator": "Mengklasifikasikan koleksi karya kelas",
+      "soal": "Di meja pameran seni kelas 3 terdapat: (1) lukisan gunung, (2) vas bunga botol hias, (3) kolase biji jagung di karton, (4) miniatur monumen dari balok kardus. Benda yang jelas berbentuk karya 3 dimensi bervolume adalah ....",
+      "pilihan": {
+        "A": "(1) dan (3)",
+        "B": "(1) dan (2)",
+        "C": "(3) dan (4)",
+        "D": "(2) dan (4)"
+      },
+      "kunci": "D",
+      "pembahasan": "Vas bunga botol dan miniatur monumen memiliki volume dan dapat dilihat dari semua sisi (3D).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-6-1-ur-01",
+      "indikator": "Menjelaskan arti tekstur",
+      "soal": "Apa yang dimaksud dengan tekstur dalam pelajaran seni rupa?",
+      "skor": 8,
+      "kunci": "Sifat permukaan suatu benda ketika diraba atau dilihat, seperti halus, licin, bergelombang, atau kasar.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-6-1-ur-02",
+      "indikator": "Membedakan tekstur nyata dan semu",
+      "soal": "Jelaskan perbedaan antara tekstur nyata dan tekstur semu disertai masing-masing satu contoh!",
+      "skor": 12,
+      "kunci": "Tekstur nyata terasa kekasarannya saat diraba (contoh: kolase biji jagung/kulit kayu), sedangkan tekstur semu tampak kasar di gambar tetapi licin bila diraba (contoh: arsiran gambar batu/frottage).",
+      "pedoman": "Tekstur nyata & contoh skor 6, tekstur semu & contoh skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "seni-6-1-ur-03",
+      "indikator": "Menjelaskan langkah teknik frottage",
+      "soal": "Bagaimana langkah-langkah membuat karya tekstur menggunakan teknik frottage di atas uang logam?",
+      "skor": 10,
+      "kunci": "1. Letakkan uang koin di atas meja rata. 2. Tutup dengan kertas HVS tipis. 3. Gosok permukaan kertas di atas koin memakai pensil atau krayon miring hingga pola koin muncul.",
+      "pedoman": "Langkah runtut dan benar skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "seni-6-1-ur-04",
+      "indikator": "Menyebutkan bahan alam kolase",
+      "soal": "Sebutkan empat bahan alam di sekitar rumahmu yang dapat digunakan untuk membuat kolase bertekstur nyata!",
+      "skor": 8,
+      "kunci": "Daun kering, biji jagung, kacang hijau, beras, pasir bersih, atau kulit telur (pilih empat).",
+      "pedoman": "Setiap bahan alam tepat skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-6-1-ur-05",
+      "indikator": "Menjelaskan ciri karya 3 dimensi",
+      "soal": "Tuliskan dua ciri karya seni rupa 3 dimensi (3D) yang membedakannya dari gambar 2 dimensi!",
+      "skor": 10,
+      "kunci": "1. Memiliki ukuran panjang, lebar, serta tinggi/volume (ruang). 2. Dapat dilihat dan dinikmati dari berbagai sisi (depan, samping, belakang).",
+      "pedoman": "Setiap ciri tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-6-1-ur-06",
+      "indikator": "Menyebutkan contoh bangun 3D",
+      "soal": "Sebutkan tiga contoh benda di sekitarmu yang berbentuk kubus, tabung, atau kerucut!",
+      "skor": 9,
+      "kunci": "Kubus: dadu/kotak kapur; Tabung: kaleng susu/tempat pensil; Kerucut: topi ulang tahun/cone lalu lintas.",
+      "pedoman": "Setiap contoh tepat skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-6-1-ur-07",
+      "indikator": "Menyebutkan bahan 3D aman",
+      "soal": "Sebutkan dua bahan lunak atau bahan daur ulang yang aman digunakan siswa kelas 3 untuk membuat karya 3 dimensi!",
+      "skor": 10,
+      "kunci": "Bahan lunak: plastisin atau tanah liat. Bahan daur ulang: kardus kemasan bekas, botol plastik, atau gulungan kertas koran.",
+      "pedoman": "Setiap bahan tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-6-1-ur-08",
+      "indikator": "Menjelaskan manfaat daur ulang",
+      "soal": "Mengapa membuat celengan atau tempat pensil dari kardus dan botol bekas itu baik bagi lingkungan?",
+      "skor": 11,
+      "kunci": "Karena mengurangi tumpukan sampah rumah tangga, melatih kreativitas, dan menghasilkan benda berguna tanpa membeli bahan mahal.",
+      "pedoman": "Mengurangi sampah skor 6, melatih kreativitas/manfaat guna skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-6-1-ur-09",
+      "indikator": "Menjelaskan teknik pijit",
+      "soal": "Apa yang dimaksud dengan teknik pijit (pinching) saat membentuk tanah liat atau plastisin?",
+      "skor": 10,
+      "kunci": "Teknik membentuk tanah liat/plastisin dengan cara menekan dan memijit gumpalan memakai jari-jari tangan hingga membentuk wadah atau patung kecil.",
+      "pedoman": "Penjelasan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "seni-6-1-ur-10",
+      "indikator": "Menjaga kebersihan setelah berkarya",
+      "soal": "Tuliskan dua langkah menjaga kebersihan yang harus dilakukan setelah selesai membuat karya kolase atau tanah liat di kelas!",
+      "skor": 12,
+      "kunci": "1. Merapikan alat (gunting, lem) dan membuang sisa potongan bahan ke tempat sampah. 2. Mencuci tangan pakai sabun dengan air mengalir hingga bersih.",
+      "pedoman": "Merapikan/membuang sampah skor 6, mencuci tangan skor 6.",
+      "jumlahGaris": 3
+    }
+  ]
+}

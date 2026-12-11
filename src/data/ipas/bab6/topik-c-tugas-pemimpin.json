@@ -1,0 +1,526 @@
+{
+  "id": "ipas-bab6-c",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 6,
+  "babJudul": "Aku Bagian dari Masyarakat",
+  "subBabNo": 3,
+  "subBabKode": "Topik C",
+  "subBabJudul": "Mengenal Tugas Pemimpin di Daerahku",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku IPAS SD/MI Kelas III (Amalia Fitri, dkk., Kemendikbudristek 2022) Bab 6 Topik C & modul SIBER Sidoarjo.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mengenal peran, tugas, dan fungsi pemimpin pemerintahan di lingkungan masyarakat serta cara bekerja sama dengan pemimpin untuk kebaikan bersama."
+  ],
+  "atp": [
+    "Menjelaskan tugas spesifik Ketua RT, Ketua RW, Kepala Desa/Lurah, Camat, dan Bupati dalam melayani masyarakat.",
+    "Mengenal kegiatan pelayanan publik di kecamatan dan kabupaten (kartu keluarga, posyandu, kebersihan, perbaikan jalan/saluran air).",
+    "Menunjukkan sikap warga yang patuh, aktif berpartisipasi, dan santun menyampaikan usulan kepada pemimpin daerah."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Pelayanan Publik",
+      "arti": "Kegiatan atau jasa yang disediakan pemerintah daerah untuk memenuhi kebutuhan warga.",
+      "contoh": "Pengurusan akta kelahiran, KTP, dan layanan puskesmas di Porong termasuk pelayanan publik."
+    },
+    {
+      "istilah": "Musrenbang",
+      "arti": "Musyawarah perencanaan pembangunan yang melibatkan warga dan perangkat desa untuk menentukan prioritas pembangunan.",
+      "contoh": "Dalam musrenbang desa, warga mengusulkan perbaikan selokan agar tidak banjir."
+    },
+    {
+      "istilah": "Perangkat Desa",
+      "arti": "Para petugas yang membantu Kepala Desa menjalankan tugas pemerintahan dan layanan warga.",
+      "contoh": "Sekretaris desa dan kepala dusun adalah bagian dari perangkat desa."
+    },
+    {
+      "istilah": "Fasilitas Umum",
+      "arti": "Sarana bersama yang dibangun untuk kepentingan seluruh warga.",
+      "contoh": "Jalan kampung, taman baca, posyandu, dan jembatan adalah fasilitas umum."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Jika lampu jalan di gang rumahmu mati atau selokan tersumbat, kepada siapa warga melapor terlebih dahulu?",
+    "Pernahkah kamu melihat mobil puskesmas keliling atau posyandu di desamu? Siapa yang mengatur layanan tersebut?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Tugas Nyata Pemimpin Daerah di Lingkungan Kita"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Mengapa Pemimpin Daerah Memiliki Tugas Berbeda?",
+      "berurut": false,
+      "item": [
+        "Setiap pemimpin melayani wilayah dengan luas dan kebutuhan yang berbeda, mulai dari puluhan rumah (RT) hingga seluruh kabupaten.",
+        "Tugas dibagi agar pelayanan kepada warga menjadi cepat, tertib, dan merata."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Rincian Tugas Pemimpin dan Layanan bagi Warga",
+      "header": [
+        "Pemimpin",
+        "Tugas Pelayanan Sehari-hari",
+        "Contoh Kegiatan di Porong / Sidoarjo"
+      ],
+      "baris": [
+        [
+          "Ketua RT & RW",
+          "Menjaga kerukunan tetangga, keamanan kampung, surat pengantar warga, jadwal kerja bakti",
+          "Mengatur jadwal ronda malam dan kerja bakti membersihkan got RT"
+        ],
+        [
+          "Kepala Desa / Lurah",
+          "Mengurus administrasi kependudukan desa, pembangunan fasilitas kampung, dan program kesehatan warga",
+          "Menyelenggarakan posyandu balita, perbaikan jalan desa, serta bantuan warga kurang mampu"
+        ],
+        [
+          "Camat",
+          "Mengoordinasikan beberapa desa/kelurahan serta melayani surat kependudukan tingkat kecamatan",
+          "Pelayanan perekaman e-KTP/KK di Kecamatan Porong dan koordinasi tanggap banjir"
+        ],
+        [
+          "Bupati / Wali Kota",
+          "Mengelola pembangunan sekolah, jalan raya kabupaten, rumah sakit daerah, pasar, dan pengelolaan sampah",
+          "Membangun SD negeri, puskesmas, taman kota Sidoarjo, serta merawat pasar daerah"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-tugas-pemimpin"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Kerja Sama Pemimpin dan Warga"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Peran Aktif Warga dan Pelajar Kelas 3",
+      "berurut": false,
+      "item": [
+        "Menjaga fasilitas umum (tidak mencoret tembok balai desa atau merusak tanaman taman).",
+        "Membayar iuran kebersihan atau ikut kerja bakti sesuai kesepakatan warga.",
+        "Menyampaikan usulan atau keluhan lingkungan secara sopan lewat Ketua RT/RW atau musyawarah desa."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Alur Mengurus Kebutuhan Warga",
+      "isi": "Jika ada saluran air mampet di satu gang, warga melapor ke Ketua RT untuk gotong royong. Jika kerusakannya besar dan menyangkut jalan utama desa, Ketua RW meneruskan laporan ke Kepala Desa atau Lurah agar diperbaiki bersama dinas terkait."
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Tentukan Pemimpinnya!",
+      "pertanyaan": "Jika jalan raya besar antarkecamatan di Sidoarjo berlubang dan butuh perbaikan alat berat, pemerintah tingkat mana yang bertanggung jawab utama memperbaikinya?",
+      "petunjuk": "Jalan penghubung antarkecamatan berada di bawah kewenangan kabupaten.",
+      "jawaban": "Pemerintah Kabupaten Sidoarjo yang dipimpin oleh Bupati Sidoarjo (melalui dinas pekerjaan umum)."
+    }
+  ],
+  "tahukahKamu": "Di setiap desa atau kelurahan di Kabupaten Sidoarjo terdapat Posyandu (Pos Pelayanan Terpadu) yang dibina bersama pemerintah desa dan puskesmas untuk memantau tumbuh kembang balita serta kesehatan ibu dan lansia.",
+  "rangkuman": [
+    "Ketua RT/RW mengurus kerukunan, surat pengantar, keamanan ronda, dan kerja bakti tingkat tetangga.",
+    "Kepala Desa/Lurah memimpin pelayanan warga, pembangunan fasilitas desa, dan pemberdayaan masyarakat kampung.",
+    "Camat mengoordinasikan desa/kelurahan dan pelayanan administrasi kecamatan; Bupati/Wali Kota memimpin pembangunan sarana umum di seluruh kabupaten/kota.",
+    "Pelayanan daerah berjalan lancar bila pemimpin amanah dan warga aktif menjaga fasilitas umum serta tertib aturan."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 6 Topik C Mengenal Tugas Pemimpin di Daerahku",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-tugas-pemimpin",
+      "file": "",
+      "caption": "Bagan tugas pelayanan pemimpin daerah dari Ketua RT/RW, Kepala Desa/Lurah, Camat hingga Bupati.",
+      "alt": "Diagram tugas pelayanan masyarakat dari tingkat RT hingga Kabupaten",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-6c-pg-01",
+      "indikator": "Memahami arti pelayanan publik",
+      "soal": "Layanan pemerintah untuk memenuhi kebutuhan warga seperti pengurusan akta lahir dan puskesmas disebut ....",
+      "pilihan": {
+        "A": "pelayanan publik",
+        "B": "lomba desa",
+        "C": "perdagangan luar negeri",
+        "D": "wisata pantai"
+      },
+      "kunci": "A",
+      "pembahasan": "Pelayanan publik adalah berbagai jasa dan layanan dari pemerintah kepada masyarakat umum.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6c-pg-02",
+      "indikator": "Mengenal tugas perangkat pembantu kades",
+      "soal": "Sekretaris desa dan kepala dusun bertugas membantu pekerjaan ....",
+      "pilihan": {
+        "A": "gubernur provinsi",
+        "B": "kepala desa",
+        "C": "ketua kelas",
+        "D": "presiden"
+      },
+      "kunci": "B",
+      "pembahasan": "Sekretaris desa dan kepala dusun adalah perangkat desa yang membantu Kepala Desa.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6c-pg-03",
+      "indikator": "Mengenali tugas ronda dan kerja bakti RT",
+      "soal": "Mengatur jadwal ronda malam dan mengoordinasi kebersihan selokan di satu gang adalah tugas ....",
+      "pilihan": {
+        "A": "bupati",
+        "B": "camat",
+        "C": "ketua RT",
+        "D": "gubernur"
+      },
+      "kunci": "C",
+      "pembahasan": "Ketua RT mengatur ketertiban, kerukunan, dan kerja bakti lingkungan terdekat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6c-pg-04",
+      "indikator": "Mengenali fasilitas umum",
+      "soal": "Berikut ini yang merupakan contoh fasilitas umum di lingkungan kampung adalah ....",
+      "pilihan": {
+        "A": "lemari kamar tidur pribadi",
+        "B": "tas sekolah milik Dito",
+        "C": "sepatu olahraga pribadi",
+        "D": "pos ronda, jalan kampung, dan posyandu"
+      },
+      "kunci": "D",
+      "pembahasan": "Fasilitas umum dibangun untuk dipakai bersama seluruh warga, seperti jalan, pos ronda, dan posyandu.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6c-pg-05",
+      "indikator": "Mengenali fungsi posyandu desa",
+      "soal": "Kegiatan menimbang berat badan bayi dan memeriksa kesehatan ibu di desa dilaksanakan di ....",
+      "pilihan": {
+        "A": "posyandu",
+        "B": "stasiun kereta",
+        "C": "pasar hewan",
+        "D": "toko mainan"
+      },
+      "kunci": "A",
+      "pembahasan": "Posyandu (Pos Pelayanan Terpadu) melayani pemantauan kesehatan balita, ibu, dan lansia di tingkat dusun/desa.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6c-pg-06",
+      "indikator": "Menentukan tempat mengurus e-KTP di kecamatan",
+      "soal": "Warga Kecamatan Porong yang akan melakukan perekaman data e-KTP dan pengurusan KK dapat dilayani di kantor ....",
+      "pilihan": {
+        "A": "pos ronda RT",
+        "B": "kecamatan",
+        "C": "sekolah dasar",
+        "D": "pasar ikan"
+      },
+      "kunci": "B",
+      "pembahasan": "Kantor kecamatan yang dipimpin Camat melayani administrasi kependudukan warga wilayahnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6c-pg-07",
+      "indikator": "Mengenali tanggung jawab bupati terhadap sarana publik",
+      "soal": "Pembangunan rumah sakit daerah, taman kota, dan jalan raya kabupaten menjadi tugas utama pemerintah daerah yang dipimpin ....",
+      "pilihan": {
+        "A": "ketua RW",
+        "B": "lurah",
+        "C": "bupati / wali kota",
+        "D": "kepala dusun"
+      },
+      "kunci": "C",
+      "pembahasan": "Bupati/Wali Kota bersama dinas daerah mengurus pembangunan sarana umum berskala kabupaten/kota.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6c-pg-08",
+      "indikator": "Menunjukkan sikap menjaga fasilitas umum",
+      "soal": "Tindakan siswa kelas 3 yang menunjukkan kepedulian terhadap fasilitas umum desa adalah ....",
+      "pilihan": {
+        "A": "mencoret bangku taman dengan spidol",
+        "B": "mematahkan bunga di halaman balai desa",
+        "C": "membuang bungkus jajanan ke selokan",
+        "D": "membuang sampah ke tempat sampah dan merawat taman bersama"
+      },
+      "kunci": "D",
+      "pembahasan": "Menjaga kebersihan dan keutuhan taman atau fasilitas umum membantu tugas pemerintah daerah.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-6c-pg-09",
+      "indikator": "Memahami arti musrenbang",
+      "soal": "Musyawarah di tingkat desa atau kelurahan untuk menentukan usulan pembangunan prioritas warga disebut ....",
+      "pilihan": {
+        "A": "musrenbang",
+        "B": "perlombaan",
+        "C": "upacara bendera",
+        "D": "bazar makanan"
+      },
+      "kunci": "A",
+      "pembahasan": "Musrenbang (Musyawarah Perencanaan Pembangunan) menampung kebutuhan warga untuk rencana kerja tahunan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6c-pg-10",
+      "indikator": "Menentukan tugas lurah di bidang layanan",
+      "soal": "Jika warga kelurahan memerlukan surat keterangan domisili yang sudah diberi pengantar dari RT/RW, tahap selanjutnya diurus di kantor ....",
+      "pilihan": {
+        "A": "gubernur",
+        "B": "kelurahan yang dipimpin Lurah",
+        "C": "puskesmas",
+        "D": "bank"
+      },
+      "kunci": "B",
+      "pembahasan": "Setelah mendapat surat pengantar RT dan RW, warga mengurus legalisasi di kantor kelurahan/desa.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6c-pg-11",
+      "indikator": "Mengidentifikasi peran camat saat bencana",
+      "soal": "Saat beberapa desa di Kecamatan Porong terdampak luapan air hujan, Camat bertugas ....",
+      "pilihan": {
+        "A": "berdiam diri di rumah tanpa melapor",
+        "B": "melarang warga saling menolong",
+        "C": "mengoordinasikan kepala desa, relawan, dan bantuan agar warga aman",
+        "D": "menutup seluruh jalan desa permanen"
+      },
+      "kunci": "C",
+      "pembahasan": "Camat menjadi koordinator desa/kelurahan di wilayahnya, termasuk saat penanganan darurat banjir.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6c-pg-12",
+      "indikator": "Memahami fungsi pembagian tugas pemerintahan",
+      "soal": "Mengapa tugas pemerintahan di Indonesia dibagi berjenjang dari RT, Desa/Kelurahan, Kecamatan, sampai Kabupaten?",
+      "pilihan": {
+        "A": "Agar kantor pemerintahan semakin sepi",
+        "B": "Supaya warga bingung mencari kantor",
+        "C": "Agar tidak ada yang mau bekerja",
+        "D": "Supaya pelayanan warga lebih cepat, dekat, teratur, dan merata"
+      },
+      "kunci": "D",
+      "pembahasan": "Pembagian tugas berjenjang memudahkan jangkauan layanan sesuai skala masalah di tiap wilayah.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6c-pg-13",
+      "indikator": "Menyampaikan usulan dengan sopan",
+      "soal": "Warga ingin mengusulkan pemasangan lampu jalan di tikungan kampung yang gelap. Cara terbaik menyampaikannya adalah ....",
+      "pilihan": {
+        "A": "menyampaikan usulan secara sopan kepada Ketua RT/RW untuk dibahas di rapat desa",
+        "B": "memarahi tetangga sebelah",
+        "C": "merusak tiang listrik yang ada",
+        "D": "mengeluh di jalan raya tanpa solusi"
+      },
+      "kunci": "A",
+      "pembahasan": "Menyampaikan aspirasi lewat musyawarah RT/RW adalah jalur tertib dan santun.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6c-pg-14",
+      "indikator": "Menjelaskan tugas bupati terkait pendidikan",
+      "soal": "Dalam bidang pendidikan dasar, pemerintah kabupaten yang dipimpin Bupati berperan dalam ....",
+      "pilihan": {
+        "A": "mengerjakan PR siswa setiap malam",
+        "B": "menyediakan gedung SD/SMP negeri yang layak serta fasilitas belajar",
+        "C": "melarang anak membaca buku cerita",
+        "D": "mengganti guru piket setiap pagi"
+      },
+      "kunci": "B",
+      "pembahasan": "Pemerintah kabupaten mengelola penyediaan dan perawatan sarana pendidikan SD dan SMP negeri.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6c-pg-15",
+      "indikator": "Menjelaskan fungsi surat pengantar RT",
+      "soal": "Mengapa warga memerlukan surat pengantar dari Ketua RT sebelum mengurus administrasi di balai desa?",
+      "pilihan": {
+        "A": "Karena Ketua RT hanya ingin mengumpulkan kertas",
+        "B": "Untuk membayar tiket masuk desa",
+        "C": "Sebagai bukti bahwa warga tersebut benar tinggal di lingkungan RT bersangkutan",
+        "D": "Agar tidak perlu membawa KTP"
+      },
+      "kunci": "C",
+      "pembahasan": "Ketua RT paling mengenal warganya sehari-hari sehingga pengantar RT memvalidasi identitas tempat tinggal.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6c-pg-16",
+      "indikator": "Mengenali peran linmas / hansip desa",
+      "soal": "Petugas keamanan lingkungan desa yang membantu Kepala Desa menjaga ketertiban acara kampung disebut ....",
+      "pilihan": {
+        "A": "nahkoda",
+        "B": "masinis",
+        "C": "pramugari",
+        "D": "Linmas (Perlindungan Masyarakat)"
+      },
+      "kunci": "D",
+      "pembahasan": "Satuan Linmas membantu ketentraman, ketertiban, dan penanggulangan bencana di tingkat desa/kelurahan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-6c-pg-17",
+      "indikator": "Menganalisis kerja sama warga saat musim hujan",
+      "soal": "Menjelang musim hujan, Kepala Desa mengajak warga membersihkan sampah plastik di saluran irigasi. Jika warga menolak ikut karena merasa itu tugas pemerintah saja, akibatnya adalah ....",
+      "pilihan": {
+        "A": "saluran tersumbat dan seluruh warga sendiri yang berisiko terkena banjir",
+        "B": "air hujan langsung hilang dengan sendirinya",
+        "C": "jalan kampung berubah menjadi bersih otomatis",
+        "D": "Kepala Desa pindah rumah ke kecamatan lain"
+      },
+      "kunci": "A",
+      "pembahasan": "Kebersihan lingkungan membutuhkan sinergi pemimpin dan warga; dampak buruk banjir dirasakan bersama.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-6c-pg-18",
+      "indikator": "Menentukan jalur laporan berjenjang",
+      "soal": "Perhatikan alur masalah: (1) Pintu ruang posyandu rusak ringan. (2) Jembatan besar penghubung dua kecamatan retak. Pemimpin yang tepat menangani masing-masing masalah secara berurutan adalah ....",
+      "pilihan": {
+        "A": "Bupati dan Ketua RT",
+        "B": "Pemerintah Desa (Kepala Desa) dan Pemerintah Kabupaten (Bupati)",
+        "C": "Ketua kelas dan Camat",
+        "D": "Camat dan Ketua RT"
+      },
+      "kunci": "B",
+      "pembahasan": "Sarana desa (posyandu) dikelola pemerintah desa, sedangkan jembatan besar antarkecamatan ditangani pemerintah kabupaten.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-6c-pg-19",
+      "indikator": "Mengevaluasi sikap pemimpin yang melayani",
+      "soal": "Seorang lurah selalu datang tepat waktu ke kantor dan mendahulukan antrean lansia serta ibu hamil dengan ramah. Sikap lurah tersebut menunjukkan bahwa pemimpin adalah ....",
+      "pilihan": {
+        "A": "orang yang harus selalu ditakuti warga",
+        "B": "orang yang bebas melanggar aturan kantor",
+        "C": "pelayan masyarakat yang mengutamakan kepentingan warga secara adil",
+        "D": "pemimpin yang hanya mencari pujian"
+      },
+      "kunci": "C",
+      "pembahasan": "Hakikat pemimpin pemerintahan daerah adalah melayani masyarakat dengan adil, ramah, dan disiplin.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-6c-pg-20",
+      "indikator": "Menyimpulkan hubungan pajak/iuran dan pembangunan",
+      "soal": "Fasilitas umum seperti jalan beraspal, puskesmas, dan truk sampah daerah dapat dibiayai pemerintah karena ....",
+      "pilihan": {
+        "A": "dibuat dari daun di hutan tanpa biaya",
+        "B": "muncul sendiri setiap tahun baru",
+        "C": "hanya disumbang oleh siswa SD",
+        "D": "dukungan dana pembangunan bersama yang berasal dari pajak warga dan anggaran negara/daerah"
+      },
+      "kunci": "D",
+      "pembahasan": "Kepatuhan warga membayar pajak/retribusi dan iuran mendukung tersedianya fasilitas umum bagi semua.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-6c-ur-01",
+      "indikator": "Menjelaskan arti pelayanan publik",
+      "soal": "Apa yang dimaksud dengan pelayanan publik, dan sebutkan dua contohnya di daerahmu!",
+      "skor": 10,
+      "kunci": "Pelayanan publik adalah jasa atau layanan pemerintah bagi kebutuhan warga. Contohnya: puskesmas, pengurusan KTP/KK, perbaikan jalan, atau posyandu.",
+      "pedoman": "Pengertian tepat skor 6, dua contoh skor 4.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6c-ur-02",
+      "indikator": "Menyebutkan tugas Kepala Desa",
+      "soal": "Tuliskan dua tugas pelayanan sehari-hari Kepala Desa bagi masyarakat desanya!",
+      "skor": 10,
+      "kunci": "1. Melayani pengurusan surat-surat kependudukan desa. 2. Memimpin pembangunan fasilitas desa (jalan kampung, posyandu, saluran air).",
+      "pedoman": "Setiap tugas tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6c-ur-03",
+      "indikator": "Menyebutkan peran musrenbang",
+      "soal": "Untuk apa pemerintah desa mengadakan musyawarah perencanaan pembangunan (musrenbang)?",
+      "skor": 8,
+      "kunci": "Untuk mendengarkan usulan warga dan menentukan prioritas pembangunan desa yang paling dibutuhkan masyarakat.",
+      "pedoman": "Jawaban tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6c-ur-04",
+      "indikator": "Menyebutkan tugas Bupati",
+      "soal": "Sebutkan dua fasilitas umum berskala kabupaten yang dikelola Pemerintah Kabupaten Sidoarjo di bawah pimpinan Bupati!",
+      "skor": 10,
+      "kunci": "Gedung SD/SMP negeri, puskesmas/rumah sakit daerah, jalan raya kabupaten, taman kota, atau pengelolaan sampah daerah.",
+      "pedoman": "Setiap contoh benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6c-ur-05",
+      "indikator": "Menjelaskan peran Ketua RT dalam administrasi",
+      "soal": "Mengapa warga perlu meminta surat pengantar dari Ketua RT sebelum mengurus surat ke balai desa?",
+      "skor": 10,
+      "kunci": "Karena Ketua RT paling mengenal warga lingkungannya untuk memastikan bahwa warga tersebut benar tinggal di wilayah RT itu.",
+      "pedoman": "Penjelasan tepat skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6c-ur-06",
+      "indikator": "Menjelaskan tugas Camat",
+      "soal": "Tuliskan dua contoh tugas Camat dalam melayani masyarakat di kecamatannya!",
+      "skor": 10,
+      "kunci": "1. Mengoordinasikan desa dan kelurahan di wilayah kecamatan. 2. Melayani administrasi kependudukan seperti perekaman e-KTP/KK atau penanganan bencana wilayah.",
+      "pedoman": "Setiap tugas tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-6c-ur-07",
+      "indikator": "Menjelaskan fungsi pembagian wilayah",
+      "soal": "Mengapa tugas pemerintahan harus dibagi mulai dari RT, RW, Desa/Kelurahan, Kecamatan, sampai Kabupaten?",
+      "skor": 10,
+      "kunci": "Agar pelayanan kepada warga lebih dekat, cepat, tertib, teratur, dan sesuai skala kebutuhan tiap wilayah.",
+      "pedoman": "Alasan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6c-ur-08",
+      "indikator": "Memberi contoh menjaga fasilitas umum",
+      "soal": "Sebagai siswa kelas 3, tuliskan dua cara kamu ikut merawat fasilitas umum di kampungmu!",
+      "skor": 10,
+      "kunci": "1. Tidak mencoret tembok atau merusak bangku taman. 2. Membuang sampah di tempatnya saat berada di balai desa atau taman.",
+      "pedoman": "Setiap cara tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6c-ur-09",
+      "indikator": "Menyampaikan usulan yang sopan",
+      "soal": "Jika lampu penerangan di depan gang rumahmu padam dan membuat jalan gelap saat malam, bagaimana cara sopan melaporkannya?",
+      "skor": 10,
+      "kunci": "Melapor dengan sopan kepada Ketua RT atau RW setempat bersama orang tua agar segera diteruskan untuk perbaikan.",
+      "pedoman": "Cara pelaporan tepat dan santun skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-6c-ur-10",
+      "indikator": "Menyimpulkan sinergi pemimpin dan warga",
+      "soal": "Mengapa sebuah desa tetap sulit bersih dan nyaman meskipun Kepala Desanya sangat rajin jika warganya tidak mau bekerja sama?",
+      "skor": 12,
+      "kunci": "Karena menjaga kebersihan, keamanan, dan fasilitas umum membutuhkan peran aktif semua warga; pemimpin mengatur program, warga menaati dan ikut bergotong royong.",
+      "pedoman": "Menjelaskan sinergi peran pemimpin dan warga secara jelas skor 12.",
+      "jumlahGaris": 3
+    }
+  ]
+}

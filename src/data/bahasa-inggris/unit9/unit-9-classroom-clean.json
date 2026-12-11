@@ -1,0 +1,536 @@
+{
+  "id": "bing-u9-1",
+  "mapelId": "bahasa-inggris",
+  "mapel": "Bahasa Inggris",
+  "babNo": 9,
+  "babJudul": "Unit 9: My Classroom Is Clean",
+  "subBabNo": 1,
+  "subBabKode": "Unit 9",
+  "subBabJudul": "Adjectives: Describing the Classroom",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku My Next Words Grade 3 — Student's Book for Elementary School (EYLC Team, Kemendikbudristek 2022) Unit 9 Hal. 115–127 & SK BSKAP 032/H/KR/2024.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Bahasa Inggris: Peserta didik mampu menggunakan kata sifat (adjectives) sederhana dan to be (is/are) untuk mendeskripsikan kondisi benda dan ruangan sekolah."
+  ],
+  "atp": [
+    "Menyebutkan kosakata kata sifat (adjectives) berpasangan seperti clean/dirty, tidy/messy, big/small, bright/dark, quiet/noisy.",
+    "Menggunakan pola kalimat deskripsi sederhana dengan 'is' (tunggal) dan 'are' (jamak).",
+    "Mengajukan dan menjawab pertanyaan 'Is the classroom clean?' dengan 'Yes, it is.' atau 'No, it is not.'",
+    "Membiasakan sikap menjaga kebersihan dan kerapian ruang kelas bersama teman piket."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Clean / Dirty",
+      "arti": "Bersih / Kotor.",
+      "contoh": "My classroom is clean because we sweep the floor every morning."
+    },
+    {
+      "istilah": "Tidy / Messy",
+      "arti": "Rapi / Berantakan.",
+      "contoh": "The bookshelf is tidy, not messy."
+    },
+    {
+      "istilah": "Big / Small",
+      "arti": "Besar / Kecil.",
+      "contoh": "The schoolyard is big, and the UKS room is small."
+    },
+    {
+      "istilah": "Bright / Dark",
+      "arti": "Terang / Gelap.",
+      "contoh": "With open windows, our classroom is bright."
+    },
+    {
+      "istilah": "Quiet / Noisy",
+      "arti": "Tenang / Berisik (ramai).",
+      "contoh": "The library is quiet."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Look around your room: is your desk tidy or messy right now?",
+    "Why is a clean and bright classroom comfortable for studying?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Kosakata Adjectives (Kata Sifat Kondisi Ruangan)"
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-classroom-clean"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Lawan Kata Sifat Penting (Unit 9 My Next Words)",
+      "header": [
+        "Adjective 1",
+        "Arti",
+        "Opposite (Lawan Kata)",
+        "Arti"
+      ],
+      "baris": [
+        [
+          "clean",
+          "bersih",
+          "dirty",
+          "kotor"
+        ],
+        [
+          "tidy / neat",
+          "rapi",
+          "messy",
+          "berantakan"
+        ],
+        [
+          "big / large",
+          "besar / luas",
+          "small",
+          "kecil"
+        ],
+        [
+          "wide",
+          "lebar",
+          "narrow",
+          "sempit"
+        ],
+        [
+          "bright",
+          "terang",
+          "dark",
+          "gelap"
+        ],
+        [
+          "quiet",
+          "tenang / hening",
+          "noisy",
+          "berisik / ramai"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pola Kalimat Deskripsi Ruangan (Subject + is/are + Adjective)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Rumus Kalimat Deskripsi & Kalimat Tanya",
+      "berurut": false,
+      "item": [
+        "Untuk 1 ruangan/benda (tunggal) pakai 'is': My classroom is clean. / The library is quiet and tidy.",
+        "Untuk lebih dari 1 benda (jamak) pakai 'are': The windows are clean. / The tables are tidy.",
+        "Kalimat negatif tambah 'not': The floor is not dirty. (Lantai itu tidak kotor.)",
+        "Bertanya Yes/No: 'Is the canteen clean?' → 'Yes, it is.' atau 'No, it is not (isn't).'"
+      ]
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Describe the Opposite!",
+      "pertanyaan": "Jika papan tulis kelas sudah dibersihkan dan sampah sudah masuk tempat sampah, ubah kalimat berikut menjadi kondisi positifnya: 'The classroom is dirty and messy.'",
+      "petunjuk": "Ganti 'dirty' dan 'messy' dengan lawan katanya!",
+      "jawaban": "'The classroom is clean and tidy.'"
+    }
+  ],
+  "tahukahKamu": "Menjaga kelas tetap 'clean and tidy' adalah bagian dari jadwal piket harian di sekolah-sekolah Sidoarjo. Membuka tirai jendela di pagi hari membuat kelas menjadi 'bright' (terang) tanpa perlu menyalakan banyak lampu!",
+  "rangkuman": [
+    "Kata sifat (adjectives) menjelaskan kondisi ruangan atau benda: clean/dirty, tidy/messy, big/small, wide/narrow, bright/dark, quiet/noisy.",
+    "Pola kalimat tunggal menggunakan 'is': My classroom is clean and bright.",
+    "Pola kalimat jamak menggunakan 'are': The classrooms are big.",
+    "Pertanyaan 'Is + benda + adjective?' dijawab dengan 'Yes, it is.' atau 'No, it is not.'"
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 3 — Student's Book for Elementary School",
+      "penulis": "EYLC Team",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 9 My Classroom Is Clean (Hal. 115–127)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-classroom-clean",
+      "file": "",
+      "caption": "Pasangan kata sifat (adjectives) untuk mendeskripsikan ruangan kelas dan sekolah.",
+      "alt": "Diagram pasangan kata sifat clean dirty, tidy messy, big small, bright dark",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bing-9-1-pg-01",
+      "indikator": "Mengartikan kata clean",
+      "soal": "Arti kata 'clean' dalam kalimat 'My classroom is clean' adalah ....",
+      "pilihan": {
+        "A": "bersih",
+        "B": "gelap",
+        "C": "kotor",
+        "D": "berisik"
+      },
+      "kunci": "A",
+      "pembahasan": "Clean artinya bersih, lawan katanya dirty (kotor).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-02",
+      "indikator": "Menentukan lawan kata clean",
+      "soal": "Lawan kata (opposite) dari 'clean' adalah ....",
+      "pilihan": {
+        "A": "tidy",
+        "B": "dirty",
+        "C": "bright",
+        "D": "big"
+      },
+      "kunci": "B",
+      "pembahasan": "Clean (bersih) berlawanan dengan dirty (kotor).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-03",
+      "indikator": "Mengartikan kata tidy dan messy",
+      "soal": "Buku-buku di rak kelas tertata dengan teratur. Dalam bahasa Inggris, kondisi rak tersebut adalah ....",
+      "pilihan": {
+        "A": "dark",
+        "B": "noisy",
+        "C": "tidy",
+        "D": "dirty"
+      },
+      "kunci": "C",
+      "pembahasan": "Tidy berarti rapi/teratur, sedangkan messy berarti berantakan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-04",
+      "indikator": "Menentukan lawan kata big",
+      "soal": "The elephant is big, but the ant is ....",
+      "pilihan": {
+        "A": "wide",
+        "B": "bright",
+        "C": "clean",
+        "D": "small"
+      },
+      "kunci": "D",
+      "pembahasan": "Lawan kata dari big (besar) adalah small (kecil).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-05",
+      "indikator": "Mengartikan kata bright dan dark",
+      "soal": "Saat jendela dibuka pada siang hari yang cerah, cahaya matahari masuk sehingga kelas terasa ....",
+      "pilihan": {
+        "A": "bright",
+        "B": "dark",
+        "C": "messy",
+        "D": "narrow"
+      },
+      "kunci": "A",
+      "pembahasan": "Bright artinya terang bercahaya; lawannya adalah dark (gelap).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-06",
+      "indikator": "Memilih kata sifat perpustakaan",
+      "soal": "Di perpustakaan sekolah kita harus tenang dan tidak berteriak. Kondisi perpustakaan yang baik adalah ....",
+      "pilihan": {
+        "A": "noisy",
+        "B": "quiet",
+        "C": "dirty",
+        "D": "messy"
+      },
+      "kunci": "B",
+      "pembahasan": "Quiet artinya tenang/tidak berisik; lawannya noisy (gaduh/ramai).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-07",
+      "indikator": "Mengartikan wide dan narrow",
+      "soal": "Kata sifat bahasa Inggris yang berarti 'lebar' dan 'sempit' secara berurutan adalah ....",
+      "pilihan": {
+        "A": "clean and dirty",
+        "B": "big and tall",
+        "C": "wide and narrow",
+        "D": "quiet and bright"
+      },
+      "kunci": "C",
+      "pembahasan": "Wide = lebar, sedangkan narrow = sempit.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-08",
+      "indikator": "Memilih kata kerja bantu to be tunggal",
+      "soal": "'The library ___ clean and quiet.' Kata penghubung yang benar adalah ....",
+      "pilihan": {
+        "A": "am",
+        "B": "are",
+        "C": "do",
+        "D": "is"
+      },
+      "kunci": "D",
+      "pembahasan": "'The library' berjumlah satu (tunggal), sehingga memakai to be 'is'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-09",
+      "indikator": "Menyikapi meja messy",
+      "soal": "'Look! Books and pencils are everywhere on the table.' Artinya meja tersebut saat ini ....",
+      "pilihan": {
+        "A": "messy",
+        "B": "tidy",
+        "C": "empty",
+        "D": "quiet"
+      },
+      "kunci": "A",
+      "pembahasan": "Buku dan pensil berserakan di mana-mana berarti berantakan (messy).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-10",
+      "indikator": "Memilih to be jamak",
+      "soal": "'The classrooms in my school ___ big and clean.' Kata to be yang benar untuk kata jamak 'classrooms' adalah ....",
+      "pilihan": {
+        "A": "is",
+        "B": "are",
+        "C": "am",
+        "D": "does"
+      },
+      "kunci": "B",
+      "pembahasan": "Karena 'classrooms' berakhiran -s (lebih dari satu / jamak), pakailah 'are'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-11",
+      "indikator": "Menjawab pertanyaan Yes/No",
+      "soal": "Teacher: 'Is the toilet dirty?' (Kenyataannya toilet sudah dibersihkan petugas). Jawaban yang tepat adalah ....",
+      "pilihan": {
+        "A": "Yes, it is.",
+        "B": "Yes, they are.",
+        "C": "No, it is not. It is clean.",
+        "D": "No, I am not."
+      },
+      "kunci": "C",
+      "pembahasan": "Karena tidak kotor (sudah dibersihkan), jawaban negatif untuk 'the toilet' (it) adalah 'No, it is not.'",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-12",
+      "indikator": "Menerjemahkan kalimat negatif",
+      "soal": "'Ruang kelas kami tidak sempit, melainkan lebar.' Terjemahan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Our classroom is dark, not bright.",
+        "B": "Our classroom is noisy, not quiet.",
+        "C": "Our classroom is dirty, not clean.",
+        "D": "Our classroom is not narrow, it is wide."
+      },
+      "kunci": "D",
+      "pembahasan": "Narrow = sempit dan wide = lebar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-13",
+      "indikator": "Menyusun kata menjadi kalimat deskripsi",
+      "soal": "Susunlah menjadi kalimat benar: 'is - library - The - quiet - clean - and'.",
+      "pilihan": {
+        "A": "The library is clean and quiet.",
+        "B": "Clean and quiet library is the.",
+        "C": "The is library quiet and clean.",
+        "D": "Library the is and clean quiet."
+      },
+      "kunci": "A",
+      "pembahasan": "Subjek (The library) + to be (is) + kata sifat (clean and quiet).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-14",
+      "indikator": "Mencocokkan situasi kelas",
+      "soal": "All students are shouting loudly while the teacher is away. The classroom is very ....",
+      "pilihan": {
+        "A": "quiet",
+        "B": "noisy",
+        "C": "small",
+        "D": "dark"
+      },
+      "kunci": "B",
+      "pembahasan": "Berteriak keras membuat ruangan menjadi ramai/berisik (noisy).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-15",
+      "indikator": "Memahami kalimat lampu mati",
+      "soal": "When the electricity goes off at night, the room becomes ....",
+      "pilihan": {
+        "A": "bright",
+        "B": "tidy",
+        "C": "dark",
+        "D": "wide"
+      },
+      "kunci": "C",
+      "pembahasan": "Saat listrik padam di malam hari, ruangan menjadi gelap (dark).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-16",
+      "indikator": "Memilih antonim tepat",
+      "soal": "Pasangan lawan kata (antonim) berikut yang TIDAK tepat adalah ....",
+      "pilihan": {
+        "A": "clean — dirty",
+        "B": "big — small",
+        "C": "bright — dark",
+        "D": "tidy — quiet"
+      },
+      "kunci": "D",
+      "pembahasan": "Tidy (rapi) lawannya messy (berantakan), sedangkan quiet (tenang) lawannya noisy (berisik).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-17",
+      "indikator": "Memahami teks bacaan pendek tentang kelas",
+      "soal": "Bacalah: 'This is Grade 3A classroom. It is big and bright. There are four windows. The students always sweep the floor and arrange the chairs neatly.' Berdasarkan teks, apakah kelas 3A gelap?",
+      "pilihan": {
+        "A": "No, it is not. It is bright.",
+        "B": "Yes, it is dark.",
+        "C": "No, it is very small.",
+        "D": "Yes, it is dirty."
+      },
+      "kunci": "A",
+      "pembahasan": "Teks menyatakan 'It is big and bright', jadi tidak gelap.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-9-1-pg-18",
+      "indikator": "Menyimpulkan aktivitas dari kata sifat",
+      "soal": "Made sees that the classroom whiteboard is dirty and the trash bin is full. What should Made and his friends do to make it 'clean and tidy'?",
+      "pilihan": {
+        "A": "Sleep on the desks.",
+        "B": "Clean the whiteboard, empty the trash bin, and arrange the chairs neatly.",
+        "C": "Throw more paper on the floor.",
+        "D": "Turn off all the lights."
+      },
+      "kunci": "B",
+      "pembahasan": "Menghapus papan, membuang sampah, dan merapikan kursi membuat kelas bersih dan rapi.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-9-1-pg-19",
+      "indikator": "Melengkapi dialog tanya tentang kondisi",
+      "soal": "Rara: '____ is the canteen like?' — Ayu: 'It is wide, clean, and bright!' Kata tanya yang paling tepat untuk menanyakan deskripsi kondisi kantin adalah ....",
+      "pilihan": {
+        "A": "Who",
+        "B": "When",
+        "C": "What",
+        "D": "Where"
+      },
+      "kunci": "C",
+      "pembahasan": "Ungkapan 'What is ... like?' digunakan untuk menanyakan ciri atau kondisi suatu tempat/benda.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-9-1-pg-20",
+      "indikator": "Memperbaiki kesalahan susunan kata sifat",
+      "soal": "Kalimat salah: 'The desk are messy, but the floor are clean.' Perbaikan yang benar adalah ....",
+      "pilihan": {
+        "A": "The desk am messy, but the floor am clean.",
+        "B": "The desk messy, but the floor clean.",
+        "C": "The desks is messy, but the floor are clean.",
+        "D": "The desk is messy, but the floor is clean."
+      },
+      "kunci": "D",
+      "pembahasan": "Baik 'The desk' maupun 'the floor' adalah kata benda tunggal sehingga keduanya memakai 'is'.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-9-1-ur-01",
+      "indikator": "Menyebutkan 4 pasang antonim adjectives",
+      "soal": "Tuliskan lawan kata (opposite) dalam bahasa Inggris dari:\n(a) clean >< ____\n(b) tidy >< ____\n(c) big >< ____\n(d) bright >< ____",
+      "skor": 8,
+      "kunci": "(a) dirty, (b) messy, (c) small, (d) dark.",
+      "pedoman": "Setiap jawaban tepat skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-9-1-ur-02",
+      "indikator": "Mengartikan adjectives",
+      "soal": "Tuliskan arti kata bahasa Indonesia dari: (a) quiet, (b) noisy, (c) wide, (d) narrow!",
+      "skor": 8,
+      "kunci": "(a) tenang/sepi, (b) berisik/ramai, (c) lebar, (d) sempit.",
+      "pedoman": "Setiap jawaban tepat skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-9-1-ur-03",
+      "indikator": "Memilih is atau are",
+      "soal": "Isilah dengan 'is' atau 'are':\n1. My classroom ____ clean.\n2. The windows ____ bright and clean.",
+      "skor": 10,
+      "kunci": "1. is. 2. are.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-9-1-ur-04",
+      "indikator": "Menerjemahkan kalimat deskripsi ke Inggris",
+      "soal": "Terjemahkan ke dalam bahasa Inggris: 'Perpustakaan itu tenang dan rapi.'",
+      "skor": 10,
+      "kunci": "The library is quiet and tidy.",
+      "pedoman": "Kalimat tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-9-1-ur-05",
+      "indikator": "Menerjemahkan ke Indonesia",
+      "soal": "Terjemahkan ke dalam bahasa Indonesia: 'The schoolyard is big and clean.'",
+      "skor": 10,
+      "kunci": "Halaman sekolah itu besar (luas) dan bersih.",
+      "pedoman": "Terjemahan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-9-1-ur-06",
+      "indikator": "Menyusun kalimat tanya dan jawaban",
+      "soal": "Susun kata acak berikut menjadi kalimat yang benar: 'canteen - clean - is - the - ?'",
+      "skor": 10,
+      "kunci": "Is the canteen clean?",
+      "pedoman": "Susunan kalimat tanya benar skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-9-1-ur-07",
+      "indikator": "Menjawab Yes/No question",
+      "soal": "Jawablah pertanyaan berikut dalam bahasa Inggris:\n1. Is a messy desk comfortable? (No)\n2. Is your classroom bright during the day? (Yes)",
+      "skor": 10,
+      "kunci": "1. No, it is not. 2. Yes, it is.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-9-1-ur-08",
+      "indikator": "Menulis kalimat deskripsi negatif",
+      "soal": "Ubahlah kalimat ini menjadi bentuk negatif (tidak ...): 'The classroom is dirty.'",
+      "skor": 10,
+      "kunci": "The classroom is not dirty. (atau The classroom isn't dirty.)",
+      "pedoman": "Penambahan 'not' setelah 'is' tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-9-1-ur-09",
+      "indikator": "Menjelaskan 2 kalimat kondisi kelas sendiri",
+      "soal": "Tuliskan dua kalimat bahasa Inggris untuk menggambarkan ruang kelasmu (gunakan kata clean, tidy, big, atau bright)!",
+      "skor": 12,
+      "kunci": "Contoh: 1. My classroom is clean and tidy. 2. It is big and bright.",
+      "pedoman": "Setiap kalimat tepat tata bahasa dan kosakatanya skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bing-9-1-ur-10",
+      "indikator": "Membaca teks pendek Unit 9",
+      "soal": "Bacalah: 'Dita sweeps the floor and puts the books on the shelf. Now the classroom is clean and tidy.'\nPertanyaan: What does Dita do to make the classroom clean and tidy? (Jawab dengan 1 kalimat bahasa Indonesia atau Inggris)",
+      "skor": 12,
+      "kunci": "Dita sweeps the floor and puts the books on the shelf (Dita menyapu lantai dan menata buku di rak).",
+      "pedoman": "Menyebutkan kedua tindakan dengan jelas skor 12.",
+      "jumlahGaris": 3
+    }
+  ]
+}

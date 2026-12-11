@@ -1,0 +1,547 @@
+{
+  "id": "bjw-w7-1",
+  "mapelId": "bahasa-jawa",
+  "mapel": "Bahasa Jawa (Muatan Lokal Jatim)",
+  "babNo": 7,
+  "babJudul": "Pakulinan Becik lan Aksara Jawa Legena",
+  "subBabNo": 1,
+  "subBabKode": "Wulangan 7",
+  "subBabJudul": "Pakulinan Becik lan 20 Aksara Jawa Legena",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku Tantri Basa Kelas 3 SD/MI Wulangan 7 (Dinas Pendidikan Provinsi Jawa Timur) & modul SIBER Mulok Bahasa Jawa Sidoarjo.",
+  "cp": [
+    "Muatan Lokal Bahasa Jawa Provinsi Jawa Timur Fase B: Peserta didik mampu menerapkan pakulinan becik (kebiasaan baik) dalam keseharian serta mengenal, membaca, dan menulis kata sederhana dengan 20 Aksara Jawa Legena (Carakan)."
+  ],
+  "atp": [
+    "Menyebutkan contoh pakulinan becik (kebiasaan baik) di rumah dan di sekolah.",
+    "Mengenali urutan 20 Aksara Jawa Legena (ha-na-ca-ra-ka sampai ma-ga-ba-tha-nga).",
+    "Membaca dan menyusun kata sederhana dua hingga tiga aksara legena tanpa sandhangan."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Pakulinan Becik",
+      "arti": "Kebiasaan baik yang dilakukan secara rutin setiap hari sehingga menjadi akhlak terpuji.",
+      "contoh": "Tangi esuk, nata kasur, lan ngrewangi ibu iku klebu pakulinan becik."
+    },
+    {
+      "istilah": "Aksara Jawa (Carakan)",
+      "arti": "Huruf tradisional masyarakat Jawa yang berjumlah 20 aksara pokok (hanacaraka).",
+      "contoh": "Ing Jawa Timur, papan jeneng dalan kerep ditulis nganggo Aksara Jawa."
+    },
+    {
+      "istilah": "Aksara Legena",
+      "arti": "Aksara Jawa dasar yang belum diberi sandhangan/tanda vokal lain, sehingga semuanya dibaca berakhiran bunyi 'a' (seperti o pada 'apa').",
+      "contoh": "Aksara ꦏ + ꦕ dibaca 'kaca'."
+    },
+    {
+      "istilah": "Gegayuhan",
+      "arti": "Cita-cita mulia yang ingin diraih di masa depan.",
+      "contoh": "Supaya gegayuhan kasembadan, bocah kelas 3 kudu sregep sinau."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pakulinan becik apa wae sing wis koktindakake wiwit tangi turu mau esuk sadurunge budhal sekolah?",
+    "Pernahkah kamu melihat tulisan Aksara Jawa ing gapura desa utawa plang jeneng kantor ing Sidoarjo?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Pakulinan Becik Saben Dina (Tantri Basa Wulangan 7)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Tuladha Pakulinan Becik Bocah Kelas 3",
+      "berurut": false,
+      "item": [
+        "Tangi esuk, ndedonga, lan nata panggonan turu dhewe.",
+        "Ngrewangi pagawean wong tuwa ing omah (nyapu, ngumbah gelas dhewe, nyirami kembang).",
+        "Sinau ajeg saben sore, nyiapake buku sesuk, lan jujur nalika ulangan.",
+        "Ngajeni wong tuwa, guru, lan rukun karo kanca."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Mengenal 20 Aksara Jawa Legena (Carakan)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tabel Lengkap 20 Aksara Jawa Legena (Ha-Na-Ca-Ra-Ka)",
+      "header": [
+        "Baris",
+        "Aksara 1",
+        "Aksara 2",
+        "Aksara 3",
+        "Aksara 4",
+        "Aksara 5"
+      ],
+      "baris": [
+        [
+          "1",
+          "ꦲ (ha)",
+          "ꦤ (na)",
+          "ꦕ (ca)",
+          "ꦫ (ra)",
+          "ꦏ (ka)"
+        ],
+        [
+          "2",
+          "ꦢ (da)",
+          "ꦠ (ta)",
+          "ꦱ (sa)",
+          "ꦮ (wa)",
+          "ꦭ (la)"
+        ],
+        [
+          "3",
+          "ꦥ (pa)",
+          "ꦝ (dha)",
+          "ꦗ (ja)",
+          "ꦪ (ya)",
+          "ꦚ (nya)"
+        ],
+        [
+          "4",
+          "ꦩ (ma)",
+          "ꦒ (ga)",
+          "ꦧ (ba)",
+          "ꦛ (tha)",
+          "ꦔ (nga)"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-aksara-jawa-legena"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Maca Tembung Prasaja Aksara Legena"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Aturan Dasar Aksara Legena",
+      "berurut": false,
+      "item": [
+        "Kabeh aksara legena isih 'wuda' (durung oleh sandhangan) lan diwaca vokal 'a' (kayata a ing tembung 'apa' / 'sapa').",
+        "Gabungake loro utawa telung aksara: ꦩ (ma) + ꦠ (ta) = ꦩꦠ (mata).",
+        "Tuladha liyane: ꦭꦫ (lara), ꦏꦕ (kaca), ꦧꦠ (bata), ꦱꦥ (sapa), ꦗꦭ (jala), ꦔꦪ (ngaya), ꦥꦝ (padha)."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Aja Nganti Ketuker 'da/ta' karo 'dha/tha'!",
+      "isi": "'da' (ꦢ) lan 'ta' (ꦠ) diucapake pucuk ilat ing untu (tipis). Dene 'dha' (ꦝ) lan 'tha' (ꦛ) diucapake rada abot kanthi pucuk ilat ditekuk ing langit-langit cangkem."
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Ayo Maca Aksara Jawa!",
+      "pertanyaan": "Yen aksara ꦧ (ba) digabung karo aksara ꦮ (wa) dadi ꦧꦮ, kepriye unine? Lan tembung 'kaya' yen ditulis nganggo aksara legena kepriye?",
+      "petunjuk": "Cek tabel 20 aksara legena ing dhuwur.",
+      "jawaban": "ꦧꦮ diwaca 'bawa'. Tembung 'kaya' ditulis ꦏꦪ (ka + ya)."
+    }
+  ],
+  "tahukahKamu": "Urutan 20 aksara ha-na-ca-ra-ka / da-ta-sa-wa-la / pa-dha-ja-ya-nya / ma-ga-ba-tha-nga uga ngandhut kalimat puitis sing gampang diapalake: Hana caraka (ana utusan), Data sawala (padha pasulayan), Padha jayanya (padha digdayane), Maga bathanga (padha dadi bathang)!",
+  "rangkuman": [
+    "Pakulinan becik yaiku kebiasaan apik saben dina kayata tangi esuk, ngrewangi wong tuwa, sregep sinau, lan jujur.",
+    "Aksara Jawa pokok (Carakan) cacahe ana 20 aksara: ha na ca ra ka | da ta sa wa la | pa dha ja ya nya | ma ga ba tha nga.",
+    "Aksara legena yaiku aksara sing durung oleh sandhangan lan kabeh muni vokal 'a'.",
+    "Gabungan rong aksara legena bisa diwaca langsung, tuladhane: ꦩꦠ (mata), ꦏꦕ (kaca), ꦧꦠ (bata), ꦭꦫ (lara)."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 3 SD/MI (Pedoman Muatan Lokal Bahasa Jawa Provinsi Jawa Timur)",
+      "penulis": "Tim Penyusun Dinas Pendidikan Provinsi Jawa Timur",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "kurikulum": "Muatan Lokal Jawa Timur (Fase B)",
+      "halaman": "Wulangan 7 Pakulinan Becik lan Aksara Jawa",
+      "url": "https://dindik.jatimprov.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-aksara-jawa-legena",
+      "file": "",
+      "caption": "Bagan 20 Aksara Jawa Legena (Ha-Na-Ca-Ra-Ka nganti Ma-Ga-Ba-Tha-Nga) lan tuladha tembung prasaja.",
+      "alt": "Tabel lengkap 20 Aksara Jawa Legena Ha Na Ca Ra Ka",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bjw-7-1-pg-01",
+      "indikator": "Memahami arti pakulinan becik",
+      "soal": "Tembung 'pakulinan becik' ing Basa Indonesia tegese ....",
+      "pilihan": {
+        "A": "kebiasaan baik",
+        "B": "permainan tradisional",
+        "C": "kalimat tanya",
+        "D": "lomba lari"
+      },
+      "kunci": "A",
+      "pembahasan": "Pakulinan tegese kebiasaan, becik tegese baik.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-7-1-pg-02",
+      "indikator": "Menghitung jumlah aksara Jawa pokok",
+      "soal": "Cacahe (jumlah) Aksara Jawa Legena utawa Carakan wiwit 'ha' nganti 'nga' yaiku ....",
+      "pilihan": {
+        "A": "10 aksara",
+        "B": "20 aksara",
+        "C": "26 aksara",
+        "D": "15 aksara"
+      },
+      "kunci": "B",
+      "pembahasan": "Aksara Jawa pokok dumadi saka 4 larik × 5 aksara = 20 aksara.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-7-1-pg-03",
+      "indikator": "Mengenal pengertian aksara legena",
+      "soal": "Aksara Jawa sing durung diwenehi sandhangan lan kabeh diwaca vokal 'a' diarani aksara ....",
+      "pilihan": {
+        "A": "murda",
+        "B": "swara",
+        "C": "legena",
+        "D": "rekan"
+      },
+      "kunci": "C",
+      "pembahasan": "Aksara legena tegese aksara dasar sing durung oleh sandhangan vokal liyane.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-7-1-pg-04",
+      "indikator": "Mengenali larik pertama Carakan",
+      "soal": "Urutan lima aksara ing larik kapisan Aksara Jawa yaiku ....",
+      "pilihan": {
+        "A": "da - ta - sa - wa - la",
+        "B": "pa - dha - ja - ya - nya",
+        "C": "ma - ga - ba - tha - nga",
+        "D": "ha - na - ca - ra - ka"
+      },
+      "kunci": "D",
+      "pembahasan": "Larik 1 yaiku ha, na, ca, ra, ka.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-7-1-pg-05",
+      "indikator": "Mengenali bentuk aksara ha",
+      "soal": "Wujud aksara ꦲ diwaca ....",
+      "pilihan": {
+        "A": "ha",
+        "B": "ka",
+        "C": "ma",
+        "D": "pa"
+      },
+      "kunci": "A",
+      "pembahasan": "ꦲ yaiku aksara kapisan sing unine 'ha'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-7-1-pg-06",
+      "indikator": "Mengenali bentuk aksara ra",
+      "soal": "Aksara ꦫ ing Aksara Jawa diwaca ....",
+      "pilihan": {
+        "A": "na",
+        "B": "ra",
+        "C": "ca",
+        "D": "la"
+      },
+      "kunci": "B",
+      "pembahasan": "ꦫ yaiku aksara kaping papat sing unine 'ra'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-7-1-pg-07",
+      "indikator": "Mengenali bentuk aksara ka",
+      "soal": "Ing aksara ha-na-ca-ra-ka, wujude aksara 'ka' yaiku ....",
+      "pilihan": {
+        "A": "ꦤ",
+        "B": "ꦕ",
+        "C": "ꦏ",
+        "D": "ꦢ"
+      },
+      "kunci": "C",
+      "pembahasan": "ꦏ iku aksara 'ka'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-7-1-pg-08",
+      "indikator": "Mengetahui contoh pakulinan becik pagi",
+      "soal": "Ing ngisor iki sing klebu pakulinan becik nalika esuk sadurunge sekolah yaiku ....",
+      "pilihan": {
+        "A": "tangi kawanan lan nesu",
+        "B": "ninggalake piring reged ing kamar",
+        "C": "ora pamit marang wong tuwa",
+        "D": "tangi esuk, nata kasur, sarapan, lan pamit marang wong tuwa"
+      },
+      "kunci": "D",
+      "pembahasan": "Mandiri nata kasur, sarapan, lan pamit sopan iku pakulinan becik saben esuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-7-1-pg-09",
+      "indikator": "Membaca kata legena mata",
+      "soal": "Tulisan Aksara Jawa ꦩꦠ yen diwaca nganggo aksara latin yaiku ....",
+      "pilihan": {
+        "A": "mata",
+        "B": "bata",
+        "C": "kaca",
+        "D": "sapa"
+      },
+      "kunci": "A",
+      "pembahasan": "ꦩ (ma) + ꦠ (ta) = mata.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-7-1-pg-10",
+      "indikator": "Membaca kata legena kaca",
+      "soal": "Tulisan ꦏꦕ yen diwaca unine yaiku ....",
+      "pilihan": {
+        "A": "lara",
+        "B": "kaca",
+        "C": "jana",
+        "D": "gawa"
+      },
+      "kunci": "B",
+      "pembahasan": "ꦏ (ka) + ꦕ (ca) = kaca.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-7-1-pg-11",
+      "indikator": "Membaca kata legena lara",
+      "soal": "Gabungan aksara ꦭ (la) lan ꦫ (ra) dadi ꦭꦫ diwaca ....",
+      "pilihan": {
+        "A": "rata",
+        "B": "mara",
+        "C": "lara",
+        "D": "dawa"
+      },
+      "kunci": "C",
+      "pembahasan": "ꦭ (la) + ꦫ (ra) diwaca 'lara' (sakit).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-7-1-pg-12",
+      "indikator": "Mengetahui urutan larik ke-4",
+      "soal": "Urutan aksara ing larik kaping papat (terakhir) yaiku ....",
+      "pilihan": {
+        "A": "ha - na - ca - ra - ka",
+        "B": "da - ta - sa - wa - la",
+        "C": "pa - dha - ja - ya - nya",
+        "D": "ma - ga - ba - tha - nga"
+      },
+      "kunci": "D",
+      "pembahasan": "Larik ka-4 yaiku ma (ꦩ), ga (ꦒ), ba (ꦧ), tha (ꦛ), nga (ꦔ).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-7-1-pg-13",
+      "indikator": "Menulis kata bata dalam Aksara Jawa",
+      "soal": "Tembung 'bata' yen ditulis nganggo Aksara Jawa Legena yaiku ....",
+      "pilihan": {
+        "A": "ꦧꦠ",
+        "B": "ꦩꦠ",
+        "C": "ꦱꦥ",
+        "D": "ꦗꦭ"
+      },
+      "kunci": "A",
+      "pembahasan": "ꦧ (ba) + ꦠ (ta) = ꦧꦠ (bata).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-7-1-pg-14",
+      "indikator": "Menulis kata sapa dalam Aksara Jawa",
+      "soal": "Aksara Jawa kanggo nulis tembung 'sapa' yaiku ....",
+      "pilihan": {
+        "A": "ꦭꦫ",
+        "B": "ꦱꦥ",
+        "C": "ꦒꦮ",
+        "D": "ꦤꦒ"
+      },
+      "kunci": "B",
+      "pembahasan": "ꦱ (sa) + ꦥ (pa) = ꦱꦥ (sapa).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-7-1-pg-15",
+      "indikator": "Membaca kata legena gawa",
+      "soal": "Tulisan ꦒꦮ diwaca ....",
+      "pilihan": {
+        "A": "bawa",
+        "B": "kaya",
+        "C": "gawa",
+        "D": "padha"
+      },
+      "kunci": "C",
+      "pembahasan": "ꦒ (ga) + ꦮ (wa) = gawa (bawa).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-7-1-pg-16",
+      "indikator": "Membaca kata padha",
+      "soal": "Aksara ꦥ + ꦝ (ꦥꦝ) ing basa Jawa diwaca ....",
+      "pilihan": {
+        "A": "pada",
+        "B": "pata",
+        "C": "paya",
+        "D": "padha"
+      },
+      "kunci": "D",
+      "pembahasan": "ꦥ (pa) + ꦝ (dha) = padha (sama).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-7-1-pg-17",
+      "indikator": "Membaca 3 aksara legena sederhana",
+      "soal": "Tulisan telung aksara legena ꦤꦒꦫ diwaca ....",
+      "pilihan": {
+        "A": "nagara",
+        "B": "sarana",
+        "C": "caraka",
+        "D": "bakal"
+      },
+      "kunci": "A",
+      "pembahasan": "ꦤ (na) + ꦒ (ga) + ꦫ (ra) = nagara.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-7-1-pg-18",
+      "indikator": "Membaca kata caraka",
+      "soal": "Tembung 'caraka' yen ditulis nganggo Aksara Jawa Legena yaiku ....",
+      "pilihan": {
+        "A": "ꦱꦮꦭ",
+        "B": "ꦕꦫꦏ",
+        "C": "ꦗꦪꦚ",
+        "D": "ꦧꦛꦔ"
+      },
+      "kunci": "B",
+      "pembahasan": "ꦕ (ca) + ꦫ (ra) + ꦏ (ka) = ꦕꦫꦏ (caraka).",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-7-1-pg-19",
+      "indikator": "Membedakan da/ta vs dha/tha",
+      "soal": "Tembung 'dawa' (panjang) lan 'padha' (sama) nganggo aksara sing beda yaiku ....",
+      "pilihan": {
+        "A": "dawa nganggo ꦝ, padha nganggo ꦢ",
+        "B": "loro-lorone nganggo ꦠ",
+        "C": "dawa nganggo ꦢ (da), dene padha nganggo ꦝ (dha)",
+        "D": "loro-lorone nganggo ꦛ"
+      },
+      "kunci": "C",
+      "pembahasan": "'dawa' diwaca tipis nganggo ꦢ (ꦢꦮ), dene 'padha' diwaca abot nganggo ꦝ (ꦥꦝ).",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-7-1-pg-20",
+      "indikator": "Menyimpulkan manfaat melestarikan Aksara Jawa",
+      "soal": "Kena apa siswa SD ing Sidoarjo lan Jawa Timur isih diwulang sinau Aksara Jawa?",
+      "pilihan": {
+        "A": "Supaya lali marang huruf latin",
+        "B": "Amarga ing kelas 3 ora ana pelajaran liyane",
+        "C": "Supaya bisa nulis kode rahasia wae",
+        "D": "Kanggo nguri-uri (melestarikan) warisan budaya tulis leluhur lan ngerti tulisan aksara ing papan umum daerah"
+      },
+      "kunci": "D",
+      "pembahasan": "Sinau Aksara Jawa njaga kelestarian budaya daerah lan mbantu maca papan jeneng dalan/kantor ing Jawa Timur.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjw-7-1-ur-01",
+      "indikator": "Menjelaskan arti pakulinan becik",
+      "soal": "Apa tegese pakulinan becik, lan sebutna rong (2) tuladhane ing omah!",
+      "skor": 10,
+      "kunci": "Pakulinan becik yaiku kebiasaan apik saben dina. Tuladha: tangi esuk nata kasur, ngrewangi ibu nyapu, sinau ajeg.",
+      "pedoman": "Tegese skor 4, rong tuladha benar skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-7-1-ur-02",
+      "indikator": "Menyebutkan jumlah dan arti legena",
+      "soal": "Pira cacahe Aksara Jawa pokok, lan apa tegese aksara legena?",
+      "skor": 10,
+      "kunci": "Cacahe ana 20 aksara; aksara legena yaiku aksara Jawa dasar sing durung oleh sandhangan lan kabeh muni vokal 'a'.",
+      "pedoman": "Jumlah 20 skor 4, arti legena skor 6.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-7-1-ur-03",
+      "indikator": "Menuliskan urutan latin 20 aksara",
+      "soal": "Tulisen urutan unine 20 Aksara Jawa wiwit larik kapisan nganti larik kapapat (ha-na-ca-ra-ka...)!",
+      "skor": 12,
+      "kunci": "ha na ca ra ka | da ta sa wa la | pa dha ja ya nya | ma ga ba tha nga.",
+      "pedoman": "Saben larik bener urut skor 3 (total 12).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-7-1-ur-04",
+      "indikator": "Membaca kata legena 1",
+      "soal": "Wacanen tulisan Aksara Jawa iki dadi aksara latin:\n(a) ꦩꦠ\n(b) ꦏꦕ",
+      "skor": 10,
+      "kunci": "(a) mata, (b) kaca.",
+      "pedoman": "Saben wangsulan bener skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-7-1-ur-05",
+      "indikator": "Membaca kata legena 2",
+      "soal": "Wacanen tulisan Aksara Jawa iki:\n(a) ꦭꦫ\n(b) ꦱꦥ",
+      "skor": 10,
+      "kunci": "(a) lara, (b) sapa.",
+      "pedoman": "Saben wangsulan bener skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-7-1-ur-06",
+      "indikator": "Membaca 3 aksara legena",
+      "soal": "Wacanen gabungan telung aksara iki: ꦤꦒꦫ lan ꦕꦫꦏ!",
+      "skor": 10,
+      "kunci": "nagara lan caraka.",
+      "pedoman": "Saben tembung bener skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-7-1-ur-07",
+      "indikator": "Mengenali aksara dari bunyi",
+      "soal": "Tulisen wujude Aksara Jawa saka uni: (a) ha, (b) ra, (c) ma!",
+      "skor": 9,
+      "kunci": "(a) ꦲ, (b) ꦫ, (c) ꦩ.",
+      "pedoman": "Saben aksara bener skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-7-1-ur-08",
+      "indikator": "Menulis kata dengan Aksara Jawa",
+      "soal": "Tulisen tembung 'bata' (ba + ta) nganggo Aksara Jawa Legena!",
+      "skor": 8,
+      "kunci": "ꦧꦠ",
+      "pedoman": "Aksara ba lan ta bener urut skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-7-1-ur-09",
+      "indikator": "Membedakan da dan dha",
+      "soal": "Apa bedane pangucape aksara 'da' (ꦢ) karo 'dha' (ꦝ)?",
+      "skor": 9,
+      "kunci": "'da' diucapake tipis nganggo pucuk ilat ing untu, dene 'dha' diucapake rada abot kanthi pucuk ilat ing langit-langit cangkem.",
+      "pedoman": "Penjelasan beda tipis dan tebal/letak lidah skor 9.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-7-1-ur-10",
+      "indikator": "Menyebutkan pakulinan becik di sekolah",
+      "soal": "Tulisen telung (3) pakulinan becik sing kudu koktindakake nalika ana ing sekolah!",
+      "skor": 12,
+      "kunci": "1. Teka tepat waktu lan piket kelas. 2. Ngrungokake guru kanthi sopan. 3. Jujur ora nyontek lan mbuwang sampah ing panggonane.",
+      "pedoman": "Saben pakulinan becik ing sekolah tepat skor 4.",
+      "jumlahGaris": 3
+    }
+  ]
+}

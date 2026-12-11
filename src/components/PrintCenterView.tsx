@@ -322,6 +322,30 @@ export function PrintCenterView({
         </div>
       ) : (
         <div className="a4-preview-sheet print-document">
+          {/* Anti-Plagiarism Repeating Logo Watermark across Every Printed Page */}
+          <div className="print-watermark-layer" aria-hidden="true">
+            <img
+              src={LOGO_URL}
+              alt=""
+              style={{ width: '260px', height: '260px', objectFit: 'contain' }}
+            />
+            <div
+              style={{
+                fontSize: '12pt',
+                fontWeight: 700,
+                letterSpacing: '0.06em',
+                marginTop: '6pt',
+                textAlign: 'center',
+              }}
+            >
+              MILIK RESMI MAU PINTAR BIMBINGAN BELAJAR
+            </div>
+            <div style={{ fontSize: '9.5pt', textAlign: 'center' }}>
+              Dilarang Menggandakan / Plagiasi Tanpa Izin
+            </div>
+          </div>
+
+          <div className="print-document-content">
           {selectedDocs.map((doc, docIdx) => (
             <div
               key={doc.id}
@@ -335,11 +359,11 @@ export function PrintCenterView({
                 <img
                   src={LOGO_URL}
                   alt="Logo Mau Pintar Bimbingan Belajar"
-                  style={{ width: '48px', height: '48px', objectFit: 'contain' }}
+                  style={{ width: '54px', height: '54px', objectFit: 'contain' }}
                 />
                 <div className="flex-1">
                   <div style={{ fontSize: '12pt', fontWeight: 700, lineHeight: 1.15 }}>
-                    MAU PINTAR BIMBINGAN BELAJAR — DUNIA BELAJAR KOTAK
+                    MAU PINTAR BIMBINGAN BELAJAR — MODUL PENDAMPING SIBER/KEMENDIKBUD
                   </div>
                   <div style={{ fontSize: '10pt', lineHeight: 1.2 }}>
                     {doc.mapel} · SD/MI Kelas 3 Semester Genap · Kurikulum Merdeka (Fase B)
@@ -713,6 +737,24 @@ export function PrintCenterView({
                   </ol>
                 </div>
               )}
+
+              {/* Anti-Plagiarism Ownership Stamp per Sub-Bab */}
+              <div
+                className="flex items-center justify-between pt-2 mt-4"
+                style={{ borderTop: '1px solid #000000', fontSize: '8.5pt' }}
+              >
+                <div className="flex items-center gap-2">
+                  <img
+                    src={LOGO_URL}
+                    alt="Cap Logo Mau Pintar"
+                    style={{ width: '20px', height: '20px', objectFit: 'contain' }}
+                  />
+                  <span>
+                    <strong>© Mau Pintar Bimbingan Belajar</strong> · Modul Pendamping Kelas 3 Genap (Sidoarjo/Porong)
+                  </span>
+                </div>
+                <span>Dokumen Resmi — Dilarang Memplagiasi</span>
+              </div>
             </div>
           ))}
 
@@ -720,15 +762,20 @@ export function PrintCenterView({
           {docType !== 'materi' && includeKey && (
             <div className="print-section-break">
               <div
-                className="flex items-center justify-between pb-2 mb-3"
+                className="flex items-center gap-3 pb-2 mb-3"
                 style={{ borderBottom: '2px solid #000000' }}
               >
-                <div>
+                <img
+                  src={LOGO_URL}
+                  alt="Logo Mau Pintar Bimbingan Belajar"
+                  style={{ width: '48px', height: '48px', objectFit: 'contain' }}
+                />
+                <div className="flex-1">
                   <div style={{ fontSize: '12pt', fontWeight: 700 }}>
                     KUNCI JAWABAN &amp; PEDOMAN PENSKORAN (KHUSUS GURU / ORANG TUA)
                   </div>
                   <div style={{ fontSize: '10pt' }}>
-                    Dunia Belajar Kotak — Mau Pintar Bimbingan Belajar · Kelas 3 Semester Genap
+                    Mau Pintar Bimbingan Belajar — Dunia Belajar Kotak · Kelas 3 Semester Genap
                   </div>
                 </div>
               </div>
@@ -797,6 +844,7 @@ export function PrintCenterView({
               ))}
             </div>
           )}
+          </div>
         </div>
       )}
     </div>

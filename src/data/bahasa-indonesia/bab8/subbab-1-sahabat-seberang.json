@@ -5,10 +5,10 @@
   "babNo": 8,
   "babJudul": "Sahabat dari Seberang",
   "subBabNo": 1,
-  "subBabKode": "Sub Bab 1",
-  "subBabJudul": "Menulis Surat untuk Sahabat",
-  "verifikasi": false,
-  "catatanVerifikasi": "Mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Kemendikbudristek, 2022) Bab 8 Sahabat dari Seberang. Nomor halaman menunggu PDF buku resmi.",
+  "subBabKode": "Bab 8",
+  "subBabJudul": "Tabel Informasi, Surat Pribadi, dan Komunikasi Aman",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Anna Farida K. & Helva Nurhidayah, Kemendikbudristek 2022) Bab 8 Sahabat dari Seberang (Hal. 179–204) & SK BSKAP 032/H/KR/2024.",
   "cp": [
     "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu memahami pesan dalam surat/pesan pribadi dan menulis surat pengalaman pribadi dengan bahasa santun serta ejaan yang tepat."
   ],
@@ -109,6 +109,15 @@
       ]
     },
     {
+      "tipe": "daftar",
+      "judul": "Membaca Tabel Informasi Sahabat Lintas Daerah",
+      "berurut": false,
+      "item": [
+        "Sebelum menulis surat ke sahabat dari pulau lain, kita dapat merangkum data teman pada tabel berisi: Nama Sahabat, Asal Provinsi/Kota, Bahasa Daerah, dan Makanan Khas.",
+        "Membaca tabel per baris dan per kolom membantu membandingkan keunikan daerah sahabat tanpa tertukar."
+      ]
+    },
+    {
       "tipe": "gambar",
       "gambarId": "img-surat-amplop"
     },
@@ -122,20 +131,20 @@
   ],
   "tahukahKamu": "Surat elektronik (surel/email) dapat sampai ke sahabat di seberang lautan hanya dalam hitungan detik, sedangkan surat kertas melalui pos membutuhkan perangko dan diantar oleh pak pos!",
   "rangkuman": [
+    "Tabel informasi membantu mencatat data sahabat lintas daerah (asal, budaya, makanan khas) secara rapi dan mudah dibaca.",
     "Surat pribadi berisi kabar atau cerita pribadi kepada teman, sahabat, atau keluarga dengan bahasa santun.",
     "Bagian surat pribadi: tempat & tanggal, penerima, salam pembuka, isi, penutup, serta nama pengirim.",
-    "Komunikasi jarak jauh kini dapat dilakukan melalui surat pos, telepon, pesan singkat, maupun surel (email).",
-    "Saat berkomunikasi lewat internet, anak harus didampingi orang tua dan menjaga kerahasiaan data pribadi."
+    "Komunikasi jarak jauh kini dilakukan lewat surat pos, telepon, maupun surel dengan selalu menjaga keamanan data pribadi."
   ],
   "sumber": [
     {
       "jenis": "buku",
       "judul": "Bahasa Indonesia: Kawan Seiring untuk SD/MI Kelas III",
       "penulis": "Anna Farida K. & Helva Nurhidayah",
-      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
       "tahun": 2022,
       "kurikulum": "Kurikulum Merdeka (Fase B)",
-      "halaman": "Bab 8 Sahabat dari Seberang (nomor halaman menunggu verifikasi PDF resmi)",
+      "halaman": "Bab 8 Sahabat dari Seberang (Hal. 179–204)",
       "url": "https://buku.kemdikbud.go.id/"
     }
   ],

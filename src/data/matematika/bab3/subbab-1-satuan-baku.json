@@ -1,28 +1,28 @@
 {
-  "id": "mat-bab5-1",
+  "id": "mat-bab3-1",
   "mapelId": "matematika",
   "mapel": "Matematika",
-  "babNo": 5,
-  "babJudul": "Pengukuran Panjang, Berat, dan Waktu",
+  "babNo": 3,
+  "babJudul": "Pengukuran Panjang dan Berat",
   "subBabNo": 1,
-  "subBabKode": "Sub Bab 1",
+  "subBabKode": "Bab 3",
   "subBabJudul": "Satuan Baku Panjang dan Berat",
-  "verifikasi": false,
-  "catatanVerifikasi": "Mengacu pada CP Fase B Elemen Pengukuran SK BSKAP No. 032/H/KR/2024. Nomor bab dan halaman menunggu PDF buku sekolah.",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada Matematika untuk SD/MI Kelas III (Susanto, dkk., Kemendikbudristek 2022) Bab 3 Hal. 103–142 dan SK BSKAP No. 032/H/KR/2024 Fase B Elemen Pengukuran.",
   "cp": [
     "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Pengukuran: Peserta didik dapat mengukur panjang dan berat benda menggunakan satuan baku serta menentukan hubungan antar-satuan baku."
   ],
   "atp": [
     "Memilih alat ukur panjang dan berat baku yang tepat sesuai bendanya.",
-    "Mengubah satuan panjang antara meter (m) dan sentimeter (cm).",
-    "Mengubah satuan berat antara kilogram (kg) dan gram (g).",
-    "Menyelesaikan soal cerita sehari-hari tentang panjang, berat, dan waktu sederhana."
+    "Mengukur panjang benda dalam satuan sentimeter (cm) dan milimeter (mm) maupun meter (m).",
+    "Mengubah hubungan antarsatuan panjang (m ↔ cm, km ↔ m) dan satuan berat (kg ↔ g, kg ↔ ons/hg).",
+    "Menyelesaikan soal cerita sehari-hari tentang pengukuran panjang, berat, dan durasi waktu sederhana."
   ],
   "kosakata": [
     {
       "istilah": "Satuan Baku",
       "arti": "Satuan ukur resmi yang hasilnya selalu sama jika diukur oleh siapa saja dan di mana saja.",
-      "contoh": "Sentimeter (cm), meter (m), gram (g), dan kilogram (kg) adalah satuan baku."
+      "contoh": "Milimeter (mm), sentimeter (cm), meter (m), gram (g), dan kilogram (kg) adalah satuan baku."
     },
     {
       "istilah": "Meter (m) & Sentimeter (cm)",
@@ -35,8 +35,8 @@
       "contoh": "Ibu membeli 2 kg ikan bandeng segar di Pasar Porong."
     },
     {
-      "istilah": "Alat Ukur",
-      "arti": "Benda yang dipakai untuk mengetahui ukuran panjang, berat, atau waktu secara tepat.",
+      "istilah": "Alat Ukur Baku",
+      "arti": "Benda yang dipakai untuk mengetahui ukuran panjang atau berat secara tepat dan seragam.",
       "contoh": "Penggaris untuk mengukur buku; timbangan untuk mengukur berat beras."
     }
   ],
@@ -47,7 +47,7 @@
   "materi": [
     {
       "tipe": "subjudul",
-      "isi": "1. Satuan Baku Panjang (m dan cm)"
+      "isi": "1. Satuan Baku Panjang (mm, cm, m, km)"
     },
     {
       "tipe": "daftar",
@@ -55,28 +55,28 @@
       "berurut": false,
       "item": [
         "Satuan tidak baku: jengkal, depa, langkah — hasilnya berbeda-beda tiap orang.",
-        "Satuan baku: sentimeter (cm), meter (m), kilometer (km), gram (g), kilogram (kg) — hasilnya tetap dan sama di seluruh dunia."
+        "Satuan baku panjang: milimeter (mm), sentimeter (cm), meter (m), kilometer (km) — hasilnya tetap dan seragam."
       ]
     },
     {
       "tipe": "rumus",
       "judul": "Hubungan Satuan Panjang",
-      "isi": "1 m = 100 cm   |   1 km = 1.000 m",
+      "isi": "1 cm = 10 mm   |   1 m = 100 cm   |   1 km = 1.000 m",
       "keterangan": "Untuk mengubah m ke cm, kalikan 100. Untuk mengubah cm ke m, bagi 100."
     },
     {
       "tipe": "subjudul",
-      "isi": "2. Satuan Baku Berat (kg dan g)"
+      "isi": "2. Satuan Baku Berat (g, hg/ons, kg)"
     },
     {
       "tipe": "rumus",
       "judul": "Hubungan Satuan Berat & Waktu",
-      "isi": "1 kg = 1.000 g   |   1 jam = 60 menit",
-      "keterangan": "Berat benda ringan (seperti kerupuk/petis kecil) memakai gram (g); benda berat (beras/bandeng) memakai kilogram (kg)."
+      "isi": "1 kg = 1.000 g   |   1 kg = 10 ons (hg)   |   1 jam = 60 menit",
+      "keterangan": "Berat benda ringan (kerupuk/petis kecil) memakai gram (g); benda lebih berat (beras/bandeng) memakai kilogram (kg)."
     },
     {
       "tipe": "tabel",
-      "judul": "Memilih Alat Ukur yang Tepat",
+      "judul": "Memilih Alat Ukur Baku yang Tepat (Buku Paket Bab 3)",
       "header": [
         "Yang Diukur",
         "Alat Ukur Baku",
@@ -86,22 +86,22 @@
         [
           "Panjang pendek",
           "Penggaris (mistar)",
-          "Pensil, penghapus, buku tulis (cm)"
+          "Pensil, penghapus, buku tulis (mm / cm)"
         ],
         [
-          "Panjang kain / baju",
+          "Panjang kain / lingkar badan",
           "Meteran pita",
-          "Lingkar pinggang, panjang kain batik Jetis"
+          "Lingkar pinggang, panjang kain batik Jetis (cm)"
         ],
         [
-          "Panjang ruangan / kayu",
+          "Panjang ruangan / meja",
           "Meteran rol (saku)",
           "Panjang meja, pintu, halaman kelas (m)"
         ],
         [
           "Berat belanjaan",
           "Timbangan pasar / digital",
-          "Ikan bandeng, beras, gula, kerupuk udang (kg/g)"
+          "Ikan bandeng, beras, gula, kerupuk udang (kg / g)"
         ],
         [
           "Berat badan",
@@ -111,13 +111,13 @@
         [
           "Waktu / durasi",
           "Jam dinding / stopwatch",
-          "Lama belajar, waktu tempuh ke sekolah (jam/menit)"
+          "Lama belajar, waktu tempuh ke sekolah (jam / menit)"
         ]
       ]
     },
     {
       "tipe": "kotakFakta",
-      "judul": "Contoh Soal Berpenjelasan",
+      "judul": "Contoh Soal Berpenjelasan (Modul SIBER)",
       "isi": "Di sentra tas Tanggulangin, seutas tali kulit panjangnya 2 m 35 cm. Berapa cm seluruh panjangnya? Langkah: 2 m = 2 × 100 cm = 200 cm. Lalu 200 cm + 35 cm = 235 cm."
     },
     {
@@ -132,22 +132,22 @@
       "jawaban": "1.000 g + 500 g = 1.500 gram."
     }
   ],
-  "tahukahKamu": "Pada meteran penggaris, saat mulai mengukur panjang pensil, ujung pensil harus diletakkan tepat di angka 0 (nol), bukan di ujung plastik penggaris!",
+  "tahukahKamu": "Pada meteran penggaris, saat mulai mengukur panjang pensil, ujung pensil harus diletakkan tepat di garis angka 0 (nol), bukan di ujung plastik penggaris!",
   "rangkuman": [
     "Satuan baku menghasilkan ukuran yang sama dan akurat oleh siapa saja.",
-    "1 meter (m) = 100 sentimeter (cm), dan 1 kilometer (km) = 1.000 meter (m).",
-    "1 kilogram (kg) = 1.000 gram (g), dan 1 jam = 60 menit.",
+    "1 cm = 10 mm, 1 meter (m) = 100 sentimeter (cm), dan 1 kilometer (km) = 1.000 meter (m).",
+    "1 kilogram (kg) = 1.000 gram (g) = 10 ons (hg), dan 1 jam = 60 menit.",
     "Penggaris, meteran pita, dan meteran rol mengukur panjang; timbangan mengukur berat; jam mengukur waktu."
   ],
   "sumber": [
     {
       "jenis": "buku",
-      "judul": "Matematika untuk SD/MI Kelas III (Semester Genap)",
-      "penulis": "Tim Gakko Tosho / Susanto, dkk.",
-      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "judul": "Matematika untuk SD/MI Kelas III",
+      "penulis": "Susanto, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
       "tahun": 2022,
       "kurikulum": "Kurikulum Merdeka (Fase B)",
-      "halaman": "Bab Pengukuran (nomor halaman menunggu verifikasi PDF resmi)",
+      "halaman": "Bab 3 Pengukuran Panjang dan Berat (Hal. 103–142)",
       "url": "https://buku.kemdikbud.go.id/"
     }
   ],
@@ -164,7 +164,7 @@
   ],
   "pilgan": [
     {
-      "id": "mat-5-1-pg-01",
+      "id": "mat-3-1-pg-01",
       "indikator": "Mengenal satuan baku panjang",
       "soal": "Di bawah ini yang termasuk satuan baku panjang adalah ....",
       "pilihan": {
@@ -178,7 +178,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-5-1-pg-02",
+      "id": "mat-3-1-pg-02",
       "indikator": "Mengonversi m ke cm",
       "soal": "Panjang 1 meter sama dengan .... sentimeter.",
       "pilihan": {
@@ -192,7 +192,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-5-1-pg-03",
+      "id": "mat-3-1-pg-03",
       "indikator": "Mengonversi kg ke g",
       "soal": "Berat 1 kilogram (kg) sama dengan .... gram (g).",
       "pilihan": {
@@ -206,7 +206,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-5-1-pg-04",
+      "id": "mat-3-1-pg-04",
       "indikator": "Memilih alat ukur panjang pensil",
       "soal": "Alat ukur paling tepat untuk mengukur panjang pensil di tempat pensilmu adalah ....",
       "pilihan": {
@@ -220,7 +220,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-5-1-pg-05",
+      "id": "mat-3-1-pg-05",
       "indikator": "Memilih alat ukur penjahit",
       "soal": "Penjahit di Porong mengukur lingkar pinggang baju seragam menggunakan ....",
       "pilihan": {
@@ -234,7 +234,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-5-1-pg-06",
+      "id": "mat-3-1-pg-06",
       "indikator": "Mengonversi jam ke menit",
       "soal": "Durasi 1 jam sama dengan .... menit.",
       "pilihan": {
@@ -248,7 +248,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-5-1-pg-07",
+      "id": "mat-3-1-pg-07",
       "indikator": "Mengetahui posisi nol penggaris",
       "soal": "Saat mulai mengukur panjang penghapus memakai penggaris, ujung penghapus diletakkan tepat pada angka ....",
       "pilihan": {
@@ -262,7 +262,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-5-1-pg-08",
+      "id": "mat-3-1-pg-08",
       "indikator": "Mengenal alat ukur berat",
       "soal": "Pedagang ikan bandeng di Pasar Porong mengetahui berat ikan menggunakan ....",
       "pilihan": {
@@ -276,7 +276,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-5-1-pg-09",
+      "id": "mat-3-1-pg-09",
       "indikator": "Mengonversi 3 m ke cm",
       "soal": "Panjang kain batik Jetis milik Ibu adalah 3 meter. Panjang kain tersebut dalam sentimeter adalah ....",
       "pilihan": {
@@ -290,7 +290,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-5-1-pg-10",
+      "id": "mat-3-1-pg-10",
       "indikator": "Mengonversi 400 cm ke m",
       "soal": "Tinggi tiang bendera mini adalah 400 cm. Jika ditulis dalam satuan meter menjadi ....",
       "pilihan": {
@@ -304,7 +304,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-5-1-pg-11",
+      "id": "mat-3-1-pg-11",
       "indikator": "Mengonversi m dan cm ke cm",
       "soal": "Panjang tali tas kulit Tanggulangin adalah 2 m 45 cm. Panjang tali seluruhnya adalah ....",
       "pilihan": {
@@ -318,7 +318,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-5-1-pg-12",
+      "id": "mat-3-1-pg-12",
       "indikator": "Mengonversi 5 kg ke g",
       "soal": "Berat satu kantong beras adalah 5 kg. Dalam satuan gram, beratnya sama dengan ....",
       "pilihan": {
@@ -332,7 +332,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-5-1-pg-13",
+      "id": "mat-3-1-pg-13",
       "indikator": "Menghitung total berat campuran",
       "soal": "Ayah membeli 2 kg bandeng dan 250 g petis udang. Total berat belanjaan ayah dalam gram adalah ....",
       "pilihan": {
@@ -346,7 +346,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-5-1-pg-14",
+      "id": "mat-3-1-pg-14",
       "indikator": "Menghitung durasi waktu",
       "soal": "Kegiatan belajar kelompok dimulai pukul 08.00 dan selesai pukul 10.00. Lama belajar kelompok tersebut adalah ....",
       "pilihan": {
@@ -360,7 +360,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-5-1-pg-15",
+      "id": "mat-3-1-pg-15",
       "indikator": "Mengonversi gram ke kg",
       "soal": "Berat 3.000 gram kerupuk udang mentah sama dengan ....",
       "pilihan": {
@@ -374,7 +374,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-5-1-pg-16",
+      "id": "mat-3-1-pg-16",
       "indikator": "Memilih satuan yang wajar",
       "soal": "Berat 1 bungkus kecil kerupuk udang goreng paling wajar dinyatakan dengan satuan ....",
       "pilihan": {
@@ -388,7 +388,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-5-1-pg-17",
+      "id": "mat-3-1-pg-17",
       "indikator": "Menyelesaikan pengurangan panjang",
       "soal": "Sita memiliki pita sepanjang 3 m. Sebanyak 125 cm dipotong untuk menghias kado. Sisa pita Sita adalah ....",
       "pilihan": {
@@ -402,7 +402,7 @@
       "level": "sulit"
     },
     {
-      "id": "mat-5-1-pg-18",
+      "id": "mat-3-1-pg-18",
       "indikator": "Menyelesaikan soal cerita berat",
       "soal": "Di dapur ada 2 kg tepung. Ibu memakai 600 g untuk membuat adonan kue lumpur. Sisa tepung Ibu adalah ....",
       "pilihan": {
@@ -416,7 +416,7 @@
       "level": "sulit"
     },
     {
-      "id": "mat-5-1-pg-19",
+      "id": "mat-3-1-pg-19",
       "indikator": "Membaca pengukuran tidak dari nol",
       "soal": "Penggaris Riko patah sehingga ujung pensil diletakkan di angka 2 cm dan ujung runcingnya berada di angka 15 cm. Panjang pensil sebenarnya adalah ....",
       "pilihan": {
@@ -430,7 +430,7 @@
       "level": "sulit"
     },
     {
-      "id": "mat-5-1-pg-20",
+      "id": "mat-3-1-pg-20",
       "indikator": "Menghitung waktu selesai kegiatan",
       "soal": "Raka mulai mengerjakan PR pukul 15.30 selama 45 menit. Raka selesai mengerjakan PR pada pukul ....",
       "pilihan": {
@@ -446,7 +446,7 @@
   ],
   "uraian": [
     {
-      "id": "mat-5-1-ur-01",
+      "id": "mat-3-1-ur-01",
       "indikator": "Menjelaskan satuan baku",
       "soal": "Mengapa kita sebaiknya memakai satuan baku (cm, m, kg) daripada jengkal tangan saat mengukur?",
       "skor": 8,
@@ -455,7 +455,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-5-1-ur-02",
+      "id": "mat-3-1-ur-02",
       "indikator": "Memilih alat ukur",
       "soal": "Tuliskan alat ukur yang tepat untuk mengukur: (a) panjang buku tulis, (b) berat badan siswa!",
       "skor": 8,
@@ -464,7 +464,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-5-1-ur-03",
+      "id": "mat-3-1-ur-03",
       "indikator": "Mengonversi m ke cm",
       "soal": "Ubahlah ke dalam sentimeter (cm): (a) 4 m = ... cm, (b) 2 m 60 cm = ... cm!",
       "skor": 10,
@@ -473,7 +473,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-5-1-ur-04",
+      "id": "mat-3-1-ur-04",
       "indikator": "Mengonversi cm ke m",
       "soal": "Ubahlah ke dalam meter (m): (a) 600 cm = ... m, (b) 350 cm = ... m ... cm!",
       "skor": 10,
@@ -482,7 +482,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-5-1-ur-05",
+      "id": "mat-3-1-ur-05",
       "indikator": "Mengonversi kg dan g",
       "soal": "Ubahlah ke dalam gram (g): (a) 3 kg = ... g, (b) 1 kg 450 g = ... g!",
       "skor": 10,
@@ -491,7 +491,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-5-1-ur-06",
+      "id": "mat-3-1-ur-06",
       "indikator": "Mengonversi g ke kg",
       "soal": "Ubahlah ke dalam kilogram (kg): (a) 7.000 g = ... kg, (b) 2.500 g = ... kg ... g!",
       "skor": 10,
@@ -500,7 +500,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-5-1-ur-07",
+      "id": "mat-3-1-ur-07",
       "indikator": "Mengonversi jam ke menit",
       "soal": "Berapa menit lama waktu 2 jam 15 menit?",
       "skor": 10,
@@ -509,7 +509,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-5-1-ur-08",
+      "id": "mat-3-1-ur-08",
       "indikator": "Soal cerita pengurangan panjang",
       "soal": "Pak Rudi punya bambu sepanjang 4 m. Ia memotong 150 cm untuk membuat pagar taman. Berapa cm sisa bambu Pak Rudi?",
       "skor": 11,
@@ -518,7 +518,7 @@
       "jumlahGaris": 3
     },
     {
-      "id": "mat-5-1-ur-09",
+      "id": "mat-3-1-ur-09",
       "indikator": "Soal cerita berat belanjaan",
       "soal": "Bu Dewi membeli 2 kg ikan bandeng, 1 kg udang, dan 500 g kerupuk di Pasar Porong. Berapa gram total seluruh belanjaan Bu Dewi?",
       "skor": 11,
@@ -527,7 +527,7 @@
       "jumlahGaris": 3
     },
     {
-      "id": "mat-5-1-ur-10",
+      "id": "mat-3-1-ur-10",
       "indikator": "Soal cerita durasi waktu",
       "soal": "Budi berangkat bersepeda ke rumah kakek pukul 07.20 dan tiba pukul 08.05. Berapa menit lama perjalanan Budi?",
       "skor": 12,

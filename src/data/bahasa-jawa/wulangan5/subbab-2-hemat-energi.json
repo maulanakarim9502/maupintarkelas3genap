@@ -1,0 +1,522 @@
+{
+  "id": "bjw-w5-2",
+  "mapelId": "bahasa-jawa",
+  "mapel": "Bahasa Jawa (Muatan Lokal Jatim)",
+  "babNo": 5,
+  "babJudul": "Hemat Energi lan Unggah-Ungguh Basa",
+  "subBabNo": 2,
+  "subBabKode": "Pasinaon 2",
+  "subBabJudul": "Teks Hemat Energi lan Jenising Ukara",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku Tantri Basa Kelas 3 SD/MI Wulangan 5 (Dinas Pendidikan Provinsi Jawa Timur) & modul SIBER Mulok Bahasa Jawa Sidoarjo.",
+  "cp": [
+    "Muatan Lokal Bahasa Jawa Provinsi Jawa Timur Fase B: Peserta didik mampu memahami teks informasi bertema hemat energi serta membedakan dan menulis ukara andharan, ukara pitakon, dan ukara pakon."
+  ],
+  "atp": [
+    "Menemukan informasi penting dari bacaan berbahasa Jawa tentang hemat energi listrik, air, dan bahan bakar.",
+    "Mengartikan kata-kata penting bertema hemat energi (listrik, banyu, srengenge, hemat).",
+    "Membedakan tiga jenis kalimat bahasa Jawa: ukara andharan, ukara pitakon, dan ukara pakon."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Hemat Energi",
+      "arti": "Nggunakake sumber daya kaya listrik, banyu, lan bahan bakar kanthi wicaksana lan ora boros.",
+      "contoh": "Mateni lampu ing wayah awan klebu tumindak hemat energi."
+    },
+    {
+      "istilah": "Ukara Andharan",
+      "arti": "Kalimat berita atau pernyataan yang memberi tahu suatu informasi dan diakhiri tanda titik (.).",
+      "contoh": "\"Bima mateni kipas angin sawise sinau.\""
+    },
+    {
+      "istilah": "Ukara Pitakon",
+      "arti": "Kalimat tanya untuk menanyakan sesuatu, memakai kata tanya dan diakhiri tanda tanya (?).",
+      "contoh": "\"Sapa sing durung mateni keran banyu ing jedhing?\""
+    },
+    {
+      "istilah": "Ukara Pakon",
+      "arti": "Kalimat perintah atau ajakan melakukan sesuatu yang diakhiri tanda seru (!).",
+      "contoh": "\"Patènana lampu kelas yen wis rampung pelajaran!\""
+    },
+    {
+      "istilah": "Areng Bathok",
+      "arti": "Bahan bakar alternatif dari tempurung kelapa kering (sering dibahas ing Tantri Basa Wulangan 5).",
+      "contoh": "Areng bathok krambil bisa digunakake kanggo bahan bakar tradisional sing awet."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa wae barang ing omahmu ing Porong sing nganggo tenaga listrik saben dina?",
+    "Kepriye caramu ngajak adhimu supaya ora lali nutup keran banyu nganggo ukara pakon sing sopan?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Wacan Ringkes: Ayo Hemat Energi!"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Cara Sederhana Hemat Energi ing Omah lan Sekolah (Tantri Basa Wulangan 5)",
+      "berurut": false,
+      "item": [
+        "Mateni lampu, TV, lan kipas angin nalika ora digunakake utawa ing wayah awan sing wis padhang srengenge.",
+        "Nutup keran banyu kanthi rapet sawise wudu utawa wisuh supaya banyu ora mbuwang.",
+        "Nggunakake cahya srengenge ing wayah esuk/awan lan mlaku/numpak sepedha yen menyang panggonan cedhak.",
+        "Ngenali energi alternatif ramah lingkungan kayata tenaga surya, angin, lan areng bathok."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-hemat-energi-jawa"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Tata Basa: Telung Jenising Ukara"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Bedane Ukara Andharan, Pitakon, lan Pakon",
+      "header": [
+        "Jenising Ukara",
+        "Tegese (Fungsi)",
+        "Ciri Khas / Tembung",
+        "Tuladha Ukara"
+      ],
+      "baris": [
+        [
+          "Ukara Andharan",
+          "Kalimat berita / pernyataan",
+          "Menehi kabar; dipungkasi tandha titik (.)",
+          "Adik nyabut colokan televisi sawise nonton."
+        ],
+        [
+          "Ukara Pitakon",
+          "Kalimat tanya",
+          "Nganggo tembung apa, sapa, kapan, ing ngendi, pira, kepriye, geneya; tandha (?)",
+          "Geneya kita kudu ngirit listrik ing sekolah?"
+        ],
+        [
+          "Ukara Pakon",
+          "Kalimat perintah / ajakan",
+          "Nganggo panambang -a, -en, -na utawa tembung aja; tandha (!)",
+          "Tutupen keran banyu kuwi saiki!"
+        ]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Gatekna Tembung Pitakon Basa Jawa!",
+      "isi": "Apa (benda), Sapa (orang), Kapan (waktu), Ing ngendi (tempat), Pira (jumlah), Kepriye (cara/keadaan), lan Geneya / Yagene (sebab/mengapa)."
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Tebak Jenis Ukarane!",
+      "pertanyaan": "Ukara 'Bukaken cendhela kelas supaya hawa seger bisa mlebu!' klebu jenising ukara apa?",
+      "petunjuk": "Delengen panambang '-en' lan tandha seru (!).",
+      "jawaban": "Ukara Pakon (kalimat perintah)."
+    }
+  ],
+  "tahukahKamu": "Ing buku Tantri Basa Jawa Timur Wulangan 5, siswa uga sinau yen bathok krambil (tempurung kelapa) sing biasane mung dibuwang bisa diolah dadi areng bathok kanggo bahan bakar alternatif sing panas lan ramah lingkungan!",
+  "rangkuman": [
+    "Hemat energi tegese nggunakake listrik, banyu, lan bahan bakar sacukupe supaya ora entek lan tagihan ora boros.",
+    "Ukara Andharan yaiku ukara sing isine menehi katrangan utawa berita, dipungkasi tandha titik (.).",
+    "Ukara Pitakon yaiku ukara kanggo takon nganggo tembung pitakon (apa, sapa, kapan, ing ngendi, pira, kepriye, geneya) lan tandha tanya (?).",
+    "Ukara Pakon yaiku ukara prentah sing kerep nganggo panambang -a, -en, -na lan tandha seru (!)."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 3 SD/MI (Pedoman Muatan Lokal Bahasa Jawa Provinsi Jawa Timur)",
+      "penulis": "Tim Penyusun Dinas Pendidikan Provinsi Jawa Timur",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "kurikulum": "Muatan Lokal Jawa Timur (Fase B)",
+      "halaman": "Wulangan 5 Hemat Energi",
+      "url": "https://dindik.jatimprov.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-hemat-energi-jawa",
+      "file": "",
+      "caption": "Ilustrasi tumindak hemat energi ing omah lan sekolah (mateni lampu awan, nutup keran banyu, nganggo sepedha).",
+      "alt": "Ilustrasi kegiatan hemat energi listrik dan air dalam bahasa Jawa",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bjw-5-2-pg-01",
+      "indikator": "Memahami arti hemat energi",
+      "soal": "Nggunakake listrik lan banyu kanthi wicaksana lan ora boros diarani ....",
+      "pilihan": {
+        "A": "hemat energi",
+        "B": "buwang energi",
+        "C": "dolanan banyu",
+        "D": "boros listrik"
+      },
+      "kunci": "A",
+      "pembahasan": "Hemat energi tegese nganggo sumber energi sacukupe lan ora mubadir.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-2-pg-02",
+      "indikator": "Mengetahui contoh hemat listrik",
+      "soal": "Tumindak sing bener kanggo ngirit energi listrik ing wayah awan sing wis padhang yaiku ....",
+      "pilihan": {
+        "A": "nguripake kabeh lampu kamar",
+        "B": "mateni lampu lan mbukak korden cendhela",
+        "C": "nguripake televisi nganti bengi sanajan ora ditonton",
+        "D": "mbukak kulkas suwe-suwe"
+      },
+      "kunci": "B",
+      "pembahasan": "Mbukak cendhela nggunakake cahya alami srengenge saengga lampu listrik bisa dipateni.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-2-pg-03",
+      "indikator": "Mengenali ukara andharan",
+      "soal": "Ukara sing isine menehi kabar utawa katrangan marang wong liya lan dipungkasi tandha titik (.) diarani ....",
+      "pilihan": {
+        "A": "ukara pitakon",
+        "B": "ukara pakon",
+        "C": "ukara andharan",
+        "D": "tembang dolanan"
+      },
+      "kunci": "C",
+      "pembahasan": "Ukara andharan yaiku kalimat berita utawa pernyataan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-2-pg-04",
+      "indikator": "Mengenali ukara pitakon",
+      "soal": "Ukara kanggo takon sing dipungkasi nganggo tandha tanya (?) diarani ....",
+      "pilihan": {
+        "A": "ukara andharan",
+        "B": "ukara pakon",
+        "C": "ukara sambawa",
+        "D": "ukara pitakon"
+      },
+      "kunci": "D",
+      "pembahasan": "Ukara pitakon tegese kalimat tanya.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-2-pg-05",
+      "indikator": "Mengenali ukara pakon",
+      "soal": "Ukara sing isine prentah utawa ngajak nindakake pagawean lan dipungkasi tandha seru (!) yaiku ....",
+      "pilihan": {
+        "A": "ukara pakon",
+        "B": "ukara pitakon",
+        "C": "ukara andharan",
+        "D": "paribasan"
+      },
+      "kunci": "A",
+      "pembahasan": "Ukara pakon yaiku kalimat perintah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-2-pg-06",
+      "indikator": "Mengenali tembung pitakon sebab",
+      "soal": "Tembung pitakon basa Jawa sing tegese 'mengapa' (nakokake sebab) yaiku ....",
+      "pilihan": {
+        "A": "pira",
+        "B": "geneya",
+        "C": "sapa",
+        "D": "kapan"
+      },
+      "kunci": "B",
+      "pembahasan": "'Geneya' utawa 'yagene' tegese mengapa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-2-pg-07",
+      "indikator": "Mengenali tembung pitakon jumlah",
+      "soal": "Kanggo nakokake jumlah utawa rega ing basa Jawa, kita nganggo tembung pitakon ....",
+      "pilihan": {
+        "A": "sapa",
+        "B": "ing ngendi",
+        "C": "pira",
+        "D": "kapan"
+      },
+      "kunci": "C",
+      "pembahasan": "'Pira' tegese berapa, kanggo nakokake cacah utawa rega.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-2-pg-08",
+      "indikator": "Mengenali bahan areng bathok",
+      "soal": "Areng bathok minangka energi alternatif tradisional digawe saka ....",
+      "pilihan": {
+        "A": "plastik bekas",
+        "B": "kertas koran",
+        "C": "wesi tuwa",
+        "D": "bathok utawa cangkang krambil (kelapa)"
+      },
+      "kunci": "D",
+      "pembahasan": "Bathok krambil sing garing bisa didadekake areng bathok kanggo bahan bakar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-5-2-pg-09",
+      "indikator": "Memilih contoh ukara pakon",
+      "soal": "Ing ngisor iki sing klebu tuladhane UKARA PAKON yaiku ....",
+      "pilihan": {
+        "A": "Tutupen keran banyu ing kulah sawise rampung wudu!",
+        "B": "Rina tuku buku tulis ing Pasar Porong.",
+        "C": "Sapa sing mateni kipas angin ing kelas?",
+        "D": "Kapan kita budhal sekolah?"
+      },
+      "kunci": "A",
+      "pembahasan": "'Tutupen...!' nganggo panambang pakon -en lan tandha seru (!).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-2-pg-10",
+      "indikator": "Memilih contoh ukara andharan",
+      "soal": "Manakah kalimat berikut yang merupakan UKARA ANDHARAN?",
+      "pilihan": {
+        "A": "Patènana lampu kamar saiki!",
+        "B": "Saben esuk Dimas budhal sekolah numpak sepedha.",
+        "C": "Pira cacahe lampu ing kelas 3A?",
+        "D": "Aja dolanan banyu ing jedhing!"
+      },
+      "kunci": "B",
+      "pembahasan": "'Saben esuk Dimas budhal sekolah numpak sepedha.' menehi katrangan berita lan nganggo tandha titik.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-2-pg-11",
+      "indikator": "Melengkapi ukara pitakon",
+      "soal": "\"___ omahe simbahmu ing Sidoarjo?\" Tembung pitakon sing trep kanggo wangsulan 'Ing Kecamatan Porong' yaiku ....",
+      "pilihan": {
+        "A": "Sapa",
+        "B": "Kapan",
+        "C": "Ing ngendi",
+        "D": "Pira"
+      },
+      "kunci": "C",
+      "pembahasan": "Kanggo nakokake papan panggonan, tembung pitakone yaiku 'Ing ngendi' (di mana).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-2-pg-12",
+      "indikator": "Mengenali energi alternatif cahaya matahari",
+      "soal": "Panel surya ngowahi energi cahya srengenge dadi energi ....",
+      "pilihan": {
+        "A": "banyu laut",
+        "B": "lemah",
+        "C": "kayu",
+        "D": "listrik"
+      },
+      "kunci": "D",
+      "pembahasan": "Panel surya ngasilake listrik resik saka sorote srengenge.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-2-pg-13",
+      "indikator": "Memilih kata kerja pakon",
+      "soal": "Tembung lingga 'pateni' yen didadekake ukara pakon sing bener yaiku: '___ televisi kuwi amarga ora ana sing nonton!'",
+      "pilihan": {
+        "A": "Patenana",
+        "B": "Dipateni",
+        "C": "Mateni",
+        "D": "Kepaten"
+      },
+      "kunci": "A",
+      "pembahasan": "'Patenana' tegese matikanlah (bentuk pakon saking tembung pateni).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-2-pg-14",
+      "indikator": "Mengenali arti tembung kepriye",
+      "soal": "\"___ carane ngirit banyu ing omah?\" Tembung pitakon sing trep kanggo nakokake cara yaiku ....",
+      "pilihan": {
+        "A": "Sapa",
+        "B": "Kepriye",
+        "C": "Pira",
+        "D": "Kapan"
+      },
+      "kunci": "B",
+      "pembahasan": "'Kepriye' tegese bagaimana, kanggo nakokake cara utawa kahanan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-2-pg-15",
+      "indikator": "Mengenali tujuan menggunakan sepeda",
+      "soal": "Yen jarak omahe menyang sekolah cedhak, mlaku utawa numpak sepedha luwih becik tinimbang numpak motor amarga ....",
+      "pilihan": {
+        "A": "luwih boros bensin",
+        "B": "gawe polusi udara",
+        "C": "ngirit bahan bakar minyak lan awak dadi sehat",
+        "D": "luwih angel mlebu gerbang"
+      },
+      "kunci": "C",
+      "pembahasan": "Sepedha lan mlaku ngirit BBM, ora nyebabake polusi, sarta nyehatake otot sikil.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-2-pg-16",
+      "indikator": "Mengenali tanda baca tiap jenis ukara",
+      "soal": "Pasangan jenising ukara lan tandha wacan (tanda baca) sing BENER yaiku ....",
+      "pilihan": {
+        "A": "ukara andharan nganggo (?)",
+        "B": "ukara pitakon nganggo (!)",
+        "C": "ukara pakon nganggo (.)",
+        "D": "ukara andharan (.), ukara pitakon (?), ukara pakon (!)"
+      },
+      "kunci": "D",
+      "pembahasan": "Andharan nganggo titik, pitakon nganggo tandha tanya, lan pakon nganggo tandha seru.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-5-2-pg-17",
+      "indikator": "Mengubah andharan ke pitakon",
+      "soal": "Wangsulan (andharan): 'Keluarga Pak Budi mbayar tagihan listrik tanggal 10 saben wulan.' Ukara pitakon sing cocog karo wangsulan kasebut yaiku ....",
+      "pilihan": {
+        "A": "Kapan keluarga Pak Budi mbayar tagihan listrik?",
+        "B": "Ing ngendi omahe Pak Budi?",
+        "C": "Pira jumlahe lampu ing omah?",
+        "D": "Sapa sing nggawe areng bathok?"
+      },
+      "kunci": "A",
+      "pembahasan": "'Tanggal 10 saben wulan' nuduhake wektu, mula tembung pitakone 'Kapan'.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-5-2-pg-18",
+      "indikator": "Menganalisis akibat boros air",
+      "soal": "Ing mangsa ketiga (kemarau) sing dawa, warga kerep ngalami kurang banyu resik. Yen ana bocah dolanan keran banyu nganti mbludag, akibat sing bakal dirasakake yaiku ....",
+      "pilihan": {
+        "A": "banyu sumur saya tambah akeh",
+        "B": "cadhangan banyu resik saya tipis lan tagihan banyu mundhak larang",
+        "C": "listrik omah dadi mati kabeh",
+        "D": "tanduran ing sawah langsung panen"
+      },
+      "kunci": "B",
+      "pembahasan": "Mbuwang banyu resik nyuda cadhangan banyu lan nggawe biaya banyu dadi boros.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-5-2-pg-19",
+      "indikator": "Mengubah andharan menjadi pakon sopan",
+      "soal": "Siti weruh kancane ninggal kelas kanthi kipas angin isih urip. Ukara pakon sing sopan lan bener saka Siti yaiku ....",
+      "pilihan": {
+        "A": "Kenapa kipas angin isih urip?",
+        "B": "Kipas angin kuwi warna biru.",
+        "C": "Tulung patenana kipas angin kuwi sadurunge metu kelas, ya!",
+        "D": "Kapan kipas angin bakal mati?"
+      },
+      "kunci": "C",
+      "pembahasan": "Nganggo tembung 'Tulung' + panambang '-na' ('patenana') dadi ukara pakon sing sopan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-5-2-pg-20",
+      "indikator": "Menyimpulkan manfaat hemat energi bagi siswa",
+      "soal": "Apa manfaate yen wiwit kelas 3 SD bocah-bocah wis kulina mateni lampu, kipas, lan nyabut charger sawise digunakake?",
+      "pilihan": {
+        "A": "Kamar dadi peteng salawase",
+        "B": "Ora bisa sinau ing wayah bengi",
+        "C": "Alat elektronik cepet rusak",
+        "D": "Nglatih tanggung jawab, ngirit biaya wong tuwa, lan njaga bumi tetep lestari"
+      },
+      "kunci": "D",
+      "pembahasan": "Kebiasaan hemat energi nguntungake kulawarga (irit biaya), njaga lingkungan, lan nglatih karakter disiplin.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjw-5-2-ur-01",
+      "indikator": "Menjelaskan arti hemat energi",
+      "soal": "Apa tegese tumindak hemat energi ing urip padinan?",
+      "skor": 8,
+      "kunci": "Nggunakake sumber energi (listrik, banyu, bahan bakar) sacukupe kanthi wicaksana lan ora boros.",
+      "pedoman": "Jawaban tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-2-ur-02",
+      "indikator": "Memberi contoh hemat energi",
+      "soal": "Sebutna telung (3) tuladha tumindak hemat energi ing omah utawa sekolah!",
+      "skor": 12,
+      "kunci": "1. Mateni lampu ing wayah awan. 2. Nutup keran banyu sawise wudu/wisuh. 3. Mateni kipas/TV yen ora digunakake.",
+      "pedoman": "Setiap contoh tepat skor 4.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-5-2-ur-03",
+      "indikator": "Menjelaskan areng bathok",
+      "soal": "Saka apa bahan kanggo nggawe areng bathok, lan kanggo apa gunane?",
+      "skor": 10,
+      "kunci": "Digawe saka bathok (tempurung) krambil garing; gunane kanggo bahan bakar alternatif sing luwih awet lan ramah lingkungan.",
+      "pedoman": "Bahan benar skor 5, kegunaan skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-2-ur-04",
+      "indikator": "Menjelaskan ukara andharan",
+      "soal": "Apa sing diarani ukara andharan lan nganggo tandha wacan apa ing pungkasan ukara?",
+      "skor": 8,
+      "kunci": "Ukara berita/katrangan; dipungkasi nganggo tandha titik (.).",
+      "pedoman": "Pengertian skor 5, tanda titik skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-2-ur-05",
+      "indikator": "Menyebutkan tembung pitakon",
+      "soal": "Sebutna papat (4) tembung pitakon ing Basa Jawa!",
+      "skor": 8,
+      "kunci": "Apa, sapa, kapan, ing ngendi, pira, kepriye, geneya (pilih papat).",
+      "pedoman": "Setiap kata tanya benar skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-2-ur-06",
+      "indikator": "Mengidentifikasi jenis ukara",
+      "soal": "Tentukna jenising ukara iki (andharan/pitakon/pakon):\n(a) Sapa sing nyabut colokan setrika?\n(b) Ibu lagi nyapu latar omah.",
+      "skor": 10,
+      "kunci": "(a) Ukara pitakon. (b) Ukara andharan.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-2-ur-07",
+      "indikator": "Membuat ukara pitakon",
+      "soal": "Gawea siji (1) ukara pitakon babagan hemat energi nganggo tembung 'Geneya' (mengapa)!",
+      "skor": 10,
+      "kunci": "Tuladha: 'Geneya kita kudu mateni lampu sadurunge turu?'",
+      "pedoman": "Kalimat benar, memakai geneya dan tanda tanya skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-2-ur-08",
+      "indikator": "Membuat ukara pakon",
+      "soal": "Gawea siji (1) ukara pakon sing sopan supaya adhimu mateni televisi sing ora ditonton!",
+      "skor": 10,
+      "kunci": "Tuladha: 'Dhik, tulung patenana televisi kuwi yen wis ora ditonton!'",
+      "pedoman": "Menggunakan kata perintah sopan dan tanda seru skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-2-ur-09",
+      "indikator": "Membuat ukara andharan",
+      "soal": "Gawea siji (1) ukara andharan babagan kegiatanmu nganggo sepedha menyang sekolah!",
+      "skor": 12,
+      "kunci": "Tuladha: 'Saben esuk aku budhal sekolah numpak sepedha karo kancaku.'",
+      "pedoman": "Kalimat berita runtut, ejaan tepat, bertanda titik skor 12.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-5-2-ur-10",
+      "indikator": "Menyimpulkan pentingnya hemat listrik",
+      "soal": "Sebutna rong (2) keuntungan sing dirasakake kulawarga yen kabeh anggota omah gelem hemat listrik lan banyu!",
+      "skor": 12,
+      "kunci": "1. Tagihan listrik lan banyu dadi luwih murah (ngirit dhuwit wong tuwa). 2. Sumber daya alam lan energi tetep awet kanggo masa depan.",
+      "pedoman": "Setiap keuntungan tepat skor 6.",
+      "jumlahGaris": 3
+    }
+  ]
+}

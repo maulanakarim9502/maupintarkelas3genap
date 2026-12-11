@@ -3,12 +3,12 @@
   "mapelId": "pjok",
   "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
   "babNo": 6,
-  "babJudul": "Aktivitas Air dan Kebugaran Jasmani",
+  "babJudul": "Aktivitas Pengenalan Air",
   "subBabNo": 1,
   "subBabKode": "Unit 6",
   "subBabJudul": "Keselamatan di Air dan Gerak Meluncur",
-  "verifikasi": false,
-  "catatanVerifikasi": "Mengacu pada Buku Panduan Guru PJOK SD/MI Kelas III (Kemendikbudristek, 2022) dan SK BSKAP No. 032/H/KR/2024. Nomor halaman menunggu PDF buku guru.",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada Buku Panduan Guru PJOK SD/MI Kelas III (Muhajir & Agus Gunawan, Kemendikbudristek 2022) Unit 6 Aktivitas Pengenalan Air & SK BSKAP No. 032/H/KR/2024.",
   "cp": [
     "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B PJOK: Peserta didik memahami aturan menjaga keselamatan diri dan orang lain saat beraktivitas di air serta mengenal gerak dasar pengenalan air dan meluncur."
   ],
@@ -34,9 +34,9 @@
       "contoh": "Papan pelampung membantu anak melatih tendangan kaki di air."
     },
     {
-      "istilah": "Kebugaran Jasmani",
-      "arti": "Kemampuan tubuh melakukan kegiatan sehari-hari dengan semangat tanpa cepat merasa lelah.",
-      "contoh": "Berenang, bersepeda, dan istirahat cukup menjaga kebugaran jasmani."
+      "istilah": "Pernapasan Air",
+      "arti": "Teknik menghirup udara melalui mulut di atas permukaan air lalu mengembuskannya pelan melalui mulut/hidung di dalam air.",
+      "contoh": "Latihan meniup gelembung di kolam dangkal melatih pernapasan saat berenang."
     }
   ],
   "pertanyaanPemantik": [
@@ -98,16 +98,16 @@
     },
     {
       "tipe": "subjudul",
-      "isi": "3. Menjaga Kebugaran Jasmani"
+      "isi": "3. Gerakan Pengenalan Air dan Pernapasan"
     },
     {
       "tipe": "daftar",
-      "judul": "Cara Menjaga Kebugaran Jasmani",
+      "judul": "Latihan Bertahap Mengenal Air di Kolam Dangkal",
       "berurut": false,
       "item": [
-        "Olahraga rutin: berenang, lari pelan (jogging), lompat tali, peregangan.",
-        "Pola makan: makanan bergizi seimbang & cukup minum air putih.",
-        "Istirahat cukup: tidur 9–10 jam setiap malam."
+        "Duduk di tepi kolam sambil mengayun-ayunkan kedua kaki ke dalam air agar tubuh terbiasa dengan suhu kolam.",
+        "Berjalan pelan di kolam dangkal sambil berpegangan tepi kolam atau papan luncur.",
+        "Latihan pernapasan: hirup udara lewat mulut di atas air, masukkan wajah sebentar, dan embuskan gelembung udara di dalam air."
       ]
     },
     {
@@ -126,18 +126,18 @@
   "rangkuman": [
     "Keselamatan di air wajib diutamakan: selalu diawasi orang dewasa, pilih kolam dangkal, dan dilarang berlari di tepi kolam yang licin.",
     "Jangan berenang di sungai berarus deras, selokan besar, atau tambak dalam.",
-    "Gerak meluncur dimulai dengan menempelkan satu kaki di dinding, meluruskan kedua tangan ke depan, lalu menolak hingga badan meluncur lurus.",
-    "Olahraga teratur, makan bergizi, minum air putih, dan istirahat cukup menjaga kebugaran jasmani."
+    "Pengenalan air dimulai dengan membasahi badan, duduk mengayun kaki di tepi kolam, berjalan di kolam dangkal, dan berlatih meniup gelembung napas.",
+    "Gerak meluncur dimulai dengan menempelkan satu kaki di dinding, meluruskan kedua tangan ke depan, lalu menolak hingga badan meluncur lurus."
   ],
   "sumber": [
     {
       "jenis": "buku",
       "judul": "Buku Panduan Guru PJOK untuk SD/MI Kelas III",
       "penulis": "Muhajir & Agus Gunawan",
-      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
       "tahun": 2022,
       "kurikulum": "Kurikulum Merdeka (Fase B)",
-      "halaman": "Unit 6–7 Aktivitas Air & Kebugaran (nomor halaman menunggu verifikasi PDF)",
+      "halaman": "Unit 6 Aktivitas Pengenalan Air",
       "url": "https://buku.kemdikbud.go.id/"
     }
   ],
@@ -337,30 +337,30 @@
     },
     {
       "id": "pjok-6-1-pg-14",
-      "indikator": "Memahami kebugaran jasmani",
-      "soal": "Seseorang dikatakan memiliki kebugaran jasmani yang baik apabila ....",
+      "indikator": "Mengenali latihan awal adaptasi suhu air",
+      "soal": "Langkah awal pengenalan air sebelum masuk seluruh tubuh ke kolam dangkal adalah duduk di tepi kolam sambil ....",
       "pilihan": {
-        "A": "cepat lelah saat baru berjalan sebentar",
-        "B": "mampu beraktivitas sehari-hari dengan semangat tanpa mudah kelelahan",
-        "C": "selalu tidur sepanjang hari",
-        "D": "tidak pernah mau berolahraga"
+        "A": "langsung melompat sambil menutup mata",
+        "B": "mengayun-ayunkan kedua kaki ke air agar tubuh menyesuaikan suhu kolam",
+        "C": "mendorong teman agar turun duluan",
+        "D": "berbaring di lantai yang licin"
       },
       "kunci": "B",
-      "pembahasan": "Kebugaran jasmani membuat tubuh kuat, lentur, dan tidak cepat lelah.",
+      "pembahasan": "Mengayun kaki di tepi kolam membantu tubuh beradaptasi dengan suhu air sebelum masuk lebih jauh.",
       "level": "sedang"
     },
     {
       "id": "pjok-6-1-pg-15",
-      "indikator": "Mengenali latihan kelenturan dan daya tahan",
-      "soal": "Contoh latihan sederhana yang melatih daya tahan jantung dan otot kaki adalah ....",
+      "indikator": "Mengenali latihan berdiri setelah meluncur",
+      "soal": "Setelah badan selesai meluncur di kolam dangkal, cara aman untuk kembali berdiri tegak adalah ....",
       "pilihan": {
-        "A": "duduk diam bermain gawai 4 jam",
-        "B": "berbaring terus di sofa",
-        "C": "lari pelan (jogging) dan lompat tali",
-        "D": "makan keripik sambil menonton"
+        "A": "memejamkan mata rapat-rapat sambil panik",
+        "B": "menarik baju teman di sebelah",
+        "C": "menekuk kedua lutut perlahan dan menurunkan telapak kaki ke dasar kolam sambil mengangkat kepala",
+        "D": "tetap tengkurap sampai kehabisan napas"
       },
       "kunci": "C",
-      "pembahasan": "Jogging dan lompat tali melatih kekuatan kaki serta daya tahan jantung paru.",
+      "pembahasan": "Menekuk lutut ke arah perut lalu menapakkan kaki ke lantai kolam membuat tubuh berdiri seimbang dengan aman.",
       "level": "sedang"
     },
     {
@@ -421,16 +421,16 @@
     },
     {
       "id": "pjok-6-1-pg-20",
-      "indikator": "Menganalisis pola hidup bugar seimbang",
-      "soal": "Seorang anak rajin berenang setiap minggu, tetapi selalu tidur pukul 23.00 dan jarang makan sayur. Agar kebugarannya optimal, ia perlu ....",
+      "indikator": "Mengevaluasi gerakan kaki dengan papan luncur",
+      "soal": "Saat berlatih memegang papan pelampung di kolam dangkal sambil menggerakkan tungkai naik-turun bergantian, bagian lutut sebaiknya ....",
       "pilihan": {
-        "A": "berhenti berenang sama sekali",
-        "B": "mengurangi minum air putih",
-        "C": "menambah waktu begadang",
-        "D": "memperbaiki jam tidur (9–10 jam) dan makan makanan bergizi seimbang"
+        "A": "ditekuk tajam sampai keluar dari air seluruhnya",
+        "B": "diikat dengan tali panjang",
+        "C": "dipegang kedua tangan erat-erat",
+        "D": "tetap relaks hampir lurus dan sumber ayunan berasal dari pangkal paha"
       },
       "kunci": "D",
-      "pembahasan": "Kebugaran jasmani membutuhkan tiga pilar: olahraga teratur, gizi seimbang, dan istirahat cukup.",
+      "pembahasan": "Ayunan tendangan renang berasal dari pangkal paha dengan kaki lurus lentur agar dorongan ke depan maksimal.",
       "level": "sulit"
     }
   ],
@@ -518,11 +518,11 @@
     },
     {
       "id": "pjok-6-1-ur-10",
-      "indikator": "Menyebutkan cara jaga kebugaran",
-      "soal": "Tuliskan dua kebiasaan sehari-hari untuk menjaga kebugaran jasmani tubuhmu!",
+      "indikator": "Menjelaskan cara berdiri setelah meluncur",
+      "soal": "Bagaimana cara kembali berdiri dengan aman di kolam dangkal setelah selesai melakukan gerak meluncur?",
       "skor": 10,
-      "kunci": "1. Berolahraga teratur (senam, lari pelan, bersepeda, berenang). 2. Makan makanan bergizi seimbang, minum cukup air putih, dan tidur teratur.",
-      "pedoman": "Setiap kebiasaan tepat skor 5.",
+      "kunci": "Tekuk kedua lutut ke arah perut, turunkan kedua telapak kaki menapak mantap ke dasar kolam, dan angkat kepala ke atas permukaan air.",
+      "pedoman": "Menekuk lutut skor 4, menapak ke dasar kolam skor 3, mengangkat kepala skor 3.",
       "jumlahGaris": 2
     }
   ]

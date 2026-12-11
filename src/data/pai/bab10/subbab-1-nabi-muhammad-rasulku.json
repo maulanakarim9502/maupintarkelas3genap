@@ -1,0 +1,533 @@
+{
+  "id": "pai-bab10-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama dan Budi Pekerti (Islam)",
+  "agama": "islam",
+  "babNo": 10,
+  "babJudul": "Nabi Muhammad saw. Rasulku",
+  "subBabNo": 1,
+  "subBabKode": "Bab 10",
+  "subBabJudul": "Wahyu Pertama, Dakwah, dan Mukjizat Nabi",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku PAI dan Budi Pekerti SD Kelas III (Moh. Ghozali & Erwin Wasti, Kemendikbudristek 2022) Bab 10 Hal. 219–246 & SK BSKAP 032/H/KR/2024.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Sejarah Peradaban Islam: Peserta didik mampu menceritakan kisah Nabi Muhammad saw. menerima wahyu pertama di Gua Hira, dakwah awal di Makkah, mukjizat Al-Qur'an, serta meneladani akhlak mulianya."
+  ],
+  "atp": [
+    "Menceritakan sebab Nabi Muhammad saw. berkhalwat di Gua Hira dan menerima wahyu pertama (QS. Al-'Alaq: 1–5).",
+    "Mengenali wahyu kedua (QS. Al-Muddaṡṡir: 1–7) sebagai perintah memulai dakwah.",
+    "Membedakan dakwah sembunyi-sembunyi (Assābiqūnal Awwalūn) dan dakwah terang-terangan di Makkah.",
+    "Menyebutkan mukjizat terbesar Nabi Muhammad saw. (Al-Qur'an) serta meneladani sifat jujur (Al-Amīn) dan sabar."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Al-Amīn",
+      "arti": "Gelar mulia bagi Nabi Muhammad saw. yang berarti orang yang sangat jujur dan dapat dipercaya.",
+      "contoh": "Sejak muda sebelum menjadi nabi, penduduk Makkah memberi gelar Al-Amīn kepada beliau."
+    },
+    {
+      "istilah": "Khalwat (Tahannus)",
+      "arti": "Menyendiri di tempat tenang untuk beribadah, merenung, dan mendekatkan diri kepada Allah Swt.",
+      "contoh": "Nabi Muhammad saw. berkhalwat di Gua Hira."
+    },
+    {
+      "istilah": "Wahyu",
+      "arti": "Firman atau petunjuk Allah Swt. yang disampaikan kepada nabi dan rasul melalui Malaikat Jibril a.s.",
+      "contoh": "Wahyu pertama yang turun adalah Surah Al-'Alaq ayat 1–5."
+    },
+    {
+      "istilah": "Assābiqūnal Awwalūn",
+      "arti": "Golongan orang-orang pertama yang beriman dan memeluk Islam pada masa awal dakwah.",
+      "contoh": "Siti Khadijah r.a., Ali bin Abi Thalib, dan Abu Bakar Ash-Shiddiq termasuk Assābiqūnal Awwalūn."
+    },
+    {
+      "istilah": "Mukjizat",
+      "arti": "Kejadian luar biasa atas izin Allah Swt. yang diberikan kepada nabi/rasul untuk membuktikan kenabiannya.",
+      "contoh": "Al-Qur'an adalah mukjizat terbesar Nabi Muhammad saw. yang berlaku sepanjang zaman."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa perintah pertama Allah Swt. yang diturunkan kepada Nabi Muhammad saw. berbunyi 'Iqra' yang berarti 'Bacalah!'?",
+    "Bagaimana sikap Nabi Muhammad saw. saat menghadapi ejekan orang kafir Quraisy ketika berdakwah?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Turunnya Wahyu Pertama di Gua Hira"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Peristiwa Awal Kenabian (Usia 40 Tahun)",
+      "berurut": true,
+      "item": [
+        "Nabi Muhammad saw. bersedih melihat kebiasaan buruk masyarakat Jahiliah (menyembah berhala dan bertengkar), lalu menyendiri (berkhalwat) di Gua Hira pada bukit Jabal Nur.",
+        "Pada malam 17 Ramadan, Malaikat Jibril a.s. datang memeluk beliau tiga kali dan menyampaikan wahyu pertama: Surah Al-'Alaq ayat 1–5 ('Iqra' = Bacalah!).",
+        "Beliau pulang dengan hati bergetar; sang istri tercinta Siti Khadijah r.a. menenangkan dan mengajak bertemu Waraqah bin Naufal yang membenarkan kenabian beliau."
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-gua-hira"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Wahyu Kedua dan Perjalanan Dakwah di Makkah"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tahapan Dakwah Nabi Muhammad saw. di Makkah",
+      "header": [
+        "Tahap Dakwah",
+        "Keterangan & Cara",
+        "Tokoh Penting / Peristiwa"
+      ],
+      "baris": [
+        [
+          "Wahyu Kedua",
+          "Turun QS. Al-Muddaṡṡir ayat 1–7 berisi perintah bangkit memberi peringatan (dakwah)",
+          "Menandai mulainya tugas kerasulan menyampaikan ajaran tauhid"
+        ],
+        [
+          "Dakwah Sembunyi-Sembunyi",
+          "Berlangsung sekitar 3 tahun kepada keluarga dan sahabat terdekat di rumah Arqam bin Abi Arqam",
+          "Assābiqūnal Awwalūn: Siti Khadijah, Ali bin Abi Thalib, Abu Bakar Ash-Shiddiq, Zaid bin Haritsah"
+        ],
+        [
+          "Dakwah Terang-Terangan",
+          "Dimulai setelah turun perintah Allah; Nabi menyeru kaum Quraisy secara terbuka dari Bukit Shafa",
+          "Mendapat penolakan keras (terutama Abu Lahab), tetapi Nabi tetap sabar, pemaaf, dan teguh"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Mukjizat & Teladan Akhlak Rasulullah saw."
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Mukjizat Nabi Muhammad saw. & Keteladanan Siswa",
+      "berurut": false,
+      "item": [
+        "Mukjizat terbesar sepanjang masa adalah Al-Qur'an (susunan bahasanya sangat indah, isinya benar, dan terjaga kemurniannya hingga akhir zaman).",
+        "Mukjizat lainnya atas izin Allah: peristiwa Isra' Mi'raj, air jernih memancar dari sela jari saat sahabat kehausan.",
+        "Teladan bagi siswa kelas 3: gemar membaca (semangat Iqra'), selalu jujur (Al-Amīn), penyayang sesama, dan sabar menghadapi kesulitan."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Pelajaran dari Kata Pertama 'Iqra'!'",
+      "isi": "Wahyu pertama tidak langsung memerintahkan perang atau harta, melainkan 'Bacalah!' (Iqra'). Artinya, seorang Muslim yang meneladani Nabi harus gemar membaca, belajar ilmu pengetahuan, dan mengamalkannya!"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Uji Sejarah Kenabian!",
+      "pertanyaan": "Siapakah dua orang pertama dari kalangan wanita dan anak-anak yang beriman kepada Nabi Muhammad saw.?",
+      "petunjuk": "Istri Nabi saw. dan sepupu beliau yang masih belia.",
+      "jawaban": "Siti Khadijah r.a. (dari kalangan wanita/istri) dan Ali bin Abi Thalib r.a. (dari kalangan anak-anak)."
+    }
+  ],
+  "tahukahKamu": "Peristiwa turunnya wahyu pertama Al-Qur'an pada malam 17 Ramadan dikenal dengan nama Nuzulul Qur'an dan selalu diperingati umat Islam setiap bulan suci Ramadan untuk menambah kecintaan membaca Al-Qur'an!",
+  "rangkuman": [
+    "Nabi Muhammad saw. menerima wahyu pertama QS. Al-'Alaq ayat 1–5 di Gua Hira melalui Malaikat Jibril a.s. pada usia 40 tahun.",
+    "Setelah turun QS. Al-Muddaṡṡir ayat 1–7, Nabi mulai berdakwah secara sembunyi-sembunyi (±3 tahun) lalu secara terang-terangan.",
+    "Orang-orang pertama masuk Islam disebut Assābiqūnal Awwalūn, antara lain Siti Khadijah, Ali bin Abi Thalib, Zaid bin Haritsah, dan Abu Bakar.",
+    "Mukjizat terbesar Nabi Muhammad saw. adalah Al-Qur'an; beliau juga teladan utama dalam kejujuran (Al-Amīn), kesabaran, dan kasih sayang."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD/MI Kelas III",
+      "penulis": "Moh. Ghozali & Erwin Wasti",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 10 Nabi Muhammad saw. Rasulku (Hal. 219–246)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-gua-hira",
+      "file": "/src/assets/images/gua_hira_cahaya_1796986169908.jpg",
+      "caption": "Ilustrasi suasana tenang bukit berbatu Makkah dan cahaya pagi di sekitar Gua Hira (tanpa penggambaran sosok nabi).",
+      "alt": "Ilustrasi pemandangan bukit batu dan Gua Hira saat cahaya matahari terbit",
+      "sumberUrl": "https://aistudio.google.com/",
+      "pembuat": "Ilustrasi Edukatif Internal (Nano Banana)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-10-1-pg-01",
+      "indikator": "Mengetahui lokasi wahyu pertama",
+      "soal": "Nabi Muhammad saw. menerima wahyu pertama dari Allah Swt. ketika sedang berkhalwat di ....",
+      "pilihan": {
+        "A": "Gua Hira",
+        "B": "Masjid Nabawi",
+        "C": "Gunung Uhud",
+        "D": "Laut Merah"
+      },
+      "kunci": "A",
+      "pembahasan": "Nabi Muhammad saw. menyendiri (berkhalwat) di Gua Hira yang terletak di Jabal Nur dekat Makkah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-02",
+      "indikator": "Mengetahui malaikat penyampai wahyu",
+      "soal": "Malaikat Allah yang bertugas menyampaikan wahyu pertama kepada Nabi Muhammad saw. adalah ....",
+      "pilihan": {
+        "A": "Malaikat Mikail",
+        "B": "Malaikat Jibril",
+        "C": "Malaikat Israfil",
+        "D": "Malaikat Ridwan"
+      },
+      "kunci": "B",
+      "pembahasan": "Malaikat Jibril a.s. bertugas menyampaikan wahyu Allah Swt. kepada para nabi dan rasul.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-03",
+      "indikator": "Mengetahui surah wahyu pertama",
+      "soal": "Wahyu pertama yang diturunkan kepada Nabi Muhammad saw. adalah Surah ....",
+      "pilihan": {
+        "A": "Al-Fatihah ayat 1–7",
+        "B": "An-Nas ayat 1–6",
+        "C": "Al-'Alaq ayat 1–5",
+        "D": "Al-Ikhlas ayat 1–4"
+      },
+      "kunci": "C",
+      "pembahasan": "Wahyu pertama adalah QS. Al-'Alaq ayat 1–5 yang diawali kata Iqra' (Bacalah!).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-04",
+      "indikator": "Mengartikan kata Iqra'",
+      "soal": "Kata pertama pada wahyu pertama berbunyi 'Iqra'' yang memiliki arti ....",
+      "pilihan": {
+        "A": "Berlarilah!",
+        "B": "Tidurlah!",
+        "C": "Berdiamlah!",
+        "D": "Bacalah!"
+      },
+      "kunci": "D",
+      "pembahasan": "Iqra' artinya Bacalah! Ini mengajarkan pentingnya gemar membaca dan menuntut ilmu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-05",
+      "indikator": "Mengetahui usia Nabi saat diangkat rasul",
+      "soal": "Nabi Muhammad saw. menerima wahyu pertama dan diangkat menjadi rasul pada usia ....",
+      "pilihan": {
+        "A": "40 tahun",
+        "B": "25 tahun",
+        "C": "15 tahun",
+        "D": "63 tahun"
+      },
+      "kunci": "A",
+      "pembahasan": "Beliau diangkat menjadi Nabi dan Rasul pada usia 40 tahun.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-06",
+      "indikator": "Mengetahui arti gelar Al-Amin",
+      "soal": "Gelar mulia 'Al-Amīn' yang diberikan penduduk Makkah kepada Nabi Muhammad saw. berarti ....",
+      "pilihan": {
+        "A": "orang yang paling kaya",
+        "B": "orang yang sangat jujur dan dapat dipercaya",
+        "C": "orang yang suka marah",
+        "D": "orang yang paling cepat berlari"
+      },
+      "kunci": "B",
+      "pembahasan": "Al-Amīn artinya dapat dipercaya karena kejujuran Nabi saw. sejak masa muda.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-07",
+      "indikator": "Mengetahui mukjizat terbesar",
+      "soal": "Mukjizat terbesar yang diturunkan kepada Nabi Muhammad saw. dan terjaga hingga hari kiamat adalah ....",
+      "pilihan": {
+        "A": "tongkat membelah lautan",
+        "B": "kapal raksasa",
+        "C": "Kitab Suci Al-Qur'an",
+        "D": "istana emas"
+      },
+      "kunci": "C",
+      "pembahasan": "Al-Qur'an adalah mukjizat abadi dan terbesar Nabi Muhammad saw.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-08",
+      "indikator": "Mengenali istri Nabi yang menenangkan",
+      "soal": "Sosok istri setia yang menenangkan hati Nabi Muhammad saw. sepulang dari Gua Hira adalah ....",
+      "pilihan": {
+        "A": "Halimah Sa'diyah",
+        "B": "Asiyah",
+        "C": "Maryam",
+        "D": "Siti Khadijah r.a."
+      },
+      "kunci": "D",
+      "pembahasan": "Siti Khadijah r.a. menenangkan beliau serta menjadi orang pertama yang beriman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-09",
+      "indikator": "Mengetahui wahyu kedua",
+      "soal": "Wahyu kedua yang berisi perintah agar Nabi Muhammad saw. bangkit berdakwah adalah ....",
+      "pilihan": {
+        "A": "Surah Al-Muddaṡṡir ayat 1–7",
+        "B": "Surah Al-Kausar",
+        "C": "Surah Al-Fil",
+        "D": "Surah Al-Asr"
+      },
+      "kunci": "A",
+      "pembahasan": "QS. Al-Muddaṡṡir ayat 1–7 memerintahkan Nabi saw. menyampaikan peringatan kepada manusia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-10",
+      "indikator": "Memahami arti Assabiqunal Awwalun",
+      "soal": "Golongan orang-orang pertama yang memeluk agama Islam pada awal dakwah Nabi saw. disebut ....",
+      "pilihan": {
+        "A": "Khulafaur Rasyidin",
+        "B": "Assābiqūnal Awwalūn",
+        "C": "Bani Israil",
+        "D": "Ashabul Kahfi"
+      },
+      "kunci": "B",
+      "pembahasan": "Assābiqūnal Awwalūn artinya para pendahulu yang pertama kali masuk Islam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-11",
+      "indikator": "Mengenali lama dakwah sembunyi-sembunyi",
+      "soal": "Dakwah secara sembunyi-sembunyi kepada keluarga dan sahabat terdekat berlangsung selama kurang lebih ....",
+      "pilihan": {
+        "A": "1 bulan",
+        "B": "10 tahun",
+        "C": "3 tahun",
+        "D": "25 tahun"
+      },
+      "kunci": "C",
+      "pembahasan": "Dakwah rahasia (sirriyah) dilaksanakan sekitar 3 tahun sebelum perintah dakwah terbuka.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-12",
+      "indikator": "Mengenali tokoh yang ditemui Khadijah",
+      "soal": "Sepupu Siti Khadijah yang paham kitab terdahulu dan membenarkan bahwa yang datang di Gua Hira adalah Malaikat Jibril adalah ....",
+      "pilihan": {
+        "A": "Abu Lahab",
+        "B": "Fir'aun",
+        "C": "Namrud",
+        "D": "Waraqah bin Naufal"
+      },
+      "kunci": "D",
+      "pembahasan": "Waraqah bin Naufal menjelaskan bahwa malaikat itu sama seperti yang mendatangi Nabi Musa a.s.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-13",
+      "indikator": "Mengenali rumah tempat pembinaan sahabat",
+      "soal": "Rumah sahabat yang dijadikan tempat berkumpul dan belajar Islam pada masa awal dakwah adalah rumah ....",
+      "pilihan": {
+        "A": "Arqam bin Abi Arqam",
+        "B": "Abu Jahal",
+        "C": "Abu Sufyan",
+        "D": "Bilal bin Rabah"
+      },
+      "kunci": "A",
+      "pembahasan": "Darul Arqam (rumah Arqam bin Abi Arqam) di dekat Bukit Shafa menjadi pusat pembinaan umat awal.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-14",
+      "indikator": "Mengenali tokoh Assabiqunal Awwalun anak",
+      "soal": "Orang pertama dari kalangan anak-anak yang memeluk Islam adalah ....",
+      "pilihan": {
+        "A": "Abu Bakar Ash-Shiddiq",
+        "B": "Ali bin Abi Thalib r.a.",
+        "C": "Umar bin Khattab",
+        "D": "Khalid bin Walid"
+      },
+      "kunci": "B",
+      "pembahasan": "Ali bin Abi Thalib adalah sepupu Nabi yang sejak kecil diasuh beliau dan masuk Islam pertama dari kalangan anak-anak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-15",
+      "indikator": "Mengetahui peringatan Nuzulul Qur'an",
+      "soal": "Peristiwa turunnya wahyu pertama Al-Qur'an pada tanggal 17 Ramadan diperingati umat Islam sebagai malam ....",
+      "pilihan": {
+        "A": "Iduladha",
+        "B": "Tahun Baru Hijriah",
+        "C": "Nuzulul Qur'an",
+        "D": "Isra' Mi'raj"
+      },
+      "kunci": "C",
+      "pembahasan": "Nuzulul Qur'an berarti peristiwa turunnya Al-Qur'an pertama kali di bulan Ramadan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-16",
+      "indikator": "Mengetahui lokasi awal dakwah terang-terangan",
+      "soal": "Saat mulai berdakwah secara terang-terangan kepada penduduk Makkah, Nabi Muhammad saw. naik ke atas ....",
+      "pilihan": {
+        "A": "atap pasar",
+        "B": "menara masjid modern",
+        "C": "kapal layar",
+        "D": "Bukit Shafa"
+      },
+      "kunci": "D",
+      "pembahasan": "Nabi Muhammad saw. menyeru kaum Quraisy dari atas Bukit Shafa.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-17",
+      "indikator": "Meneladani semangat Iqra' di kelas 3",
+      "soal": "Wujud nyata pelajar kelas 3 meneladani makna perintah pertama 'Iqra'!' (Bacalah!) adalah ....",
+      "pilihan": {
+        "A": "rajin membaca Al-Qur'an, buku pelajaran, serta tekun menuntut ilmu dengan niat ibadah",
+        "B": "membuka buku hanya saat ada PR",
+        "C": "malas pergi ke perpustakaan sekolah",
+        "D": "menghindari pelajaran membaca"
+      },
+      "kunci": "A",
+      "pembahasan": "Perintah membaca mendorong umat Islam mencintai literasi, Al-Qur'an, dan ilmu pengetahuan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-10-1-pg-18",
+      "indikator": "Meneladani kesabaran Nabi saat dakwah",
+      "soal": "Saat berdakwah terang-terangan di Bukit Shafa, paman Nabi bernama Abu Lahab mencaci beliau dengan kasar. Sikap Nabi Muhammad saw. yang patut kita teladani adalah ....",
+      "pilihan": {
+        "A": "membalas memukul dengan batu",
+        "B": "tetap sabar, tidak membalas keburukan dengan keburukan, dan terus menyampaikan kebenaran",
+        "C": "berhenti menyebarkan kebaikan selamanya",
+        "D": "memaki balik di depan umum"
+      },
+      "kunci": "B",
+      "pembahasan": "Kesabaran dan akhlak lembut Nabi saw. adalah teladan agung menghadapi penolakan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-10-1-pg-19",
+      "indikator": "Memahami alasan dakwah bertahap",
+      "soal": "Mengapa Allah Swt. memerintahkan dakwah dilakukan sembunyi-sembunyi terlebih dahulu sebelum terang-terangan?",
+      "pilihan": {
+        "A": "Karena ajaran Islam hanya rahasia keluarga",
+        "B": "Supaya orang lain tidak pernah tahu Islam",
+        "C": "Untuk menguatkan akidah para pengikut awal dengan aman sebelum menghadapi tentangan luas kaum Quraisy",
+        "D": "Karena Nabi belum hafal jalan di Makkah"
+      },
+      "kunci": "C",
+      "pembahasan": "Dakwah bertahap membentuk barisan sahabat awal yang kokoh imannya di tengah tekanan Quraisy.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-10-1-pg-20",
+      "indikator": "Menghubungkan kejujuran Al-Amin dengan keberhasilan dakwah",
+      "soal": "Ketika Nabi Muhammad saw. berdiri di Bukit Shafa dan bertanya, 'Percayakah kalian jika aku katakan di balik bukit ada pasukan?', semua penduduk serempak menjawab 'Percaya!' sebab ....",
+      "pilihan": {
+        "A": "beliau pernah memberi mereka banyak emas",
+        "B": "mereka takut dengan tubuh Nabi",
+        "C": "Nabi berbicara sambil berbisik",
+        "D": "Nabi Muhammad saw. terkenal selama 40 tahun tidak pernah berbohong sekalipun (Al-Amīn)"
+      },
+      "kunci": "D",
+      "pembahasan": "Reputasi kejujuran Al-Amīn membuat perkataan Nabi saw. diakui kebenarannya bahkan oleh penentangnya.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-10-1-ur-01",
+      "indikator": "Menjelaskan sebab khalwat di Gua Hira",
+      "soal": "Mengapa Nabi Muhammad saw. menyendiri (berkhalwat) di Gua Hira sebelum menerima wahyu?",
+      "skor": 10,
+      "kunci": "Karena beliau bersedih melihat perilaku buruk masyarakat Jahiliah yang menyembah berhala dan suka bertengkar, sehingga ingin mencari ketenangan beribadah kepada Allah Swt.",
+      "pedoman": "Alasan keprihatinan terhadap Jahiliah dan mencari ketenangan beribadah skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-10-1-ur-02",
+      "indikator": "Menyebutkan wahyu pertama",
+      "soal": "Sebutkan nama malaikat penyampai wahyu, tempat turunnya, dan nama surah wahyu pertama!",
+      "skor": 9,
+      "kunci": "Malaikat Jibril a.s., di Gua Hira, Surah Al-'Alaq ayat 1–5.",
+      "pedoman": "Masing-masing benar skor 3 (total 9).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-10-1-ur-03",
+      "indikator": "Menjelaskan makna kata Iqra'",
+      "soal": "Apa arti kata pertama dalam Surah Al-'Alaq ('Iqra'') dan apa pesannya bagi siswa kelas 3?",
+      "skor": 10,
+      "kunci": "Artinya 'Bacalah!'. Pesannya agar kita rajin membaca Al-Qur'an, buku pelajaran, dan terus mencari ilmu bermanfaat.",
+      "pedoman": "Arti kata skor 5, pesan belajar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-10-1-ur-04",
+      "indikator": "Menyebutkan wahyu kedua",
+      "soal": "Surah apa yang merupakan wahyu kedua, dan apa isi perintahnya kepada Nabi Muhammad saw.?",
+      "skor": 10,
+      "kunci": "Surah Al-Muddaṡṡir ayat 1–7, berisi perintah untuk bangkit memberi peringatan atau memulai dakwah.",
+      "pedoman": "Nama surah skor 5, isi perintah skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-10-1-ur-05",
+      "indikator": "Menyebutkan tokoh Assabiqunal Awwalun",
+      "soal": "Apa arti Assābiqūnal Awwalūn, dan sebutkan 3 orang yang termasuk di dalamnya!",
+      "skor": 11,
+      "kunci": "Orang-orang pertama yang masuk Islam. Contohnya: Siti Khadijah r.a., Ali bin Abi Thalib r.a., Abu Bakar Ash-Shiddiq r.a., dan Zaid bin Haritsah.",
+      "pedoman": "Pengertian skor 5, tiga nama benar skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-10-1-ur-06",
+      "indikator": "Membedakan dakwah rahasia dan terbuka",
+      "soal": "Jelaskan dua tahap dakwah Nabi Muhammad saw. di Makkah!",
+      "skor": 10,
+      "kunci": "1. Dakwah sembunyi-sembunyi (±3 tahun) kepada keluarga/sahabat dekat. 2. Dakwah terang-terangan kepada seluruh masyarakat Makkah dimulai dari Bukit Shafa.",
+      "pedoman": "Setiap tahap dijelaskan tepat skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-10-1-ur-07",
+      "indikator": "Menjelaskan arti Al-Amin",
+      "soal": "Apa arti gelar Al-Amīn yang disandang Nabi Muhammad saw., dan beri 1 contoh sikap jujurmu di sekolah!",
+      "skor": 10,
+      "kunci": "Al-Amīn berarti dapat dipercaya. Contoh sikap jujur: tidak menyontek saat ujian atau mengembalikan barang teman yang ditemukan.",
+      "pedoman": "Arti gelar skor 5, contoh nyata skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-10-1-ur-08",
+      "indikator": "Menyebutkan mukjizat Nabi Muhammad",
+      "soal": "Apa mukjizat terbesar Nabi Muhammad saw., dan sebutkan 1 mukjizat beliau lainnya!",
+      "skor": 10,
+      "kunci": "Mukjizat terbesarnya adalah Al-Qur'an. Mukjizat lainnya misalnya peristiwa Isra' Mi'raj atau memancarnya air dari sela jari beliau.",
+      "pedoman": "Al-Qur'an skor 5, mukjizat lain benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-10-1-ur-09",
+      "indikator": "Meneladani peran Siti Khadijah",
+      "soal": "Bagaimana sikap Siti Khadijah r.a. ketika Nabi Muhammad saw. pulang dari Gua Hira dalam keadaan gemetar ketakutan?",
+      "skor": 10,
+      "kunci": "Siti Khadijah menenangkan beliau, menyelimutinya, menguatkan hatinya, dan menemani beliau menemui Waraqah bin Naufal.",
+      "pedoman": "Jawaban tepat tentang sikap menenangkan & mendukung skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-10-1-ur-10",
+      "indikator": "Meneladani kesabaran Nabi saat diejek",
+      "soal": "Jika kamu dicela teman karena membela kebenaran, bagaimana sikapmu agar meneladani kesabaran Nabi Muhammad saw.?",
+      "skor": 10,
+      "kunci": "Tetap tenang dan sabar, tidak membalas mengejek atau memukul, tetap berlaku jujur dan mendoakan kebaikan.",
+      "pedoman": "Sikap sabar, tidak membalas kasar, dan teguh pada kebaikan skor 10.",
+      "jumlahGaris": 3
+    }
+  ]
+}

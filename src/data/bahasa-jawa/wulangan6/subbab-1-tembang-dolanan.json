@@ -1,0 +1,533 @@
+{
+  "id": "bjw-w6-1",
+  "mapelId": "bahasa-jawa",
+  "mapel": "Bahasa Jawa (Muatan Lokal Jatim)",
+  "babNo": 6,
+  "babJudul": "Dolanan karo Olahraga (Tembang Dolanan)",
+  "subBabNo": 1,
+  "subBabKode": "Wulangan 6",
+  "subBabJudul": "Tembang Dolanan lan Olahraga Tradisional",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku Tantri Basa Kelas 3 SD/MI Wulangan 6 (Dinas Pendidikan Provinsi Jawa Timur) & modul SIBER Sidoarjo.",
+  "cp": [
+    "Muatan Lokal Bahasa Jawa Provinsi Jawa Timur Fase B: Peserta didik mampu mengenal, melagukan, mengartikan kata sulit, serta menjelaskan isi dan amanat tembang dolanan Jawa maupun jenis dolanan tradisional."
+  ],
+  "atp": [
+    "Menjelaskan pengertian dan ciri-ciri tembang dolanan anak Jawa.",
+    "Mengartikan kata sulit dalam lirik tembang dolanan (Menthog-Menthog, Padhang Bulan, Cublak-Cublak Suweng, Gundhul-Gundhul Pacul).",
+    "Menjelaskan pesan moral (pitutur luhur) dari tembang dolanan.",
+    "Mengenali ragam olahraga lan dolanan tradisional Jawa Timur (gobag sodor, engklek, dakon/congklak, egrang)."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tembang Dolanan",
+      "arti": "Lagu tradisional Jawa yang biasa dinyanyikan anak-anak sambil bermain bersama dengan riang gembira.",
+      "contoh": "Tembang Padhang Bulan lan Cublak-Cublak Suweng ditembangake nalika dolanan ing latar."
+    },
+    {
+      "istilah": "Pitutur Luhur",
+      "arti": "Nasihat kebaikan atau amanat moral yang tersimpan di dalam sebuah lagu atau cerita.",
+      "contoh": "Pitutur luhur tembang Menthog-Menthog yaiku supaya bocah ora kesed."
+    },
+    {
+      "istilah": "Menthog",
+      "arti": "Unggas sejenis itik berbadan besar dan gemuk yang berjalan lambat (biasa dipelihara ing desa).",
+      "contoh": "Mlaku-mlaku ing pinggir kandhang kaya menthog."
+    },
+    {
+      "istilah": "Nyambut Gawe",
+      "arti": "Bekerja dengan rajin dan sungguh-sungguh.",
+      "contoh": "Wong tuwa nyambut gawe saben dina kanggo nyukupi kulawarga."
+    },
+    {
+      "istilah": "Rembulan",
+      "arti": "Bulan yang tampak bersinar terang di langit malam.",
+      "contoh": "Nalika padhang rembulan, latar omah katon padhang banget."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Lagu Jawa apa sing tau koknyanyekake karo kanca-kancamu nalika dolanan ing halaman omah utawa sekolah?",
+    "Permainan tradisional apa wae sing tau kokmainake ing sekolah, kaya engklek, congklak, utawa gobag sodor?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengenal Tembang Dolanan Jawa (Tantri Basa Wulangan 6)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Ciri-Ciri Tembang Dolanan",
+      "berurut": false,
+      "item": [
+        "Bahasanya sederhana, riang, gampang diapalake bocah-bocah.",
+        "Iramanya ceria, cocog kanggo ngiringi dolanan tradisional bareng kanca.",
+        "Saben tembang mesthi ngemot pitutur luhur (nasihat becik)."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tembang Dolanan Populer, Tembung Angel, lan Pitutur Luhure",
+      "header": [
+        "Judul Tembang",
+        "Cuplikan Lirik Utama",
+        "Pitutur Luhur (Pesan Moral)"
+      ],
+      "baris": [
+        [
+          "Menthog-Menthog",
+          "\"Menthog-menthog tak kandhani, mung lakumu angisin-isini... ndheprok ana kandhang wae...\"",
+          "Aja dadi bocah sing kesed (malas) lan seneng turu wae; kudu sregep sinau lan nyambut gawe."
+        ],
+        [
+          "Padhang Bulan",
+          "\"Yo prakanca dolanan ing njaba, padhang bulan padhange kaya rina... aja padha turu sore.\"",
+          "Syukur marang kaendahan ciptaan Gusti Allah, urip rukun dolanan bareng kanca, lan ora kesed."
+        ],
+        [
+          "Cublak-Cublak Suweng",
+          "\"Cublak-cublak suweng, suwenge ting gelenter... sir-sir pong dele kopong.\"",
+          "Kabegjan sejati dudu saka hawa nepsu, nanging saka ati sing resik lan jujur."
+        ],
+        [
+          "Gundhul-Gundhul Pacul",
+          "\"Gundhul-gundhul pacul cul, gembelengan... wakul nglimpang segane dadi sak latar.\"",
+          "Pemimpin utawa bocah ora oleh gumedhe (sombong) lan sembrana supaya amanah ora ilang."
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-tembang-dolanan"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Dolanan lan Olahraga Tradisional Jawa"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Tuladha Dolanan sing Nyehatake Awak",
+      "berurut": false,
+      "item": [
+        "Gobag Sodor (Galah Asin): nglatih mlayu cepet, kelincahan, lan kerja sama tim.",
+        "Engklek (Sundamanda): lompat sikil siji ing kothak gambar kapur, nglatih keseimbangan awak.",
+        "Congklak (Dakon): ngajak mikir strategi lan ngitung kanthi jujur.",
+        "Lompat Tali & Egrang: nguatake otot sikil lan keberanian."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Tegese Tembung ing Tembang Dolanan",
+      "isi": "Rina = siang hari (awan); Kancane = temannya; Gembelengan = sombong/tingkah sembrana; Wakul = bakul/wadah nasi; Nglimpang = terguling tumpah; Kandhang = tempat hewan ternak."
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Tebak Amanat Tembang!",
+      "pertanyaan": "Ing tembang 'Gundhul-Gundhul Pacul', kena apa segane (nasinya) ing wakul bisa tumpah dadi sak latar?",
+      "petunjuk": "Delengen sipat 'gembelengan' ing cuplikan lirike.",
+      "jawaban": "Amarga nyunggi wakul karo gembelengan (sombong lan ora ngati-ati/sembrana)."
+    }
+  ],
+  "tahukahKamu": "Tembang dolanan 'Cublak-Cublak Suweng' lan 'Gundhul-Gundhul Pacul' diyakini para budayawan wis ana wiwit jaman para Wali Songo minangka sarana mulang budi pekerti liwat dolanan bocah!",
+  "rangkuman": [
+    "Tembang dolanan yaiku lagu rakyat Jawa sing ceria, prasaja, lan ditembangake bocah-bocah nalika dolanan.",
+    "Tembang Menthog-Menthog ngelingake supaya aja kesed; Padhang Bulan ngajak syukur lan rukun; Cublak-Cublak Suweng ngajarake ati resik; Gundhul-Gundhul Pacul ngelingake supaya ora sombong.",
+    "Dolanan tradisional kayata gobag sodor, engklek, dakon, lan egrang nglatih kebugaran, sportivitas, lan kerukunan."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 3 SD/MI (Pedoman Muatan Lokal Bahasa Jawa Provinsi Jawa Timur)",
+      "penulis": "Tim Penyusun Dinas Pendidikan Provinsi Jawa Timur",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "kurikulum": "Muatan Lokal Jawa Timur (Fase B)",
+      "halaman": "Wulangan 6 Dolanan karo Olahraga",
+      "url": "https://dindik.jatimprov.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-tembang-dolanan",
+      "file": "/src/assets/images/aksara_jawa_dolanan_1796986171688.jpg",
+      "caption": "Ilustrasi bocah-bocah SD ing Jawa Timur dolanan congklak lan engklek kanthi rukun ing plataran pendopo.",
+      "alt": "Ilustrasi anak-anak bermain permainan tradisional congklak dan engklek di Jawa Timur",
+      "sumberUrl": "https://aistudio.google.com/",
+      "pembuat": "Ilustrasi Edukatif Internal (Nano Banana)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bjw-6-1-pg-01",
+      "indikator": "Memahami arti tembang dolanan",
+      "soal": "Lagu tradisional Jawa sing basane prasaja lan biasa ditembangake bocah-bocah nalika dolanan bebarengan diarani ....",
+      "pilihan": {
+        "A": "tembang dolanan",
+        "B": "pacelathon",
+        "C": "ukara pakon",
+        "D": "aksara murda"
+      },
+      "kunci": "A",
+      "pembahasan": "Tembang dolanan yaiku lagu daerah kanggo ngiringi dolanan bocah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-6-1-pg-02",
+      "indikator": "Mengetahui pesan Menthog-Menthog",
+      "soal": "Pitutur luhur (amanat) saka tembang 'Menthog-Menthog' yaiku bocah sekolah ora oleh nduweni sipat ....",
+      "pilihan": {
+        "A": "sregep sinau",
+        "B": "kesed (malas) lan turu wae",
+        "C": "jujur",
+        "D": "seneng tetulung"
+      },
+      "kunci": "B",
+      "pembahasan": "Menthog ing tembang kuwi dicritakake mung ndheprok lan turu ing kandhang; kita ora oleh niru sipat kesed.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-6-1-pg-03",
+      "indikator": "Mengartikan kata rina",
+      "soal": "Ing lirik 'Padhang bulan padhange kaya rina', tembung 'rina' tegese ....",
+      "pilihan": {
+        "A": "peteng ndhedhet",
+        "B": "tengah wengi",
+        "C": "awan (siang hari)",
+        "D": "udan deres"
+      },
+      "kunci": "C",
+      "pembahasan": "'Rina' tegese siang/awan, kosok baline 'wengi' (malam).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-6-1-pg-04",
+      "indikator": "Melengkapi lirik Padhang Bulan",
+      "soal": "\"Yo prakanca ___ ing njaba, padhang bulan padhange kaya rina.\" Tembung sing trep kanggo ngisi ceceg-ceceg yaiku ....",
+      "pilihan": {
+        "A": "turu",
+        "B": "nangis",
+        "C": "mangan",
+        "D": "dolanan"
+      },
+      "kunci": "D",
+      "pembahasan": "Lirike yaiku 'Yo prakanca dolanan ing njaba'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-6-1-pg-05",
+      "indikator": "Mengartikan kata wakul",
+      "soal": "Ing tembang 'Gundhul-Gundhul Pacul', tembung 'wakul' tegese ....",
+      "pilihan": {
+        "A": "wadhah sega (bakul nasi)",
+        "B": "pacul sawah",
+        "C": "sepatu olahraga",
+        "D": "payung udan"
+      },
+      "kunci": "A",
+      "pembahasan": "Wakul yaiku wadhah kanggo nyimpen sega saka anyaman pring.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-6-1-pg-06",
+      "indikator": "Mengartikan gembelengan",
+      "soal": "Tembung 'gembelengan' ing tembang Gundhul-Gundhul Pacul duweni teges tumindak sing ....",
+      "pilihan": {
+        "A": "andhap asor (rendah hati)",
+        "B": "sombong lan sembrana (ora ngati-ati)",
+        "C": "sabar banget",
+        "D": "sregep nyapu"
+      },
+      "kunci": "B",
+      "pembahasan": "Gembelengan tegese umuk/sombong lan kurang ngati-ati.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-6-1-pg-07",
+      "indikator": "Mengenali permainan engklek",
+      "soal": "Dolanan tradisional kanthi cara mlumpat nganggo sikil siji ing kothak-kothak sing digambar ing lemah diarani ....",
+      "pilihan": {
+        "A": "dakon",
+        "B": "catur",
+        "C": "engklek (sundamanda)",
+        "D": "karapan"
+      },
+      "kunci": "C",
+      "pembahasan": "Engklek nglatih keseimbangan sikil lan ketangkasan bocah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-6-1-pg-08",
+      "indikator": "Mengenali permainan congklak/dakon",
+      "soal": "Dolanan tradhisional nganggo papan kayu bolong-bolong lan wiji kecik utawa kerikil cilik diarani ....",
+      "pilihan": {
+        "A": "gobag sodor",
+        "B": "egrang",
+        "C": "balap karung",
+        "D": "congklak (dakon)"
+      },
+      "kunci": "D",
+      "pembahasan": "Congklak utawa dakon nglatih kapinteran ngitung lan kejujuran.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjw-6-1-pg-09",
+      "indikator": "Mengetahui pesan Cublak-Cublak Suweng",
+      "soal": "Pesen becik ing tembang dolanan 'Cublak-Cublak Suweng' yaiku supaya manungsa nggoleki kabecikan sejati nganggo ....",
+      "pilihan": {
+        "A": "ati sing resik lan jujur, dudu hawa nepsu",
+        "B": "rasa serakah lan nesu",
+        "C": "ngapusi kanca dolan",
+        "D": "turu nganti awan"
+      },
+      "kunci": "A",
+      "pembahasan": "'Sir-sir pong dele kopong' ngelingake supaya ati ora kosong saka budi pekerti lan kejujuran.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-6-1-pg-10",
+      "indikator": "Mengenali gerakan gobag sodor",
+      "soal": "Olahraga tradisional 'Gobag Sodor' dimainake kanthi cara ....",
+      "pilihan": {
+        "A": "lungguh anteng dhewekan",
+        "B": "regu penyerang ngliwati garis sing dijaga regu penjaga tanpa kena sentuhan",
+        "C": "ngitung wiji ing papan kayu",
+        "D": "nggambar pemandangan ing kertas"
+      },
+      "kunci": "B",
+      "pembahasan": "Gobag sodor dimainake rong regu lan nglatih kelincahan mlayu sarta kerja sama tim.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-6-1-pg-11",
+      "indikator": "Mengartikan kata nyambut gawe",
+      "soal": "Ing tembang Menthog-Menthog ana tembung 'nyambut gawe'. Tegese nyambut gawe ing Basa Indonesia yaiku ....",
+      "pilihan": {
+        "A": "dolanan layangan",
+        "B": "turu sore",
+        "C": "bekerja",
+        "D": "lomba nyanyi"
+      },
+      "kunci": "C",
+      "pembahasan": "'Nyambut gawe' tegese bekerja utawa berkarya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-6-1-pg-12",
+      "indikator": "Mengenali tembang dolanan lainnya",
+      "soal": "Kajaba Menthog-Menthog lan Padhang Bulan, ing ngisor iki sing klebu judul tembang dolanan Jawa yaiku ....",
+      "pilihan": {
+        "A": "Indonesia Raya",
+        "B": "Ibu Kita Kartini",
+        "C": "Garuda Pancasila",
+        "D": "Lir-Ilir lan Jamuran"
+      },
+      "kunci": "D",
+      "pembahasan": "Jamuran, Lir-Ilir, Sluku-Sluku Bathok, lan Jaranan klebu tembang dolanan Jawa.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-6-1-pg-13",
+      "indikator": "Menjelaskan arti prakanca",
+      "soal": "Tembung 'prakanca' ing ukara 'Yo prakanca dolanan ing njaba' duwe teges ....",
+      "pilihan": {
+        "A": "para kanca / teman-teman semua",
+        "B": "bapak ibu guru",
+        "C": "kewan ingon-ingon",
+        "D": "omah gedhe"
+      },
+      "kunci": "A",
+      "pembahasan": "Prakanca (para kanca) tegese ajakan marang kanca-kanca kabeh.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-6-1-pg-14",
+      "indikator": "Mengenali manfaat egrang",
+      "soal": "Dolanan egrang sing digawe saka pring (bambu) paling utama nglatih ....",
+      "pilihan": {
+        "A": "swara alus",
+        "B": "keseimbangan awak lan keberanian",
+        "C": "kecepatan nulis",
+        "D": "maca cepet"
+      },
+      "kunci": "B",
+      "pembahasan": "Mlaku ing dhuwur rong batang pring egrang mbutuhake keseimbangan lan kendel.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-6-1-pg-15",
+      "indikator": "Mengartikan kata nglimpang",
+      "soal": "\"Wakul nglimpang segane dadi sak latar.\" Tembung 'nglimpang' tegese ....",
+      "pilihan": {
+        "A": "mabur dhuwur",
+        "B": "dadi anyar",
+        "C": "njomplang / terguling",
+        "D": "disimpen ing lemari"
+      },
+      "kunci": "C",
+      "pembahasan": "Nglimpang tegese ngglundhung utawa terguling nganti isine wutah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-6-1-pg-16",
+      "indikator": "Mengenali tujuan dolanan tradisional",
+      "soal": "Nalika dolanan gobag sodor karo kanca ing lapangan SD Porong lan ana kanca sing menang, sikap sing bener yaiku ....",
+      "pilihan": {
+        "A": "nesu lan mbuwang sandal",
+        "B": "nuduh kancane curang tanpa bukti",
+        "C": "ora gelem salaman",
+        "D": "sportif, ngucapake selamat, lan tetep rukun"
+      },
+      "kunci": "D",
+      "pembahasan": "Sportif lan rukun iku inti saka olahraga lan dolanan tradisional.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjw-6-1-pg-17",
+      "indikator": "Menganalisis amanat pemimpin Gundhul Pacul",
+      "soal": "Yen dicocogake karo urip ing kelas, ketua kelas sing sombong lan ora gelem ngrungokake kancane bakal kelangan kepercayaan. Prastawa iki cocog karo piwulang tembang ....",
+      "pilihan": {
+        "A": "Gundhul-Gundhul Pacul (wakul nglimpang amarga gembelengan)",
+        "B": "Suwe Ora Jamu",
+        "C": "Rek Ayo Rek",
+        "D": "Ampar-Ampar Pisang"
+      },
+      "kunci": "A",
+      "pembahasan": "Wakul nglimpang dadi simbol amanah sing rusak yen pemimpine gembelengan/sombong.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-6-1-pg-18",
+      "indikator": "Membandingkan dolanan tradisional vs gawai",
+      "soal": "Bedane dolanan gobag sodor/engklek dibandingake karo main game ing HP dhewekan ing kamar yaiku ....",
+      "pilihan": {
+        "A": "main HP luwih akeh mlayu ing lapangan",
+        "B": "dolanan tradisional ngajak awak gerak sehat lan langsung guyub rukun karo kanca",
+        "C": "dolanan engklek mbutuhake kuota internet larang",
+        "D": "gobag sodor mung bisa dimainake wong siji"
+      },
+      "kunci": "B",
+      "pembahasan": "Dolanan tradisional nyehatake jasmani, ora butuh kuota, lan nglatih keakraban langsung.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-6-1-pg-19",
+      "indikator": "Mengenali makna Padhang Bulan secara utuh",
+      "soal": "Tembang 'Padhang Bulan' ngajak bocah-bocah metu dolanan ing latar nalika rembulan purnama lan ngelingake 'aja padha turu sore'. Pesan sosial saka ajakan kuwi yaiku ....",
+      "pilihan": {
+        "A": "bocah kudu melek nganti jam 2 esuk saben dina",
+        "B": "supaya omah dadi sepi",
+        "C": "supaya bocah syukur nikmat alam, sregep gerak, lan akrab karo tangga teparo",
+        "D": "supaya ora usah sinau ing sekolah"
+      },
+      "kunci": "C",
+      "pembahasan": "Ing tradisi Jawa biyen, sore-wengi padhang rembulan dadi wektu kumpul guyub bocah ing plataran sawise sinau.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjw-6-1-pg-20",
+      "indikator": "Menyimpulkan cara melestarikan tembang dolanan",
+      "soal": "Kepriye carane siswa kelas 3 supaya tembang dolanan lan olahraga tradisional Jawa ora ilang diganti jaman?",
+      "pilihan": {
+        "A": "Nglalekake kabeh lagu daerah",
+        "B": "Mung ngapalake jenenge tanpa tau dolanan",
+        "C": "Isin nembang ing acara pentas sekolah",
+        "D": "Gelem nembangake ing sekolah, mainake engklek/gobag sodor nalika istirahat, lan ngenalake marang adhik"
+      },
+      "kunci": "D",
+      "pembahasan": "Nguri-uri (melestarikan) tembang lan dolanan bisa ditindakake langsung kanthi nembang lan dolanan bebarengan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjw-6-1-ur-01",
+      "indikator": "Menjelaskan arti tembang dolanan",
+      "soal": "Apa sing diarani tembang dolanan?",
+      "skor": 8,
+      "kunci": "Lagu tradisional Jawa sing basane prasaja lan riang, ditembangake bocah-bocah nalika dolanan bebarengan.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-6-1-ur-02",
+      "indikator": "Menyebutkan 4 judul tembang dolanan",
+      "soal": "Sebutna papat (4) judul tembang dolanan Jawa sing kokngerteni!",
+      "skor": 8,
+      "kunci": "Menthog-Menthog, Padhang Bulan, Cublak-Cublak Suweng, Gundhul-Gundhul Pacul, Jamuran (pilih papat).",
+      "pedoman": "Setiap judul benar skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-6-1-ur-03",
+      "indikator": "Menjelaskan amanat Menthog-Menthog",
+      "soal": "Apa pitutur luhur (amanat) saka tembang 'Menthog-Menthog'?",
+      "skor": 10,
+      "kunci": "Ngelingake supaya kita ora dadi bocah kesed (malas) sing mung seneng turu wae, nanging kudu sregep nyambut gawe lan sinau.",
+      "pedoman": "Amanat tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-6-1-ur-04",
+      "indikator": "Mengartikan kata sulit tembang",
+      "soal": "Apa tegese tembung-tembung iki ing Basa Indonesia: (a) rina, (b) rembulan?",
+      "skor": 8,
+      "kunci": "(a) siang hari (awan), (b) bulan.",
+      "pedoman": "Masing-masing benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-6-1-ur-05",
+      "indikator": "Mengartikan gembelengan dan wakul",
+      "soal": "Ing tembang 'Gundhul-Gundhul Pacul', apa tegese: (a) gembelengan, (b) wakul?",
+      "skor": 10,
+      "kunci": "(a) sombong / sembrana, (b) wadhah sega (bakul nasi).",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-6-1-ur-06",
+      "indikator": "Menjelaskan pesan Cublak-Cublak Suweng",
+      "soal": "Apa piwulang becik sing bisa dijupuk saka tembang 'Cublak-Cublak Suweng'?",
+      "skor": 10,
+      "kunci": "Nggoleki kabegjan lan kabecikan sejati kudu nganggo ati sing resik, jujur, lan ora nuruti hawa nepsu.",
+      "pedoman": "Penjelasan amanat tepat skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-6-1-ur-07",
+      "indikator": "Menyebutkan 3 permainan tradisional",
+      "soal": "Sebutna telung (3) dolanan utawa olahraga tradisional Jawa!",
+      "skor": 9,
+      "kunci": "Gobag sodor, engklek (sundamanda), congklak/dakon, egrang, lompat tali (pilih telu).",
+      "pedoman": "Setiap permainan benar skor 3.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bjw-6-1-ur-08",
+      "indikator": "Menyebutkan manfaat gobag sodor",
+      "soal": "Sebutna rong (2) manfaate dolanan gobag sodor karo kanca-kancamu!",
+      "skor": 12,
+      "kunci": "1. Awak dadi sehat lan lincah amarga akeh mlayu. 2. Nglatih kerja sama tim, sportivitas, lan kerukunan.",
+      "pedoman": "Setiap manfaat tepat skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-6-1-ur-09",
+      "indikator": "Menyebutkan sikap saat main tradisional",
+      "soal": "Kepriye sikapmu sing apik yen nalika dolanan tradisional karo kanca ana sing kalah lan ana sing menang?",
+      "skor": 12,
+      "kunci": "Sing menang ora sombong lan sing kalah ora nesu; kabeh kudu sportif, ngakoni aturan, lan tetep rukun.",
+      "pedoman": "Sikap sportif kedua pihak dijelaskan skor 12.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bjw-6-1-ur-10",
+      "indikator": "Menjelaskan cara melestarikan budaya",
+      "soal": "Tulisen rong (2) cara siswa SD ing Porong bisa melu nguri-uri (melestarikan) tembang dolanan lan dolanan tradisional!",
+      "skor": 13,
+      "kunci": "1. Nembangake tembang dolanan nalika pelajaran basa Jawa/seni utawa pentas sekolah. 2. Dolanan engklek/dakon/gobag sodor nalika ngaso utawa sore karo kanca.",
+      "pedoman": "Setiap cara konkret dan jelas skor 6–7 (total 13).",
+      "jumlahGaris": 3
+    }
+  ]
+}

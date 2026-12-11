@@ -1,0 +1,534 @@
+{
+  "id": "bing-u8-1",
+  "mapelId": "bahasa-inggris",
+  "mapel": "Bahasa Inggris",
+  "babNo": 8,
+  "babJudul": "Unit 8: I Drink Orange Juice in the Canteen",
+  "subBabNo": 1,
+  "subBabKode": "Unit 8",
+  "subBabJudul": "Activities, Food, and Drinks at School",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku My Next Words Grade 3 — Student's Book for Elementary School (EYLC Team, Kemendikbudristek 2022) Unit 8 Hal. 98–114 & SK BSKAP 032/H/KR/2024.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Bahasa Inggris: Peserta didik memahami kata kerja aktivitas sekolah, kosakata makanan dan minuman sederhana, serta menyusun kalimat sederhana sesuai konteks tempatnya."
+  ],
+  "atp": [
+    "Menyebutkan kosakata makanan, minuman, dan aktivitas siswa di sekolah dalam bahasa Inggris.",
+    "Membedakan penggunaan kata kerja untuk subjek tunggal (He/She + verb-s) dan subjek lain (I/You/They + verb).",
+    "Menggabungkan aktivitas sekolah dengan nama ruangan menggunakan preposisi 'in' (in the canteen, in the library).",
+    "Memahami kalimat tanya sederhana tentang kegiatan di sekolah (What does she do in the canteen?)."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Eat / Drink",
+      "arti": "Makan / Minum.",
+      "contoh": "I eat fried rice and drink orange juice in the canteen."
+    },
+    {
+      "istilah": "Read / Write / Study",
+      "arti": "Membaca / Menulis / Belajar.",
+      "contoh": "We read books in the library and study in the classroom."
+    },
+    {
+      "istilah": "Play / Pray",
+      "arti": "Bermain / Beribadah (salat/berdoa).",
+      "contoh": "Students play football in the schoolyard and pray in the prayer room."
+    },
+    {
+      "istilah": "Orange Juice / Milk / Water",
+      "arti": "Jus jeruk / Susu / Air putih.",
+      "contoh": "Aisyah drinks milk every morning."
+    },
+    {
+      "istilah": "Bread / Noodles / Fried Rice",
+      "arti": "Roti / Mi / Nasi goreng.",
+      "contoh": "Made eats bread for snack."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "What do you usually eat and drink in the school canteen at break time?",
+    "Where do you read storybooks and study with your teacher at school?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Food, Drinks, and School Activities (Kosakata Unit 8)"
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-canteen-activities"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Activities and Places at School (Aktivitas & Tempatnya)",
+      "header": [
+        "Activity (Kata Kerja)",
+        "Arti",
+        "Place (Tempat)",
+        "Example Sentence"
+      ],
+      "baris": [
+        [
+          "eat / drink",
+          "makan / minum",
+          "in the canteen",
+          "I drink orange juice in the canteen."
+        ],
+        [
+          "read / borrow",
+          "membaca / meminjam",
+          "in the library",
+          "Students read books in the library."
+        ],
+        [
+          "study / write",
+          "belajar / menulis",
+          "in the classroom",
+          "We study English in the classroom."
+        ],
+        [
+          "play / exercise",
+          "bermain / berolahraga",
+          "in the schoolyard",
+          "They play football in the schoolyard."
+        ],
+        [
+          "pray",
+          "beribadah / berdoa",
+          "in the prayer room",
+          "Hasan prays in the prayer room."
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pola Kalimat Sederhana: Subject + Verb (-s)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Aturan Penting Kata Kerja Present Simple",
+      "berurut": false,
+      "item": [
+        "Subjek I / You / We / They → pakai kata kerja dasar TANPA -s: I eat bread. / They drink water.",
+        "Subjek He / She / 1 Nama Orang (Rara, Cici) → tambah -s pada kata kerja: He drinks milk. / She reads a book.",
+        "Bertanya kegiatan teman: 'What do you do in the canteen?' → 'I eat noodles.' / 'What does Cici do in the library?' → 'She reads books.'"
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Vocabulary Food & Drinks (Makanan & Minuman Kantin)",
+      "isi": "Rice (nasi), fried rice (nasi goreng), bread (roti), noodles (mi), meatball (bakso), banana (pisang), water (air), milk (susu), tea (teh), orange juice (jus jeruk)."
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Complete the Sentence!",
+      "pertanyaan": "Lengkapi kalimat ini: 'Made ____ (drink / drinks) orange juice in the canteen.'",
+      "petunjuk": "Made adalah satu orang laki-laki (He). Apakah kata kerjanya ditambah -s?",
+      "jawaban": "drinks -> Made drinks orange juice in the canteen."
+    }
+  ],
+  "tahukahKamu": "Kata 'canteen' (kantin) dalam bahasa Inggris merujuk ke ruang makan di sekolah atau pabrik. Jangan lupa ucapkan 'Thank you' kepada ibu penjual kantin setelah membayar jajanmu!",
+  "rangkuman": [
+    "Kata kerja aktivitas sekolah: eat, drink, read, write, study, play, dan pray.",
+    "Kosakata makanan & minuman kantin: fried rice, bread, noodles, water, milk, tea, orange juice.",
+    "Subjek I/You/We/They memakai kata kerja dasar (I drink, They read); subjek He/She/nama tunggal memakai tambahan -s (She drinks, He eats).",
+    "Gunakan kata penghubung 'in the...' untuk menyebut lokasi kegiatan di sekolah."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 3 — Student's Book for Elementary School",
+      "penulis": "EYLC Team",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 8 I Drink Orange Juice in the Canteen (Hal. 98–114)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-canteen-activities",
+      "file": "/src/assets/images/kantin_sehat_inggris_1796986172138.jpg",
+      "caption": "Siswa SD menikmati jus jeruk, susu, roti, dan buah segar bersama di kantin sekolah yang bersih.",
+      "alt": "Ilustrasi kegiatan makan dan minum sehat siswa SD di kantin sekolah",
+      "sumberUrl": "https://gemini.google.com/",
+      "pembuat": "Ilustrasi Edukatif Nano Banana (Aset Aplikasi)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bing-8-1-pg-01",
+      "indikator": "Mengartikan frasa orange juice",
+      "soal": "Arti kata 'orange juice' dalam bahasa Indonesia adalah ....",
+      "pilihan": {
+        "A": "jus jeruk",
+        "B": "susu cokelat",
+        "C": "teh hangat",
+        "D": "nasi goreng"
+      },
+      "kunci": "A",
+      "pembahasan": "Orange artinya jeruk dan juice artinya jus/sari buah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-02",
+      "indikator": "Mengartikan kata eat dan drink",
+      "soal": "Pasangan kata kerja bahasa Inggris yang tepat untuk arti 'makan dan minum' adalah ....",
+      "pilihan": {
+        "A": "sleep and run",
+        "B": "eat and drink",
+        "C": "read and write",
+        "D": "play and pray"
+      },
+      "kunci": "B",
+      "pembahasan": "Eat berarti makan, sedangkan drink berarti minum.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-03",
+      "indikator": "Memilih tempat aktivitas membaca",
+      "soal": "'Siti reads storybooks in the ....' Kata nama ruangan yang paling tepat melengkapi kalimat adalah ....",
+      "pilihan": {
+        "A": "toilet",
+        "B": "kitchen",
+        "C": "library",
+        "D": "parking lot"
+      },
+      "kunci": "C",
+      "pembahasan": "Membaca dan meminjam buku cerita dilakukan di perpustakaan (library).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-04",
+      "indikator": "Mengartikan fried rice",
+      "soal": "Makanan 'nasi goreng' dalam bahasa Inggris disebut ....",
+      "pilihan": {
+        "A": "bread",
+        "B": "noodles",
+        "C": "milk",
+        "D": "fried rice"
+      },
+      "kunci": "D",
+      "pembahasan": "Fried rice adalah nasi goreng (bread = roti, noodles = mi, milk = susu).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-05",
+      "indikator": "Memilih tempat aktivitas makan",
+      "soal": "At break time, students buy snacks and eat together in the ....",
+      "pilihan": {
+        "A": "canteen",
+        "B": "bathroom",
+        "C": "teacher's room",
+        "D": "warehouse"
+      },
+      "kunci": "A",
+      "pembahasan": "Saat istirahat, siswa membeli dan menyantap makanan di kantin (canteen).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-06",
+      "indikator": "Mengartikan kata study",
+      "soal": "'We study Mathematics in the classroom.' Arti kata 'study' adalah ....",
+      "pilihan": {
+        "A": "bermain bola",
+        "B": "belajar",
+        "C": "memasak",
+        "D": "berenang"
+      },
+      "kunci": "B",
+      "pembahasan": "Study artinya belajar; we study = kami belajar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-07",
+      "indikator": "Mengenali aktivitas di schoolyard",
+      "soal": "Students usually play and run around during break time in the ....",
+      "pilihan": {
+        "A": "library",
+        "B": "headmaster's office",
+        "C": "schoolyard",
+        "D": "clinic"
+      },
+      "kunci": "C",
+      "pembahasan": "Bermain dan berlari dilakukan di halaman sekolah (schoolyard).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-08",
+      "indikator": "Mengartikan kata milk dan water",
+      "soal": "Dua minuman sehat berikut yang artinya 'susu' dan 'air putih' adalah ....",
+      "pilihan": {
+        "A": "bread and meatball",
+        "B": "noodles and rice",
+        "C": "tea and coffee",
+        "D": "milk and water"
+      },
+      "kunci": "D",
+      "pembahasan": "Milk = susu dan water = air.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-09",
+      "indikator": "Menggunakan kata kerja subjek I",
+      "soal": "Pilihan kalimat yang tata bahasanya BENAR untuk subjek 'I' adalah ....",
+      "pilihan": {
+        "A": "I drink water after sports.",
+        "B": "I drinks water after sports.",
+        "C": "I drinking water yesterday.",
+        "D": "I are drink water."
+      },
+      "kunci": "A",
+      "pembahasan": "Untuk subjek I, kata kerja dasar tetap 'drink' tanpa tambahan -s.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-10",
+      "indikator": "Menggunakan kata kerja subjek He/She",
+      "soal": "Cici ___ noodles in the canteen. Kata kerja yang tepat adalah ....",
+      "pilihan": {
+        "A": "eat",
+        "B": "eats",
+        "C": "eating",
+        "D": "are eat"
+      },
+      "kunci": "B",
+      "pembahasan": "Karena subjeknya satu orang perempuan (Cici = She), kata kerja ditambah -s menjadi 'eats'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-11",
+      "indikator": "Memahami dialog di perpustakaan",
+      "soal": "A: 'What does Joshua do in the library?' — B: 'He ____ a storybook.'",
+      "pilihan": {
+        "A": "reads not",
+        "B": "read",
+        "C": "reads",
+        "D": "drinks"
+      },
+      "kunci": "C",
+      "pembahasan": "Subjek 'He' berpasangan dengan 'reads' (membaca), bukan 'drinks' (minum).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-12",
+      "indikator": "Menggunakan kata kerja subjek They",
+      "soal": "Dito and Ayu ___ basketball in the schoolyard.",
+      "pilihan": {
+        "A": "plays",
+        "B": "eating",
+        "C": "prays",
+        "D": "play"
+      },
+      "kunci": "D",
+      "pembahasan": "Dito and Ayu berjumlah dua orang (They), sehingga memakai kata kerja tanpa -s yaitu 'play'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-13",
+      "indikator": "Menerjemahkan kalimat sederhana",
+      "soal": "Terjemahan bahasa Inggris yang tepat untuk 'Aisyah beribadah di musala sekolah' adalah ....",
+      "pilihan": {
+        "A": "Aisyah prays in the prayer room.",
+        "B": "Aisyah sleeps in the canteen.",
+        "C": "Aisyah eats in the library.",
+        "D": "Aisyah writes in the parking lot."
+      },
+      "kunci": "A",
+      "pembahasan": "Prays = beribadah/berdoa; prayer room = ruang ibadah/musala.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-14",
+      "indikator": "Menentukan aktivitas sesuai ruang",
+      "soal": "'They write notes on their notebooks.' Ruangan sekolah yang paling cocok untuk kalimat itu adalah ....",
+      "pilihan": {
+        "A": "restroom",
+        "B": "classroom",
+        "C": "canteen kitchen",
+        "D": "gate"
+      },
+      "kunci": "B",
+      "pembahasan": "Menulis catatan pelajaran dilakukan di dalam ruang kelas (classroom).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-15",
+      "indikator": "Mengidentifikasi benda bisa dimakan",
+      "soal": "Perhatikan daftar kata: (1) bread, (2) table, (3) fried rice, (4) whiteboard. Kata yang merupakan makanan adalah ....",
+      "pilihan": {
+        "A": "(2) dan (4)",
+        "B": "(1) dan (2)",
+        "C": "(1) dan (3)",
+        "D": "(3) dan (4)"
+      },
+      "kunci": "C",
+      "pembahasan": "Bread (roti) dan fried rice (nasi goreng) adalah makanan; table (meja) dan whiteboard (papan tulis) bukan makanan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-16",
+      "indikator": "Menyusun kata menjadi kalimat benar",
+      "soal": "Susun kata acak berikut menjadi kalimat benar: 'milk - canteen - drinks - Rara - in - the'.",
+      "pilihan": {
+        "A": "Canteen drinks Rara milk in the.",
+        "B": "Milk drinks Rara in the canteen.",
+        "C": "In the Rara canteen milk drinks.",
+        "D": "Rara drinks milk in the canteen."
+      },
+      "kunci": "D",
+      "pembahasan": "Susunan bahasa Inggris: Subject (Rara) + Verb (drinks) + Object (milk) + Place (in the canteen).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-17",
+      "indikator": "Memahami teks deskriptif pendek kantin",
+      "soal": "Bacalah: 'At 09.30, Budi goes to the canteen. He buys warm milk and bread. Then he washes his hands before eating.' What does Budi drink?",
+      "pilihan": {
+        "A": "Warm milk",
+        "B": "Cold soda",
+        "C": "Hot coffee",
+        "D": "Ice cream"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat kedua menyatakan 'He buys warm milk and bread', jadi minumannya adalah susu hangat (warm milk).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-8-1-pg-18",
+      "indikator": "Menjawab pertanyaan What does she do",
+      "soal": "Lihat pernyataan: 'Every Monday, Miss Dewi teaches Grade 3 students in classroom 3A.' Jika ditanya: 'What does Miss Dewi do in classroom 3A?', jawabannya adalah ....",
+      "pilihan": {
+        "A": "She plays soccer.",
+        "B": "She teaches Grade 3 students.",
+        "C": "She sleeps on the chair.",
+        "D": "She buys fried rice."
+      },
+      "kunci": "B",
+      "pembahasan": "Teks menyebutkan 'Miss Dewi teaches Grade 3 students'.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-8-1-pg-19",
+      "indikator": "Memperbaiki kesalahan tata bahasa",
+      "soal": "Kalimat salah: 'We eats bread and drinks tea in the canteen.' Perbaikan yang benar adalah ....",
+      "pilihan": {
+        "A": "We eating bread and drinking tea.",
+        "B": "We is eat bread and drink tea.",
+        "C": "We eat bread and drink tea in the canteen.",
+        "D": "We drinks bread and eats tea."
+      },
+      "kunci": "C",
+      "pembahasan": "Subjek jamak 'We' tidak memakai tambahan -s pada kata kerja; gunakan 'eat' dan 'drink'.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-8-1-pg-20",
+      "indikator": "Mencocokkan dialog tanya-jawab Where",
+      "soal": "A: '___ does Andi play hide-and-seek with his friends?' — B: 'In the schoolyard.' Kata tanya yang tepat untuk bagian kosong adalah ....",
+      "pilihan": {
+        "A": "Who",
+        "B": "What",
+        "C": "How many",
+        "D": "Where"
+      },
+      "kunci": "D",
+      "pembahasan": "Karena jawabannya tempat ('In the schoolyard'), kata tanya yang tepat adalah 'Where' (Di mana).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-8-1-ur-01",
+      "indikator": "Menyebutkan 4 makanan/minuman",
+      "soal": "Tuliskan arti kata bahasa Indonesia dari: (a) orange juice, (b) fried rice, (c) bread, (d) milk!",
+      "skor": 8,
+      "kunci": "(a) jus jeruk, (b) nasi goreng, (c) roti, (d) susu.",
+      "pedoman": "Setiap terjemahan benar skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-8-1-ur-02",
+      "indikator": "Menyebutkan 4 kata kerja aktivitas",
+      "soal": "Tuliskan bahasa Inggris dari kata kerja berikut: (a) makan, (b) minum, (c) membaca, (d) belajar!",
+      "skor": 8,
+      "kunci": "(a) eat, (b) drink, (c) read, (d) study.",
+      "pedoman": "Setiap kata benar skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-8-1-ur-03",
+      "indikator": "Membedakan subjek I dan She",
+      "soal": "Pilih kata kerja yang tepat di dalam kurung:\n1. I (drink / drinks) water in the classroom.\n2. She (eat / eats) noodles in the canteen.",
+      "skor": 10,
+      "kunci": "1. drink. 2. eats.",
+      "pedoman": "Nomor 1 tepat skor 5, nomor 2 tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-8-1-ur-04",
+      "indikator": "Menerjemahkan kalimat sederhana ke Inggris",
+      "soal": "Terjemahkan ke dalam bahasa Inggris: 'Saya membaca buku di perpustakaan.'",
+      "skor": 10,
+      "kunci": "I read a book (atau books) in the library.",
+      "pedoman": "Struktur 'I read ... in the library' tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-8-1-ur-05",
+      "indikator": "Menerjemahkan kalimat ke Indonesia",
+      "soal": "Terjemahkan ke dalam bahasa Indonesia: 'They play football in the schoolyard.'",
+      "skor": 10,
+      "kunci": "Mereka bermain sepak bola di halaman sekolah.",
+      "pedoman": "Terjemahan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-8-1-ur-06",
+      "indikator": "Menyusun kata acak menjadi kalimat",
+      "soal": "Susunlah menjadi kalimat bahasa Inggris yang benar: 'canteen - drinks - Made - orange juice - in - the'.",
+      "skor": 10,
+      "kunci": "Made drinks orange juice in the canteen.",
+      "pedoman": "Susunan benar skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-8-1-ur-07",
+      "indikator": "Melengkapi ruangan sekolah",
+      "soal": "Isi nama ruangan sekolah yang tepat dalam bahasa Inggris:\n1. Students eat snacks in the ____.\n2. Students study with their teacher in the ____.",
+      "skor": 10,
+      "kunci": "1. canteen. 2. classroom.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-8-1-ur-08",
+      "indikator": "Menulis kalimat dengan He/She",
+      "soal": "Buatlah satu kalimat bahasa Inggris menggunakan subjek 'She' dan kata kerja 'reads'!",
+      "skor": 10,
+      "kunci": "Contoh: She reads a storybook in the library. (atau She reads a book in the classroom.)",
+      "pedoman": "Subjek She + reads + objek + keterangan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-8-1-ur-09",
+      "indikator": "Menjawab pertanyaan bacaan singkat",
+      "soal": "Bacalah: 'Cici is in the canteen. She eats fried rice and drinks water.'\nJawab pertanyaan ini dalam bahasa Inggris:\n1. Where is Cici?\n2. What does Cici eat?",
+      "skor": 12,
+      "kunci": "1. She is in the canteen (atau In the canteen). 2. She eats fried rice (atau Fried rice).",
+      "pedoman": "Masing-masing jawaban benar skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bing-8-1-ur-10",
+      "indikator": "Menulis 2 kalimat kegiatan pribadi",
+      "soal": "Tuliskan dua kalimat bahasa Inggris tentang kegiatanmu sendiri (memakai 'I ...') di sekolah!",
+      "skor": 12,
+      "kunci": "Contoh: 1. I study English in the classroom. 2. I drink milk in the canteen.",
+      "pedoman": "Setiap kalimat tepat tata bahasa dan kosakatanya skor 6.",
+      "jumlahGaris": 3
+    }
+  ]
+}

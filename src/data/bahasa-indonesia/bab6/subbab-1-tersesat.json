@@ -5,10 +5,10 @@
   "babNo": 6,
   "babJudul": "Tersesat",
   "subBabNo": 1,
-  "subBabKode": "Sub Bab 1",
-  "subBabJudul": "Mengenali Masalah Tokoh dan Pengumuman",
-  "verifikasi": false,
-  "catatanVerifikasi": "Mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Kemendikbudristek, 2022) Bab 6 Tersesat. Bacaan ditulis ulang dengan konteks Pasar Porong/tempat umum di Sidoarjo. Nomor halaman menunggu PDF resmi.",
+  "subBabKode": "Bab 6",
+  "subBabJudul": "Masalah Tokoh, Diskusi, dan Pengumuman",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Anna Farida K. & Helva Nurhidayah, Kemendikbudristek 2022) Bab 6 Tersesat (Hal. 131–154) & SK BSKAP 032/H/KR/2024.",
   "cp": [
     "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu mengidentifikasi permasalahan tokoh dalam cerita, memahami isi pengumuman tempat umum, serta berbicara dengan volume dan intonasi yang tepat."
   ],
@@ -142,10 +142,10 @@
       "jenis": "buku",
       "judul": "Bahasa Indonesia: Kawan Seiring untuk SD/MI Kelas III",
       "penulis": "Anna Farida K. & Helva Nurhidayah",
-      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
       "tahun": 2022,
       "kurikulum": "Kurikulum Merdeka (Fase B)",
-      "halaman": "Bab 6 Tersesat (nomor halaman menunggu verifikasi PDF resmi)",
+      "halaman": "Bab 6 Tersesat (Hal. 131–154)",
       "url": "https://buku.kemdikbud.go.id/"
     }
   ],

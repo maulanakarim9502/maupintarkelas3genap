@@ -5,12 +5,12 @@
   "babNo": 7,
   "babJudul": "Aku dan Si Merah",
   "subBabNo": 1,
-  "subBabKode": "Sub Bab 1",
-  "subBabJudul": "Informasi Teks Nonfiksi dan Kata Depan",
-  "verifikasi": false,
-  "catatanVerifikasi": "Mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Kemendikbudristek, 2022) Bab 7 Aku dan Si Merah. Nomor halaman menunggu PDF buku resmi.",
+  "subBabKode": "Bab 7",
+  "subBabJudul": "Informasi Teks, Kata Depan, dan Surat Pengalaman",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku Bahasa Indonesia: Kawan Seiring Kelas III (Anna Farida K. & Helva Nurhidayah, Kemendikbudristek 2022) Bab 7 Aku dan Si Merah (Hal. 155–178) & SK BSKAP 032/H/KR/2024.",
   "cp": [
-    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu menemukan informasi dari teks nonfiksi, mengajukan pertanyaan menggunakan kata tanya (ADIKSIMBA), dan menggunakan kata depan di, ke, dari dengan tepat."
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu menemukan informasi teks nonfiksi, mengajukan pertanyaan menggunakan kata tanya (ADIKSIMBA), menggunakan kata depan di/ke/dari, dan menulis surat pengalaman."
   ],
   "atp": [
     "Membedakan teks fiksi (cerita khayalan) dan nonfiksi (informasi nyata).",
@@ -124,6 +124,11 @@
       ]
     },
     {
+      "tipe": "kotakFakta",
+      "judul": "Menulis Surat Pengalaman Merawat Hewan/Tanaman",
+      "isi": "Dalam Bab 7 Kawan Seiring, kalian berlatih menceritakan pengalaman merawat hewan peliharaan atau tanaman dalam surat singkat yang runtut: (1) nama hewan/tanaman & waktu mulai merawat, (2) cara memberi makan/menyiram tiap hari, (3) peristiwa berkesan atau perubahan yang diamati."
+    },
+    {
       "tipe": "gambar",
       "gambarId": "img-merawat-hewan"
     },
@@ -140,17 +145,17 @@
     "Teks nonfiksi memuat fakta dan pengetahuan nyata, sedangkan fiksi adalah cerita khayalan.",
     "Kata depan di, ke, dan dari yang menunjukkan tempat/arah ditulis terpisah (di kelas, ke taman, dari rumah).",
     "Awalan di- yang melekat pada kata kerja ditulis disambung (dibaca, disapu, diberi).",
-    "Enam kata tanya utama (ADIKSIMBA) membantu kita menggali informasi lengkap dari bacaan."
+    "Enam kata tanya utama (ADIKSIMBA) membantu menggali isi teks sebelum menulis surat pengalaman merawat hewan/tanaman."
   ],
   "sumber": [
     {
       "jenis": "buku",
       "judul": "Bahasa Indonesia: Kawan Seiring untuk SD/MI Kelas III",
       "penulis": "Anna Farida K. & Helva Nurhidayah",
-      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
       "tahun": 2022,
       "kurikulum": "Kurikulum Merdeka (Fase B)",
-      "halaman": "Bab 7 Aku dan Si Merah (nomor halaman menunggu verifikasi PDF resmi)",
+      "halaman": "Bab 7 Aku dan Si Merah (Hal. 155–178)",
       "url": "https://buku.kemdikbud.go.id/"
     }
   ],

@@ -1,0 +1,532 @@
+{
+  "id": "pjok-bab7-1",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+  "babNo": 7,
+  "babJudul": "Aktivitas Kebugaran untuk Kesehatan",
+  "subBabNo": 1,
+  "subBabKode": "Unit 7",
+  "subBabJudul": "Latihan Kekuatan, Kelentukan, dan Daya Tahan",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada Buku Panduan Guru PJOK SD/MI Kelas III (Muhajir & Agus Gunawan, Kemendikbudristek 2022) Unit 7 Aktivitas Kebugaran untuk Kesehatan & SK BSKAP 032/H/KR/2024.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B PJOK: Peserta didik memahami dan mempraktikkan berbagai bentuk aktivitas latihan pengembangan kebugaran jasmani untuk menjaga kesehatan."
+  ],
+  "atp": [
+    "Menjelaskan manfaat kebugaran jasmani bagi pertumbuhan siswa kelas 3.",
+    "Membedakan latihan kekuatan otot, kelentukan sendi, daya tahan jantung-paru, dan keseimbangan.",
+    "Menjelaskan pentingnya pemanasan sebelum berolahraga dan pendinginan sesudahnya.",
+    "Memilih gerakan kebugaran jasmani yang aman dilakukan di sekolah dan rumah."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kekuatan Otot",
+      "arti": "Kemampuan otot tubuh untuk menahan, mendorong, atau mengangkat beban.",
+      "contoh": "Latihan push-up bertumpu lutut melatih kekuatan otot lengan dan bahu."
+    },
+    {
+      "istilah": "Kelentukan (Fleksibilitas)",
+      "arti": "Kemampuan sendi dan otot bergerak leluasa tanpa terasa kaku atau nyeri.",
+      "contoh": "Gerakan mencium lutut sambil duduk meluruskan kaki melatih kelentukan punggung dan paha."
+    },
+    {
+      "istilah": "Daya Tahan Jantung-Paru",
+      "arti": "Kemampuan jantung dan paru-paru bekerja terus-menerus dalam waktu cukup lama tanpa cepat terengah-engah.",
+      "contoh": "Berlari santai (jogging) dan lompat tali melatih daya tahan jantung dan paru-paru."
+    },
+    {
+      "istilah": "Keseimbangan",
+      "arti": "Kemampuan tubuh mempertahankan sikap tegak agar tidak mudah jatuh saat diam maupun bergerak.",
+      "contoh": "Sikap kapal terbang dengan satu kaki terangkat ke belakang melatih keseimbangan."
+    },
+    {
+      "istilah": "Pemanasan",
+      "arti": "Gerakan peregangan dan lari ringan sebelum olahraga inti agar otot siap dan terhindar dari cedera.",
+      "contoh": "Sebelum bermain bola di lapangan sekolah Porong, siswa melakukan pemanasan 5–10 menit."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa setelah berolahraga rutin setiap pagi tubuhmu terasa lebih segar dan tidak mudah mengantuk saat belajar di kelas?",
+    "Gerakan ringan apa saja yang biasa kamu lakukan bersama teman-teman saat pemanasan pelajaran PJOK?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Empat Komponen Kebugaran Jasmani Anak"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Mengenal Kebugaran Jasmani",
+      "berurut": false,
+      "item": [
+        "Kebugaran jasmani adalah kemampuan tubuh melakukan aktivitas harian dengan bugar tanpa cepat lelah.",
+        "Latihan kebugaran kelas 3 bersifat ringan, aman, bertahap, dan menyenangkan."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Komponen Kebugaran Jasmani dan Contoh Latihannya (Unit 7)",
+      "header": [
+        "Komponen Kebugaran",
+        "Bagian Tubuh Dilatih",
+        "Contoh Latihan Aman Kelas 3"
+      ],
+      "baris": [
+        [
+          "Kekuatan Otot",
+          "Otot lengan, bahu, perut, dan tungkai",
+          "Push-up lutut, squat ringan, sit-up ditekuk, naik-turun bangku rendah"
+        ],
+        [
+          "Kelentukan (Fleksibilitas)",
+          "Persendian leher, bahu, pinggang, dan kaki",
+          "Duduk mencium lutut, memutar bahu, peregangan pinggang ke samping"
+        ],
+        [
+          "Daya Tahan Jantung-Paru",
+          "Jantung, paru-paru, dan stamina tubuh",
+          "Lari santai (jogging), lompat tali, senam ceria, bersepeda"
+        ],
+        [
+          "Keseimbangan",
+          "Otot inti tubuh dan kestabilan kaki",
+          "Sikap kapal terbang, berdiri satu kaki (sikap bangau), berjalan di garis lurus"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-kebugaran-jasmani"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Urutan Aman Berolahraga (Pemanasan, Inti, Pendinginan)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Tiga Tahap Wajib Latihan Kebugaran",
+      "berurut": true,
+      "item": [
+        "Pemanasan (5–10 menit): peregangan statis-dinamis dan lari kecil agar suhu otot naik serta mencegah cedera/keseleo.",
+        "Latihan Inti: gerakan kekuatan, kelentukan, keseimbangan, atau daya tahan sesuai kemampuan tubuh tanpa memaksakan diri.",
+        "Pendinginan (5 menit): jalan santai sambil mengayun lengan dan menarik napas dalam agar denyut jantung kembali normal."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Aturan Aman Olahraga Siswa Kelas 3",
+      "isi": "Gunakan sepatu olahraga dan kaus menyerap keringat, minum air putih sebelum dan sesudah latihan, serta segera berhenti beristirahat jika terasa pusing atau nyeri."
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Tebak Komponen Kebugaran!",
+      "pertanyaan": "Siti melakukan sikap kapal terbang sambil merentangkan kedua tangan selama 15 detik. Komponen kebugaran apakah yang sedang dilatih Siti?",
+      "petunjuk": "Tubuh harus tetap tegak bertumpu pada satu kaki tanpa goyah.",
+      "jawaban": "Keseimbangan tubuh."
+    }
+  ],
+  "tahukahKamu": "Detak jantung anak usia 9 tahun saat beristirahat sekitar 70–100 kali per menit. Saat berlari atau bermain lompat tali, detak jantung meningkat untuk memompa lebih banyak oksigen ke otot sehingga jantung semakin sehat!",
+  "rangkuman": [
+    "Kebugaran jasmani membantu siswa beraktivitas sepanjang hari tanpa cepat kelelahan.",
+    "Empat latihan utama Unit 7: kekuatan otot (push-up lutut/squat), kelentukan (cium lutut), daya tahan (jogging/lompat tali), dan keseimbangan (sikap kapal terbang).",
+    "Setiap latihan harus diawali pemanasan untuk mencegah cedera dan diakhiri pendinginan.",
+    "Memakai sepatu olahraga, pakaian nyaman, dan minum air putih menjaga latihan tetap aman."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD/MI Kelas III",
+      "penulis": "Muhajir & Agus Gunawan",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 7 Aktivitas Kebugaran untuk Kesehatan",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-kebugaran-jasmani",
+      "file": "",
+      "caption": "Empat komponen latihan kebugaran jasmani untuk kesehatan siswa SD kelas 3.",
+      "alt": "Diagram latihan kekuatan otot, kelentukan, daya tahan, dan keseimbangan",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pjok-7-1-pg-01",
+      "indikator": "Memahami arti kekuatan otot",
+      "soal": "Kemampuan otot untuk mendorong, menarik, atau menahan beban disebut ....",
+      "pilihan": {
+        "A": "kekuatan otot",
+        "B": "penglihatan",
+        "C": "pendengaran",
+        "D": "ketangkasan berbicara"
+      },
+      "kunci": "A",
+      "pembahasan": "Kekuatan otot adalah kemampuan otot menghasilkan tenaga untuk menahan atau menggerakkan beban.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-02",
+      "indikator": "Mengenali manfaat pemanasan",
+      "soal": "Tujuan melakukan pemanasan sebelum latihan kebugaran jasmani adalah ....",
+      "pilihan": {
+        "A": "agar segera lelah",
+        "B": "menyiapkan otot dan sendi agar terhindar dari cedera",
+        "C": "supaya baju cepat basah",
+        "D": "membuat kaki menjadi kaku"
+      },
+      "kunci": "B",
+      "pembahasan": "Pemanasan menaikkan suhu tubuh dan melenturkan otot sehingga risiko kram atau keseleo berkurang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-03",
+      "indikator": "Mengenali latihan otot lengan",
+      "soal": "Gerakan bertumpu kedua telapak tangan dan lutut sambil menekuk siku lalu meluruskannya lagi (push-up lutut) melatih kekuatan otot ....",
+      "pilihan": {
+        "A": "betis dan telapak kaki",
+        "B": "leher dan dagu",
+        "C": "lengan dan bahu",
+        "D": "jari kaki"
+      },
+      "kunci": "C",
+      "pembahasan": "Push-up lutut sangat cocok bagi anak kelas 3 untuk memperkuat otot lengan, bahu, dan dada.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-04",
+      "indikator": "Mengenali latihan keseimbangan",
+      "soal": "Gerakan berdiri satu kaki sambil membungkuk ke depan dan merentangkan kedua lengan ke samping seperti pesawat disebut ....",
+      "pilihan": {
+        "A": "roll belakang",
+        "B": "lari jarak jauh",
+        "C": "lempar lembing",
+        "D": "sikap kapal terbang"
+      },
+      "kunci": "D",
+      "pembahasan": "Sikap kapal terbang merupakan latihan keseimbangan statis yang bertumpu pada satu kaki.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-05",
+      "indikator": "Mengenali latihan kelentukan",
+      "soal": "Duduk di lantai dengan kedua kaki lurus rapat lalu membungkuk mencium lutut bertujuan melatih ....",
+      "pilihan": {
+        "A": "kelentukan otot punggung dan paha belakang",
+        "B": "kecepatan mengunyah",
+        "C": "keseimbangan tangan",
+        "D": "kekuatan rahang"
+      },
+      "kunci": "A",
+      "pembahasan": "Gerakan mencium lutut meregangkan sendi pinggang dan otot belakang paha sehingga lebih lentur.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-06",
+      "indikator": "Mengenali latihan daya tahan",
+      "soal": "Aktivitas berikut yang paling efektif melatih daya tahan jantung dan paru-paru adalah ....",
+      "pilihan": {
+        "A": "duduk membaca komik di kursi",
+        "B": "berlari santai (jogging) dan bermain lompat tali",
+        "C": "tidur siang di ruang kelas",
+        "D": "berkedip selama lima detik"
+      },
+      "kunci": "B",
+      "pembahasan": "Lari santai dan lompat tali membuat jantung serta paru-paru bekerja lebih aktif secara teratur.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-07",
+      "indikator": "Mengetahui tahap pendinginan",
+      "soal": "Gerakan jalan pelan sambil menarik napas dalam setelah selesai olahraga inti disebut ....",
+      "pilihan": {
+        "A": "pemanasan",
+        "B": "perlombaan",
+        "C": "pendinginan",
+        "D": "pendaratan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pendinginan menenangkan detak jantung dan melemaskan otot setelah latihan inti selesai.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-08",
+      "indikator": "Memilih alas kaki olahraga",
+      "soal": "Saat melakukan latihan lari atau lompat tali di halaman sekolah, alas kaki yang paling aman dipakai adalah ....",
+      "pilihan": {
+        "A": "sandal jepit yang licin",
+        "B": "sepatu hak tinggi",
+        "C": "kaus kaki saja tanpa sepatu",
+        "D": "sepatu olahraga yang pas dan bertali rapi"
+      },
+      "kunci": "D",
+      "pembahasan": "Sepatu olahraga melindungi telapak kaki, meredam benturan, dan mencegah terpeleset.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-09",
+      "indikator": "Mengenali latihan otot tungkai",
+      "soal": "Latihan berdiri tegak lalu menekuk kedua lutut seperti hendak duduk dan berdiri kembali (squat ringan) berguna memperkuat otot ....",
+      "pilihan": {
+        "A": "paha dan tungkai kaki",
+        "B": "telinga dan pipi",
+        "C": "pergelangan jari tangan",
+        "D": "bahu atas"
+      },
+      "kunci": "A",
+      "pembahasan": "Gerakan squat serta naik-turun bangku rendah melatih kekuatan otot paha dan kaki.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-10",
+      "indikator": "Mengetahui cara melakukan berjalan garis lurus",
+      "soal": "Agar tidak mudah terjatuh saat berjalan di atas garis lurus sejauh 5 meter, pandangan mata sebaiknya mengarah ke ....",
+      "pilihan": {
+        "A": "langit di belakang",
+        "B": "depan ke ujung lintasan sambil merentangkan kedua lengan",
+        "C": "pejamkan mata sepanjang jalan",
+        "D": "menoleh ke kiri dan kanan terus-menerus"
+      },
+      "kunci": "B",
+      "pembahasan": "Pandangan lurus ke depan dan lengan direntangkan membantu tubuh menjaga titik keseimbangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-11",
+      "indikator": "Membedakan pemanasan statis dan dinamis",
+      "soal": "Contoh gerak pemanasan dengan mengayunkan lengan ke depan dan belakang secara berulang sambil berjalan di tempat termasuk peregangan ....",
+      "pilihan": {
+        "A": "diam di kasur",
+        "B": "tiduran",
+        "C": "dinamis (bergerak)",
+        "D": "berhenti total"
+      },
+      "kunci": "C",
+      "pembahasan": "Peregangan dinamis dilakukan sambil bergerak aktif menyiapkan sendi dan otot.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-12",
+      "indikator": "Mengukur sikap bangau",
+      "soal": "Pada latihan keseimbangan sikap bangau (berdiri satu kaki), bagian tubuh yang menumpu seluruh berat badan adalah ....",
+      "pilihan": {
+        "A": "kedua siku tangan",
+        "B": "ujung hidung",
+        "C": "punggung bagian bawah",
+        "D": "satu kaki yang menapak di lantai"
+      },
+      "kunci": "D",
+      "pembahasan": "Sikap bangau melatih keseimbangan dengan bertumpu mantap pada satu kaki yang menapak rata.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-13",
+      "indikator": "Memahami arti fleksibilitas",
+      "soal": "Seorang anak mudah menyentuh ujung jari kakinya tanpa menekuk lutut. Artinya anak tersebut memiliki .... tubuh yang baik.",
+      "pilihan": {
+        "A": "kelentukan (fleksibilitas)",
+        "B": "kemalasan",
+        "C": "kegemukan",
+        "D": "kelelahan"
+      },
+      "kunci": "A",
+      "pembahasan": "Kemampuan menekuk tubuh tanpa rasa kaku menunjukkan kelentukan sendi dan otot yang baik.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-14",
+      "indikator": "Mengenali latihan otot perut",
+      "soal": "Baring telentang dengan kedua lutut ditekuk lalu mengangkat bahu sedikit ke arah lutut berguna melatih otot ....",
+      "pilihan": {
+        "A": "tumit",
+        "B": "perut",
+        "C": "daun telinga",
+        "D": "ibu jari"
+      },
+      "kunci": "B",
+      "pembahasan": "Gerakan sit-up ringan dengan lutut ditekuk menguatkan otot perut bagian tengah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-15",
+      "indikator": "Menjaga cairan tubuh saat latihan",
+      "soal": "Ketika berkeringat banyak saat latihan daya tahan di lapangan Porong, minuman terbaik untuk mengganti cairan tubuh adalah ....",
+      "pilihan": {
+        "A": "minuman bersoda berwarna mencolok",
+        "B": "kopi kental manis",
+        "C": "air putih bersih",
+        "D": "sirup sangat kental tanpa air"
+      },
+      "kunci": "C",
+      "pembahasan": "Air putih langsung mengganti cairan tubuh yang hilang lewat keringat tanpa tambahan gula berlebih.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-16",
+      "indikator": "Menyikapi nyeri saat latihan",
+      "soal": "Jika di tengah latihan peregangan bahu temanmu merasa nyeri menusuk, tindakan paling aman adalah ....",
+      "pilihan": {
+        "A": "menarik tangannya lebih keras lagi",
+        "B": "menertawakannya bersama teman",
+        "C": "menyuruhnya tetap berlari cepat",
+        "D": "segera menghentikan gerakan dan melapor kepada guru PJOK"
+      },
+      "kunci": "D",
+      "pembahasan": "Peregangan dilakukan sampai terasa tarikan ringan saja, tidak boleh dipaksa sampai nyeri atau cedera.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-17",
+      "indikator": "Menganalisis urutan latihan benar",
+      "soal": "Doni langsung berlari sprint sekuat tenaga begitu turun dari mobil tanpa pemanasan. Risiko yang paling mungkin terjadi pada otot kaki Doni adalah ....",
+      "pilihan": {
+        "A": "otot mudah kram, tegang, atau cedera keseleo",
+        "B": "sepatu menjadi semakin baru",
+        "C": "rambut berubah warna",
+        "D": "tubuh langsung bertambah tinggi"
+      },
+      "kunci": "A",
+      "pembahasan": "Otot yang masih dingin dan kaku berisiko kram atau robek ringan jika langsung dipaksa lari cepat.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-7-1-pg-18",
+      "indikator": "Mengevaluasi gerakan pendinginan salah",
+      "soal": "Setelah lari memutari lapangan sekolah sebanyak 3 putaran dengan napas terengah-engah, murid sebaiknya TIDAK langsung duduk berselonjor atau minum air es banyak karena ....",
+      "pilihan": {
+        "A": "rumput lapangan menjadi basah",
+        "B": "tubuh butuh pendinginan perlahan agar aliran darah dan detak jantung stabil kembali",
+        "C": "air es membuat sepatu basah",
+        "D": "peluit guru akan rusak"
+      },
+      "kunci": "B",
+      "pembahasan": "Berjalan pelan 3–5 menit setelah lari membantu darah kembali mengalir lancar dan menurunkan detak jantung bertahap.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-7-1-pg-19",
+      "indikator": "Merancang latihan sirkuit kelas 3",
+      "soal": "Guru PJOK membuat 3 pos latihan: Pos 1 = lompat tali 30 detik, Pos 2 = push-up lutut 5 kali, Pos 3 = berdiri satu kaki 15 detik. Ketiga pos tersebut berurutan melatih ....",
+      "pilihan": {
+        "A": "kelentukan - membaca - berhitung",
+        "B": "kekuatan telinga - keseimbangan - tidur",
+        "C": "daya tahan - kekuatan otot lengan - keseimbangan",
+        "D": "keseimbangan - menggambar - kekuatan"
+      },
+      "kunci": "C",
+      "pembahasan": "Lompat tali melatih daya tahan jantung-paru, push-up lutut melatih kekuatan lengan, dan berdiri satu kaki melatih keseimbangan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-7-1-pg-20",
+      "indikator": "Menjelaskan ciri kebugaran baik",
+      "soal": "Dua siswa kelas 3 sama-sama ikut kerja bakti membersihkan taman sekolah selama 30 menit. Andi masih semangat belajar setelahnya, sedangkan Rino langsung lemas tak bertenaga. Hal ini menunjukkan bahwa ....",
+      "pilihan": {
+        "A": "Rino lebih kuat daripada Andi",
+        "B": "Andi tidak ikut bekerja",
+        "C": "kerja bakti tidak berguna bagi tubuh",
+        "D": "tingkat kebugaran jasmani Andi lebih baik daripada Rino"
+      },
+      "kunci": "D",
+      "pembahasan": "Orang yang bugar mampu menyelesaikan kegiatan fisik dengan baik dan masih memiliki cadangan tenaga untuk kegiatan berikutnya.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-7-1-ur-01",
+      "indikator": "Menjelaskan kebugaran jasmani",
+      "soal": "Apakah yang dimaksud dengan kebugaran jasmani bagi seorang pelajar?",
+      "skor": 8,
+      "kunci": "Kemampuan tubuh untuk melakukan kegiatan belajar, bermain, dan berolahraga dengan semangat tanpa cepat merasa kelelahan.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-7-1-ur-02",
+      "indikator": "Menyebutkan 4 komponen kebugaran",
+      "soal": "Sebutkan empat komponen latihan kebugaran jasmani yang dipelajari di kelas 3!",
+      "skor": 12,
+      "kunci": "Kekuatan otot, kelentukan (fleksibilitas), daya tahan jantung-paru, dan keseimbangan.",
+      "pedoman": "Setiap komponen tepat skor 3 (total 12).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-7-1-ur-03",
+      "indikator": "Memberi contoh latihan kekuatan",
+      "soal": "Tuliskan dua contoh latihan sederhana untuk melatih kekuatan otot lengan dan otot kaki!",
+      "skor": 10,
+      "kunci": "Otot lengan: push-up bertumpu lutut atau tarik tambang. Otot kaki: squat ringan atau naik-turun bangku rendah.",
+      "pedoman": "Contoh otot lengan skor 5, contoh otot kaki skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-7-1-ur-04",
+      "indikator": "Memberi contoh latihan kelentukan",
+      "soal": "Sebutkan dua gerakan untuk melatih kelentukan persendian tubuh!",
+      "skor": 10,
+      "kunci": "1. Duduk meluruskan kaki dan mencium lutut. 2. Memutar sendi bahu atau menekuk pinggang ke kanan dan kiri.",
+      "pedoman": "Setiap gerakan tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-7-1-ur-05",
+      "indikator": "Memberi contoh latihan daya tahan",
+      "soal": "Tuliskan dua kegiatan olahraga yang melatih daya tahan jantung dan paru-paru!",
+      "skor": 10,
+      "kunci": "Lari santai (jogging), lompat tali, bersepeda, atau senam berirama (pilih dua).",
+      "pedoman": "Setiap contoh tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-7-1-ur-06",
+      "indikator": "Menjelaskan latihan keseimbangan",
+      "soal": "Bagaimana cara melakukan sikap kapal terbang untuk melatih keseimbangan?",
+      "skor": 10,
+      "kunci": "Berdiri tegak bertumpu satu kaki, bungkukkan badan ke depan, luruskan satu kaki ke belakang, lalu rentangkan kedua lengan ke samping dan tahan beberapa detik.",
+      "pedoman": "Penjelasan langkah runtut dan tepat skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pjok-7-1-ur-07",
+      "indikator": "Menjelaskan pentingnya pemanasan",
+      "soal": "Mengapa kita wajib melakukan pemanasan selama 5–10 menit sebelum latihan inti?",
+      "skor": 10,
+      "kunci": "Agar otot dan persendian siap bergerak, suhu tubuh meningkat perlahan, dan terhindar dari cedera seperti kram atau keseleo.",
+      "pedoman": "Menyebut kesiapan otot dan mencegah cedera skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-7-1-ur-08",
+      "indikator": "Menjelaskan pentingnya pendinginan",
+      "soal": "Apa tujuan melakukan gerakan pendinginan setelah selesai berolahraga?",
+      "skor": 10,
+      "kunci": "Untuk menurunkan detak jantung dan suhu tubuh secara bertahap serta melemaskan kembali otot-otot setelah berolahraga.",
+      "pedoman": "Jawaban tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-7-1-ur-09",
+      "indikator": "Menyebutkan perlengkapan aman",
+      "soal": "Tuliskan dua perlengkapan yang harus kamu siapkan saat hendak berlatih kebugaran di lapangan sekolah!",
+      "skor": 8,
+      "kunci": "1. Sepatu olahraga bertali rapi dan pakaian olahraga nyaman. 2. Botol minum berisi air putih bersih.",
+      "pedoman": "Setiap perlengkapan tepat skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pjok-7-1-ur-10",
+      "indikator": "Menjelaskan tindakan saat cedera",
+      "soal": "Apa yang sebaiknya kamu lakukan jika temanmu tiba-tiba merasa pusing atau kakinya keseleo saat berlari di kelas PJOK?",
+      "skor": 12,
+      "kunci": "Segera menghentikan kegiatan latihan, membantu teman duduk atau beristirahat di tempat teduh, dan langsung melapor kepada guru PJOK.",
+      "pedoman": "Hentikan latihan skor 4, bantu istirahat skor 4, lapor guru skor 4.",
+      "jumlahGaris": 3
+    }
+  ]
+}

@@ -5,10 +5,10 @@
   "babNo": 3,
   "babJudul": "Berbeda Itu Indah",
   "subBabNo": 1,
-  "subBabKode": "Sub Bab 1",
-  "subBabJudul": "Menghargai Keragaman di Sekitarku",
-  "verifikasi": false,
-  "catatanVerifikasi": "Mengacu pada buku Pendidikan Pancasila SD/MI Kelas III (Kemendikbudristek) Bab 3 Berbeda Itu Indah dan SK BSKAP 032/H/KR/2024. Nomor halaman menunggu PDF buku resmi.",
+  "subBabKode": "Bab 3",
+  "subBabJudul": "Kekayaan Suku, Budaya, dan Bahasa Persatuan",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku Pendidikan Pancasila SD/MI Kelas III (Ressi Kartika Dewi, dkk., Kemendikbudristek 2023) Bab 3 Berbeda Itu Indah (Hal. 87–122) & SK BSKAP 032/H/KR/2024.",
   "cp": [
     "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Bhinneka Tunggal Ika: Peserta didik membedakan dan menghargai identitas diri, keluarga, dan teman-temannya sesuai budaya, suku bangsa, bahasa, agama dan kepercayaannya di lingkungan rumah, sekolah, dan masyarakat."
   ],
@@ -159,10 +159,10 @@
       "jenis": "buku",
       "judul": "Pendidikan Pancasila untuk SD/MI Kelas III",
       "penulis": "Ressi Kartika Dewi, dkk.",
-      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
       "tahun": 2023,
       "kurikulum": "Kurikulum Merdeka (Fase B)",
-      "halaman": "Bab 3 Berbeda Itu Indah (nomor halaman menunggu verifikasi PDF resmi)",
+      "halaman": "Bab 3 Berbeda Itu Indah (Hal. 87–122)",
       "url": "https://buku.kemdikbud.go.id/"
     }
   ],

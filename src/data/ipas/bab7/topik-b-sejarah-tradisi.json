@@ -1,0 +1,526 @@
+{
+  "id": "ipas-bab7-b",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 7,
+  "babJudul": "Cerita dari Kampung Halaman",
+  "subBabNo": 2,
+  "subBabKode": "Topik B",
+  "subBabJudul": "Sejarah Tradisi atau Budaya di Indonesia",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku IPAS SD/MI Kelas III (Amalia Fitri, dkk., Kemendikbudristek 2022) Bab 7 Topik B & muatan sejarah lokal Kecamatan Porong dan Kabupaten Sidoarjo.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu menceritakan kembali asal-usul sejarah tradisi, peninggalan budaya, serta kearifan lokal masyarakat di daerah tempat tinggal dan Indonesia."
+  ],
+  "atp": [
+    "Menjelaskan bagaimana suatu tradisi lahir dari kebiasaan baik para leluhur dan terus diwariskan turun-temurun.",
+    "Mengenal sejarah peninggalan budaya di Kecamatan Porong dan Kabupaten Sidoarjo (Candi Pari, Lelang Bandeng, Nyadran Kupang).",
+    "Mengenal beberapa contoh sejarah tradisi daerah lain di Indonesia (Sekaten, Seren Taun, Ngaben, Karapan Sapi)."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Sejarah Tradisi",
+      "arti": "Cerita asal-usul munculnya suatu kebiasaan budaya masyarakat pada masa lalu hingga dilestarikan sekarang.",
+      "contoh": "Sejarah Lelang Bandeng Sidoarjo berawal dari wujud syukur petambak dan kegiatan dakwah."
+    },
+    {
+      "istilah": "Peninggalan Sejarah",
+      "arti": "Benda atau bangunan dari masa lampau yang menjadi bukti kehidupan nenek moyang.",
+      "contoh": "Candi Pari di Kecamatan Porong adalah peninggalan sejarah masa Kerajaan Majapahit."
+    },
+    {
+      "istilah": "Akulturasi",
+      "arti": "Perpaduan dua budaya yang menghasilkan budaya baru yang selaras tanpa menghilangkan ciri aslinya.",
+      "contoh": "Arsitektur Candi Pari dan Masjid Agung memadukan unsur tradisi lokal dengan nilai keagamaan."
+    },
+    {
+      "istilah": "Leluhur",
+      "arti": "Nenek moyang atau generasi pendahulu yang hidup jauh sebelum masa kita.",
+      "contoh": "Para leluhur mewariskan batik tulis Jetis dan seni tari kepada generasi muda."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu berkunjung ke Candi Pari di Porong atau melihat acara Lelang Bandeng di Alun-Alun Sidoarjo?",
+    "Bagaimana tradisi seperti membatik atau syukuran panen bisa bertahan selama ratusan tahun?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Bagaimana Tradisi Daerah Terbentuk?"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Asal-Usul Munculnya Budaya dan Tradisi",
+      "berurut": false,
+      "item": [
+        "Tradisi lahir dari kebiasaan baik masyarakat dalam menghadapi alam, mata pencaharian, atau rasa syukur kepada Tuhan.",
+        "Kebiasaan yang bermanfaat diulang setiap tahun atau diwariskan lewat cerita lisan, benda peninggalan, dan perayaan bersama."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Jejak Sejarah Budaya Sidoarjo & Porong"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Warisan Sejarah & Tradisi Lokal + Nusantara",
+      "header": [
+        "Tradisi / Peninggalan",
+        "Asal Daerah",
+        "Sejarah & Makna Singkat"
+      ],
+      "baris": [
+        [
+          "Candi Pari & Candi Sumur",
+          "Kecamatan Porong, Sidoarjo",
+          "Dibangun pada masa Majapahit (tahun 1371 M / Prabu Hayam Wuruk) dari bata merah sebagai penghormatan dan syukur atas kesuburan padi"
+        ],
+        [
+          "Lelang Bandeng Sidoarjo",
+          "Kabupaten Sidoarjo",
+          "Tradisi turun-temurun menjelang Maulid Nabi; ikan bandeng ukuran besar (kawakan) dilelang untuk amal sosial dan kemajuan tambak"
+        ],
+        [
+          "Nyadran Desa Balongdowo",
+          "Candi, Sidoarjo",
+          "Tradisi syukur para nelayan pencari kupang dengan melarung hasil laut dan berdoa keselamatan sebelum melaut"
+        ],
+        [
+          "Seren Taun",
+          "Jawa Barat (Sunda)",
+          "Upacara syukur masyarakat petani setelah panen padi melimpah"
+        ],
+        [
+          "Sekaten",
+          "Yogyakarta & Surakarta",
+          "Perayaan budaya sejak era Wali Songo untuk menyambut Maulid Nabi dan mempererat warga"
+        ],
+        [
+          "Karapan Sapi",
+          "Madura, Jawa Timur",
+          "Perlombaan lari sepasang sapi sebagai hiburan dan ungkapan kegembiraan petani usai musim panen"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-sejarah-tradisi"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Mengenal Candi Pari di Kecamatan Porong",
+      "isi": "Candi Pari berada di Desa Candipari, Kecamatan Porong. Pada bagian atas pintunya terdapat angka tahun 1293 Saka (1371 Masehi) pada masa keemasan Kerajaan Majapahit. Nama 'Pari' dalam bahasa Jawa berarti padi — melambangkan kemakmuran pangan dan rasa syukur!"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Kenali Sejarah Daerahmu!",
+      "pertanyaan": "Apa tujuan sosial yang paling utama dari tradisi Lelang Bandeng yang rutin digelar di Kabupaten Sidoarjo?",
+      "petunjuk": "Dana hasil lelang bandeng kawakan disalurkan untuk siapa?",
+      "jawaban": "Wujud syukur atas hasil tambak bandeng sekaligus mengumpulkan dana amal sosial bagi masyarakat dan tempat ibadah."
+    }
+  ],
+  "tahukahKamu": "Ikan bandeng yang dilelang pada tradisi Lelang Bandeng Sidoarjo disebut 'bandeng kawakan' — yaitu bandeng yang dipelihara bertahun-tahun di tambak hingga beratnya bisa mencapai 7 hingga 10 kilogram lebih per ekor!",
+  "rangkuman": [
+    "Sejarah tradisi menceritakan asal-usul kebiasaan baik leluhur yang diwariskan turun-temurun hingga hari ini.",
+    "Di Kecamatan Porong terdapat Candi Pari peninggalan Kerajaan Majapahit tahun 1371 M yang bercorak bata merah.",
+    "Tradisi khas Kabupaten Sidoarjo antara lain Lelang Bandeng (untuk amal & syukur petambak) dan Nyadran Kupang di Balongdowo.",
+    "Contoh sejarah tradisi daerah lain di Indonesia adalah Seren Taun (Jawa Barat), Sekaten (Yogyakarta/Solo), dan Karapan Sapi (Madura)."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 7 Topik B Sejarah Tradisi atau Budaya di Indonesia",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-sejarah-tradisi",
+      "file": "",
+      "caption": "Ilustrasi Candi Pari bata merah di Porong dan siluet tradisi Lelang Bandeng khas Sidoarjo.",
+      "alt": "Ilustrasi peninggalan sejarah Candi Pari Porong dan tradisi Lelang Bandeng",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-7b-pg-01",
+      "indikator": "Mengenali letak Candi Pari",
+      "soal": "Candi Pari yang terkenal terbuat dari susunan batu bata merah terletak di Kecamatan ....",
+      "pilihan": {
+        "A": "Porong, Kabupaten Sidoarjo",
+        "B": "Prambanan, Jawa Tengah",
+        "C": "Denpasar, Bali",
+        "D": "Tanjung Priok, Jakarta"
+      },
+      "kunci": "A",
+      "pembahasan": "Candi Pari dan Candi Sumur berada di Desa Candipari, Kecamatan Porong, Kabupaten Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7b-pg-02",
+      "indikator": "Mengetahui kerajaan peninggal Candi Pari",
+      "soal": "Candi Pari di Porong dibangun pada tahun 1371 M pada masa keemasan Kerajaan ....",
+      "pilihan": {
+        "A": "Sriwijaya",
+        "B": "Majapahit",
+        "C": "Kutai",
+        "D": "Tarumanegara"
+      },
+      "kunci": "B",
+      "pembahasan": "Angka tahun 1293 Saka (1371 M) di Candi Pari bertepatan dengan masa pemerintahan Prabu Hayam Wuruk dari Majapahit.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7b-pg-03",
+      "indikator": "Mengartikan kata pari",
+      "soal": "Nama Candi 'Pari' berasal dari bahasa Jawa 'pari' yang dalam Bahasa Indonesia berarti tanaman ....",
+      "pilihan": {
+        "A": "jagung",
+        "B": "kelapa",
+        "C": "padi",
+        "D": "tebu"
+      },
+      "kunci": "C",
+      "pembahasan": "Pari berarti padi, melambangkan rasa syukur atas kesuburan dan hasil panen pangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7b-pg-04",
+      "indikator": "Mengenal sebutan bandeng lelang",
+      "soal": "Ikan bandeng berukuran raksasa yang dipelihara bertahun-tahun untuk acara Lelang Bandeng Sidoarjo disebut ....",
+      "pilihan": {
+        "A": "bandeng kecil",
+        "B": "bandeng mentah",
+        "C": "teri nasi",
+        "D": "bandeng kawakan"
+      },
+      "kunci": "D",
+      "pembahasan": "Bandeng kawakan adalah sebutan lokal Sidoarjo untuk bandeng besar berusia tua yang dilelang.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7b-pg-05",
+      "indikator": "Mengenal tradisi Nyadran Kupang",
+      "soal": "Tradisi syukur para nelayan pencari kupang di Desa Balongdowo Sidoarjo dikenal dengan nama ....",
+      "pilihan": {
+        "A": "Nyadran Kupang",
+        "B": "Karapan Sapi",
+        "C": "Seren Taun",
+        "D": "Sekaten"
+      },
+      "kunci": "A",
+      "pembahasan": "Masyarakat nelayan Desa Balongdowo melaksanakan tradisi Nyadran Kupang sebagai ungkapan syukur hasil laut.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7b-pg-06",
+      "indikator": "Mengenali asal Karapan Sapi",
+      "soal": "Tradisi perlombaan pacu sepasang sapi usai musim panen berasal dari ....",
+      "pilihan": {
+        "A": "Kalimantan Barat",
+        "B": "Madura, Jawa Timur",
+        "C": "Sumatera Selatan",
+        "D": "Sulawesi Utara"
+      },
+      "kunci": "B",
+      "pembahasan": "Karapan Sapi adalah tradisi budaya terkenal dari Pulau Madura, Jawa Timur.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7b-pg-07",
+      "indikator": "Mengenali asal Seren Taun",
+      "soal": "Upacara syukur panen padi masyarakat Sunda di Jawa Barat disebut ....",
+      "pilihan": {
+        "A": "Lelang Bandeng",
+        "B": "Ngaben",
+        "C": "Seren Taun",
+        "D": "Lompat Batu"
+      },
+      "kunci": "C",
+      "pembahasan": "Seren Taun adalah tradisi syukur panen masyarakat adat Sunda di Jawa Barat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7b-pg-08",
+      "indikator": "Memahami arti peninggalan sejarah",
+      "soal": "Bangunan atau benda dari masa lampau yang menjadi bukti kehidupan leluhur kita disebut ....",
+      "pilihan": {
+        "A": "barang plastik baru",
+        "B": "iklan toko",
+        "C": "jadwal piket",
+        "D": "peninggalan sejarah"
+      },
+      "kunci": "D",
+      "pembahasan": "Candi, prasasti, dan museum menyimpan peninggalan sejarah warisan masa lampau.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7b-pg-09",
+      "indikator": "Menjelaskan tujuan amal Lelang Bandeng",
+      "soal": "Dana yang terkumpul dari tradisi Lelang Bandeng Sidoarjo biasanya disalurkan untuk ....",
+      "pilihan": {
+        "A": "kegiatan amal sosial, pembangunan tempat ibadah, dan membantu warga membutuhkan",
+        "B": "membeli mainan pribadi satu orang",
+        "C": "dibuang ke sungai",
+        "D": "disimpan tanpa pernah digunakan"
+      },
+      "kunci": "A",
+      "pembahasan": "Lelang Bandeng memadukan kegembiraan budaya daerah dengan kepedulian sosial bagi warga.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7b-pg-10",
+      "indikator": "Mengenali sejarah tradisi Sekaten",
+      "soal": "Tradisi budaya Sekaten di Yogyakarta dan Surakarta awalnya digunakan para Wali Songo sebagai sarana ....",
+      "pilihan": {
+        "A": "lomba berenang",
+        "B": "dakwah yang damai dan menyambut Maulid Nabi Muhammad saw.",
+        "C": "membangun rel kereta api",
+        "D": "menambak udang"
+      },
+      "kunci": "B",
+      "pembahasan": "Sekaten adalah contoh sejarah tradisi keagamaan yang berpadu indah dengan kesenian gamelan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7b-pg-11",
+      "indikator": "Mengenali bahan utama Candi Pari",
+      "soal": "Berbeda dengan Candi Borobudur yang memakai batu andesit kelabu, ciri khas Candi Pari di Porong adalah dibangun memakai ....",
+      "pilihan": {
+        "A": "kaca dan besi baja",
+        "B": "kayu jati semuanya",
+        "C": "batu bata merah khas gaya Majapahit",
+        "D": "plastik daur ulang"
+      },
+      "kunci": "C",
+      "pembahasan": "Candi-candi era Majapahit di Jawa Timur, termasuk Candi Pari, identik dengan struktur bata merah yang disusun rapi.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7b-pg-12",
+      "indikator": "Mengenali keterkaitan tradisi dengan pekerjaan warga",
+      "soal": "Di Sidoarjo banyak tambak ikan dan laut kaya kupang, sehingga lahirlah tradisi Lelang Bandeng dan Nyadran Kupang. Hal ini membuktikan bahwa tradisi sering berawal dari ....",
+      "pilihan": {
+        "A": "mimpi buruk di malam hari",
+        "B": "aturan sekolah luar negeri",
+        "C": "permainan komputer",
+        "D": "kondisi alam dan mata pencaharian masyarakat setempat"
+      },
+      "kunci": "D",
+      "pembahasan": "Tradisi daerah lahir sangat erat dengan lingkungan alam dan pekerjaan sehari-hari masyarakatnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7b-pg-13",
+      "indikator": "Mengenali fungsi prasasti angka tahun",
+      "soal": "Adanya pahatan angka tahun 1293 Saka di atas pintu Candi Pari membantu para ahli sejarah mengetahui ....",
+      "pilihan": {
+        "A": "perkiraan waktu kapan candi tersebut didirikan",
+        "B": "nama makanan di kantin modern",
+        "C": "daftar harga tiket bus",
+        "D": "cuaca hari esok"
+      },
+      "kunci": "A",
+      "pembahasan": "Angka tahun pada batu candi menjadi petunjuk sejarah penting kapan bangunan itu dibuat (1293 Saka = 1371 M).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7b-pg-14",
+      "indikator": "Mengenali Museum Mpu Tantular di Sidoarjo",
+      "soal": "Tempat di Kabupaten Sidoarjo yang menyimpan banyak benda sejarah dan budaya Jawa Timur untuk dipelajari siswa adalah ....",
+      "pilihan": {
+        "A": "Terminal Purabaya",
+        "B": "Museum Mpu Tantular",
+        "C": "Pasar Larangan",
+        "D": "Stasiun Gubeng"
+      },
+      "kunci": "B",
+      "pembahasan": "Museum Negeri Mpu Tantular di Buduran, Sidoarjo menyimpan koleksi sejarah, arkeologi, dan etnografi Jawa Timur.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7b-pg-15",
+      "indikator": "Memahami arti akulturasi",
+      "soal": "Perpaduan antara dua unsur budaya yang berbeda sehingga melahirkan bentuk budaya baru yang harmonis disebut ....",
+      "pilihan": {
+        "A": "polusi",
+        "B": "konflik",
+        "C": "akulturasi",
+        "D": "erosi"
+      },
+      "kunci": "C",
+      "pembahasan": "Akulturasi adalah pencampuran budaya secara damai tanpa menghilangkan jati diri budaya asal.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7b-pg-16",
+      "indikator": "Menunjukkan adab mengunjungi candi",
+      "soal": "Saat karyawisata bersama kelas 3 ke Candi Pari di Porong, tindakan yang benar adalah ....",
+      "pilihan": {
+        "A": "memanjat dinding bata candi yang rapuh",
+        "B": "mengukir nama sendiri di batu bata candi",
+        "C": "membuang botol minuman di halaman candi",
+        "D": "mengamati dengan tertib, mendengarkan pemandu, dan menjaga kebersihan"
+      },
+      "kunci": "D",
+      "pembahasan": "Benda cagar budaya seperti bata candi berusia ratusan tahun mudah rusak jika dipanjat atau dicoret.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7b-pg-17",
+      "indikator": "Menganalisis persamaan tradisi syukur berbagai daerah",
+      "soal": "Seren Taun di Jawa Barat berterima kasih atas panen padi, sedangkan Nyadran Kupang di Sidoarjo berterima kasih atas hasil tangkapan laut. Persamaan nilai sejarah kedua tradisi itu adalah ....",
+      "pilihan": {
+        "A": "rasa syukur manusia kepada Tuhan atas rezeki dari alam",
+        "B": "keduanya sama-sama berasal dari luar negeri",
+        "C": "keduanya melarang warga bekerja",
+        "D": "keduanya hanya boleh diikuti anak kelas 3"
+      },
+      "kunci": "A",
+      "pembahasan": "Meskipun bentuk dan lokasi geografis berbeda, inti banyak tradisi Nusantara adalah rasa syukur atas rezeki alam.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-7b-pg-18",
+      "indikator": "Mengetahui peran cerita turun-temurun",
+      "soal": "Mengapa generasi muda di Sidoarjo perlu mengetahui cerita sejarah di balik tradisi seperti Lelang Bandeng dan Candi Pari?",
+      "pilihan": {
+        "A": "Agar tidak perlu belajar membaca buku lagi",
+        "B": "Supaya memahami makna baiknya, tidak sekadar ikut ramai-ramai, dan mau melestarikannya",
+        "C": "Supaya membanggakan daerah sendiri sambil meremehkan daerah lain",
+        "D": "Agar semua toko tutup setiap hari"
+      },
+      "kunci": "B",
+      "pembahasan": "Mengenal sejarah membuat anak memahami pesan moral di balik tradisi dan tumbuh rasa bangga melestarikannya.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-7b-pg-19",
+      "indikator": "Menyimpulkan penyebab punahnya tradisi",
+      "soal": "Sebuah tradisi atau permainan daerah dapat terancam punah di masa depan apabila ....",
+      "pilihan": {
+        "A": "sering dipelajari siswa di sekolah",
+        "B": "diceritakan dalam buku bacaan anak",
+        "C": "generasi muda malu mengenalnya dan tidak ada lagi yang mau mewariskannya",
+        "D": "diadakan festival budaya setiap tahun"
+      },
+      "kunci": "C",
+      "pembahasan": "Warisan budaya akan hilang jika generasi penerus tidak peduli, malu, atau berhenti mempraktikkannya.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-7b-pg-20",
+      "indikator": "Membandingkan benda sejarah dan tradisi hidup",
+      "soal": "Candi Pari disebut warisan budaya berupa bangunan fisik, sedangkan cara membatik tulis Kampung Batik Jetis termasuk warisan budaya berupa ....",
+      "pilihan": {
+        "A": "batuan gunung berapi",
+        "B": "barang sekali pakai",
+        "C": "bangunan bertingkat",
+        "D": "keterampilan dan tradisi hidup yang diwariskan turun-temurun"
+      },
+      "kunci": "D",
+      "pembahasan": "Seni membatik, tari, dan upacara daerah adalah tradisi/keterampilan hidup (warisan budaya tak benda).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-7b-ur-01",
+      "indikator": "Menjelaskan asal tradisi",
+      "soal": "Bagaimana suatu tradisi daerah bisa terbentuk dan bertahan hingga sekarang?",
+      "skor": 10,
+      "kunci": "Berawal dari kebiasaan baik masyarakat dalam bersyukur atau bekerja sama di masa lalu, lalu diulang dan diwariskan turun-temurun.",
+      "pedoman": "Jawaban menyebutkan asal kebiasaan baik & pewarisan turun-temurun skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7b-ur-02",
+      "indikator": "Menjelaskan sejarah singkat Candi Pari",
+      "soal": "Di kecamatan manakah Candi Pari berada, dan dari masa kerajaan apa candi tersebut berasal?",
+      "skor": 10,
+      "kunci": "Di Kecamatan Porong (Desa Candipari), Kabupaten Sidoarjo; peninggalan masa Kerajaan Majapahit (tahun 1371 M).",
+      "pedoman": "Lokasi benar skor 5, kerajaan benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7b-ur-03",
+      "indikator": "Menyebutkan bahan dan arti nama Candi Pari",
+      "soal": "Terbuat dari bahan apakah bangunan Candi Pari, dan apa arti kata 'pari'?",
+      "skor": 8,
+      "kunci": "Terbuat dari batu bata merah; kata 'pari' dalam bahasa Jawa berarti padi.",
+      "pedoman": "Bahan benar skor 4, arti kata benar skor 4.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7b-ur-04",
+      "indikator": "Menjelaskan Lelang Bandeng Sidoarjo",
+      "soal": "Ceritakan secara singkat apa yang dilakukan dalam tradisi Lelang Bandeng Sidoarjo dan apa tujuan sosialnya!",
+      "skor": 10,
+      "kunci": "Ikan bandeng besar (kawakan) dari tambak dilelang kepada masyarakat, lalu uang hasilnya disalurkan untuk amal sosial dan kegiatan keagamaan.",
+      "pedoman": "Proses lelang skor 5, tujuan amal/syukur skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7b-ur-05",
+      "indikator": "Menjelaskan Nyadran Kupang",
+      "soal": "Siapakah yang melaksanakan tradisi Nyadran di Desa Balongdowo Sidoarjo dan sebagai ungkapan apa tradisi itu digelar?",
+      "skor": 10,
+      "kunci": "Para nelayan pencari kupang; sebagai ungkapan rasa syukur atas rezeki hasil laut dan doa keselamatan.",
+      "pedoman": "Pelaku benar skor 5, makna syukur benar skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7b-ur-06",
+      "indikator": "Menyebutkan tradisi Nusantara",
+      "soal": "Sebutkan dua tradisi daerah di luar Sidoarjo beserta daerah asalnya!",
+      "skor": 10,
+      "kunci": "Contoh: Karapan Sapi (Madura), Seren Taun (Jawa Barat), Sekaten (Yogyakarta/Surakarta), Ngaben (Bali).",
+      "pedoman": "Setiap pasangan tradisi dan daerah benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7b-ur-07",
+      "indikator": "Menjelaskan museum lokal",
+      "soal": "Apa nama museum terkenal di Kabupaten Sidoarjo tempat menyimpan berbagai benda peninggalan sejarah Jawa Timur?",
+      "skor": 8,
+      "kunci": "Museum Negeri Mpu Tantular.",
+      "pedoman": "Menyebutkan Museum Mpu Tantular skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7b-ur-08",
+      "indikator": "Menjelaskan arti akulturasi",
+      "soal": "Apa yang dimaksud dengan akulturasi budaya?",
+      "skor": 10,
+      "kunci": "Perpaduan dua unsur budaya berbeda secara harmonis menjadi budaya baru tanpa menghilangkan ciri asli masing-masing.",
+      "pedoman": "Definisi tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7b-ur-09",
+      "indikator": "Menunjukkan sikap menjaga cagar budaya",
+      "soal": "Tuliskan dua aturan tertib yang wajib kamu patuhi saat berkunjung ke situs peninggalan sejarah seperti Candi Pari!",
+      "skor": 12,
+      "kunci": "1. Tidak memanjat, menginjak, atau mencoret dinding batu bata candi. 2. Tidak membuang sampah sembarangan di area situs.",
+      "pedoman": "Setiap aturan tepat skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7b-ur-10",
+      "indikator": "Menghubungkan alam dan budaya",
+      "soal": "Mengapa Sidoarjo terkenal dengan tradisi Lelang Bandeng dan Nyadran Kupang, bukan upacara panen apel pegunungan?",
+      "skor": 12,
+      "kunci": "Karena Sidoarjo berada di dataran rendah pesisir yang banyak tambak bandeng dan laut penghasil kupang, sehingga tradisinya menyesuaikan alam dan pekerjaan warganya.",
+      "pedoman": "Penjelasan hubungan bentang alam/pekerjaan dengan lahirnya tradisi lokal skor 12.",
+      "jumlahGaris": 3
+    }
+  ]
+}

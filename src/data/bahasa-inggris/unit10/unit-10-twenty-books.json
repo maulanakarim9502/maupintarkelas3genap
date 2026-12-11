@@ -1,0 +1,529 @@
+{
+  "id": "bing-u10-1",
+  "mapelId": "bahasa-inggris",
+  "mapel": "Bahasa Inggris",
+  "babNo": 10,
+  "babJudul": "Unit 10: There Are Twenty Books on the Shelf",
+  "subBabNo": 1,
+  "subBabKode": "Unit 10",
+  "subBabJudul": "Numbers 11–20 & There Is / There Are",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku My Next Words Grade 3 — Student's Book for Elementary School (EYLC Team, Kemendikbudristek 2022) Unit 10 Hal. 128–139 & SK BSKAP 032/H/KR/2024.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Bahasa Inggris: Peserta didik mampu menyebutkan angka 11–20, menggunakan pola kalimat 'There is' dan 'There are', serta menanyakan jumlah benda ('How many ... are there?')."
+  ],
+  "atp": [
+    "Membaca dan menulis ejaan angka 11 sampai 20 (eleven to twenty) dalam bahasa Inggris dengan benar.",
+    "Membedakan penggunaan 'There is' untuk benda tunggal (1) dan 'There are' untuk benda jamak (≥2).",
+    "Mengubah kata benda tunggal menjadi bentuk jamak sederhana dengan akhiran -s (book -> books, pencil -> pencils).",
+    "Menggunakan pertanyaan jumlah 'How many ... are there?' untuk menghitung benda di kelas."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Eleven – Fifteen (11–15)",
+      "arti": "11 (eleven), 12 (twelve), 13 (thirteen), 14 (fourteen), 15 (fifteen).",
+      "contoh": "There are twelve pencils in my pencil case."
+    },
+    {
+      "istilah": "Sixteen – Twenty (16–20)",
+      "arti": "16 (sixteen), 17 (seventeen), 18 (eighteen), 19 (nineteen), 20 (twenty).",
+      "contoh": "There are twenty books on the shelf."
+    },
+    {
+      "istilah": "There is",
+      "arti": "Ada (khusus untuk SATU benda / tunggal).",
+      "contoh": "There is one whiteboard in the classroom."
+    },
+    {
+      "istilah": "There are",
+      "arti": "Ada (khusus untuk DUA ATAU LEBIH benda / jamak).",
+      "contoh": "There are fifteen chairs in the library."
+    },
+    {
+      "istilah": "How many ... are there?",
+      "arti": "Ada berapa banyak ...? (untuk menanyakan jumlah benda yang bisa dihitung).",
+      "contoh": "'How many erasers are there?' — 'There are eleven erasers.'"
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Look at your pencil case: how many pens or pencils are there inside?",
+    "Can you spell the English numbers from 11 (eleven) to 20 (twenty) without mistakes?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Numbers 11–20 (Angka 11 sampai 20)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ejaan Tepat Numbers 11–20 (Hafalkan Penulisannya!)",
+      "header": [
+        "Angka",
+        "Bahasa Inggris",
+        "Angka",
+        "Bahasa Inggris"
+      ],
+      "baris": [
+        [
+          "11",
+          "eleven",
+          "16",
+          "sixteen"
+        ],
+        [
+          "12",
+          "twelve",
+          "17",
+          "seventeen"
+        ],
+        [
+          "13",
+          "thirteen (bukan threeteen)",
+          "18",
+          "eighteen (hanya satu t)"
+        ],
+        [
+          "14",
+          "fourteen",
+          "19",
+          "nineteen"
+        ],
+        [
+          "15",
+          "fifteen (bukan fiveteen)",
+          "20",
+          "twenty"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Aturan There Is vs There Are"
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-twenty-books"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Rumus Mudah Menggunakan There Is / There Are",
+      "berurut": false,
+      "item": [
+        "There is + a / one + benda tunggal (1 buah): There is a clock on the wall. / There is one globe.",
+        "There are + angka (2–20) + benda jamak (-s): There are twenty books on the shelf. / There are fourteen bags.",
+        "Hati-hati pada akhiran jamak (-s): 'one book' -> 'twenty books'; 'one table' -> 'ten tables'."
+      ]
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Is or Are?",
+      "pertanyaan": "Lengkapi kedua kalimat ini dengan 'is' atau 'are':\n(a) There ____ one teacher in the classroom.\n(b) There ____ eighteen chairs in the classroom.",
+      "petunjuk": "Cek jumlah bendanya: 1 pakai 'is', lebih dari 1 pakai 'are'!",
+      "jawaban": "(a) There IS one teacher. (b) There ARE eighteen chairs."
+    }
+  ],
+  "tahukahKamu": "Perhatikan perubahan ejaan angka 13, 15, dan 18: dalam bahasa Inggris 3 adalah 'three', tetapi 13 menjadi 'thirteen'; 5 adalah 'five', tetapi 15 menjadi 'fifteen'; dan 18 ditulis 'eighteen' (huruf t di tengah tidak ditulis dua kali)!",
+  "rangkuman": [
+    "Angka 11–20: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.",
+    "Gunakan 'There is' untuk jumlah 1 benda tunggal (There is a/one ruler).",
+    "Gunakan 'There are' untuk benda berjumlah 2 atau lebih dan tambahkan akhiran -s pada kata bendanya (There are sixteen rulers).",
+    "Gunakan 'How many [benda jamak] are there?' untuk menanyakan jumlah benda."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 3 — Student's Book for Elementary School",
+      "penulis": "EYLC Team",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Unit 10 There Are Twenty Books on the Shelf (Hal. 128–139)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-twenty-books",
+      "file": "",
+      "caption": "Perbandingan aturan penggunaan There is (tunggal) dan There are (jamak) dengan angka 11–20.",
+      "alt": "Diagram There is one whiteboard vs There are twenty books",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bing-10-1-pg-01",
+      "indikator": "Mengenali angka eleven dan twelve",
+      "soal": "Angka 11 dan 12 dalam bahasa Inggris ditulis ....",
+      "pilihan": {
+        "A": "eleven and twelve",
+        "B": "ten and thirteen",
+        "C": "oneteen and twoteen",
+        "D": "fourteen and twenty"
+      },
+      "kunci": "A",
+      "pembahasan": "11 = eleven dan 12 = twelve.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-02",
+      "indikator": "Menentukan angka twenty",
+      "soal": "There are twenty books on the shelf. Jumlah buku yang ada di rak adalah ....",
+      "pilihan": {
+        "A": "12",
+        "B": "20",
+        "C": "15",
+        "D": "2"
+      },
+      "kunci": "B",
+      "pembahasan": "Twenty artinya dua puluh (20).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-03",
+      "indikator": "Mengenali ejaan 13",
+      "soal": "Penulisan angka 13 yang BENAR dalam bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "threeteen",
+        "B": "thirty",
+        "C": "thirteen",
+        "D": "three-ten"
+      },
+      "kunci": "C",
+      "pembahasan": "13 = thirteen (sedangkan thirty adalah 30).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-04",
+      "indikator": "Mengenali ejaan 15",
+      "soal": "Ejaan bahasa Inggris yang tepat untuk bilangan 15 adalah ....",
+      "pilihan": {
+        "A": "fiveteen",
+        "B": "fifty",
+        "C": "five",
+        "D": "fifteen"
+      },
+      "kunci": "D",
+      "pembahasan": "15 ditulis 'fifteen' memakai f bukan v.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-05",
+      "indikator": "Memakai There is untuk 1 benda",
+      "soal": "'____ a whiteboard in front of the class.' Kalimat paling tepat adalah ....",
+      "pilihan": {
+        "A": "There is",
+        "B": "There are",
+        "C": "There am",
+        "D": "They is"
+      },
+      "kunci": "A",
+      "pembahasan": "A whiteboard berarti satu papan tulis (tunggal), sehingga memakai 'There is'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-06",
+      "indikator": "Memakai There are untuk benda jamak",
+      "soal": "'____ sixteen chairs in the canteen.' Kata pembuka kalimat yang benar adalah ....",
+      "pilihan": {
+        "A": "There is",
+        "B": "There are",
+        "C": "It is",
+        "D": "There am"
+      },
+      "kunci": "B",
+      "pembahasan": "Sixteen chairs (16 kursi) berjumlah jamak, sehingga wajib memakai 'There are'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-07",
+      "indikator": "Mengenali urutan angka 17-19",
+      "soal": "Urutan angka yang hilang pada deret 'sixteen, ____, eighteen, nineteen' adalah ....",
+      "pilihan": {
+        "A": "fourteen",
+        "B": "fifteen",
+        "C": "seventeen",
+        "D": "twenty"
+      },
+      "kunci": "C",
+      "pembahasan": "Setelah 16 (sixteen) dan sebelum 18 (eighteen) adalah 17 (seventeen).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-08",
+      "indikator": "Memahami arti How many",
+      "soal": "Ungkapan bahasa Inggris untuk menanyakan jumlah benda yang bisa dihitung ('Ada berapa banyak ...?') adalah ....",
+      "pilihan": {
+        "A": "Where is ...",
+        "B": "Who is ...",
+        "C": "What color ...",
+        "D": "How many ... are there?"
+      },
+      "kunci": "D",
+      "pembahasan": "'How many ... are there?' berarti 'Ada berapa banyak ...?'.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-09",
+      "indikator": "Mengenali ejaan tepat 18",
+      "soal": "Pilih penulisan ejaan angka 18 yang benar tanpa salah huruf ....",
+      "pilihan": {
+        "A": "eighteen",
+        "B": "eightteen",
+        "C": "eightty",
+        "D": "eighten"
+      },
+      "kunci": "A",
+      "pembahasan": "Eighteen ditulis dengan satu huruf 't' saja (e-i-g-h-t-e-e-n).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-10",
+      "indikator": "Menghitung penjumlahan dalam Inggris",
+      "soal": "Ten pencils plus four pencils equal ____ pencils.",
+      "pilihan": {
+        "A": "twelve",
+        "B": "fourteen",
+        "C": "fifteen",
+        "D": "sixteen"
+      },
+      "kunci": "B",
+      "pembahasan": "10 + 4 = 14 (fourteen).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-11",
+      "indikator": "Memilih akhiran jamak -s yang tepat",
+      "soal": "Kalimat dengan bentuk kata benda jamak yang BENAR adalah ....",
+      "pilihan": {
+        "A": "There are nineteen bag on the table.",
+        "B": "There is nineteen bags on the table.",
+        "C": "There are nineteen bags on the table.",
+        "D": "There are one bags on the table."
+      },
+      "kunci": "C",
+      "pembahasan": "Karena jumlahnya 19 (jamak), gunakan 'There are' dan tambahkan -s pada kata benda ('bags').",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-12",
+      "indikator": "Mencocokkan There is + one",
+      "soal": "Di ruang kelas hanya terdapat sebuah peta Indonesia di dinding. Kalimat yang tepat adalah ....",
+      "pilihan": {
+        "A": "There are one map on the wall.",
+        "B": "There is two maps on the wall.",
+        "C": "There are a map on the wall.",
+        "D": "There is one map on the wall."
+      },
+      "kunci": "D",
+      "pembahasan": "One map (tunggal) berpasangan dengan 'There is' dan tanpa akhiran -s.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-13",
+      "indikator": "Menghitung pengurangan dalam Inggris",
+      "soal": "There are twenty books on the desk. Rudi borrows seven books. Now there are ____ books left.",
+      "pilihan": {
+        "A": "thirteen",
+        "B": "eleven",
+        "C": "fourteen",
+        "D": "seventeen"
+      },
+      "kunci": "A",
+      "pembahasan": "20 - 7 = 13 (thirteen).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-14",
+      "indikator": "Memilih kata tanya benda jamak",
+      "soal": "Ayu: 'How many ____ are there in your bag?' — Rani: 'There are three notebooks.'",
+      "pilihan": {
+        "A": "notebook",
+        "B": "notebooks",
+        "C": "a notebook",
+        "D": "one notebook"
+      },
+      "kunci": "B",
+      "pembahasan": "Setelah 'How many ... are there?', kata benda selalu berbentuk jamak ('notebooks').",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-15",
+      "indikator": "Memahami arti shelf",
+      "soal": "'There are twenty books on the shelf.' Arti kata 'on the shelf' adalah ....",
+      "pilihan": {
+        "A": "di bawah kursi",
+        "B": "di dalam tas",
+        "C": "di atas rak",
+        "D": "di belakang pintu"
+      },
+      "kunci": "C",
+      "pembahasan": "Shelf artinya rak (rak buku); on the shelf = di atas rak.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-16",
+      "indikator": "Menerjemahkan kalimat angka ke Inggris",
+      "soal": "'Ada dua belas penghapus di dalam kotak pensil.' Kalimat bahasa Inggrisnya adalah ....",
+      "pilihan": {
+        "A": "There is twelve eraser in the pencil case.",
+        "B": "There are twenty erasers in the pencil case.",
+        "C": "There is eleven erasers in the pencil case.",
+        "D": "There are twelve erasers in the pencil case."
+      },
+      "kunci": "D",
+      "pembahasan": "Dua belas = twelve; jamak memakai 'There are' dan 'erasers'.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-17",
+      "indikator": "Membaca inventaris kelas singkat",
+      "soal": "Bacalah daftar benda kelas 3B: 1 globe, 15 desks, 18 chairs, and 11 storybooks. Pernyataan yang BENAR sesuai daftar adalah ....",
+      "pilihan": {
+        "A": "There is one globe and there are fifteen desks.",
+        "B": "There are eighteen globes and one chair.",
+        "C": "There is eleven storybooks.",
+        "D": "There are fifteen chairs and eighteen desks."
+      },
+      "kunci": "A",
+      "pembahasan": "Daftar memuat 1 globe (There is one globe) dan 15 desks (there are fifteen desks).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-10-1-pg-18",
+      "indikator": "Memperbaiki kalimat salah jamak-tunggal",
+      "soal": "Kalimat salah: 'There is seventeen rulers on the table.' Cara membenarkannya adalah ....",
+      "pilihan": {
+        "A": "mengganti seventeen menjadi sixteen",
+        "B": "mengganti 'There is' menjadi 'There are'",
+        "C": "menghapus huruf s pada rulers",
+        "D": "mengganti table menjadi chair"
+      },
+      "kunci": "B",
+      "pembahasan": "Karena ada 17 penggaris (jamak), 'There is' harus diganti menjadi 'There are'.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-10-1-pg-19",
+      "indikator": "Menyusun dialog jumlah benda",
+      "soal": "Susunlah kata acak berikut menjadi pertanyaan yang benar: 'many - are - windows - how - there - ?'",
+      "pilihan": {
+        "A": "How windows are many there?",
+        "B": "Are there how many windows?",
+        "C": "How many windows are there?",
+        "D": "There are how many windows?"
+      },
+      "kunci": "C",
+      "pembahasan": "Pola tanya jumlah baku adalah: How many + noun(-s) + are there?",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-10-1-pg-20",
+      "indikator": "Menyimpulkan hasil penggabungan benda",
+      "soal": "Raka puts 8 blue books and 9 red books on the empty shelf. Siti adds 3 green books there. Now, how many books are there on the shelf?",
+      "pilihan": {
+        "A": "There are seventeen books.",
+        "B": "There are eighteen books.",
+        "C": "There are nineteen books.",
+        "D": "There are twenty books."
+      },
+      "kunci": "D",
+      "pembahasan": "8 + 9 + 3 = 20 buku, jadi 'There are twenty books.'",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-10-1-ur-01",
+      "indikator": "Menulis ejaan angka 11-15",
+      "soal": "Tuliskan angka berikut dalam bahasa Inggris dengan ejaan tepat: 11, 12, 13, 15!",
+      "skor": 8,
+      "kunci": "11 = eleven, 12 = twelve, 13 = thirteen, 15 = fifteen.",
+      "pedoman": "Setiap ejaan tepat skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-10-1-ur-02",
+      "indikator": "Menulis ejaan angka 16-20",
+      "soal": "Tuliskan angka berikut dalam bahasa Inggris dengan ejaan tepat: 16, 17, 18, 20!",
+      "skor": 8,
+      "kunci": "16 = sixteen, 17 = seventeen, 18 = eighteen, 20 = twenty.",
+      "pedoman": "Setiap ejaan tepat skor 2.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-10-1-ur-03",
+      "indikator": "Memilih There is atau There are",
+      "soal": "Lengkapilah menggunakan 'There is' atau 'There are':\n1. ____ a teacher's desk in front of the class.\n2. ____ nineteen students in the library.",
+      "skor": 10,
+      "kunci": "1. There is. 2. There are.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-10-1-ur-04",
+      "indikator": "Mengubah tunggal ke jamak",
+      "soal": "Ubahlah frasa tunggal ini menjadi bentuk jamak sesuai angka dalam kurung:\n1. one pencil (14) -> ____\n2. one book (20) -> ____",
+      "skor": 10,
+      "kunci": "1. fourteen pencils. 2. twenty books.",
+      "pedoman": "Angka dan akhiran -s tepat masing-masing skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-10-1-ur-05",
+      "indikator": "Menerjemahkan kalimat ke Inggris",
+      "soal": "Terjemahkan ke dalam bahasa Inggris: 'Ada dua puluh buku di atas rak.'",
+      "skor": 10,
+      "kunci": "There are twenty books on the shelf.",
+      "pedoman": "Terjemahan tepat lengkap skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-10-1-ur-06",
+      "indikator": "Menerjemahkan kalimat ke Indonesia",
+      "soal": "Terjemahkan ke dalam bahasa Indonesia: 'There is one clock on the wall.'",
+      "skor": 10,
+      "kunci": "Ada satu (sebuah) jam dinding di dinding.",
+      "pedoman": "Terjemahan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-10-1-ur-07",
+      "indikator": "Membuat kalimat tanya How many",
+      "soal": "Susunlah menjadi kalimat tanya yang benar: 'are - how - erasers - many - there - ?'",
+      "skor": 10,
+      "kunci": "How many erasers are there?",
+      "pedoman": "Susunan benar skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-10-1-ur-08",
+      "indikator": "Menghitung angka Inggris",
+      "soal": "Hitung dan tuliskan hasilnya dalam kata bahasa Inggris:\n1. nine + five = ____\n2. twenty - eight = ____",
+      "skor": 10,
+      "kunci": "1. fourteen (14). 2. twelve (12).",
+      "pedoman": "Masing-masing benar dengan ejaan Inggris skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "bing-10-1-ur-09",
+      "indikator": "Menulis kalimat There is dan There are sendiri",
+      "soal": "Buatlah 1 kalimat menggunakan 'There is ...' dan 1 kalimat menggunakan 'There are ...' tentang benda di kelasmu!",
+      "skor": 12,
+      "kunci": "Contoh: 1. There is one whiteboard in my classroom. 2. There are sixteen chairs in my classroom.",
+      "pedoman": "Setiap kalimat sesuai kaidah tunggal/jamak skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "bing-10-1-ur-10",
+      "indikator": "Memperbaiki kesalahan tata bahasa",
+      "soal": "Perbaiki kalimat yang salah ini menjadi benar:\n'There is eleven bag on the chairs.'",
+      "skor": 12,
+      "kunci": "There are eleven bags on the chairs.",
+      "pedoman": "Ubah 'is' -> 'are' skor 6, ubah 'bag' -> 'bags' skor 6.",
+      "jumlahGaris": 2
+    }
+  ]
+}

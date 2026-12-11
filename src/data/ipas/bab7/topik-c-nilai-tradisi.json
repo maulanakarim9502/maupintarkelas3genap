@@ -1,0 +1,523 @@
+{
+  "id": "ipas-bab7-c",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 7,
+  "babJudul": "Cerita dari Kampung Halaman",
+  "subBabNo": 3,
+  "subBabKode": "Topik C",
+  "subBabJudul": "Nilai-Nilai Tradisi di Indonesia",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku IPAS SD/MI Kelas III (Amalia Fitri, dkk., Kemendikbudristek 2022) Bab 7 Topik C & modul SIBER Sidoarjo.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mampu menggali nilai-nilai moral dalam tradisi masyarakat Indonesia serta menunjukkan cara melestarikan budaya daerah secara aktif."
+  ],
+  "atp": [
+    "Mengidentifikasi nilai-nilai luhur di balik tradisi daerah (gotong royong, rasa syukur, musyawarah, kepedulian sosial, cinta alam).",
+    "Menunjukkan cara penerapan nilai tradisi dalam kehidupan anak kelas 3 di sekolah dan rumah.",
+    "Menyebutkan langkah nyata pelajar dalam melestarikan tradisi agar tetap hidup di zaman modern."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Nilai Luhur",
+      "arti": "Pesan kebaikan atau sifat mulia yang terkandung dalam suatu kebiasaan dan patut ditiru.",
+      "contoh": "Nilai luhur tradisi gugur gunung adalah keikhlasan bergotong royong."
+    },
+    {
+      "istilah": "Pelestarian",
+      "arti": "Usaha menjaga, merawat, dan mempraktikkan budaya agar tetap ada serta tidak punah.",
+      "contoh": "Memakai batik Jetis dan menari tari tradisional adalah bentuk pelestarian budaya."
+    },
+    {
+      "istilah": "Kearifan Lokal",
+      "arti": "Kebijaksanaan hidup masyarakat setempat yang selaras dengan lingkungan alam dan sosialnya.",
+      "contoh": "Kerja bakti membersihkan sungai menjelang hujan termasuk kearifan lokal."
+    },
+    {
+      "istilah": "Silaturahmi",
+      "arti": "Menjaga tali persaudaraan dan saling mengunjungi dengan penuh kasih sayang.",
+      "contoh": "Tradisi halalbihalal saat Lebaran mempererat silaturahmi warga."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Saat ibu-ibu tetangga di Porong memasak bersama untuk acara syukuran kampung, sifat baik apa yang bisa kita tiru dari mereka?",
+    "Bagaimana cara anak zaman sekarang agar tidak melupakan tarian, lagu daerah, dan makanan tradisional?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Lima Nilai Luhur di Balik Tradisi Indonesia"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Nilai Moral Tradisi Daerah dan Penerapannya",
+      "header": [
+        "Nilai Tradisi",
+        "Makna Kebaikan",
+        "Contoh Nyata di Sekitar Kita"
+      ],
+      "baris": [
+        [
+          "1. Rasa Syukur",
+          "Berterima kasih kepada Tuhan Yang Maha Esa atas rezeki, panen, dan keselamatan",
+          "Syukuran panen, sedekah bumi, doa bersama sebelum/sesudah berkegiatan"
+        ],
+        [
+          "2. Gotong Royong",
+          "Bekerja sama saling membantu dengan tulus tanpa pamrih",
+          "Rewang (masak bersama saat hajatan), kerja bakti membersihkan kampung"
+        ],
+        [
+          "3. Silaturahmi & Rukun",
+          "Menjaga persahabatan, saling memaafkan, dan berbagi dengan tetangga",
+          "Tradisi megibung / kenduri berbagi makanan dan halalbihalal"
+        ],
+        [
+          "4. Musyawarah",
+          "Membicarakan urusan bersama untuk mencapai mufakat",
+          "Rapat warga desa menentukan jadwal ronda atau acara 17 Agustus"
+        ],
+        [
+          "5. Cinta Lingkungan",
+          "Menjaga kesuburan tanah, mata air, dan laut agar tetap lestari",
+          "Tradisi bersih desa, menanam pohon, dan menjaga kebersihan sungai"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-nilai-tradisi"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Cara Pelajar Kelas 3 Melestarikan Tradisi"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Aksi Nyata Siswa Melestarikan Budaya",
+      "berurut": false,
+      "item": [
+        "Bangga mempelajari dan menyanyikan lagu daerah (seperti Rek Ayo Rek atau Padhang Bulan) serta permainan tradisional.",
+        "Mengenakan batik daerah (seperti Batik Jetis Sidoarjo) dengan rasa bangga.",
+        "Menikmati dan ikut mempromosikan kuliner lokal (kue lumpur, lontong kupang, kerupuk udang).",
+        "Menggunakan bahasa daerah dengan sopan kepada orang tua dan guru."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Mengenal Budaya Daerah Lain dengan Hormat",
+      "isi": "Setiap daerah punya tradisi berbeda. Kita harus menghormati tradisi daerah lain sekaligus merawat tradisi daerah sendiri agar persatuan Indonesia semakin kuat."
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Temukan Nilai Baiknya!",
+      "pertanyaan": "Di desa, para tetangga datang membantu mendirikan tenda dan memasak makanan saat ada warga yang punya hajat tanpa dibayar uang. Nilai tradisi apa yang tampak?",
+      "petunjuk": "Bekerja bersama secara sukarela meringankan beban sesama.",
+      "jawaban": "Nilai gotong royong, tolong-menolong, dan kebersamaan (rewang)."
+    }
+  ],
+  "tahukahKamu": "Pada tradisi masyarakat Bali ada kebiasaan 'Ngayah' dan di Jawa Timur ada 'Rewang' atau 'Sambatan' — nama daerahnya berbeda, tetapi maknanya sama: bergotong royong membantu sesama dengan tulus!",
+  "rangkuman": [
+    "Setiap tradisi daerah menyimpan nilai luhur: rasa syukur, gotong royong, musyawarah, silaturahmi, dan kepedulian terhadap alam.",
+    "Contoh kearifan lokal kebersamaan di Jawa Timur adalah rewang, sambatan, kenduri, dan halalbihalal.",
+    "Pelajar ikut melestarikan tradisi dengan bangga memakai batik lokal, mengenal lagu/permainan daerah, serta berbahasa santun.",
+    "Perbedaan tradisi antarprovinsi disikapi dengan saling menghormati, bukan saling mengejek."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 7 Topik C Nilai-Nilai Tradisi di Indonesia",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-nilai-tradisi",
+      "file": "",
+      "caption": "Lima nilai luhur tradisi Indonesia: Syukur, Gotong Royong, Silaturahmi, Musyawarah, dan Cinta Alam.",
+      "alt": "Diagram nilai-nilai luhur tradisi dan cara pelestariannya",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-7c-pg-01",
+      "indikator": "Memahami arti nilai luhur",
+      "soal": "Pesan kebaikan dan sifat mulia yang terkandung dalam suatu tradisi disebut ....",
+      "pilihan": {
+        "A": "nilai luhur",
+        "B": "nilai ujian",
+        "C": "harga barang",
+        "D": "catatan belanja"
+      },
+      "kunci": "A",
+      "pembahasan": "Nilai luhur adalah teladan kebaikan moral yang ada di balik kebiasaan budaya masyarakat.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7c-pg-02",
+      "indikator": "Mengenal arti pelestarian",
+      "soal": "Usaha menjaga dan mempraktikkan budaya daerah agar tetap lestari dan tidak punah disebut ....",
+      "pilihan": {
+        "A": "penghapusan",
+        "B": "pelestarian",
+        "C": "pertengkaran",
+        "D": "pemborosan"
+      },
+      "kunci": "B",
+      "pembahasan": "Pelestarian artinya merawat dan meneruskan tradisi baik kepada generasi berikutnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7c-pg-03",
+      "indikator": "Mengidentifikasi nilai syukur dalam sedekah bumi",
+      "soal": "Tradisi doa bersama petani setelah memanen padi merupakan wujud nilai ....",
+      "pilihan": {
+        "A": "kesombongan",
+        "B": "kemalasan",
+        "C": "rasa syukur kepada Tuhan",
+        "D": "persaingan"
+      },
+      "kunci": "C",
+      "pembahasan": "Mengucapkan terima kasih kepada Tuhan atas panen yang melimpah adalah wujud rasa syukur.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7c-pg-04",
+      "indikator": "Mengenali istilah rewang/sambatan",
+      "soal": "Kebiasaan warga Jawa Timur membantu tetangga yang punya hajat dengan memasak bersama secara sukarela disebut ....",
+      "pilihan": {
+        "A": "upacara",
+        "B": "lomba lari",
+        "C": "jualan",
+        "D": "rewang"
+      },
+      "kunci": "D",
+      "pembahasan": "Rewang adalah wujud gotong royong tulus masyarakat Jawa dalam membantu hajatan tetangga.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7c-pg-05",
+      "indikator": "Mengenali contoh silaturahmi",
+      "soal": "Saling berkunjung dan bermaaf-maafan saat hari raya untuk mempererat tali persaudaraan disebut menjaga ....",
+      "pilihan": {
+        "A": "silaturahmi",
+        "B": "permusuhan",
+        "C": "kesendirian",
+        "D": "perselisihan"
+      },
+      "kunci": "A",
+      "pembahasan": "Halalbihalal dan kunjung-mengunjungi menjaga silaturahmi serta kerukunan.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7c-pg-06",
+      "indikator": "Menunjukkan cara siswa melestarikan batik",
+      "soal": "Contoh cara pelajar kelas 3 di Sidoarjo ikut melestarikan budaya batik daerahnya adalah ....",
+      "pilihan": {
+        "A": "malu memakai seragam batik sekolah",
+        "B": "bangga mengenakan seragam batik Jetis saat hari batik sekolah",
+        "C": "merobek kain batik yang sudah dicuci",
+        "D": "mengejek corak batik daerah teman"
+      },
+      "kunci": "B",
+      "pembahasan": "Memakai dan mencintai produk batik lokal dengan bangga membantu perajin batik tetap berkarya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7c-pg-07",
+      "indikator": "Mengenali nilai cinta lingkungan",
+      "soal": "Tradisi bersih desa dengan menanam pohon dan membersihkan sungai mencerminkan nilai ....",
+      "pilihan": {
+        "A": "boros air",
+        "B": "merusak alam",
+        "C": "kepedulian dan cinta lingkungan",
+        "D": "kemarahan"
+      },
+      "kunci": "C",
+      "pembahasan": "Bersih desa dan menanam pohon melatih warga merawat alam tempat tinggalnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7c-pg-08",
+      "indikator": "Menghargai perbedaan tradisi",
+      "soal": "Ketika menyaksikan tarian adat dari luar Pulau Jawa pada acara pentas sekolah, sikap kita yang baik adalah ....",
+      "pilihan": {
+        "A": "menertawakan gerakan penarinya",
+        "B": "pulang sambil mengeluh",
+        "C": "melarang tarian itu tampil",
+        "D": "menonton dengan tertib dan memberi tepuk tangan penghargaan"
+      },
+      "kunci": "D",
+      "pembahasan": "Memberi apresiasi dengan sopan menumbuhkan rasa persatuan dalam keberagaman.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-7c-pg-09",
+      "indikator": "Menghubungkan tradisi dengan musyawarah",
+      "soal": "Sebelum menentukan panitia lomba 17 Agustus di kampung, warga berkumpul di balai RT untuk berdiskusi. Kegiatan ini menanamkan nilai ....",
+      "pilihan": {
+        "A": "musyawarah untuk mufakat",
+        "B": "memaksakan kehendak sendiri",
+        "C": "bekerja sendirian",
+        "D": "menghindari tanggung jawab"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdiskusi bersama di tingkat kampung meneladani nilai musyawarah dan demokrasi.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7c-pg-10",
+      "indikator": "Membandingkan Ngayuh dan Sambatan",
+      "soal": "Di Bali ada tradisi bergotong royong bernama 'Ngayah', sedangkan di Jawa ada tradisi membangun rumah bersama bernama 'Sambatan'. Persamaan keduanya adalah ....",
+      "pilihan": {
+        "A": "sama-sama memaksa warga membayar mahal",
+        "B": "sama-sama mengutamakan kebersamaan dan tolong-menolong sukarela",
+        "C": "hanya boleh diikuti orang tua saja",
+        "D": "sama-sama dilakukan di tengah laut"
+      },
+      "kunci": "B",
+      "pembahasan": "Walau berbeda nama daerah, Ngayah dan Sambatan berakar pada nilai gotong royong yang sama.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7c-pg-11",
+      "indikator": "Mengenali kearifan lokal pelestarian air",
+      "soal": "Beberapa kampung adat melarang warganya menebang pohon sembarangan di hutan dekat mata air. Tujuan kearifan lokal ini adalah ....",
+      "pilihan": {
+        "A": "agar hutan menjadi gelap",
+        "B": "supaya warga kehabisan kayu bakar",
+        "C": "menjaga sumber mata air bersih tetap mengalir dan mencegah longsor",
+        "D": "agar tidak ada burung yang hinggap"
+      },
+      "kunci": "C",
+      "pembahasan": "Akar pepohonan menjaga cadangan air tanah dan menahan tanah agar tidak longsor.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7c-pg-12",
+      "indikator": "Mengenali peran bahasa daerah sebagai budaya",
+      "soal": "Membiasakan berbicara memakai Bahasa Jawa krama yang santun kepada kakek dan nenek di rumah merupakan pelestarian nilai ....",
+      "pilihan": {
+        "A": "kecepatan berbicara",
+        "B": "olahraga lari",
+        "C": "ilmu hitung",
+        "D": "kesopanan (unggah-ungguh) dan bahasa daerah"
+      },
+      "kunci": "D",
+      "pembahasan": "Bahasa daerah dan unggah-ungguh adalah warisan adab yang menghormati orang tua.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7c-pg-13",
+      "indikator": "Mengenali manfaat permainan tradisional",
+      "soal": "Bermain gobak sodor atau engklek bersama teman di sore hari tidak hanya melestarikan tradisi, tetapi juga melatih ....",
+      "pilihan": {
+        "A": "kesehatan tubuh, kejujuran aturan, dan kerja sama dengan teman",
+        "B": "kebiasaan menatap layar HP terlalu lama",
+        "C": "sikap malas bergerak",
+        "D": "sikap tidak mau menyapa tetangga"
+      },
+      "kunci": "A",
+      "pembahasan": "Permainan tradisional menuntut gerak fisik langsung, sportivitas, dan interaksi sosial.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7c-pg-14",
+      "indikator": "Memilih sikap saat makan bersama tradisi kenduri",
+      "soal": "Dalam tradisi makan bersama seperti 'Megibung' di Bali atau kenduri di Jawa, nilai sosial yang paling terasa adalah ....",
+      "pilihan": {
+        "A": "berebut makanan paling banyak untuk diri sendiri",
+        "B": "kesetaraan, kebersamaan, dan berbagi makanan secara rukun",
+        "C": "tidak mau duduk bersama teman",
+        "D": "menyisakan makanan di piring"
+      },
+      "kunci": "B",
+      "pembahasan": "Makan bersama dalam satu wadah/acara mempererat rasa persaudaraan tanpa membeda-bedakan status.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7c-pg-15",
+      "indikator": "Mengenali kearifan lokal tidak merusak",
+      "soal": "Manakah contoh kebiasaan modern yang TETAP menjaga nilai tradisi positif di masyarakat?",
+      "pilihan": {
+        "A": "Membunyikan petasan dekat rumah warga yang sakit",
+        "B": "Membuang sampah acara hajatan ke selokan",
+        "C": "Mengajak teman lintas daerah menonton pertunjukan seni tradisional dan membagikannya dengan sopan",
+        "D": "Melupakan semua lagu daerah karena dianggap kuno"
+      },
+      "kunci": "C",
+      "pembahasan": "Memperkenalkan seni tradisi secara santun lewat kegiatan sekolah atau media positif menjaga budaya tetap dikenal.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7c-pg-16",
+      "indikator": "Menunjukkan sikap adil dalam tradisi",
+      "soal": "Saat pembagian tugas pementasan tari tradisional di kelas 3, setiap siswa diberi peran sesuai kemampuan. Sikap ini mencerminkan nilai ....",
+      "pilihan": {
+        "A": "pilih kasih",
+        "B": "sombong",
+        "C": "egois",
+        "D": "keadilan dan saling menghargai"
+      },
+      "kunci": "D",
+      "pembahasan": "Pembagian tugas yang adil membuat seluruh anggota kelompok merasa dihargai.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-7c-pg-17",
+      "indikator": "Menganalisis perubahan tradisi yang baik",
+      "soal": "Pada acara syukuran desa di Sidoarjo, dahulu makanan dibungkus plastik sekali pakai yang sulit terurai. Kini panitia menggantinya dengan besek bambu atau daun pisang. Perubahan ini baik karena ....",
+      "pilihan": {
+        "A": "tradisi kebersamaan tetap berjalan sekaligus menjaga kelestarian alam dari sampah plastik",
+        "B": "membuat warga berhenti menghadiri acara",
+        "C": "menambah jumlah sampah plastik di sungai",
+        "D": "menghilangkan rasa syukur warga"
+      },
+      "kunci": "A",
+      "pembahasan": "Menggunakan bahan alami ramah lingkungan seperti daun pisang/besek bambu menguatkan nilai cinta alam dalam tradisi.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-7c-pg-18",
+      "indikator": "Menyelesaikan dilema pelestarian budaya",
+      "soal": "Sebagian anak lebih mengenal lagu populer luar negeri daripada lagu daerah Jawa Timur seperti 'Rek Ayo Rek' atau 'Tanjung Perak'. Langkah paling bijak yang bisa dilakukan di sekolah adalah ....",
+      "pilihan": {
+        "A": "melarang siswa mendengarkan semua musik",
+        "B": "memperkenalkan dan menyanyikan lagu daerah dengan cara kreatif dan gembira di kelas seni",
+        "C": "memarahi siswa yang suka musik",
+        "D": "menghapus pelajaran seni dan budaya"
+      },
+      "kunci": "B",
+      "pembahasan": "Memperkenalkan budaya lokal dengan cara menyenangkan membuat anak tertarik melestarikannya.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-7c-pg-19",
+      "indikator": "Menilai tradisi yang harus dihindari jika tidak aman",
+      "soal": "Bagaimana sikap bijak kita terhadap kebiasaan lama yang ternyata membahayakan keselamatan (misalnya menyalakan petasan besar di kerumunan)?",
+      "pilihan": {
+        "A": "Tetap melakukannya diam-diam di tengah jalan",
+        "B": "Memaksa adik kecil menyalakan petasan",
+        "C": "Meninggalkan kebiasaan berbahaya tersebut dan memilih perayaan yang aman serta bermanfaat",
+        "D": "Menganggap keselamatan tidak penting"
+      },
+      "kunci": "C",
+      "pembahasan": "Kita melestarikan tradisi yang bernilai luhur, aman, dan membawa kebaikan bersama.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-7c-pg-20",
+      "indikator": "Menyimpulkan manfaat nilai tradisi bagi bangsa",
+      "soal": "Jika nilai gotong royong, syukur, dan musyawarah dari tradisi daerah terus dijaga oleh seluruh rakyat Indonesia, dampak terbesarnya bagi bangsa adalah ....",
+      "pilihan": {
+        "A": "setiap daerah saling menutup diri",
+        "B": "hilangnya kemajuan teknologi",
+        "C": "semua tradisi berubah menjadi sama persis",
+        "D": "masyarakat menjadi lebih rukun, kuat menghadapi tantangan, dan tetap berjati diri"
+      },
+      "kunci": "D",
+      "pembahasan": "Nilai luhur tradisi memperkuat persatuan bangsa dan jati diri di tengah kemajuan zaman.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-7c-ur-01",
+      "indikator": "Menyebutkan 4 nilai luhur tradisi",
+      "soal": "Sebutkan empat nilai luhur yang sering terkandung dalam tradisi masyarakat Indonesia!",
+      "skor": 8,
+      "kunci": "Rasa syukur kepada Tuhan, gotong royong, silaturahmi/kebersamaan, musyawarah, dan cinta lingkungan.",
+      "pedoman": "Setiap nilai benar skor 2 (maksimal 8).",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7c-ur-02",
+      "indikator": "Menjelaskan kearifan lokal",
+      "soal": "Apa yang dimaksud dengan kearifan lokal? Berikan 1 contohnya di lingkungan sekitar!",
+      "skor": 10,
+      "kunci": "Kebijaksanaan hidup masyarakat setempat yang selaras dengan alam dan sosialnya. Contoh: kerja bakti bersih selokan sebelum musim hujan atau menjaga pohon dekat mata air.",
+      "pedoman": "Pengertian skor 6, contoh skor 4.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7c-ur-03",
+      "indikator": "Menjelaskan nilai gotong royong di rumah/kampung",
+      "soal": "Ceritakan satu contoh kegiatan gotong royong (seperti rewang atau kerja bakti) yang pernah kamu lihat di kampungmu!",
+      "skor": 10,
+      "kunci": "Contoh: Warga bergotong royong membersihkan selokan kampung pada hari Minggu atau ibu-ibu rewang memasak saat tetangga hajatan.",
+      "pedoman": "Contoh relevan dan jelas skor 10.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7c-ur-04",
+      "indikator": "Menjelaskan pentingnya silaturahmi",
+      "soal": "Mengapa tradisi saling mengunjungi dan bermaaf-maafan saat hari raya sangat baik bagi masyarakat?",
+      "skor": 10,
+      "kunci": "Karena mempererat persaudaraan (silaturahmi), menghilangkan kesalahpahaman, dan menciptakan kerukunan bertetangga.",
+      "pedoman": "Alasan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7c-ur-05",
+      "indikator": "Menyebutkan cara melestarikan budaya",
+      "soal": "Tuliskan tiga cara nyata yang dapat dilakukan siswa kelas 3 untuk ikut melestarikan budaya daerah!",
+      "skor": 12,
+      "kunci": "1. Bangga memakai batik daerah. 2. Mempelajari lagu atau permainan tradisional. 3. Menggunakan bahasa daerah secara sopan dan menikmati makanan lokal.",
+      "pedoman": "Setiap cara tepat skor 4.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-7c-ur-06",
+      "indikator": "Menyebutkan manfaat permainan tradisional",
+      "soal": "Sebutkan dua manfaat bermain permainan tradisional (seperti engklek atau gobak sodor) bersama teman!",
+      "skor": 10,
+      "kunci": "1. Membuat tubuh sehat karena banyak bergerak. 2. Melatih sportivitas, kerja sama, dan kerukunan dengan teman.",
+      "pedoman": "Setiap manfaat tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7c-ur-07",
+      "indikator": "Menyikapi perbedaan tradisi",
+      "soal": "Bagaimana sikap yang benar jika ada temanmu yang berasal dari luar daerah menceritakan tradisi kampung halamannya yang berbeda?",
+      "skor": 10,
+      "kunci": "Mendengarkan dengan sopan, menghargai tradisi daerahnya, tidak mengejek, dan saling berbagi cerita budaya.",
+      "pedoman": "Sikap sopan dan menghargai skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7c-ur-08",
+      "indikator": "Menghubungkan tradisi dengan cinta lingkungan",
+      "soal": "Mengapa memakai daun pisang atau besek bambu sebagai bungkus makanan syukuran lebih baik bagi lingkungan daripada plastik sekali pakai?",
+      "skor": 10,
+      "kunci": "Karena daun pisang dan bambu alami sehingga mudah terurai oleh tanah dan tidak mencemari lingkungan.",
+      "pedoman": "Penjelasan ramah lingkungan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7c-ur-09",
+      "indikator": "Menggali nilai musyawarah",
+      "soal": "Bagaimana cara warga kampung memutuskan jadwal kerja bakti atau perlombaan 17 Agustus agar semua sepakat?",
+      "skor": 8,
+      "kunci": "Dengan mengadakan musyawarah warga sehingga dicapai kesepakatan bersama (mufakat).",
+      "pedoman": "Menyebutkan musyawarah skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-7c-ur-10",
+      "indikator": "Refleksi pelestarian budaya di sekolah",
+      "soal": "Jika kelasmu mengadakan pekan budaya daerah, permainan atau makanan tradisional Sidoarjo apa yang ingin kamu kenalkan dan mengapa?",
+      "skor": 12,
+      "kunci": "Contoh: Ingin mengenalkan kue lumpur atau kerupuk udang serta permainan engklek/congklak, karena lezat, seru dimainkan bersama, dan menjadi kebanggaan daerah.",
+      "pedoman": "Menyebutkan budaya/makanan lokal (6) dan alasan positif yang jelas (6).",
+      "jumlahGaris": 3
+    }
+  ]
+}

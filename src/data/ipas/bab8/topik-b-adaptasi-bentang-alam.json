@@ -1,0 +1,531 @@
+{
+  "id": "ipas-bab8-b",
+  "mapelId": "ipas",
+  "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+  "babNo": 8,
+  "babJudul": "Bentang Alam Indonesia",
+  "subBabNo": 2,
+  "subBabKode": "Topik B & C",
+  "subBabJudul": "Adaptasi Manusia dan Budaya terhadap Bentang Alam",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku IPAS SD/MI Kelas III (Amalia Fitri, dkk., Kemendikbudristek 2022) Bab 8 Topik B & C serta CP Fase B SK BSKAP 032/H/KR/2024.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B: Peserta didik mendeskripsikan bagaimana manusia beradaptasi (bentuk rumah, pakaian, makanan, kebiasaan) terhadap bentang alam tempat tinggal dan pengaruhnya terhadap keberagaman budaya."
+  ],
+  "atp": [
+    "Menjelaskan pengertian adaptasi manusia terhadap kondisi alam sekitar.",
+    "Membandingkan bentuk rumah, jenis pakaian, dan kebiasaan masyarakat di daerah pantai/pesisir, dataran rendah, serta pegunungan.",
+    "Menjelaskan bagaimana kondisi bentang alam memengaruhi keragaman makanan, rumah adat, dan budaya Indonesia."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Adaptasi",
+      "arti": "Penyesuaian diri makhluk hidup (termasuk manusia) terhadap keadaan lingkungan tempat tinggalnya agar nyaman dan aman.",
+      "contoh": "Penduduk pegunungan memakai jaket tebal sebagai bentuk adaptasi terhadap udara dingin."
+    },
+    {
+      "istilah": "Rumah Panggung",
+      "arti": "Rumah yang lantainya ditinggikan memakai tiang agar aman dari pasang air laut, banjir sungai, atau hewan liar.",
+      "contoh": "Banyak rumah di pesisir pantai atau tepi sungai besar dibangun berbentuk rumah panggung."
+    },
+    {
+      "istilah": "Ventilasi",
+      "arti": "Lubang angin pada dinding atau atas jendela agar udara segar keluar masuk dengan lancar.",
+      "contoh": "Rumah di dataran rendah Sidoarjo memiliki banyak jendela dan ventilasi agar tidak pengap."
+    },
+    {
+      "istilah": "Terasering",
+      "arti": "Pertanian bertingkat-tingkat seperti tangga di lereng bukit atau pegunungan untuk mencegah tanah longsor.",
+      "contoh": "Petani di lereng gunung menanam padi dan sayuran memakai sistem terasering."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa saat kita berkunjung ke kawasan pegunungan seperti Tretes atau Batu kita memakai jaket tebal, sedangkan di Porong kita memakai kaus katun tipis?",
+    "Mengapa banyak rumah di pesisir pantai dan tepi sungai di Kalimantan dibangun tinggi seperti panggung?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Cara Manusia Beradaptasi dengan Bentang Alam (Topik B)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Mengapa Kebiasaan Manusia Berbeda di Tiap Bentang Alam?",
+      "berurut": false,
+      "item": [
+        "Adaptasi adalah kemampuan manusia menyesuaikan cara hidup (pakaian, bentuk rumah, alat transportasi, pekerjaan) dengan suhu dan bentuk alam sekitarnya.",
+        "Tujuannya agar manusia tetap sehat, aman, nyaman, dan tercukupi kebutuhan hidupnya."
+      ]
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Adaptasi Manusia di Tiga Bentang Alam",
+      "header": [
+        "Aspek Adaptasi",
+        "Pantai / Pesisir",
+        "Dataran Rendah (Contoh: Sidoarjo)",
+        "Dataran Tinggi / Pegunungan"
+      ],
+      "baris": [
+        [
+          "Suhu Udara",
+          "Panas dan berangin laut",
+          "Hangat hingga panas",
+          "Sejuk hingga dingin"
+        ],
+        [
+          "Pakaian Nyaman",
+          "Kain katun tipis, menyerap keringat, lengan pendek",
+          "Baju ringan, tidak terlalu tebal",
+          "Jaket, sweter, kain wol tebal agar hangat"
+        ],
+        [
+          "Ciri Rumah",
+          "Banyak ventilasi, atap tinggi, sebagian berbentuk rumah panggung",
+          "Jendela cukup lebar untuk sirkulasi udara",
+          "Jendela lebih kecil/tertutup rapat, atap rendah agar udara hangat terjaga"
+        ],
+        [
+          "Transportasi & Pertanian",
+          "Perahu nelayan, perahu tambak",
+          "Sepeda, motor, mobil di jalan datar; sawah datar",
+          "Jalan berkelok menanjak; sawah terasering (bertingkat)"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-adaptasi-alam"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pengaruh Bentang Alam terhadap Keberagaman Budaya (Topik C)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Alam Melahirkan Keragaman Makanan, Rumah Adat, dan Tradisi",
+      "berurut": false,
+      "item": [
+        "Makanan khas: daerah pesisir seperti Sidoarjo kaya olahan ikan bandeng, udang, dan kupang; daerah pegunungan kaya olahan sayuran, kentang, dan buah apel.",
+        "Rumah adat: daerah tepi sungai/rawa membuat rumah panggung (seperti Rumah Lamin/Bubungan Tinggi); daerah dingin Papua membuat rumah Honai beratap jerami rendah dan hangat.",
+        "Tradisi dan alat musik: di daerah kaya bambu lahir alat musik angklung dan calung; di pesisir lahir tradisi petik laut / nyadran."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Mengenal Terasering di Lereng Gunung",
+      "isi": "Jika petani menanam di tanah lereng gunung yang miring tanpa dibuat bertingkat (terasering), air hujan deras dapat mengikis tanah subur dan memicu erosi atau tanah longsor!"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Uji Adaptasi Lingkungan!",
+      "pertanyaan": "Jika sebuah desa berada di dekat sungai besar yang airnya sering meluap saat musim hujan, model rumah apa yang paling aman dibangun masyarakatnya?",
+      "petunjuk": "Bagian lantai rumah dibuat lebih tinggi dari permukaan tanah.",
+      "jawaban": "Rumah panggung agar air luapan tidak langsung masuk ke dalam ruang tempat tinggal."
+    }
+  ],
+  "tahukahKamu": "Rumah adat Honai di pegunungan Papua dibuat berbentuk bundar tanpa jendela lebar dan beratap jerami tebal. Bentuk unik ini bukan tanpa alasan — desain tersebut menahan hawa dingin pegunungan agar penghuninya tetap hangat!",
+  "rangkuman": [
+    "Adaptasi adalah penyesuaian cara hidup manusia (pakaian, rumah, makanan, transportasi) terhadap kondisi bentang alamnya.",
+    "Di daerah panas (pantai/dataran rendah) manusia memakai pakaian tipis menyerap keringat dan rumah berventilasi lebar; di pegunungan dingin memakai pakaian tebal dan rumah hangat.",
+    "Petani di lereng pegunungan membuat sawah bertingkat (terasering) untuk menahan erosi dan longsor.",
+    "Perbedaan bentang alam melahirkan kekayaan budaya Indonesia, mulai dari rumah adat, makanan khas, hingga tradisi lokal."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas III",
+      "penulis": "Amalia Fitri, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 8 Topik B & C Bentang Alam Indonesia",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-adaptasi-alam",
+      "file": "",
+      "caption": "Perbandingan adaptasi pakaian, bentuk rumah, dan pertanian di pantai, dataran rendah, serta pegunungan.",
+      "alt": "Ilustrasi adaptasi rumah panggung pantai, rumah dataran rendah, dan rumah serta terasering pegunungan",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "ipas-8b-pg-01",
+      "indikator": "Menjelaskan arti adaptasi",
+      "soal": "Penyesuaian diri manusia terhadap kondisi lingkungan alam tempat tinggalnya agar nyaman dan aman disebut ....",
+      "pilihan": {
+        "A": "adaptasi",
+        "B": "rekreasi",
+        "C": "kompetisi",
+        "D": "transportasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Adaptasi adalah proses penyesuaian diri manusia dan makhluk hidup terhadap lingkungannya.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8b-pg-02",
+      "indikator": "Memilih pakaian di pegunungan",
+      "soal": "Penduduk yang tinggal di daerah pegunungan bersuhu dingin biasa mengenakan pakaian berupa ....",
+      "pilihan": {
+        "A": "kaus tanpa lengan yang sangat tipis",
+        "B": "jaket, sweter, atau kain tebal",
+        "C": "baju renang plastik",
+        "D": "topi pantai setiap tidur"
+      },
+      "kunci": "B",
+      "pembahasan": "Pakaian tebal membantu menjaga suhu tubuh tetap hangat di udara pegunungan yang dingin.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8b-pg-03",
+      "indikator": "Memilih pakaian di pesisir pantai",
+      "soal": "Karena udara di pesisir pantai Sidoarjo terasa hangat hingga panas, bahan pakaian yang paling nyaman dipakai sehari-hari adalah ....",
+      "pilihan": {
+        "A": "mantel bulu tebal",
+        "B": "jaket kulit berlapis",
+        "C": "kain katun tipis yang mudah menyerap keringat",
+        "D": "jas hujan karet"
+      },
+      "kunci": "C",
+      "pembahasan": "Kain katun tipis menyerap keringat dan membuat tubuh tetap sejuk saat cuaca panas.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8b-pg-04",
+      "indikator": "Mengenali rumah panggung",
+      "soal": "Rumah yang lantainya ditinggikan di atas tiang kayu untuk menghindari pasang air atau luapan sungai disebut ....",
+      "pilihan": {
+        "A": "rumah kaca",
+        "B": "rumah bawah tanah",
+        "C": "apartemen beton",
+        "D": "rumah panggung"
+      },
+      "kunci": "D",
+      "pembahasan": "Rumah panggung banyak dibangun masyarakat di dekat pantai, rawa, atau tepi sungai besar.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8b-pg-05",
+      "indikator": "Mengenali fungsi ventilasi rumah",
+      "soal": "Lubang angin di atas jendela atau dinding rumah yang berfungsi untuk keluar-masuknya udara segar disebut ....",
+      "pilihan": {
+        "A": "ventilasi",
+        "B": "fondasi",
+        "C": "terasering",
+        "D": "pagar"
+      },
+      "kunci": "A",
+      "pembahasan": "Ventilasi melancarkan pertukaran udara agar rumah di daerah hangat tidak pengap.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8b-pg-06",
+      "indikator": "Mengenal sistem terasering",
+      "soal": "Lahan pertanian yang dibuat bertingkat-tingkat seperti tangga di lereng pegunungan disebut ....",
+      "pilihan": {
+        "A": "tambak",
+        "B": "terasering",
+        "C": "pelabuhan",
+        "D": "jalan tol"
+      },
+      "kunci": "B",
+      "pembahasan": "Terasering menata lahan miring menjadi bertingkat agar air tertahan dan tanah tidak mudah longsor.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8b-pg-07",
+      "indikator": "Mengenali rumah adat Honai",
+      "soal": "Rumah adat Honai yang berbentuk bundar, beratap jerami rendah, dan tahan hawa dingin pegunungan berasal dari ....",
+      "pilihan": {
+        "A": "Jawa Timur",
+        "B": "Bali",
+        "C": "Papua",
+        "D": "Sumatera Barat"
+      },
+      "kunci": "C",
+      "pembahasan": "Honai adalah rumah adat masyarakat pegunungan di Papua yang dirancang menahan suhu dingin.",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8b-pg-08",
+      "indikator": "Mengenali alat transportasi perairan",
+      "soal": "Masyarakat yang tinggal di tepi sungai besar di Kalimantan banyak menggunakan perahu atau klotok sebagai ....",
+      "pilihan": {
+        "A": "hiasan taman",
+        "B": "alat ukur berat",
+        "C": "penanda arah angin",
+        "D": "alat transportasi utama sehari-hari"
+      },
+      "kunci": "D",
+      "pembahasan": "Sungai lebar di Kalimantan berfungsi sebagai jalur transportasi air memakai perahu bermotor (klotok).",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-8b-pg-09",
+      "indikator": "Menjelaskan tujuan desain rumah pegunungan",
+      "soal": "Mengapa rumah di daerah pegunungan yang sangat dingin biasanya memiliki jendela tidak terlalu besar dan atap lebih rendah?",
+      "pilihan": {
+        "A": "Agar udara hangat di dalam rumah tidak cepat keluar dan penghuni tidak kedinginan",
+        "B": "Karena penduduk pegunungan tidak suka cahaya matahari",
+        "C": "Supaya rumah mudah terbawa banjir laut",
+        "D": "Karena di gunung tidak ada kayu atau batu"
+      },
+      "kunci": "A",
+      "pembahasan": "Desain tertutup dan plafon lebih rendah membantu menjaga kehangatan ruangan pada malam hari yang dingin.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8b-pg-10",
+      "indikator": "Menjelaskan manfaat terasering",
+      "soal": "Manfaat utama pembuatan terasering bagi petani di lereng perbukitan adalah ....",
+      "pilihan": {
+        "A": "membuat gunung menjadi rata seperti pantai",
+        "B": "mencegah pengikisan tanah (erosi) dan tanah longsor saat hujan deras",
+        "C": "mengubah air tawar menjadi air asin",
+        "D": "memudahkan perahu nelayan berlayar"
+      },
+      "kunci": "B",
+      "pembahasan": "Undakan terasering memperlambat aliran air hujan menuruni lereng sehingga tanah subur tidak hanyut.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8b-pg-11",
+      "indikator": "Menghubungkan kuliner Sidoarjo dengan alamnya",
+      "soal": "Bandeng asap, petis udang, dan lontong kupang menjadi makanan khas Kabupaten Sidoarjo karena ....",
+      "pilihan": {
+        "A": "Sidoarjo terletak di puncak gunung berapi yang dingin",
+        "B": "semua bahan makanan diimpor dari pegunungan salju",
+        "C": "wilayah pesisir dan tambak Sidoarjo menghasilkan banyak bandeng, udang, dan kupang",
+        "D": "Sidoarjo tidak memiliki sawah atau tambak"
+      },
+      "kunci": "C",
+      "pembahasan": "Kuliner khas suatu daerah terbentuk dari bahan pangan yang paling melimpah di alam sekitarnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8b-pg-12",
+      "indikator": "Membandingkan bentuk jalan di dataran rendah vs gunung",
+      "soal": "Jalan raya di wilayah Porong dan Sidoarjo umumnya lurus dan datar, sedangkan jalan di daerah pegunungan dibuat berkelok-kelok agar ....",
+      "pilihan": {
+        "A": "terlihat seperti lukisan pelangi",
+        "B": "kendaraan menghabiskan bahan bakar lebih boros",
+        "C": "pejalan kaki tersesat",
+        "D": "kemiringannya tidak terlalu curam sehingga aman dilalui kendaraan"
+      },
+      "kunci": "D",
+      "pembahasan": "Jalan berkelok mengurangi kecuraman tanjakan dan turunan di medan gunung yang terjal.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8b-pg-13",
+      "indikator": "Menghubungkan bentang alam dengan alat musik",
+      "soal": "Masyarakat Jawa Barat yang tanah pegunungannya subur ditumbuhi banyak bambu melahirkan kerajinan alat musik tradisional ....",
+      "pilihan": {
+        "A": "angklung dan calung",
+        "B": "piano elektronik",
+        "C": "terompet besi",
+        "D": "drum logam"
+      },
+      "kunci": "A",
+      "pembahasan": "Ketersediaan bambu di alam pegunungan menginspirasi lahirnya alat musik bambu seperti angklung.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8b-pg-14",
+      "indikator": "Memilih bahan bangunan tahan gempa/alam",
+      "soal": "Rumah adat di beberapa wilayah Indonesia yang sering mengalami getaran gempa banyak memakai sambungan kayu lentur tanpa paku besi yang kaku. Adaptasi ini bertujuan agar rumah ....",
+      "pilihan": {
+        "A": "mudah dibongkar pencuri",
+        "B": "lebih lentur meredam guncangan sehingga tidak mudah roboh",
+        "C": "terapung di tengah laut",
+        "D": "tidak memerlukan atap"
+      },
+      "kunci": "B",
+      "pembahasan": "Konstruksi kayu tradisional dengan pasak lentur adalah kearifan lokal menghadapi wilayah rawan gempa.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8b-pg-15",
+      "indikator": "Mengidentifikasi adaptasi tanaman petani",
+      "soal": "Petani di dataran tinggi yang sejuk paling cocok menanam tanaman seperti ....",
+      "pilihan": {
+        "A": "kelapa pantai dan bakau",
+        "B": "rumput laut",
+        "C": "teh, kubis, wortel, dan kentang",
+        "D": "karang laut"
+      },
+      "kunci": "C",
+      "pembahasan": "Teh, wortel, kentang, dan kubis tumbuh subur pada suhu sejuk dataran tinggi.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8b-pg-16",
+      "indikator": "Menunjukkan sikap bijak terhadap alam",
+      "soal": "Jika kawasan pantai kehilangan hutan mangrove (bakau) akibat ditebang habis, dampak yang dialami penduduk pesisir adalah ....",
+      "pilihan": {
+        "A": "tambak ikan menjadi lebih aman dari ombak",
+        "B": "air laut berubah menjadi air tawar",
+        "C": "pantai semakin luas setiap hari",
+        "D": "daratan pantai mudah tergerus ombak (abrasi) dan tempat hidup kepiting/ikan berkurang"
+      },
+      "kunci": "D",
+      "pembahasan": "Hutan bakau menahan ombak agar tidak mengikis daratan pesisir dan melindungi ekosistem tambak.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-8b-pg-17",
+      "indikator": "Menganalisis perbedaan adaptasi dua daerah",
+      "soal": "Keluarga Rino di Porong memiliki rumah berventilasi lebar dan teras terbuka, sedangkan keluarga pamannya di lereng gunung Bromo memiliki dapur hangat yang menyatu di dalam rumah. Perbedaan ini terjadi karena ....",
+      "pilihan": {
+        "A": "masing-masing keluarga menyesuaikan bentuk rumah dengan suhu alam lingkungannya",
+        "B": "keluarga di Porong tidak menyukai makanan hangat",
+        "C": "di pegunungan tidak boleh membangun dapur",
+        "D": "hanya sebagai hiasan tanpa fungsi"
+      },
+      "kunci": "A",
+      "pembahasan": "Bentuk rumah adalah hasil adaptasi cerdas manusia terhadap suhu panas dataran rendah vs dinginnya pegunungan.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-8b-pg-18",
+      "indikator": "Menyimpulkan pengaruh alam ke budaya",
+      "soal": "Mengapa di Indonesia terdapat ribuan jenis pakaian adat, rumah adat, dan makanan tradisional yang berbeda-beda?",
+      "pilihan": {
+        "A": "Karena setiap daerah tidak saling mengenal",
+        "B": "Karena kondisi bentang alam, iklim, serta sumber daya alam tiap daerah berbeda sehingga melahirkan adaptasi budaya unik",
+        "C": "Karena tidak ada bahasa persatuan",
+        "D": "Karena semua bahan makanan hanya ada di satu kota"
+      },
+      "kunci": "B",
+      "pembahasan": "Keragaman geografis Indonesia (pantai, sungai, dataran, gunung) mendorong keberagaman budaya yang kaya.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-8b-pg-19",
+      "indikator": "Memprediksi risiko pembangunan tanpa adaptasi",
+      "soal": "Apa risiko yang bisa terjadi jika membangun perumahan di daerah cekungan rendah dekat sungai tanpa meninggikan bangunan dan tanpa saluran air yang baik?",
+      "pilihan": {
+        "A": "Rumah akan selalu sejuk seperti di puncak gunung",
+        "B": "Air hujan otomatis menguap sebelum menyentuh tanah",
+        "C": "Rumah sangat rawan tergenang banjir saat curah hujan tinggi atau sungai meluap",
+        "D": "Tanaman padi tumbuh di dalam ruang tamu"
+      },
+      "kunci": "C",
+      "pembahasan": "Membangun tempat tinggal tanpa memperhatikan bentuk alam dan drainase menimbulkan risiko banjir.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-8b-pg-20",
+      "indikator": "Menilai kebiasaan berpakaian saat berwisata",
+      "soal": "Siswa kelas 3 dari Porong akan berkemah edukatif di daerah dataran tinggi bersuhu 16°C pada malam hari. Persiapan adaptasi paling tepat yang harus dibawa adalah ....",
+      "pilihan": {
+        "A": "baju tipis tanpa lengan dan celana pendek saja",
+        "B": "papan selancar pantai",
+        "C": "kipas angin besar",
+        "D": "jaket hangat, kaus kaki tebal, selimut, dan penutup kepala"
+      },
+      "kunci": "D",
+      "pembahasan": "Membawa perlengkapan hangat adalah bentuk adaptasi cepat menghadapi suhu dingin dataran tinggi.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-8b-ur-01",
+      "indikator": "Menjelaskan arti adaptasi",
+      "soal": "Apa yang dimaksud dengan adaptasi manusia terhadap bentang alam?",
+      "skor": 8,
+      "kunci": "Penyesuaian cara hidup manusia (seperti pakaian, bentuk rumah, makanan, dan pekerjaan) agar aman dan nyaman sesuai kondisi alam sekitarnya.",
+      "pedoman": "Pengertian dan contoh singkat tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-8b-ur-02",
+      "indikator": "Membandingkan pakaian pantai dan gunung",
+      "soal": "Jelaskan perbedaan jenis pakaian yang nyaman dipakai di daerah pantai yang panas dan di daerah pegunungan yang dingin!",
+      "skor": 10,
+      "kunci": "Di pantai memakai kain tipis/katun yang menyerap keringat; di pegunungan memakai jaket, sweter, atau kain tebal untuk menjaga kehangatan tubuh.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-8b-ur-03",
+      "indikator": "Menjelaskan rumah panggung",
+      "soal": "Mengapa penduduk di kawasan pesisir atau tepi sungai besar banyak membangun rumah berbentuk rumah panggung?",
+      "skor": 10,
+      "kunci": "Agar lantai rumah berada lebih tinggi sehingga aman dari air pasang laut, luapan banjir sungai, maupun hewan liar.",
+      "pedoman": "Alasan keselamatan dari air/pasang tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-8b-ur-04",
+      "indikator": "Menjelaskan fungsi ventilasi",
+      "soal": "Mengapa rumah di dataran rendah yang hangat seperti Sidoarjo sebaiknya memiliki cukup banyak jendela dan ventilasi?",
+      "skor": 8,
+      "kunci": "Agar udara segar mudah keluar masuk sehingga ruangan terasa sejuk dan tidak pengap.",
+      "pedoman": "Penjelasan sirkulasi udara tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-8b-ur-05",
+      "indikator": "Menjelaskan rumah adat Honai",
+      "soal": "Dari daerah manakah rumah adat Honai berasal, dan mengapa bentuknya dibuat bundar serta beratap jerami rendah?",
+      "skor": 10,
+      "kunci": "Dari pegunungan Papua; dibuat bundar dan rendah agar mampu menahan hawa dingin pegunungan sehingga penghuninya tetap hangat.",
+      "pedoman": "Daerah asal skor 4, fungsi bentuk tahan dingin skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-8b-ur-06",
+      "indikator": "Menjelaskan sistem terasering",
+      "soal": "Apa yang dimaksud dengan pertanian terasering dan mengapa petani lereng gunung membuatnya?",
+      "skor": 10,
+      "kunci": "Pertanian bertingkat-tingkat seperti tangga di lereng bukit/gunung untuk menahan aliran air hujan serta mencegah erosi dan tanah longsor.",
+      "pedoman": "Pengertian skor 5, manfaat cegah erosi/longsor skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-8b-ur-07",
+      "indikator": "Menghubungkan alam dan makanan khas",
+      "soal": "Berikan masing-masing 1 contoh makanan khas yang dipengaruhi alamnya: (a) daerah pesisir Sidoarjo, (b) daerah dataran tinggi pegunungan!",
+      "skor": 10,
+      "kunci": "(a) Bandeng asap / lontong kupang / petis udang. (b) Olahan kentang, wortel, jagung bakar, atau apel pegunungan.",
+      "pedoman": "Masing-masing contoh sesuai daerah skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-8b-ur-08",
+      "indikator": "Menjelaskan jalan berkelok pegunungan",
+      "soal": "Mengapa jalan raya di kawasan pegunungan tidak dibuat lurus tegak langsung ke puncak, melainkan berkelok-kelok?",
+      "skor": 10,
+      "kunci": "Agar jalan tidak terlalu curam atau terjal sehingga kendaraan bermotor aman menanjak dan menurun.",
+      "pedoman": "Alasan keselamatan/kemiringan tepat skor 10.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "ipas-8b-ur-09",
+      "indikator": "Menyebutkan peran hutan bakau",
+      "soal": "Apa manfaat penting menanam dan menjaga hutan bakau (mangrove) di kawasan pantai pesisir timur Sidoarjo?",
+      "skor": 12,
+      "kunci": "Menahan ombak agar pantai dan tambak tidak terkikis abrasi serta menjadi tempat berlindung ikan, udang, dan kepiting.",
+      "pedoman": "Cegah abrasi skor 6, pelindung ekosistem laut/tambak skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "ipas-8b-ur-10",
+      "indikator": "Menghubungkan bentang alam dengan budaya",
+      "soal": "Jelaskan dengan kalimatmu sendiri bagaimana bentang alam dapat memengaruhi kebiasaan dan budaya masyarakat!",
+      "skor": 12,
+      "kunci": "Kondisi alam (panas/dingin, laut/gunung) menentukan jenis bahan pangan, bentuk rumah, pakaian, alat transportasi, hingga tradisi syukur dan kesenian warga daerah itu.",
+      "pedoman": "Menjelaskan kaitan alam dengan minimal 2 unsur budaya skor 12.",
+      "jumlahGaris": 3
+    }
+  ]
+}

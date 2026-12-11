@@ -426,6 +426,7 @@
 
 /* On-screen A4 paper preview container */
 .a4-preview-sheet {
+  position: relative;
   width: 210mm;
   max-width: 100%;
   min-height: 297mm;
@@ -435,6 +436,24 @@
   color: #000000;
   border: 1px solid #cbd5e1;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+
+.print-watermark-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 0;
+  opacity: 0.08;
+  user-select: none;
+}
+
+.print-document-content {
+  position: relative;
+  z-index: 1;
 }
 
 @media (max-width: 900px) {
@@ -449,15 +468,15 @@
   size: A4 portrait;
   margin: 20mm 15mm 20mm 20mm;
   @bottom-left {
-    content: "Dunia Belajar Kotak — Mau Pintar (Kelas 3 Semester Genap)";
+    content: "Hak Cipta © Mau Pintar Bimbingan Belajar — Modul Pendamping Kelas 3 Genap";
     font-family: "Times New Roman", Times, serif;
-    font-size: 9pt;
+    font-size: 8.5pt;
     color: #333333;
   }
   @bottom-right {
     content: "Halaman " counter(page) " dari " counter(pages);
     font-family: "Times New Roman", Times, serif;
-    font-size: 9pt;
+    font-size: 8.5pt;
     color: #333333;
   }
 }
@@ -471,8 +490,8 @@
     font-size: 11pt !important;
     margin: 0 !important;
     padding: 0 !important;
-    -webkit-print-color-adjust: economy;
-    print-color-adjust: economy;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   .no-print {
@@ -502,6 +521,19 @@
     margin: 0 !important;
     border: none !important;
     box-shadow: none !important;
+  }
+
+  .print-watermark-layer {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: translate(-50%, -50%) !important;
+    width: 115mm !important;
+    height: auto !important;
+    opacity: 0.085 !important;
+    z-index: 0 !important;
   }
 
   .print-document {

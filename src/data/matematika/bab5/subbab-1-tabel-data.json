@@ -1,14 +1,14 @@
 {
-  "id": "mat-bab6-1",
+  "id": "mat-bab5-1",
   "mapelId": "matematika",
   "mapel": "Matematika",
-  "babNo": 6,
-  "babJudul": "Penyajian Data dalam Tabel dan Piktogram",
+  "babNo": 5,
+  "babJudul": "Penyajian Data dalam Tabel",
   "subBabNo": 1,
-  "subBabKode": "Sub Bab 1",
+  "subBabKode": "Bab 5",
   "subBabJudul": "Membaca dan Membuat Tabel Data",
-  "verifikasi": false,
-  "catatanVerifikasi": "Mengacu pada CP Fase B Elemen Analisis Data SK BSKAP No. 032/H/KR/2024. Nomor bab dan halaman menunggu PDF buku sekolah.",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada Matematika untuk SD/MI Kelas III (Susanto, dkk., Kemendikbudristek 2022) Bab 5 Hal. 191–224 dan SK BSKAP No. 032/H/KR/2024 Fase B Elemen Analisis Data.",
   "cp": [
     "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Analisis Data dan Peluang: Peserta didik dapat mengurutkan, membandingkan, menyajikan, dan menganalisis data dalam bentuk tabel, piktogram, dan diagram sederhana."
   ],
@@ -151,12 +151,12 @@
   "sumber": [
     {
       "jenis": "buku",
-      "judul": "Matematika untuk SD/MI Kelas III (Semester Genap)",
-      "penulis": "Tim Gakko Tosho / Susanto, dkk.",
-      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "judul": "Matematika untuk SD/MI Kelas III",
+      "penulis": "Susanto, dkk.",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
       "tahun": 2022,
       "kurikulum": "Kurikulum Merdeka (Fase B)",
-      "halaman": "Bab Tabel dan Grafik (nomor halaman menunggu verifikasi PDF resmi)",
+      "halaman": "Bab 5 Penyajian Data dalam Tabel (Hal. 191–224)",
       "url": "https://buku.kemdikbud.go.id/"
     }
   ],
@@ -173,7 +173,7 @@
   ],
   "pilgan": [
     {
-      "id": "mat-6-1-pg-01",
+      "id": "mat-5-1-pg-01",
       "indikator": "Memahami pengertian data",
       "soal": "Informasi atau keterangan nyata yang diperoleh dari pengamatan atau bertanya langsung disebut ....",
       "pilihan": {
@@ -187,7 +187,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-6-1-pg-02",
+      "id": "mat-5-1-pg-02",
       "indikator": "Memahami pengertian tabel",
       "soal": "Susunan data yang disajikan rapi dalam bentuk baris dan kolom disebut ....",
       "pilihan": {
@@ -201,7 +201,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-6-1-pg-03",
+      "id": "mat-5-1-pg-03",
       "indikator": "Mengetahui nilai satu ikat turus",
       "soal": "Pada penghitungan data memakai turus, 1 ikat penuh (4 garis tegak dan 1 garis miring) bernilai ....",
       "pilihan": {
@@ -215,7 +215,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-6-1-pg-04",
+      "id": "mat-5-1-pg-04",
       "indikator": "Mengenal piktogram",
       "soal": "Diagram yang menyajikan banyaknya data menggunakan gambar-gambar simbol disebut ....",
       "pilihan": {
@@ -229,7 +229,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-6-1-pg-05",
+      "id": "mat-5-1-pg-05",
       "indikator": "Membaca nilai turus sederhana",
       "soal": "Jika tercatat 2 ikat turus penuh dan 2 garis tambahan, banyaknya data tersebut adalah ....",
       "pilihan": {
@@ -243,7 +243,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-6-1-pg-06",
+      "id": "mat-5-1-pg-06",
       "indikator": "Memahami arti selisih",
       "soal": "Untuk mencari selisih antara dua bilangan pada tabel, operasi hitung yang digunakan adalah ....",
       "pilihan": {
@@ -257,7 +257,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-6-1-pg-07",
+      "id": "mat-5-1-pg-07",
       "indikator": "Membaca data tabel kelas 3A",
       "soal": "Data buah favorit kelas 3: Mangga (9), Apel (6), Jeruk (11), Pisang (4). Buah yang PALING BANYAK disukai adalah ....",
       "pilihan": {
@@ -271,7 +271,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-6-1-pg-08",
+      "id": "mat-5-1-pg-08",
       "indikator": "Membaca data tersedikit",
       "soal": "Dari data warna kesukaan: Biru (8), Merah (5), Hijau (7), Kuning (3). Warna yang paling sedikit dipilih adalah ....",
       "pilihan": {
@@ -285,7 +285,7 @@
       "level": "mudah"
     },
     {
-      "id": "mat-6-1-pg-09",
+      "id": "mat-5-1-pg-09",
       "indikator": "Menghitung total data tabel",
       "soal": "Penjualan tas Tanggulangin dalam 3 hari: Senin (5), Selasa (7), Rabu (6). Jumlah tas terjual seluruhnya adalah ....",
       "pilihan": {
@@ -299,7 +299,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-6-1-pg-10",
+      "id": "mat-5-1-pg-10",
       "indikator": "Menghitung selisih dua data",
       "soal": "Data olahraga favorit: Sepak bola (12 siswa), Bulu tangkis (7 siswa). Selisih penyuka sepak bola dan bulu tangkis adalah ....",
       "pilihan": {
@@ -313,7 +313,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-6-1-pg-11",
+      "id": "mat-5-1-pg-11",
       "indikator": "Membaca piktogram skala 2",
       "soal": "Pada piktogram, 1 gambar ikan mewakili 2 ekor bandeng. Jika di baris 'Kolam A' ada 6 gambar ikan, banyak bandeng adalah ....",
       "pilihan": {
@@ -327,7 +327,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-6-1-pg-12",
+      "id": "mat-5-1-pg-12",
       "indikator": "Membaca piktogram skala 5",
       "soal": "1 gambar bintang mewakili 5 buku cerita. Jika perpustakaan punya 4 gambar bintang untuk komik sains, banyak buku tersebut adalah ....",
       "pilihan": {
@@ -341,7 +341,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-6-1-pg-13",
+      "id": "mat-5-1-pg-13",
       "indikator": "Mengubah angka ke banyak gambar",
       "soal": "Jika 1 gambar bola mewakili 3 siswa, berapa gambar bola yang harus digambar untuk mewakili 15 siswa?",
       "pilihan": {
@@ -355,7 +355,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-6-1-pg-14",
+      "id": "mat-5-1-pg-14",
       "indikator": "Membaca nilai 3 ikat turus + 4",
       "soal": "Banyaknya data yang ditunjukkan oleh 3 ikat turus penuh dan 4 garis tunggal adalah ....",
       "pilihan": {
@@ -369,7 +369,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-6-1-pg-15",
+      "id": "mat-5-1-pg-15",
       "indikator": "Mengurutkan data dari terbesar",
       "soal": "Data nilai ulangan empat siswa: Rara (85), Dito (95), Sari (80), Bayu (90). Urutan nama dari nilai tertinggi ke terendah adalah ....",
       "pilihan": {
@@ -383,7 +383,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-6-1-pg-16",
+      "id": "mat-5-1-pg-16",
       "indikator": "Mengetahui bagian wajib piktogram",
       "soal": "Hal penting yang wajib dilihat pertama kali sebelum menghitung piktogram adalah ....",
       "pilihan": {
@@ -397,7 +397,7 @@
       "level": "sedang"
     },
     {
-      "id": "mat-6-1-pg-17",
+      "id": "mat-5-1-pg-17",
       "indikator": "Mencari data yang hilang dari total",
       "soal": "Total siswa kelas 3B ada 30 anak. Yang datang naik sepeda 10 anak, diantar motor 12 anak, dan sisanya jalan kaki. Banyak siswa yang jalan kaki adalah ....",
       "pilihan": {
@@ -411,7 +411,7 @@
       "level": "sulit"
     },
     {
-      "id": "mat-6-1-pg-18",
+      "id": "mat-5-1-pg-18",
       "indikator": "Menghitung total piktogram dua baris",
       "soal": "1 gambar kue mewakili 4 kue lumpur. Pagi terjual 3 gambar kue, siang terjual 5 gambar kue. Total kue lumpur yang terjual adalah ....",
       "pilihan": {
@@ -425,7 +425,7 @@
       "level": "sulit"
     },
     {
-      "id": "mat-6-1-pg-19",
+      "id": "mat-5-1-pg-19",
       "indikator": "Menghitung selisih pada piktogram",
       "soal": "1 gambar apel mewakili 2 kg. Hari Sabtu terjual 7 gambar apel, hari Minggu terjual 4 gambar apel. Selisih penjualan kedua hari adalah ....",
       "pilihan": {
@@ -439,7 +439,7 @@
       "level": "sulit"
     },
     {
-      "id": "mat-6-1-pg-20",
+      "id": "mat-5-1-pg-20",
       "indikator": "Menentukan cara terbaik mengumpulkan data",
       "soal": "Untuk mengetahui nomor sepatu seluruh teman di kelas 3 dengan cepat dan akurat, cara terbaik adalah ....",
       "pilihan": {
@@ -455,7 +455,7 @@
   ],
   "uraian": [
     {
-      "id": "mat-6-1-ur-01",
+      "id": "mat-5-1-ur-01",
       "indikator": "Menjelaskan arti data dan tabel",
       "soal": "Apa perbedaan antara data dan tabel?",
       "skor": 8,
@@ -464,7 +464,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-6-1-ur-02",
+      "id": "mat-5-1-ur-02",
       "indikator": "Menjelaskan fungsi turus",
       "soal": "Mengapa saat menghitung dengan turus, garis ke-5 selalu dicoret miring?",
       "skor": 8,
@@ -473,7 +473,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-6-1-ur-03",
+      "id": "mat-5-1-ur-03",
       "indikator": "Menghitung nilai turus",
       "soal": "Hitung banyaknya data dari: (a) 2 ikat penuh + 4 garis, (b) 4 ikat penuh + 1 garis!",
       "skor": 10,
@@ -482,7 +482,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-6-1-ur-04",
+      "id": "mat-5-1-ur-04",
       "indikator": "Menjelaskan piktogram",
       "soal": "Apa yang dimaksud dengan piktogram (diagram gambar)?",
       "skor": 8,
@@ -491,7 +491,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-6-1-ur-05",
+      "id": "mat-5-1-ur-05",
       "indikator": "Membaca tabel hewan peliharaan",
       "soal": "Data hewan peliharaan siswa: Kucing (11), Ikan (8), Burung (5), Kelinci (6). Hewan mana yang terbanyak dan mana yang tersedikit?",
       "skor": 10,
@@ -500,7 +500,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-6-1-ur-06",
+      "id": "mat-5-1-ur-06",
       "indikator": "Menghitung total dan selisih",
       "soal": "Dari data soal nomor 5 (Kucing 11, Ikan 8, Burung 5, Kelinci 6), hitunglah: (a) total seluruh hewan, (b) selisih Kucing dan Burung!",
       "skor": 12,
@@ -509,7 +509,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-6-1-ur-07",
+      "id": "mat-5-1-ur-07",
       "indikator": "Membaca piktogram skala 3",
       "soal": "Jika 1 gambar kerupuk mewakili 3 bungkus kerupuk udang, berapa bungkus yang diwakili oleh 7 gambar kerupuk?",
       "skor": 10,
@@ -518,7 +518,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-6-1-ur-08",
+      "id": "mat-5-1-ur-08",
       "indikator": "Menentukan banyak gambar",
       "soal": "Ada 24 siswa yang suka menggambar. Jika 1 gambar kuas mewakili 4 siswa, berapa gambar kuas yang harus dibuat?",
       "skor": 10,
@@ -527,7 +527,7 @@
       "jumlahGaris": 2
     },
     {
-      "id": "mat-6-1-ur-09",
+      "id": "mat-5-1-ur-09",
       "indikator": "Mencari nilai rumpang dari total",
       "soal": "Jumlah peserta lomba mewarnai ada 25 anak. Sebanyak 9 anak dari kelas 1 dan 8 anak dari kelas 2. Sisanya dari kelas 3. Berapa anak dari kelas 3?",
       "skor": 12,
@@ -536,7 +536,7 @@
       "jumlahGaris": 3
     },
     {
-      "id": "mat-6-1-ur-10",
+      "id": "mat-5-1-ur-10",
       "indikator": "Menyusun tabel dari data mentah",
       "soal": "Catatlah daftar nilai berikut menjadi hitungan banyak siswa per nilai: 80, 90, 80, 100, 90, 80, 90, 100!",
       "skor": 12,

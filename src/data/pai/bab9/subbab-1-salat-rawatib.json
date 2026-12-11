@@ -1,0 +1,551 @@
+{
+  "id": "pai-bab9-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama dan Budi Pekerti (Islam)",
+  "agama": "islam",
+  "babNo": 9,
+  "babJudul": "Senangnya Salat Rawātib",
+  "subBabNo": 1,
+  "subBabKode": "Bab 9",
+  "subBabJudul": "Ketentuan dan Tata Cara Salat Sunah Rawātib",
+  "verifikasi": true,
+  "catatanVerifikasi": "Mengacu pada buku PAI dan Budi Pekerti SD Kelas III (Moh. Ghozali & Erwin Wasti, Kemendikbudristek 2022) Bab 9 Hal. 199–218 & SK BSKAP 032/H/KR/2024.",
+  "cp": [
+    "Keputusan Kepala BSKAP No. 032/H/KR/2024 — Fase B Elemen Fikih: Peserta didik memahami ketentuan dan mempraktikkan salat sunah Rawātib Qabliyah dan Ba'diyah dalam kehidupan sehari-hari."
+  ],
+  "atp": [
+    "Menjelaskan pengertian salat sunah Rawātib serta perbedaan Qabliyah dan Ba'diyah.",
+    "Membedakan salat sunah Rawātib Mu'akkad dan Ghairu Mu'akkad beserta jumlah rakaatnya.",
+    "Mengenali waktu salat fardu yang tidak memiliki Rawātib Ba'diyah (Subuh dan Asar).",
+    "Menjelaskan tata cara pelaksanaan dan hikmah membiasakan salat sunah Rawātib."
+  ],
+  "kosakata": [
+    {
+      "istilah": "Salat Rawātib",
+      "arti": "Salat sunah yang dilaksanakan mengiringi salat fardu lima waktu (sebelum atau sesudahnya).",
+      "contoh": "Salat dua rakaat sebelum Subuh termasuk salat sunah Rawātib."
+    },
+    {
+      "istilah": "Qabliyah",
+      "arti": "Salat sunah Rawātib yang dikerjakan SEBELUM melaksanakan salat fardu.",
+      "contoh": "Ahmad mengerjakan salat Rawātib Qabliyah Zuhur setelah azan berkumandang."
+    },
+    {
+      "istilah": "Ba'diyah",
+      "arti": "Salat sunah Rawātib yang dikerjakan SESUDAH melaksanakan salat fardu.",
+      "contoh": "Salat sunah dua rakaat setelah salat Magrib disebut Rawātib Ba'diyah Magrib."
+    },
+    {
+      "istilah": "Mu'akkad",
+      "arti": "Salat sunah yang sangat dianjurkan dan hampir tidak pernah ditinggalkan Rasulullah saw.",
+      "contoh": "Salat dua rakaat sebelum Subuh merupakan Rawātib Mu'akkad yang sangat utama."
+    },
+    {
+      "istilah": "Munfarid",
+      "arti": "Salat yang dilaksanakan secara sendiri-sendiri (tidak berjemaah).",
+      "contoh": "Salat sunah Rawātib dikerjakan secara munfarid."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu melihat ayah atau ibu di masjid tetap berdiri salat dua rakaat lagi setelah salat Magrib selesai?",
+    "Mengapa kita dianjurkan menambah amalan sunah di samping salat wajib lima waktu?"
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Pengertian Qabliyah dan Ba'diyah"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Mengenal Salat Sunah Rawātib",
+      "berurut": false,
+      "item": [
+        "Salat Rawātib adalah salat sunah yang mengiringi salat fardu lima waktu.",
+        "Rawātib Qabliyah: dikerjakan SEBELUM salat fardu (sesudah masuk waktu / setelah azan).",
+        "Rawātib Ba'diyah: dikerjakan SESUDAH selesai salat fardu."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Rawātib Mu'akkad dan Ghairu Mu'akkad"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Rincian Waktu dan Rakaat Salat Sunah Rawātib (Buku Paket Bab 9)",
+      "header": [
+        "Salat Fardu",
+        "Qabliyah (Sebelum)",
+        "Ba'diyah (Sesudah)",
+        "Keterangan Penting"
+      ],
+      "baris": [
+        [
+          "Subuh",
+          "2 rakaat (Mu'akkad)",
+          "Tidak ada",
+          "Sangat utama; tidak ada salat sunah Ba'diyah Subuh"
+        ],
+        [
+          "Zuhur",
+          "2 atau 4 rakaat (Mu'akkad)",
+          "2 rakaat (Mu'akkad) + 2 (Ghairu)",
+          "Paling banyak pilihan rakaat Rawātibnya"
+        ],
+        [
+          "Asar",
+          "2 atau 4 rakaat (Ghairu Mu'akkad)",
+          "Tidak ada",
+          "Tidak ada salat sunah Ba'diyah Asar"
+        ],
+        [
+          "Magrib",
+          "2 rakaat (Ghairu Mu'akkad)",
+          "2 rakaat (Mu'akkad)",
+          "Ba'diyah Magrib sangat dianjurkan (Mu'akkad)"
+        ],
+        [
+          "Isya",
+          "2 rakaat (Ghairu Mu'akkad)",
+          "2 rakaat (Mu'akkad)",
+          "Ba'diyah Isya termasuk Rawātib Mu'akkad"
+        ]
+      ]
+    },
+    {
+      "tipe": "gambar",
+      "gambarId": "img-salat-rawatib"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Tata Cara & Hikmah Salat Rawātib"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Ketentuan Pelaksanaan & Hikmah",
+      "berurut": false,
+      "item": [
+        "Dikerjakan secara munfarid (sendiri-sendiri), tanpa azan dan tanpa ikamah.",
+        "Dikerjakan setiap 2 rakaat diakhiri dengan 1 salam.",
+        "Niatnya sesuai waktu dan jenisnya (contoh: 'Uṣallī sunnataẓ-ẓuhri rak'ataini qabliyatan/ba'diyatan lillāhi ta'ālā').",
+        "Hikmah: menyempurnakan kekurangan salat fardu, menambah pahala, serta melatih disiplin dan ketenangan hati."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Hafalkan 10 Rakaat Rawātib Mu'akkad!",
+      "isi": "2 sebelum Subuh + 2 sebelum Zuhur + 2 sesudah Zuhur + 2 sesudah Magrib + 2 sesudah Isya = 10 rakaat (ada pula riwayat 12 rakaat dengan 4 rakaat sebelum Zuhur). Ingat: setelah Subuh dan setelah Asar TIDAK ADA Ba'diyah!"
+    },
+    {
+      "tipe": "latihanSingkat",
+      "judul": "Cek Ketentuan Rawātib!",
+      "pertanyaan": "Jika Raka mengerjakan salat sunah 2 rakaat setelah selesai salat wajib Isya, apa nama salat sunah yang dikerjakan Raka?",
+      "petunjuk": "Dilakukan sesudah Isya (Ba'diyah) dan termasuk yang sangat dianjurkan.",
+      "jawaban": "Salat sunah Rawātib Ba'diyah Isya (Mu'akkad)."
+    }
+  ],
+  "tahukahKamu": "Salat sunah 2 rakaat sebelum Subuh (Qabliyah Subuh / Sunah Fajar) memiliki keutamaan yang sangat besar. Dalam hadis Nabi Muhammad saw. disebutkan bahwa dua rakaat fajar itu lebih baik daripada dunia dan seisinya!",
+  "rangkuman": [
+    "Salat Rawātib adalah salat sunah yang mengiringi salat fardu: Qabliyah (sebelum) dan Ba'diyah (sesudah).",
+    "Rawātib dibagi dua: Mu'akkad (sangat dianjurkan, 10/12 rakaat sehari) dan Ghairu Mu'akkad.",
+    "Tidak ada salat Rawātib Ba'diyah setelah Subuh dan setelah Asar.",
+    "Tata caranya dikerjakan munfarid (sendiri), tanpa azan dan ikamah, 2 rakaat 1 salam.",
+    "Hikmah salat Rawātib adalah menyempurnakan pahala salat fardu dan menenangkan hati."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD/MI Kelas III",
+      "penulis": "Moh. Ghozali & Erwin Wasti",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "kurikulum": "Kurikulum Merdeka (Fase B)",
+      "halaman": "Bab 9 Senangnya Salat Rawātib (Hal. 199–218)",
+      "url": "https://buku.kemdikbud.go.id/"
+    }
+  ],
+  "gambar": [
+    {
+      "id": "img-salat-rawatib",
+      "file": "",
+      "caption": "Bagan jadwal salat sunah Rawātib Qabliyah dan Ba'diyah pada lima waktu salat fardu.",
+      "alt": "Bagan panduan salat sunah Rawatib Qabliyah dan Badiyah",
+      "sumberUrl": "https://commons.wikimedia.org/",
+      "pembuat": "Diagram Vektor Edukatif Internal (SVG)",
+      "lisensi": "Aset Internal Aplikasi (Siap Cetak A4)"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-9-1-pg-01",
+      "indikator": "Memahami arti salat Rawatib",
+      "soal": "Salat sunah yang dikerjakan untuk mengiringi salat fardu lima waktu disebut salat sunah ....",
+      "pilihan": {
+        "A": "Rawātib",
+        "B": "Idain",
+        "C": "Duha",
+        "D": "Tahajud"
+      },
+      "kunci": "A",
+      "pembahasan": "Salat Rawātib adalah salat sunah yang dilakukan sebelum atau sesudah salat wajib lima waktu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-02",
+      "indikator": "Memahami arti Qabliyah",
+      "soal": "Salat sunah Rawātib yang dilaksanakan SEBELUM salat fardu disebut Rawātib ....",
+      "pilihan": {
+        "A": "Ba'diyah",
+        "B": "Qabliyah",
+        "C": "Berjemaah",
+        "D": "Tahiyatul Masjid"
+      },
+      "kunci": "B",
+      "pembahasan": "Qabliyah berasal dari kata qabla yang berarti sebelum.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-03",
+      "indikator": "Memahami arti Ba'diyah",
+      "soal": "Salat sunah Rawātib yang dikerjakan SESUDAH salat fardu disebut Rawātib ....",
+      "pilihan": {
+        "A": "Qabliyah",
+        "B": "Istikharah",
+        "C": "Ba'diyah",
+        "D": "Tarawih"
+      },
+      "kunci": "C",
+      "pembahasan": "Ba'diyah berasal dari kata ba'da yang berarti sesudah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-04",
+      "indikator": "Memahami arti munfarid",
+      "soal": "Pelaksanaan salat sunah Rawātib dikerjakan secara sendiri-sendiri, yang dalam ilmu fikih disebut ....",
+      "pilihan": {
+        "A": "berjemaah",
+        "B": "masbuk",
+        "C": "makmum",
+        "D": "munfarid"
+      },
+      "kunci": "D",
+      "pembahasan": "Salat Rawātib dikerjakan secara munfarid (sendirian).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-05",
+      "indikator": "Mengetahui hukum salat Rawatib",
+      "soal": "Hukum mengerjakan salat sunah Rawātib bagi umat Islam adalah ....",
+      "pilihan": {
+        "A": "sunah (mendapat pahala bila dikerjakan)",
+        "B": "wajib fardu ain",
+        "C": "makruh",
+        "D": "dilarang"
+      },
+      "kunci": "A",
+      "pembahasan": "Salat Rawātib hukumnya sunah: sangat dianjurkan dan berpahala besar bila dikerjakan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-06",
+      "indikator": "Mengetahui arti Mu'akkad",
+      "soal": "Rawātib Mu'akkad artinya salat sunah yang ....",
+      "pilihan": {
+        "A": "jarang dilakukan",
+        "B": "sangat dianjurkan dan ditekankan oleh Nabi saw.",
+        "C": "dikerjakan sebulan sekali",
+        "D": "hanya untuk orang sakit"
+      },
+      "kunci": "B",
+      "pembahasan": "Mu'akkad berarti sangat dianjurkan karena selalu dijaga pelaksanaannya oleh Rasulullah saw.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-07",
+      "indikator": "Mengetahui jumlah rakaat Qabliyah Subuh",
+      "soal": "Salat sunah Rawātib Qabliyah Subuh dilaksanakan sebanyak .... rakaat.",
+      "pilihan": {
+        "A": "1",
+        "B": "4",
+        "C": "2",
+        "D": "6"
+      },
+      "kunci": "C",
+      "pembahasan": "Rawātib Qabliyah Subuh dikerjakan 2 rakaat sebelum salat Subuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-08",
+      "indikator": "Mengetahui azan/ikamah pada Rawatib",
+      "soal": "Sebelum memulai salat sunah Rawātib, kita ....",
+      "pilihan": {
+        "A": "mengumandangkan azan lagi",
+        "B": "membaca ikamah dengan keras",
+        "C": "menyalakan bedug",
+        "D": "tidak perlu mengumandangkan azan dan ikamah"
+      },
+      "kunci": "D",
+      "pembahasan": "Azan dan ikamah hanya untuk salat fardu; salat sunah Rawātib dilakukan tanpa azan dan ikamah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-09",
+      "indikator": "Mengenali waktu tanpa Ba'diyah",
+      "soal": "Dua waktu salat fardu yang TIDAK memiliki salat sunah Rawātib Ba'diyah sesudahnya adalah ....",
+      "pilihan": {
+        "A": "Subuh dan Asar",
+        "B": "Zuhur dan Magrib",
+        "C": "Magrib dan Isya",
+        "D": "Zuhur dan Isya"
+      },
+      "kunci": "A",
+      "pembahasan": "Setelah salat Subuh dan setelah salat Asar tidak disyariatkan mengerjakan salat sunah Rawātib Ba'diyah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-10",
+      "indikator": "Mengidentifikasi jumlah rakaat Rawatib Mu'akkad",
+      "soal": "Jumlah seluruh rakaat salat sunah Rawātib Mu'akkad yang biasa dipelajari di buku kelas 3 adalah ....",
+      "pilihan": {
+        "A": "4 rakaat",
+        "B": "10 (atau 12) rakaat dalam sehari semalam",
+        "C": "20 rakaat",
+        "D": "2 rakaat saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Rawātib Mu'akkad berjumlah 10 rakaat (2 sebelum Subuh, 2 sebelum & 2 sesudah Zuhur, 2 sesudah Magrib, 2 sesudah Isya) atau 12 rakaat dengan 4 rakaat sebelum Zuhur.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-11",
+      "indikator": "Menentukan jenis Rawatib sebelum Asar",
+      "soal": "Salat sunah 2 atau 4 rakaat sebelum salat Asar termasuk kategori ....",
+      "pilihan": {
+        "A": "salat wajib",
+        "B": "Rawātib Mu'akkad",
+        "C": "Rawātib Ghairu Mu'akkad",
+        "D": "Ba'diyah Asar"
+      },
+      "kunci": "C",
+      "pembahasan": "Qabliyah Asar, Qabliyah Magrib, dan Qabliyah Isya termasuk Rawātib Ghairu Mu'akkad.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-12",
+      "indikator": "Mengetahui aturan salam tiap 2 rakaat",
+      "soal": "Jika seseorang mengerjakan 4 rakaat Rawātib sebelum Zuhur atau Asar, cara mengerjakannya yang utama adalah ....",
+      "pilihan": {
+        "A": "langsung 4 rakaat tanpa salam di tengah",
+        "B": "1 rakaat lalu salam",
+        "C": "dikerjakan sambil berjalan",
+        "D": "dikerjakan 2 rakaat salam, lalu berdiri lagi 2 rakaat salam"
+      },
+      "kunci": "D",
+      "pembahasan": "Salat sunah Rawātib pada dasarnya dikerjakan setiap 2 rakaat satu kali salam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-13",
+      "indikator": "Mengenal Ba'diyah Magrib",
+      "soal": "Setelah salat Magrib berjemaah di musala Porong, Farid berdiri melaksanakan salat sunah 2 rakaat. Salat Farid tersebut disebut ....",
+      "pilihan": {
+        "A": "Rawātib Ba'diyah Magrib (Mu'akkad)",
+        "B": "Rawātib Qabliyah Magrib",
+        "C": "Salat Duha",
+        "D": "Rawātib Qabliyah Subuh"
+      },
+      "kunci": "A",
+      "pembahasan": "Karena dilakukan setelah Magrib, maka disebut Rawātib Ba'diyah Magrib dan termasuk Mu'akkad.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-14",
+      "indikator": "Menyebutkan hikmah salat Rawatib",
+      "soal": "Salah satu hikmah utama membiasakan salat sunah Rawātib adalah ....",
+      "pilihan": {
+        "A": "menggantikan seluruh kewajiban salat lima waktu",
+        "B": "menyempurnakan kekurangan salat fardu dan menambah pahala",
+        "C": "agar tidak perlu berwudu sebelum salat",
+        "D": "supaya dipuji teman saat di masjid"
+      },
+      "kunci": "B",
+      "pembahasan": "Amalan sunah Rawātib menambal/menyempurnakan kekurangan pada salat wajib kita.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-15",
+      "indikator": "Menentukan waktu Qabliyah",
+      "soal": "Kapan kita boleh mulai mengerjakan salat sunah Rawātib Qabliyah Zuhur?",
+      "pilihan": {
+        "A": "Pukul 09.00 pagi sebelum waktu Zuhur masuk",
+        "B": "Setelah waktu Asar tiba",
+        "C": "Setelah masuk waktu salat Zuhur (setelah azan Zuhur berkumandang) dan sebelum salat wajib Zuhur dimulai",
+        "D": "Setelah salat Magrib selesai"
+      },
+      "kunci": "C",
+      "pembahasan": "Qabliyah hanya sah dikerjakan setelah masuk waktu salat fardu tersebut.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-16",
+      "indikator": "Mengetahui keutamaan Rawatib Subuh",
+      "soal": "Salat sunah Rawātib yang disebut Rasulullah saw. lebih baik daripada dunia dan seisinya adalah ....",
+      "pilihan": {
+        "A": "2 rakaat sebelum Asar",
+        "B": "2 rakaat setelah Asar",
+        "C": "2 rakaat sebelum Magrib",
+        "D": "2 rakaat sebelum Subuh (Qabliyah Subuh)"
+      },
+      "kunci": "D",
+      "pembahasan": "Dua rakaat fajar (Qabliyah Subuh) memiliki keutamaan sangat agung, lebih baik dari dunia dan seisinya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-17",
+      "indikator": "Menganalisis kasus kekeliruan waktu Ba'diyah Asar",
+      "soal": "Nisa hendak mengerjakan salat sunah Rawātib Ba'diyah setelah selesai salat wajib Asar. Nasihat yang tepat sesuai tuntunan fikih adalah ....",
+      "pilihan": {
+        "A": "tidak ada salat Rawātib Ba'diyah setelah Asar; sebaiknya berzikir dan membaca doa petang",
+        "B": "wajib mengerjakan 6 rakaat Ba'diyah Asar",
+        "C": "salat Rawātib hanya ada pada hari Jumat",
+        "D": "salat Asar tidak usah dikerjakan lagi"
+      },
+      "kunci": "A",
+      "pembahasan": "Setelah salat Asar hingga Magrib merupakan waktu yang tidak ada salat Rawātib Ba'diyahnya.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-9-1-pg-18",
+      "indikator": "Menghitung jumlah rakaat Rawatib Mu'akkad sehari",
+      "soal": "Hari ini Hasan melaksanakan Qabliyah Subuh (2 rakaat), Qabliyah Zuhur (2), Ba'diyah Zuhur (2), Ba'diyah Magrib (2), dan Ba'diyah Isya (2). Total rakaat Rawātib Mu'akkad yang dikerjakan Hasan adalah ....",
+      "pilihan": {
+        "A": "8 rakaat",
+        "B": "10 rakaat",
+        "C": "14 rakaat",
+        "D": "6 rakaat"
+      },
+      "kunci": "B",
+      "pembahasan": "2 + 2 + 2 + 2 + 2 = 10 rakaat Rawātib Mu'akkad.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-9-1-pg-19",
+      "indikator": "Membandingkan posisi tempat salat sunah",
+      "soal": "Saat berada di masjid, setelah selesai salat wajib kita dianjurkan sedikit bergeser tempat atau berbicara/berzikir sebentar sebelum salat Rawātib Ba'diyah. Mengapa demikian?",
+      "pilihan": {
+        "A": "Agar mengganggu orang di sebelah",
+        "B": "Karena karpet masjid kotor",
+        "C": "Agar tidak disangka bahwa salat sunah itu adalah lanjutan dari salat wajib dan memperbanyak saksi tempat sujud",
+        "D": "Supaya cepat keluar dari masjid"
+      },
+      "kunci": "C",
+      "pembahasan": "Memisahkan salat fardu dan sunah dengan jeda zikir atau bergeser tempat adalah adab sunah agar tidak tercampur.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-9-1-pg-20",
+      "indikator": "Menyimpulkan prioritas salat wajib vs sunah",
+      "soal": "Ketika Budi tiba di masjid, ikamah salat Zuhur sudah dikumandangkan dan imam siap memulai salat berjemaah. Tindakan paling tepat bagi Budi adalah ....",
+      "pilihan": {
+        "A": "tetap mengerjakan salat Qabliyah Zuhur dulu walaupun ketinggalan jemaah Zuhur",
+        "B": "pulang ke rumah karena malu",
+        "C": "mengajak teman mengobrol di teras",
+        "D": "segera ikut salat wajib Zuhur berjemaah, lalu nanti mengerjakan Qabliyah/Ba'diyah sesudahnya jika sempat"
+      },
+      "kunci": "D",
+      "pembahasan": "Ketika ikamah salat fardu sudah dikumandangkan, salat wajib berjemaah harus diutamakan terlebih dahulu.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-9-1-ur-01",
+      "indikator": "Menjelaskan arti salat Rawatib",
+      "soal": "Apakah yang dimaksud dengan salat sunah Rawātib?",
+      "skor": 8,
+      "kunci": "Salat sunah yang dikerjakan mengiringi salat fardu lima waktu, baik sebelum maupun sesudahnya.",
+      "pedoman": "Definisi tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-9-1-ur-02",
+      "indikator": "Membedakan Qabliyah dan Ba'diyah",
+      "soal": "Jelaskan perbedaan antara salat Rawātib Qabliyah dan Ba'diyah!",
+      "skor": 10,
+      "kunci": "Qabliyah dikerjakan sebelum salat fardu, sedangkan Ba'diyah dikerjakan sesudah salat fardu.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-9-1-ur-03",
+      "indikator": "Membedakan Mu'akkad dan Ghairu Mu'akkad",
+      "soal": "Apa perbedaan Rawātib Mu'akkad dan Rawātib Ghairu Mu'akkad?",
+      "skor": 10,
+      "kunci": "Mu'akkad adalah salat sunah yang sangat dianjurkan dan rutin dijaga Nabi saw., sedangkan Ghairu Mu'akkad dianjurkan tetapi tidak sekuat Mu'akkad.",
+      "pedoman": "Masing-masing benar skor 5.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-9-1-ur-04",
+      "indikator": "Menyebutkan 10 rakaat Mu'akkad",
+      "soal": "Tuliskan lima waktu salat Rawātib Mu'akkad (masing-masing 2 rakaat = 10 rakaat)!",
+      "skor": 10,
+      "kunci": "2 rakaat sebelum Subuh, 2 rakaat sebelum Zuhur, 2 rakaat sesudah Zuhur, 2 rakaat sesudah Magrib, dan 2 rakaat sesudah Isya.",
+      "pedoman": "Setiap pasangan tepat skor 2 (total 10).",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-9-1-ur-05",
+      "indikator": "Mengetahui waktu tanpa Ba'diyah",
+      "soal": "Pada waktu salat wajib apa sajakah kita TIDAK mengerjakan salat sunah Rawātib Ba'diyah?",
+      "skor": 10,
+      "kunci": "Setelah salat Subuh dan setelah salat Asar.",
+      "pedoman": "Subuh skor 5, Asar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-9-1-ur-06",
+      "indikator": "Menyebutkan cara pelaksanaan Rawatib",
+      "soal": "Tuliskan dua ketentuan tata cara pelaksanaan salat sunah Rawātib!",
+      "skor": 10,
+      "kunci": "1. Dikerjakan secara munfarid (sendiri), tanpa azan dan ikamah. 2. Dilakukan 2 rakaat dengan 1 salam.",
+      "pedoman": "Setiap ketentuan tepat skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-9-1-ur-07",
+      "indikator": "Menjelaskan keutamaan Qabliyah Subuh",
+      "soal": "Salat Rawātib apakah yang keutamaannya disebut 'lebih baik daripada dunia dan seisinya'?",
+      "skor": 8,
+      "kunci": "Salat sunah 2 rakaat sebelum Subuh (Qabliyah Subuh / Sunah Fajar).",
+      "pedoman": "Jawaban tepat skor 8.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-9-1-ur-08",
+      "indikator": "Menyebutkan 2 contoh Ghairu Mu'akkad",
+      "soal": "Sebutkan dua contoh salat sunah Rawātib Ghairu Mu'akkad!",
+      "skor": 10,
+      "kunci": "2/4 rakaat sebelum Asar, 2 rakaat sebelum Magrib, 2 rakaat sebelum Isya, atau tambahan 2 rakaat sesudah Zuhur (pilih dua).",
+      "pedoman": "Setiap contoh benar skor 5.",
+      "jumlahGaris": 2
+    },
+    {
+      "id": "pai-9-1-ur-09",
+      "indikator": "Menyebutkan hikmah salat Rawatib",
+      "soal": "Tuliskan dua hikmah atau manfaat rajin melaksanakan salat sunah Rawātib!",
+      "skor": 12,
+      "kunci": "1. Menyempurnakan kekurangan salat fardu. 2. Menambah pahala, menenangkan hati, dan melatih kedisiplinan beribadah.",
+      "pedoman": "Setiap hikmah tepat skor 6.",
+      "jumlahGaris": 3
+    },
+    {
+      "id": "pai-9-1-ur-10",
+      "indikator": "Menentukan prioritas saat ikamah",
+      "soal": "Apa yang sebaiknya kamu lakukan jika baru tiba di masjid untuk Qabliyah Zuhur, tetapi muazin sudah mulai membaca ikamah salat wajib Zuhur?",
+      "skor": 12,
+      "kunci": "Segera merapikan saf dan mengikuti salat wajib Zuhur berjemaah bersama imam, karena salat fardu berjemaah lebih utama.",
+      "pedoman": "Mengutamakan salat fardu berjemaah dan alasannya skor 12.",
+      "jumlahGaris": 3
+    }
+  ]
+}
